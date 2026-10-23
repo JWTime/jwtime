@@ -125,10 +125,22 @@ Le viste desktop sono 1100 × 860, Presentatore e condivisione 390 × 844.
 Alla fine chiudere il server con Ctrl+C. I QR delle immagini sono dimostrativi: il manuale
 specifica di usare i collegamenti della propria app.
 
-L'indice italiano usa `js/manual-index.js`: capitoli principali sempre visibili, sottoargomenti
-al movimento del mouse, frecce con clic/tocco e tastiera, Escape per chiudere. Si apre un capitolo
-alla volta. Il titolo resta un collegamento al capitolo. Senza JavaScript e in stampa tutti i link
-restano disponibili. Le altre lingue non caricano questo script fino alla revisione approvata.
+Nel capitolo Monitor Web distinguere le due viste del ruolo Controllo:
+- `monitor-web-timer-v4-5.png`: selezionare Controllo, accedere con il PIN dimostrativo e
+  lasciare attiva la sola scheda Programma, con Stop timer, Pausa e Prossima parte visibili.
+  Acquisire il viewport 1100 × 860 senza ritoccare i comandi.
+- `monitor-web-controllo-v4-5.png`: vista Programma e media affiancati, usata in apertura
+  del capitolo Monitor Web, nella spiegazione dei media al punto 8.3 e nelle Novità 4.5.0. Conservare
+  l’anteprima già sfocata. Non ripetere questa immagine anche nel punto 8.2 del timer.
+
+Il manuale italiano approvato è `it/manual.html`, con `js/manuale-guida.js`:
+i sottoargomenti si aprono con le frecce, clic/tocco e tastiera, in modo indipendente.
+L'indice resta visibile su schermi ampi. Fino a 980 pixel il pulsante «Indice» apre
+un pannello laterale gestito da `js/site-it.js`, che si chiude selezionando un argomento,
+con «Chiudi», Escape o un clic esterno. «Menu» apre invece le altre pagine del sito.
+Senza JavaScript indice e collegamenti restano visibili. La stampa include gli approfondimenti.
+Il precedente indice con apertura al passaggio del mouse resta solo nel manuale di confronto
+`it/manuale-confronto.html`. Le pagine di prova reindirizzano al manuale approvato.
 
 Verifiche e limiti della sessione sono registrati in
 `diagnostica/timer-manuale-it-450-20261023/revisione-sito-italiano.json` nel repository dell'app.

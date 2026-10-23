@@ -1,4 +1,4 @@
-/* Prova isolata: questa pagina non cambia gli stili del manuale attuale. */
+/* Base di lettura della guida italiana, condivisa da manuale-guida.css. */
 .timer-trial { font-size: 17px; line-height: 1.65; }
 .timer-trial a:focus-visible, .timer-trial summary:focus-visible, .timer-trial button:focus-visible { outline: 3px solid var(--accent-primary); outline-offset: 4px; border-radius: 4px; }
 .trial-skip { position: fixed; top: -100px; left: 1rem; z-index: 2000; background: var(--bg-secondary); padding: .75rem; }

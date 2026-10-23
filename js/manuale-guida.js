@@ -55,12 +55,15 @@
         if (!target) return;
         event.preventDefault();
         event.stopImmediatePropagation();
+        if (target === index && window.JWTimeManualIndex?.open()) return;
+        window.JWTimeManualIndex?.close();
         if (location.hash !== link.hash) history.pushState(null, '', link.hash);
         navigate(target, { focus: true, smooth: true });
     }, true);
 
     const restoreHash = () => {
         const target = findTarget(location.hash);
+        if (target === index && window.JWTimeManualIndex?.open()) return;
         if (target) navigate(target);
     };
     window.addEventListener('hashchange', restoreHash);

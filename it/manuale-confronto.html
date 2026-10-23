@@ -1,0 +1,2167 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta name="robots" content="noindex, nofollow">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Manuale completo di JW Time - Guida all'uso dell'applicazione per la gestione dei tempi delle adunanze">
+    <title>Manuale precedente · Confronto — JW Time</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <style>
+        .back-to-index-link {
+            font-size: 0.9rem;
+            margin-left: 0.75rem;
+            color: var(--text-tertiary);
+            text-decoration: none;
+            white-space: nowrap;
+        }
+        .back-to-index-link:hover {
+            color: var(--text-secondary);
+            text-decoration: underline;
+        }
+
+        .content:not(#indice) a:not(.back-to-index-link):not(.btn),
+        .content-section-header a:not(.back-to-index-link):not(.btn) {
+            color: inherit;
+            font-weight: 600;
+            text-decoration: underline;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 0.2em;
+            text-decoration-color: currentColor;
+        }
+
+        .content:not(#indice) a:not(.back-to-index-link):not(.btn)::after,
+        .content-section-header a:not(.back-to-index-link):not(.btn)::after {
+            content: " ↴";
+            font-size: 0.85em;
+            opacity: 0.78;
+            text-decoration: none;
+        }
+
+        .content:not(#indice) a:not(.back-to-index-link):not(.btn):hover,
+        .content-section-header a:not(.back-to-index-link):not(.btn):hover {
+            color: var(--text-primary);
+        }
+
+        /* Scroll offset per compensare header fisso */
+        html {
+            scroll-padding-top: 100px;
+        }
+
+        /* Scroll offset maggiore su mobile per header a due righe */
+        @media (max-width: 768px) {
+            html {
+                scroll-padding-top: 180px;
+            }
+        }
+
+        /* Scroll offset extra su schermi molto piccoli dove l'header pu&#242; essere su 3 righe */
+        @media (max-width: 480px) {
+            html {
+                scroll-padding-top: 220px;
+            }
+        }
+
+        /* Assicura che le immagini non vengano tagliate su mobile */
+        @media (max-width: 640px) {
+            .content-section-header figure,
+            .content figure,
+            .news-card figure {
+                overflow: visible !important;
+                flex: 1 1 100% !important;
+                max-width: 100% !important;
+                min-width: 0 !important;
+                margin: var(--spacing-lg) 0 !important;
+            }
+
+            .content-section-header figure img,
+            .content figure img,
+            .news-card figure img {
+                max-width: 100%;
+                width: 100%;
+                height: auto;
+                display: block;
+            }
+
+            /* Layout a colonna singola per sezioni con immagini */
+            .news-card > div[style*="display: flex"] {
+                flex-direction: column !important;
+            }
+        }
+
+        .settings-panel-layout {
+            display: flex;
+            gap: 2rem;
+            align-items: flex-start;
+            flex-wrap: wrap;
+            margin-top: var(--spacing-lg);
+        }
+
+        .settings-panel-figure {
+            flex: 1 1 560px;
+            min-width: 440px;
+            max-width: 650px;
+            margin: 0;
+        }
+
+        .settings-panel-copy {
+            flex: 1 1 360px;
+            min-width: 300px;
+        }
+
+        @media (max-width: 980px) {
+            .settings-panel-figure,
+            .settings-panel-copy {
+                flex: 1 1 100%;
+                min-width: 0;
+                max-width: 100%;
+            }
+        }
+        /* Regole locali al capitolo timer italiano. */
+        .timer-version { color: var(--text-secondary); font-weight: 600; }
+        .timer-figure { margin: 1.5rem 0; min-width: 0; }
+        .timer-figure > a { display: block; }
+        .content .timer-figure > a::after { content: none !important; }
+        .timer-figure img { display: block; width: 100%; height: auto; }
+        .timer-figure figcaption { margin-top: .65rem; color: var(--text-tertiary); font-size: .9rem; line-height: 1.6; }
+        .timer-section { margin-top: 2rem; }
+        .timer-section h4 { margin: 1.5rem 0 .75rem; }
+        .timer-topics { display: flex; flex-wrap: wrap; gap: .65rem 1.5rem; padding: 1rem 0; }
+        .timer-appearance-layout { display: grid; grid-template-columns: minmax(0, 1fr) 290px; gap: 2rem; align-items: start; }
+        .timer-appearance-figure { margin: .5rem auto 0; max-width: 290px; }
+        @media (max-width: 800px) {
+            .timer-appearance-layout { grid-template-columns: minmax(0, 1fr); }
+            .timer-chapter .timer-appearance-figure { max-width: 290px !important; margin-left: auto !important; margin-right: auto !important; }
+        }
+        @media (max-width: 640px) {
+            .timer-chapter, .timer-chapter .timer-section { padding: 1rem; }
+            .timer-chapter h2 { font-size: 1.6rem; }
+            .timer-chapter .news-cards-grid { grid-template-columns: minmax(0, 1fr); }
+        }
+        /* Indice compatto: i titoli restano link, le frecce aprono i dettagli. */
+        #indice .manual-index { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); align-items: start; }
+        #indice .index-chapter-row { display: flex; align-items: center; gap: .25rem; }
+        #indice .index-chapter-row > a { flex: 1; min-width: 0; }
+        #indice .index-toggle { flex: 0 0 40px; width: 40px; height: 40px; padding: 0; border: 1px solid transparent; border-radius: var(--radius-sm); background: transparent; color: var(--text-secondary); font: inherit; font-size: 1.4rem; cursor: pointer; }
+        #indice .index-toggle:hover { background: var(--bg-tertiary); color: var(--text-primary); border-color: var(--border-color); }
+        #indice .index-toggle span { display: inline-block; width: .45rem; height: .45rem; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(-2px) rotate(45deg); transition: transform .15s ease; }
+        #indice .index-toggle[aria-expanded="true"] span { transform: translateY(2px) rotate(225deg); }
+        #indice a:focus-visible, #indice .index-toggle:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 2px; }
+        #indice .index-subtopics { margin: .25rem 0 .75rem .75rem; padding-left: .65rem; border-left: 1px solid var(--border-color); font-size: .9em; }
+        #indice .index-subtopics[hidden], #indice .index-toggle[hidden] { display: none; }
+        #indice .index-subtopics a:hover { padding-left: var(--spacing-sm); }
+        @media (prefers-reduced-motion: reduce) { #indice .index-toggle span { transition: none; } }
+        @media (max-width: 640px) {
+            #indice { padding: 1rem; }
+            #indice .manual-index { gap: 1rem; }
+            #indice .index-section { padding: 1rem; }
+            #indice .index-section h3 { font-size: 1.2rem; }
+            #indice .index-section ul li a { padding: .5rem .25rem; }
+            #indice .index-subtopics { margin-left: .25rem; }
+        }
+        @media print {
+            #indice .index-subtopics[hidden] { display: block; }
+            #indice .index-toggle { display: none; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="header-content">
+            <a href="index.html" class="logo">
+                <img src="../images/jwtime-logo.png" alt="JW Time Logo" style="height: 32px; margin-right: 8px;">
+                JW Time
+            </a>
+
+            <nav class="nav">
+                <a href="index.html">Home</a>
+                <a href="manual.html" class="active">Manuale</a>
+                <a href="news.html">Novit&#224;</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contacts.html">Contatti</a>
+
+                <!-- Language Selector -->
+                <div class="lang-selector">
+                    <div class="lang-current">
+                        <span>Italiano</span>
+                        <span>&#9662;</span>
+                    </div>
+                    <div class="lang-dropdown">
+                        <a href="../en/manual.html" data-lang="en">English</a>
+                        <a href="../es/manual.html" data-lang="es">Español</a>
+                        <a href="../de/manual.html" data-lang="de">Deutsch</a>
+                        <a href="../nl/manual.html" data-lang="nl">Nederlands</a>
+                        <a href="../fr/manual.html" data-lang="fr">Français</a>
+                        <a href="../pt_BR/manual.html" data-lang="pt_BR">Português (Brasil)</a>
+                        <a href="../hu/manual.html" data-lang="hu">Magyar</a>
+                        <a href="../pl/manual.html" data-lang="pl">Polski</a>
+                        <a href="../tl/manual.html" data-lang="tl">Filipino</a>
+                        <a href="../ja/manual.html" data-lang="ja">日本語</a>
+                    </div>
+                </div>
+<!-- Theme Toggle -->
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
+                    </svg>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Manuale d'Uso</h1>
+            <p>Guida completa all'utilizzo di JW Time</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- INDICE -->
+        <div class="content" id="indice">
+            <h2>Indice</h2>
+            <div class="manual-index">
+                <!-- Card Verde per Inizia Qui -->
+                <div class="index-section index-section--green">
+                    <h3>Novità 4.5</h3>
+                    <ul>
+                        <li><a href="#novita">Anteprima 4.5.0</a></li>
+                    </ul>
+                    <h3 style="margin-top: var(--spacing-lg);">Primo Avvio</h3>
+                    <ul>
+                        <li><a href="#primo-avvio-guidato">Wizard iniziale</a></li>
+                        <li><a href="#controllo-rapido">Controllo rapido se salti il wizard</a></li>
+                    </ul>
+                </div>
+
+                <div class="index-section">
+                    <h3>Parte I - Interfaccia e Funzionamento</h3>
+                    <ul>
+                        <li class="index-chapter">
+                            <div class="index-chapter-row"><a href="#schermata-principale">1. Schermata Principale</a><button type="button" class="index-toggle" aria-label="Sottoargomenti: 1. Schermata Principale" aria-expanded="true" aria-controls="indice-schermata-principale" hidden><span aria-hidden="true"></span></button></div>
+                            <ul class="index-subtopics" id="indice-schermata-principale">
+                                <li><a href="#area-programma-orologio">1.1 · Programma e Orologio</a></li>
+                                <li><a href="#area-tabella-timer">1.2 · Tabella Timer</a></li>
+                                <li><a href="#area-orario-fine">1.3 · Orario Fine Stimato</a></li>
+                                <li><a href="#area-pausa">1.4 · Tempo pausa/cambio oratore</a></li>
+                                <li><a href="#area-comandi">1.5 · Tasti principali</a></li>
+                                <li><a href="#area-notizie">1.6 · Notizie</a></li>
+                                <li><a href="#area-strumenti">1.7 · Strumenti rapidi</a></li>
+                                <li><a href="#area-modalita">1.8 · Modalità operative</a></li>
+                            </ul>
+                        </li>
+                        <li class="index-chapter">
+                            <div class="index-chapter-row"><a href="#navigazione-settimanale">2. Programma e scalette</a><button type="button" class="index-toggle" aria-label="Sottoargomenti: 2. Programma e scalette" aria-expanded="true" aria-controls="indice-navigazione-settimanale" hidden><span aria-hidden="true"></span></button></div>
+                            <ul class="index-subtopics" id="indice-navigazione-settimanale">
+                                <li><a href="#programma-automatico">2.1 · Programmazione automatica</a></li>
+                                <li><a href="#programma-calendario">2.2 · Settimane e calendario</a></li>
+                                <li><a href="#programma-visita-sc">2.3 · Visita SC</a></li>
+                                <li><a href="#programma-backup">2.4 · Carica da backup</a></li>
+                                <li><a href="#programma-manuale">2.5 · Elenco Manuale</a></li>
+                                <li><a href="#ripristino-adunanza">2.6 · Ripristino dell’adunanza</a></li>
+                            </ul>
+                        </li>
+                        <li class="index-chapter">
+                            <div class="index-chapter-row"><a href="#manipolazione-timer">3. Gestione e personalizzazione dei timer</a><button type="button" class="index-toggle" aria-label="Sottoargomenti: 3. Gestione e personalizzazione dei timer" aria-expanded="true" aria-controls="indice-manipolazione-timer" hidden><span aria-hidden="true"></span></button></div>
+                            <ul class="index-subtopics" id="indice-manipolazione-timer">
+                                <li><a href="#timer-comandi">3.1 · Comandi e pausa</a></li>
+                                <li><a href="#timer-conteggio">3.2 · Conteggio decrescente o crescente</a></li>
+                                <li><a href="#timer-aspetto">3.3 · Aspetto della tabella</a></li>
+                                <li><a href="#timer-ridotto">3.4 · Vista ridotta</a></li>
+                                <li><a href="#timer-parte-fissa">3.5 · Parte attiva sempre visibile</a></li>
+                                <li><a href="#timer-modifica">3.6 · Modificare le parti</a></li>
+                                <li><a href="#timer-orari">3.7 · Orari di fine e regolazione</a></li>
+                                <li><a href="#resoconto-adunanza">3.8 · Resoconto dell’adunanza</a></li>
+                            </ul>
+                        </li>
+                        <li class="index-chapter">
+                            <div class="index-chapter-row"><a href="#finestra-media">4. Finestra Media</a><button type="button" class="index-toggle" aria-label="Sottoargomenti: 4. Finestra Media" aria-expanded="true" aria-controls="indice-finestra-media" hidden><span aria-hidden="true"></span></button></div>
+                            <ul class="index-subtopics" id="indice-finestra-media">
+                                <li><a href="#media-sezioni">4.1 · Avviso e sezioni media</a></li>
+                                <li><a href="#media-elenco">4.2 · Elenco contenuti</a></li>
+                                <li><a href="#media-barra">4.3 · Barra inferiore</a></li>
+                                <li><a href="#media-zoom">4.4 · Controlli Zoom</a></li>
+                                <li><a href="#media-musica">4.5 · Musica e sottofondo</a></li>
+                                <li><a href="#media-importazione">4.6 · Playlist, pubblicazioni e gallerie</a></li>
+                                <li><a href="#browser-integrato">4.7 · Browser e JW Stream</a></li>
+                                <li><a href="#media-obs">4.8 · Scene OBS</a></li>
+                            </ul>
+                        </li>
+                        <li class="index-chapter">
+                            <div class="index-chapter-row"><a href="#schermi-contatempo-pubblico">5. Schermo Pubblico e Contatempo</a><button type="button" class="index-toggle" aria-label="Sottoargomenti: 5. Schermo Pubblico e Contatempo" aria-expanded="true" aria-controls="indice-schermi-contatempo-pubblico" hidden><span aria-hidden="true"></span></button></div>
+                            <ul class="index-subtopics" id="indice-schermi-contatempo-pubblico">
+                                <li><a href="#schermo-pubblico">5.1 · Schermo Pubblico</a></li>
+                                <li><a href="#schermo-contatempo">5.2 · Schermo Contatempo</a></li>
+                                <li><a href="#personalizzare-schermo">5.3 · Personalizzare lo Schermo Contatempo</a></li>
+                            </ul>
+                        </li>
+                        <li class="index-chapter">
+                            <div class="index-chapter-row"><a href="#gestione-messaggi">6. Gestione dei Messaggi</a><button type="button" class="index-toggle" aria-label="Sottoargomenti: 6. Gestione dei Messaggi" aria-expanded="true" aria-controls="indice-gestione-messaggi" hidden><span aria-hidden="true"></span></button></div>
+                            <ul class="index-subtopics" id="indice-gestione-messaggi">
+                                <li><a href="#messaggio-contatempo-intero">6.1 · Contatempo a tutto schermo</a></li>
+                                <li><a href="#messaggio-contatempo-parziale">6.2 · Contatempo a schermo parziale</a></li>
+                                <li><a href="#messaggio-pubblico">6.3 · Messaggio sullo Schermo Pubblico</a></li>
+                                <li><a href="#messaggio-mirror">6.4 · Mirror Contatempo</a></li>
+                            </ul>
+                        </li>
+                        <li class="index-chapter">
+                            <div class="index-chapter-row"><a href="#rec-button">7. Pulsante REC e pannello registrazione</a><button type="button" class="index-toggle" aria-label="Sottoargomenti: 7. Pulsante REC e pannello registrazione" aria-expanded="true" aria-controls="indice-rec-button" hidden><span aria-hidden="true"></span></button></div>
+                            <ul class="index-subtopics" id="indice-rec-button">
+                                <li><a href="#rec-indicatori">7.1 · Indicatori e stati</a></li>
+                                <li><a href="#rec-controlli">7.2 · Controlli rapidi REC</a></li>
+                                <li><a href="#rec-livelli">7.3 · Livelli audio</a></li>
+                                <li><a href="#registrazioni-in-attesa">7.4 · Salvataggio e registrazioni in attesa</a></li>
+                            </ul>
+                        </li>
+                        <li class="index-chapter">
+                            <div class="index-chapter-row"><a href="#monitor-web">8. Monitor Web &amp; Server</a><button type="button" class="index-toggle" aria-label="Sottoargomenti: 8. Monitor Web &amp; Server" aria-expanded="true" aria-controls="indice-monitor-web" hidden><span aria-hidden="true"></span></button></div>
+                            <ul class="index-subtopics" id="indice-monitor-web">
+                                <li><a href="#monitor-web-locale">8.1 · Monitor nella rete locale</a></li>
+                                <li><a href="#monitor-web-controllo-remoto">8.2 · Controllare timer e programma</a></li>
+                                <li><a href="#monitor-web-media">8.2.1 · Controllo dei media</a></li>
+                                <li><a href="#monitor-web-presentatore">8.2.2 · Presentatore</a></li>
+                                <li><a href="#monitor-web-preferenze">8.2.3 · Aspetto e condivisione</a></li>
+                                <li><a href="#monitor-web-accesso-remoto">8.3 · Accesso remoto fuori rete</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="index-section">
+                    <h3>Parte II - Pannelli delle Impostazioni</h3>
+                    <ul>
+                        <li><a href="#protezione-impostazioni">Protezione delle Impostazioni</a></li>
+                        <li class="index-chapter">
+                            <div class="index-chapter-row"><a href="#impostazioni-generale">9. Generale</a><button type="button" class="index-toggle" aria-label="Sottoargomenti: 9. Generale" aria-expanded="true" aria-controls="indice-impostazioni-generale" hidden><span aria-hidden="true"></span></button></div>
+                            <ul class="index-subtopics" id="indice-impostazioni-generale">
+                                <li><a href="#lingue-contenuti">9.1 · Lingue dei contenuti</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#impostazioni-congregazioni">10. Congregazioni</a></li>
+                        <li><a href="#impostazioni-adunanze">11. Adunanze (Timer Inizio Adunanza)</a></li>
+                        <li><a href="#impostazioni-schermo">12. Schermo</a></li>
+                        <li><a href="#impostazioni-media">13. Media</a></li>
+                        <li><a href="#impostazioni-zoom">14. Zoom</a></li>
+                        <li><a href="#impostazioni-obs">14.1 OBS</a></li>
+                        <li class="index-chapter">
+                            <div class="index-chapter-row"><a href="#impostazioni-connessioni">15. Connessione e Server</a><button type="button" class="index-toggle" aria-label="Sottoargomenti: 15. Connessione e Server" aria-expanded="true" aria-controls="indice-impostazioni-connessioni" hidden><span aria-hidden="true"></span></button></div>
+                            <ul class="index-subtopics" id="indice-impostazioni-connessioni">
+                                <li><a href="#server-web-remoto">15.2 · Server Web da remoto</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="#impostazioni-registrazioni">16. Registrazioni</a></li>
+                        <li><a href="#impostazioni-backup">17. Pacchetti e backup offline</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- ULTIME NOVIT&#192; -->
+        <div class="news-preview" id="novita">
+            <div class="news-preview-title">
+                <h2 style="margin: 0;">Novità 4.5</h2>
+                <span class="news-preview-badge">Anteprima 4.5.0</span>
+            </div>
+            <div class="news-preview-content">
+                <h3>La guida alla versione 4.5.0</h3>
+                <p>Questa anteprima del manuale descrive la nuova versione.</p>
+                <ul>
+                    <li><a href="#manipolazione-timer">Timer personalizzabile</a>, con conteggio crescente o decrescente.</li>
+                    <li><a href="#monitor-web-media">Media dal Monitor Web</a> e <a href="#monitor-web-presentatore">modalità Presentatore</a>.</li>
+                    <li><a href="#impostazioni-obs">Scene OBS</a> automatiche, semi-automatiche o manuali.</li>
+                    <li><a href="#lingue-contenuti">Oltre 400 lingue per i contenuti</a>, con ricerca e preferiti.</li>
+                    <li><a href="#browser-integrato">Browser integrato e JW Stream</a>, <a href="#registrazioni-in-attesa">salvataggio audio più affidabile</a> e <a href="#resoconto-adunanza">resoconto dell’adunanza</a>.</li>
+                </ul>
+
+                <a href="news.html" class="btn btn-gray" style="margin-top: var(--spacing-lg);">
+                    Scopri tutte le novit&#224; &#8594;
+                </a>
+            </div>
+        </div>
+
+        <!-- PRIMO AVVIO GUIDATO -->
+        <div class="content-section-header" id="primo-avvio-guidato">
+            <h2 style="font-size: 2rem; margin: 0 0 var(--spacing-xl) 0; color: var(--text-primary);">Primo avvio guidato</h2>
+
+            <div style="display: flex; gap: 2.5rem; align-items: flex-start; flex-wrap: wrap;">
+                <div style="flex: 1 1 320px; min-width: 0;">
+                    <p>
+                        Al primo avvio JW Time mostra un wizard che raccoglie le impostazioni essenziali prima di aprire l'app.
+                        &Egrave; il percorso consigliato per una nuova installazione, perch&eacute; evita di dover cercare subito ogni opzione
+                        nei pannelli impostazioni.
+                    </p>
+                    <ul class="manual-section">
+                        <li><strong>Lingua e formato</strong>: scegli lingua dell'interfaccia, lingua dei programmi e formato orario.</li>
+                        <li><strong>Congregazione</strong>: imposta il nome del profilo iniziale, utile se in futuro gestirai pi&ugrave; profili.</li>
+                        <li><strong>Adunanze</strong>: indica giorni e orari di inizio per il countdown automatico.</li>
+                        <li><strong>Opzioni adunanze</strong>: attiva, se serve, adattamento durate e pausa automatica tra le parti.</li>
+                        <li><strong>Schermi</strong>: configura Schermo Contatempo e Schermo Pubblico sui monitor corretti.</li>
+                    </ul>
+                    <p>
+                        Alla fine del wizard puoi aprire JW Time e completare solo le opzioni pi&ugrave; avanzate, come Media, Server Web,
+                        Registrazioni e Backup.
+                    </p>
+                </div>
+                <figure style="flex: 0 0 38%; min-width: 280px; max-width: 520px; margin: 0 0 0 auto; align-self: flex-start;">
+                    <img src="../images/manual/it/primo-avvio-guidato-v4-5.png"
+                         alt="Wizard di primo avvio di JW Time"
+                         class="manual-image">
+                </figure>
+            </div>
+        </div>
+
+        <!-- CONTROLLO RAPIDO -->
+        <div class="content" id="controllo-rapido">
+            <h2>Controllo rapido se salti il wizard <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                Se chiudi o salti il wizard, puoi configurare manualmente l'essenziale da Impostazioni e dalla finestra principale.
+                Questa checklist serve anche come controllo veloce prima dell'adunanza.
+            </p>
+
+            <ol class="manual-section">
+                <li style="margin-bottom: var(--spacing-lg);">
+                    <h3 style="color: var(--text-secondary);">Lingua, profilo e programma</h3>
+                    <p>
+                        Vai nella <a href="#impostazioni-generale">sezione 9 &middot; Generale</a> per lingua e formato orario, poi nella
+                        <a href="#impostazioni-congregazioni">sezione 10 &middot; Congregazioni</a> se devi creare o selezionare un profilo. Controlla che la
+                        scaletta caricata corrisponda alla settimana e alla lingua desiderata.
+                    </p>
+                </li>
+                <li style="margin-bottom: var(--spacing-lg);">
+                    <h3 style="color: var(--text-secondary);">Schermo Contatempo e Schermo Pubblico</h3>
+                    <p>
+                        Nella <a href="#impostazioni-schermo">sezione 12 &middot; Schermo</a> seleziona i monitor corretti e attiva le finestre che userai.
+                        Per modificare l'aspetto del Contatempo vedi la <a href="#personalizzare-schermo">sezione 5.3 &middot; Personalizzare lo Schermo Contatempo</a>.
+                    </p>
+                </li>
+                <li style="margin-bottom: var(--spacing-lg);">
+                    <h3 style="color: var(--text-secondary);">Media e contenuti</h3>
+                    <p>
+                        Apri la <a href="#finestra-media">sezione 4 &middot; Finestra Media</a> per verificare cantici, video e immagini della settimana.
+                        Le opzioni di cache, qualit&agrave; e sottofondo sono nella <a href="#impostazioni-media">sezione 13 &middot; Media</a>.
+                    </p>
+                </li>
+                <li style="margin-bottom: var(--spacing-lg);">
+                    <h3 style="color: var(--text-secondary);">Timer, messaggi e registrazione</h3>
+                    <p>
+                        Usa la finestra principale per avviare i timer, inviare messaggi al Contatempo e aprire il pannello REC.
+                        Se registri le adunanze, verifica prima le opzioni nella <a href="#impostazioni-registrazioni">sezione 16 &middot; Registrazioni</a>.
+                    </p>
+                </li>
+                <li style="margin-bottom: var(--spacing-lg);">
+                    <h3 style="color: var(--text-secondary);">Server Web e backup</h3>
+                    <p>
+                        Se usi controllo remoto, QR o consultazione da browser, configura la <a href="#impostazioni-connessioni">sezione 15 &middot; Connessione e Server</a>.
+                        Per lavorare senza rete o trasferire configurazioni, controlla la <a href="#impostazioni-backup">sezione 17 &middot; Pacchetti e backup offline</a>.
+                    </p>
+                </li>
+            </ol>
+        </div>
+
+        <!-- PARTE I - INTERFACCIA E FUNZIONAMENTO -->
+        <div class="content-section-header">
+            <h2 style="font-size: 2rem; margin: 0; color: var(--text-primary);">Parte I &#183; Interfaccia e Funzionamento</h2>
+        </div>
+
+        <!-- 1. SCHERMATA PRINCIPALE -->
+        <div class="content timer-chapter" id="schermata-principale">
+            <h2>1 &middot; Schermata Principale <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <div style="display: flex; gap: 2.5rem; align-items: flex-start; flex-wrap: wrap;">
+                <figure class="timer-figure" style="flex: 0 1 520px; max-width: 100%; margin: 0 auto;">
+                    <a href="../images/manual/it/timer-panoramica-annotata-v4-5.png?v=20261023-12" target="_blank" rel="noopener"><img width="680" height="760" src="../images/manual/it/timer-panoramica-annotata-v4-5.png?v=20261023-12"
+                         alt="Schermata principale di JW Time con aree numerate"
+                         class="manual-image"></a>
+                </figure>
+                <div style="flex: 1 1 320px; min-width: 0;">
+                    <p>La schermata principale è il cuore dell’applicazione. Da qui puoi avviare, gestire e monitorare i timer dell’adunanza,
+                        leggere l’ora corrente e seguire la parte in corso. Nella versione 4.5.0 la parte attiva è evidenziata nella tabella,
+                        con il tempo ben leggibile e una barra di avanzamento.</p>
+                    <p>I numeri da 1 a 8 identificano le aree descritte nelle schede qui sotto. Nell’esempio è attiva la pausa automatica tra le parti.</p>
+                </div>
+            </div>
+
+            <h3 style="margin-top: var(--spacing-2xl); color: white;">Aree principali</h3>
+
+            <!-- Grid delle aree principali -->
+            <div class="news-cards-grid" style="margin-top: var(--spacing-xl);">
+                <div class="news-card">
+                    <h4 id="area-programma-orologio" style="color: var(--text-secondary);">1.1 &#183; Programma e Orologio</h4>
+                    <div class="image-container">
+                        <img width="680" height="88" src="../images/manual/it/area-1-titolo-orologio-v4-5.png"
+                             alt="Area 1 - Programma, periodo e orologio"
+                             class="manual-image">
+                    </div>
+                    <p>
+                        In alto trovi il tipo di programma, il periodo selezionato e l’ora corrente. L’orologio resta separato dal timer della parte,
+                        così puoi leggere entrambi durante l’adunanza. La parte in corso e il suo tempo sono ora nella scheda attiva della tabella (area 2).
+                    </p>
+                </div>
+
+                <div class="news-card">
+                    <h4 id="area-tabella-timer" style="color: var(--text-secondary);">1.2 &#183; Tabella Timer</h4>
+                    <div class="image-container">
+                        <img width="680" height="586" src="../images/manual/it/area-2-tabella-timer-v4-5.png"
+                             alt="Area 2 - Tabella timer dell'adunanza"
+                             class="manual-image">
+                    </div>
+                    <p>
+                        La tabella elenca la scaletta dell’adunanza, con titolo e durata di ogni parte. La parte attiva si espande in una scheda con tempo,
+                        stato e barra di avanzamento. Puoi scegliere il conteggio decrescente o crescente facendo clic sull’intestazione <strong>Timer ↓ / Timer ↑</strong>.
+                        Per i comandi e la personalizzazione vedi la <a href="#manipolazione-timer">sezione 3 · Gestione e personalizzazione dei timer</a>.
+                    </p>
+                    <p>
+                        Se attivi <strong>Mostra colonna Fine</strong> nelle impostazioni generali, la tabella mostra anche a che ora terminerebbero
+                        la parte in corso e quelle successive. Non &egrave; un orario fisso della scaletta: &egrave; una proiezione aggiornata in tempo reale
+                        in base all'ora corrente, ai timer rimanenti e agli eventuali scostamenti accumulati.
+                    </p>
+                </div>
+
+                <div class="news-card">
+                    <h4 id="area-orario-fine" style="color: var(--text-secondary);">1.3 &#183; Orario Fine Stimato</h4>
+                    <div class="image-container">
+                        <img width="332" height="135" src="../images/manual/it/area-3-orario-fine-v4-5.png"
+                             alt="Area 3 - Orario fine stimato e scostamento"
+                             class="manual-image">
+                    </div>
+                    <p>
+                        Mostra l'ora prevista di chiusura in base alla scaletta. Accanto compare lo <em>scostamento</em>:<br>
+                        +m:ss (giallo entro 1', rosso oltre) = ritardo<br>
+                        &#8722;m:ss (verde) = anticipo<br>
+                        L'orario e l'indicatore si aggiornano in tempo reale. Se sono attivi gli adattivi per Studio biblico / Torre di
+                        Guardia, le durate vengono ricalcolate per rientrare nell'orario di chiusura.
+                    </p>
+                </div>
+
+                <div class="news-card">
+                    <h4 id="area-pausa" style="color: var(--text-secondary);">1.4 &#183; Tempo pausa/cambio oratore</h4>
+                    <div class="image-container">
+                        <img width="205" height="135" src="../images/manual/it/area-4-tempo-pausa-v4-5.png"
+                             alt="Area 4 - Tempo pausa e cambio oratore"
+                             class="manual-image">
+                    </div>
+                    <p>
+                        Il contatore <strong>Pause</strong> somma il tempo delle pause tecniche e dei cambi di oratore. Durante una pausa il timer della parte resta fermo,
+                        mentre il tempo di pausa aumenta. Un clic sull’indicatore azzera il totale. La scheda della parte mostra separatamente la durata della pausa in corso.
+                    </p>
+                </div>
+
+                <div class="news-card">
+                    <h4 id="area-comandi" style="color: var(--text-secondary);">1.5 &#183; Tasti principali di gestione timer</h4>
+                    <div class="image-container">
+                        <img width="236" height="135" src="../images/manual/it/area-5-tasti-principali-v4-5.png"
+                             alt="Area 5 - Tasti principali di gestione dei timer"
+                             class="manual-image">
+                    </div>
+                    <p>
+                        I comandi permettono di fermare il timer con <strong>Stop</strong> (rosso) e di avviarlo o passare alla parte successiva con <strong>Avvio / Successiva</strong>
+                        (verde all’avvio, azzurro durante una parte). Con la pausa automatica attiva, come nell’immagine, il pulsante Pausa separato è nascosto:
+                        il bordo arancione di Successiva indica che il prossimo clic avvierà una pausa. Con la pausa automatica disattivata compare anche il pulsante <strong>Pausa</strong>.
+                        Vedi gli esempi nella <a href="#timer-comandi">sezione 3.1</a>.
+                    </p>
+                </div>
+
+                <div class="news-card">
+                    <h4 id="area-notizie" style="color: var(--text-secondary);">1.6 &#183; Notizie (comunicazioni)</h4>
+                    <div class="image-container">
+                        <img width="680" height="111" src="../images/manual/it/area-6-notizie-v4-5.png"
+                             alt="Area 6 - Riquadro notizie nella schermata principale"
+                             class="manual-image">
+                    </div>
+                    <p>
+                        Quando ci sono comunicazioni ufficiali per l'app, nella Schermata Principale compare un riquadro/avviso "Notizie".
+                        Cliccandolo si apre il pannello con il riepilogo degli aggiornamenti.
+                    </p>
+                </div>
+
+                <div class="news-card">
+                    <h4 id="area-strumenti" style="color: var(--text-secondary);">1.7 &#183; Strumenti rapidi</h4>
+                    <div class="image-container">
+                        <img width="185" height="81" src="../images/manual/it/area-7-strumenti-v4-5.png"
+                             alt="Area 7 - Strumenti rapidi della schermata principale"
+                             class="manual-image">
+                    </div>
+                    <p>
+                        Pulsanti rapidi per aprire le impostazioni, ridurre o ripristinare la finestra e accedere all'aiuto. Sono separati
+                        dalle modalit&#224; operative per lasciare pi&#249; chiara la riga inferiore.
+                    </p>
+                </div>
+
+                <div class="news-card">
+                    <h4 id="area-modalita" style="color: var(--text-secondary);">1.8 &#183; Modalit&#224; operative</h4>
+                    <div class="image-container">
+                        <img width="459" height="81" src="../images/manual/it/area-8-modalita-v4-5.png"
+                             alt="Area 8 - Modalit&#224; operative Media, Programma, Messaggio e REC"
+                             class="manual-image">
+                    </div>
+                    <p>
+                        Da qui puoi passare alla finestra Media, alla gestione del Programma, ai Messaggi e al pannello REC. Il punto nero
+                        accanto a REC indica lo stato della registrazione.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 2. PROGRAMMA E SCALETTE -->
+        <div class="content" id="navigazione-settimanale">
+            <h2>2 &middot; Programma e scalette <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                Questa sezione illustra come caricare la scaletta corretta per la settimana, creare una scaletta manuale quando serve e
+                scorrere rapidamente tra settimane precedenti, corrente e successive.
+            </p>
+
+            <p>
+                Per impostazione predefinita, l'app carica automaticamente la scaletta della settimana corrente: quella infrasettimanale
+                dal luned&#236; al venerd&#236; e quella del fine settimana il sabato e la domenica.
+            </p>
+
+            <div class="image-container">
+                <img src="../images/manual/it/navigazione-settimanale-v4-5.png?v=20261023-12"
+                     alt="Pannello Programma di JW Time con navigazione tra le settimane"
+                     class="manual-image">
+            </div>
+
+            <!-- 2.1 Programmazione automatica - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3 id="programma-automatico" style="color: var(--text-secondary);">2.1 &middot; Programmazione automatica</h3>
+                <ol class="manual-section">
+                    <li>Infrasettimanale: carica la scaletta dei giorni feriali.</li>
+                    <li>Fine Settimana: carica la scaletta del sabato/domenica, chiedendo il cantico del discorso pubblico.</li>
+                </ol>
+            </div>
+
+            <!-- 2.2 Scorrimento settimane - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3 id="programma-calendario">2.2 &middot; Selettore settimane e anteprima calendario</h3>
+
+                <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; justify-content: space-between;">
+                    <div style="flex: 1 1 240px; min-width: 0;">
+                        <p>
+                            Il pulsante <strong>Settimana</strong> mostra sempre il range (es. "Settimana: 20 &ndash; 26 ott.") con un badge
+                            che indica l'offset rispetto alla settimana corrente (0, +1, -2, ecc.). Un clic apre il calendario compatto per
+                            saltare direttamente alla settimana desiderata senza scorrere pi&#249; volte i pulsanti Precedente/Successiva.
+                        </p>
+                        <ul class="manual-section">
+                            <li>Badge immediato: capisci se stai guardando la settimana corrente, futura o passata.</li>
+                            <li>Calendario settimanale: scegli direttamente le settimane in modo pratico.</li>
+                        </ul>
+                    </div>
+                    <figure style="flex: 0 0 38%; min-width: 260px; max-width: 420px; margin: 0; display: flex; align-items: center; justify-content: flex-end;">
+                        <img src="../images/manual/it/navigazione-settimanale-pannello-v4-5.png"
+                             alt="Dettaglio del selettore Settimana"
+                             class="manual-image"
+                             style="width: 100%; height: auto; display: block;">
+                    </figure>
+                </div>
+            </div>
+
+            <!-- 2.3 Visita SC - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3 id="programma-visita-sc">2.3 &middot; Visita SC</h3>
+                <p>
+                    Il pulsante <strong>Visita SC</strong>, posto tra il selettore Settimana e Carica da backup, trasforma la scaletta quando c'&#232;
+                    la visita del sorvegliante di circoscrizione. Alla pressione il bottone si accende (ON) e l'app prepara automaticamente le parti
+                    speciali previste per la visita.
+                </p>
+                <ul class="manual-section">
+                    <li><strong>Adunanza infrasettimanale</strong>: lo Studio biblico di congregazione viene convertito in una parte fissa da 30 minuti con titolo "Visita SC".</li>
+                    <li><strong>Fine settimana</strong>: viene aggiunta una voce dedicata dopo lo Studio Torre di Guardia e adattate le durate per rispettare l'orario di chiusura.</li>
+                    <li>Colori e avvisi dedicati: la riga Visita SC adotta una palette propria e prepara il cantico finale specifico.</li>
+                    <li>Disattivazione rapida: spegnendo il toggle, la tabella torna subito alla scaletta standard senza perdere le altre modifiche.</li>
+                </ul>
+            </div>
+
+            <!-- 2.4 Carica da backup - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3 id="programma-backup">2.4 &middot; Carica da backup</h3>
+                <p>
+                    Il pulsante <strong>Carica da backup</strong> apre un elenco dei pacchetti salvati localmente, ordinati per data, tipo di adunanza e lingua.
+                    &#200; ideale per lavorare offline o ripristinare programmi gi&#224; preparati su un altro PC.
+                </p>
+                <ul class="manual-section">
+                    <li>Lista dettagliata: ogni riga mostra data di inizio settimana, tipo (Infrasettimanale/Fine settimana) e lingua.</li>
+                    <li>Caricamento sicuro: i pacchetti vengono verificati e applicati direttamente alla tabella corrente.</li>
+                    <li>Messaggi chiari: se non ci sono backup disponibili, l'app mostra subito un avviso.</li>
+                </ul>
+            </div>
+
+            <!-- 2.5 Modalit&#224; Manuale - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3 id="programma-manuale">2.5 &middot; Modalit&#224; Elenco Manuale</h3>
+                <p>
+                    L'elenco manuale serve quando la scaletta non arriva dal programma settimanale o quando vuoi preparare un programma speciale.
+                    Puoi creare o modificare le voci tramite la finestra di modifica dedicata, impostando tipo, titolo e durata, e salvare il risultato
+                    per riutilizzarlo in seguito.
+                </p>
+                <div class="image-container" style="margin-top: var(--spacing-md);">
+                    <img src="../images/manual/it/programma-manuale-pannello-v4-5.png?v=20261023-12"
+                         alt="Pannello Programma in modalit&#224; Manuale con Salva, Carica e Svuota elenco"
+                         class="manual-image">
+                </div>
+
+                <h4 style="color: var(--text-secondary);">2.5.1 &#183; Pannello Manuale</h4>
+                <ul class="manual-section">
+                    <li><strong>Manuale</strong>: attiva la scaletta personalizzata e mostra i comandi dedicati sotto al selettore programma.</li>
+                    <li><strong>Salva elenco manuale</strong>: esporta la scaletta corrente in un file da riutilizzare o trasferire su un altro PC.</li>
+                    <li><strong>Carica elenco manuale</strong>: importa un elenco salvato e aggiorna tabella, Contatempo e Media collegati.</li>
+                    <li><strong>Svuota elenco</strong>: azzera la scaletta manuale della settimana corrente e rimuove anche i media manuali collegati a quella bozza.</li>
+                </ul>
+
+                <h4 style="color: var(--text-secondary);">2.5.2 &#183; Creare e salvare</h4>
+                <ul class="manual-section">
+                    <li>Attiva la modalit&#224; manuale dal pannello Programma.</li>
+                    <li>Usa i comandi della tabella per aggiungere, eliminare o riordinare le righe; quando serve, JW Time apre la finestra di modifica della voce.</li>
+                    <li>Salva l'elenco quando vuoi conservarlo per un'altra occasione.</li>
+                </ul>
+                <p>
+                    Scegli cosa includere nel file.
+                    <strong>Programma e media</strong>: Include righe, tempi, file locali, URL e gruppi della finestra Media.
+                    <strong>Solo programma</strong>: Include soltanto righe e tempi, senza i media.
+                </p>
+                <div class="image-container" style="margin-top: var(--spacing-md);">
+                    <img src="../images/manual/it/programma-manuale-salvataggio-popup-v4-5.png"
+                         alt="Popup di salvataggio del programma manuale con scelta tra programma con media e solo tempi"
+                         class="manual-image"
+                         style="max-width: 900px;">
+                </div>
+
+                <h4 style="color: var(--text-secondary);">2.5.3 &#183; Ricaricare o svuotare un elenco</h4>
+                <ul class="manual-section">
+                    <li>Usa <strong>Carica elenco manuale</strong> per recuperare una scaletta salvata.</li>
+                    <li>Se l'elenco contiene righe riconosciute come cantici o parti standard, JW Time applica colori e comportamento coerenti.</li>
+                    <li>Le finestre collegate vengono aggiornate dopo il caricamento, cos&#236; Contatempo e Media restano allineati alla tabella.</li>
+                    <li>Usa <strong>Svuota elenco</strong> quando vuoi ripartire da una scaletta vuota per la stessa settimana.</li>
+                </ul>
+
+                <h4 style="color: var(--text-secondary);">2.5.4 &#183; Media collegati</h4>
+                <p>
+                    Quando associ media a un elenco manuale, salvataggio e caricamento mantengono il collegamento al programma preparato.
+                    Questo &egrave; utile per adunanze speciali, assemblee locali o programmi che non seguono la settimana standard.
+                </p>
+                <p>
+                    Se un file non &egrave; pi&#249; disponibile, l'app lo segnala quando apri o usi la finestra Media, cos&#236; puoi sostituirlo prima dell'adunanza.
+                </p>
+                <p>
+                    Per aggiungere un cantico, usa il menu di inserimento e scegli la voce dedicata ai cantici. In questo modo JW Time
+                    registra correttamente il numero del cantico, collega i media disponibili e lo Schermo Contatempo adatta la visualizzazione
+                    senza dover scrivere manualmente il titolo nella riga.
+                </p>
+            </div>
+            <!-- 2.6 Ripristino adunanza - CARD -->
+            <div class="news-card" id="ripristino-adunanza" style="margin-top: var(--spacing-xl);">
+                <h3>2.6 &#183; Ripristino dell'adunanza</h3>
+                <p><strong>Ripristino dell'adunanza:</strong> se il computer o JW Time si riavviano durante un'adunanza, puoi riprendere da dove eri rimasto, anche negli eventi speciali.</p>
+                <ul class="manual-section">
+                    <li><strong>Ripristina contando ... (Consigliato)</strong>: usa questa opzione se l'adunanza è proseguita mentre JW Time era chiuso.</li>
+                    <li><strong>Ripristina senza contare il tempo trascorso</strong>: usa questa opzione se anche l'adunanza si è fermata.</li>
+                    <li><strong>Ricomincia da zero</strong>: elimina lo stato temporaneo e ricarica i tempi iniziali.</li>
+                </ul>
+                <p>Il ripristino resta disponibile per un periodo calcolato sul tempo ancora previsto nella scaletta, con un minimo di 20 e un massimo di 60 minuti.</p>
+                <p>La versione 4.2.0 conserva con maggiore precisione la riga e il programma attivi, l'evento speciale, i cantici, l'eventuale pausa automatica e lo stato necessario per riallineare i media.</p>
+            <p>Il recupero ripristina anche lo stato dei media già usati. Quando avvii una nuova sessione, i segni di utilizzo vengono azzerati; i contenuti che hai nascosto rimangono nascosti.</p>
+            </div>
+        </div>
+
+        <!-- 3. GESTIONE TIMER -->
+        <div class="content timer-chapter" id="manipolazione-timer">
+            <h2>3 · Gestione e personalizzazione dei timer <a href="#indice" class="back-to-index-link">↑ Indice</a></h2>
+            <p>Dal timer puoi seguire l’adunanza, intervenire sulle singole parti e scegliere una visualizzazione adatta alla tua postazione.
+                Le immagini di questo capitolo mostrano l’interfaccia della versione 4.5.0.</p>
+            <nav class="timer-topics" aria-label="Argomenti del capitolo timer">
+                <a href="#timer-comandi">Avvio e pausa</a>
+                <a href="#timer-conteggio">Crescente / decrescente</a>
+                <a href="#timer-aspetto">Personalizzazione</a>
+                <a href="#timer-ridotto">Vista ridotta</a>
+                <a href="#timer-parte-fissa">Parte sempre visibile</a>
+                <a href="#timer-modifica">Modifica delle parti</a>
+                <a href="#timer-orari">Orari e adattivi</a>
+            </nav>
+
+            <section class="news-card timer-section" id="timer-comandi">
+                <h3>3.1 · Avviare, mettere in pausa e passare alla parte successiva</h3>
+                <ol class="manual-section">
+                    <li>Carica il programma desiderato. Premi <strong>Avvio</strong> per iniziare; per partire da una riga specifica, apri il suo menu con i tre puntini e scegli <strong>Avvia riga</strong>.</li>
+                    <li>Durante una parte, premi <strong>Successiva</strong> per concluderla e passare alla seguente.</li>
+                    <li>Premi <strong>Pausa</strong> per fermare temporaneamente il conteggio della parte. Premi di nuovo Pausa per riprenderlo.</li>
+                    <li>Premi <strong>Stop</strong> per fermare la parte in corso.</li>
+                </ol>
+                <figure class="timer-figure">
+                    <a href="../images/manual/it/timer-comandi-v4-5.png" target="_blank" rel="noopener" aria-label="Apri i comandi del timer a dimensione intera">
+                        <img width="660" height="91" src="../images/manual/it/timer-comandi-v4-5.png" alt="Barra inferiore con fine prevista, scostamento, pause e pulsanti Stop, Pausa e Successiva" class="manual-image" loading="lazy">
+                    </a>
+                    <figcaption>Pausa automatica disattivata: sono visibili Stop, Pausa e Successiva.</figcaption>
+                </figure>
+                <h4>Come leggere una pausa</h4>
+                <p>La scheda della parte cambia stato e mostra <strong>Pausa</strong> con la durata della pausa in corso.
+                    Il tempo della parte resta fermo: nell’esempio rimangono 6:45 e la pausa dura da 1:15.
+                    La stessa indicazione è disponibile nella vista ridotta e nella scheda fissa.</p>
+                <figure class="timer-figure">
+                    <a href="../images/manual/it/timer-pausa-v4-5.png" target="_blank" rel="noopener" aria-label="Apri l’esempio di timer in pausa a dimensione intera">
+                        <img width="660" height="110" src="../images/manual/it/timer-pausa-v4-5.png" alt="Scheda di Gemme spirituali in pausa: timer fermo a 6:45 e indicatore Pausa 1:15" class="manual-image" loading="lazy">
+                    </a>
+                    <figcaption>Il tempo della parte e quello della pausa sono due conteggi distinti.</figcaption>
+                </figure>
+                <p><strong>Pausa automatica:</strong> in <a href="#impostazioni-generale">Impostazioni → Generale</a> puoi attivare una pausa tra le parti.
+                    In questo caso il comando Successiva gestisce il passaggio attraverso la pausa e il pulsante Pausa separato non viene mostrato.
+                    Avvia la nuova parte quando l’oratore è pronto.</p>
+                <figure class="timer-figure" style="max-width: 468px;">
+                    <a href="../images/manual/it/timer-comandi-pausa-automatica-v4-5.png" target="_blank" rel="noopener" aria-label="Apri i comandi con pausa automatica">
+                        <img width="170" height="55" src="../images/manual/it/timer-comandi-pausa-automatica-v4-5.png" alt="Pausa automatica attiva: Stop e Successiva, con bordo arancione, senza pulsante Pausa separato" class="manual-image" loading="lazy">
+                    </a>
+                    <figcaption>Pausa automatica attiva: il bordo arancione indica che il prossimo clic su Successiva avvierà una pausa.</figcaption>
+                </figure>
+            </section>
+
+            <section class="news-card timer-section" id="timer-conteggio">
+                <h3>3.2 · Scegliere il conteggio decrescente o crescente</h3>
+                <p>Fai clic sull’intestazione <strong>Timer ↓</strong> o <strong>Timer ↑</strong> della tabella per cambiare modalità.
+                    Puoi farlo anche durante una parte: il conteggio non viene riavviato e la durata prevista non cambia.</p>
+                <p><strong>Decrescente — Conto alla rovescia:</strong> mostra il tempo rimanente. Una parte di 10 minuti, dopo 3 minuti e 15 secondi, indica <strong>6:45</strong>.</p>
+                <figure class="timer-figure">
+                    <a href="../images/manual/it/timer-decrescente-v4-5.png" target="_blank" rel="noopener" aria-label="Apri il conteggio decrescente a dimensione intera">
+                        <img width="660" height="212" src="../images/manual/it/timer-decrescente-v4-5.png" alt="Timer con freccia verso il basso: 6:45 rimanenti su una durata prevista di 10 minuti" class="manual-image" loading="lazy">
+                    </a>
+                    <figcaption>Timer ↓: quanto tempo rimane.</figcaption>
+                </figure>
+                <p><strong>Crescente — Conto in avanti:</strong> mostra il tempo trascorso. Nello stesso momento la medesima parte indica <strong>3:15</strong>.</p>
+                <figure class="timer-figure">
+                    <a href="../images/manual/it/timer-crescente-v4-5.png" target="_blank" rel="noopener" aria-label="Apri il conteggio crescente a dimensione intera">
+                        <img width="660" height="212" src="../images/manual/it/timer-crescente-v4-5.png" alt="Timer con freccia verso l’alto: 3:15 trascorsi sulla stessa parte di 10 minuti" class="manual-image" loading="lazy">
+                    </a>
+                    <figcaption>Timer ↑: quanto tempo è trascorso. L’orario previsto di fine parte resta uguale.</figcaption>
+                </figure>
+                <p>La scelta viene ricordata e si applica alla tabella e alle viste collegate della finestra principale.
+                    Per scegliere come mostrare il tempo sullo Schermo Contatempo, usa le opzioni del relativo <a href="#personalizzare-schermo">editor di layout</a>.</p>
+            </section>
+
+            <section class="news-card timer-section" id="timer-aspetto">
+                <h3>3.3 · Personalizzare l’aspetto della tabella</h3>
+                <div class="timer-appearance-layout">
+                    <div>
+                        <p>Premi il piccolo <strong>ingranaggio nell’intestazione della tabella</strong>, a destra, per aprire <strong>Aspetto della tabella</strong>.
+                            Nella vista ridotta lo trovi sulla scheda della parte attiva.</p>
+                        <ul class="manual-section">
+                            <li><strong>Altre righe:</strong> regola la dimensione del testo e la spaziatura verticale della scaletta.</li>
+                            <li><strong>Parte attiva:</strong> regola separatamente la dimensione del testo, la spaziatura interna e i margini sopra e sotto la scheda.</li>
+                            <li><strong>Trasparenza sfondi:</strong> scegli quanto rendere visibili gli sfondi delle parti passate, della parte attiva e delle parti future.</li>
+                        </ul>
+                        <p>Le modifiche si vedono subito e vengono salvate per il tipo di programma: <strong>Infrasettimanale</strong>,
+                            <strong>Fine settimana</strong> e <strong>Manuale</strong> possono avere regolazioni diverse.</p>
+                        <p>Per tornare alla configurazione di partenza del programma selezionato, premi <strong>Ripristina valori iniziali</strong>.
+                            Queste regolazioni cambiano la visualizzazione senza modificare le durate delle parti.</p>
+                    </div>
+                    <figure class="timer-figure timer-appearance-figure">
+                        <a href="../images/manual/it/timer-personalizzazione-v4-5.png" target="_blank" rel="noopener" aria-label="Apri il pannello Aspetto della tabella a dimensione intera">
+                            <img width="290" height="525" src="../images/manual/it/timer-personalizzazione-v4-5.png" alt="Pannello Aspetto della tabella con regolazioni per altre righe, parte attiva e trasparenza degli sfondi" class="manual-image" loading="lazy">
+                        </a>
+                        <figcaption>Il pannello di personalizzazione, con i valori iniziali.</figcaption>
+                    </figure>
+                </div>
+            </section>
+
+            <section class="news-card timer-section" id="timer-ridotto">
+                <h3>3.4 · Usare la vista ridotta</h3>
+                <p>Premi <strong>Riduci</strong> nella barra in basso a sinistra per compattare la finestra.
+                    Restano visibili la parte attiva, l’anteprima della parte successiva, le informazioni di fine adunanza e i comandi principali.
+                    È utile quando vuoi lasciare spazio agli altri strumenti della regia.</p>
+                <figure class="timer-figure">
+                    <a href="../images/manual/it/timer-vista-ridotta-v4-5.png" target="_blank" rel="noopener" aria-label="Apri la vista ridotta a dimensione intera">
+                        <img width="680" height="283" src="../images/manual/it/timer-vista-ridotta-v4-5.png" alt="Finestra ridotta con Gemme spirituali in corso e Lettura biblica come parte successiva" class="manual-image" loading="lazy">
+                    </a>
+                    <figcaption>La parte attiva e quella successiva nella vista ridotta.</figcaption>
+                </figure>
+                <p>Premi <strong>Ingrandisci</strong> nello stesso punto per tornare alla scaletta completa.
+                    Quando la finestra è massimizzata, la tabella viene mostrata in forma estesa e il comando Riduci non è disponibile.</p>
+            </section>
+
+            <section class="news-card timer-section" id="timer-parte-fissa">
+                <h3>3.5 · Scorrere il programma mantenendo visibile la parte attiva</h3>
+                <p>Puoi scorrere la scaletta per controllare le parti successive. Se la parte in corso esce dall’area visibile,
+                    una <strong>scheda fissa</strong> la mantiene in vista sopra la tabella, con il timer, lo stato e l’orario di fine.</p>
+                <figure class="timer-figure">
+                    <a href="../images/manual/it/timer-parte-fissa-v4-5.png" target="_blank" rel="noopener" aria-label="Apri la scheda fissa a dimensione intera">
+                        <img width="680" height="460" src="../images/manual/it/timer-parte-fissa-v4-5.png" alt="Parte attiva fissata sopra la tabella mentre sono visibili le parti finali del programma; freccia Torna alla parte attiva" class="manual-image" loading="lazy">
+                    </a>
+                    <figcaption>Il timer resta visibile anche mentre consulti un’altra zona della scaletta.</figcaption>
+                </figure>
+                <p>Premi la freccia <strong>Torna alla parte attiva</strong>, accanto allo stato del timer, per ritrovare subito la riga nella scaletta.
+                    Anche dalla scheda fissa puoi aprire il menu della parte e modificare titolo o durata con un doppio clic sui relativi campi.</p>
+            </section>
+
+            <section class="news-card timer-section" id="timer-modifica">
+                <h3>3.6 · Modificare le parti e usare il menu riga</h3>
+                <p>Apri i <strong>tre puntini</strong> a destra di una riga per vedere le azioni disponibili su quella parte.</p>
+                <ul class="manual-section">
+                    <li><strong>Avvia riga / Passa alla successiva:</strong> il comando cambia in base allo stato della parte.</li>
+                    <li><strong>Aggiungi riga sopra / Aggiungi riga sotto:</strong> scegli tra Cantico, Parte/Discorso e Consigli.</li>
+                    <li><strong>Duplica riga:</strong> crea una copia della voce selezionata.</li>
+                    <li><strong>Reset riga:</strong> ripristina il timer della riga, quando l’azione è disponibile.</li>
+                    <li><strong>Elimina riga:</strong> rimuove la voce dalla scaletta.</li>
+                </ul>
+                <figure class="timer-figure">
+                    <a href="../images/manual/it/timer-menu-riga-v4-5.png" target="_blank" rel="noopener" aria-label="Apri il menu della riga a dimensione intera">
+                        <img width="660" height="420" src="../images/manual/it/timer-menu-riga-v4-5.png" alt="Menu della parte attiva con Passa alla successiva, Aggiungi riga sopra o sotto, Duplica, Reset ed Elimina" class="manual-image" loading="lazy">
+                    </a>
+                    <figcaption>Il menu mostra i comandi relativi alla riga su cui lo hai aperto.</figcaption>
+                </figure>
+                <p>Per modificare il <strong>titolo</strong> o la <strong>durata</strong>, fai doppio clic sul campo corrispondente.
+                    Puoi scrivere <strong>5</strong> per cinque minuti oppure <strong>1:30</strong> per un minuto e trenta secondi.
+                    Nella scheda attiva la durata è indicata accanto a <strong>Previsto</strong>.</p>
+            </section>
+
+            <section class="news-card timer-section" id="timer-orari">
+                <h3>3.7 · Orari di fine e regolazione automatica</h3>
+                <p><strong>Fine parte</strong> è l’orario previsto di conclusione della parte in corso.
+                    Attivando <strong>Mostra colonna Fine</strong> in <a href="#impostazioni-generale">Impostazioni → Generale</a>,
+                    puoi leggere anche le proiezioni delle parti successive. Sono stime aggiornate in base all’ora corrente e ai tempi rimanenti.</p>
+                <p><strong>Fine prevista</strong>, nella barra inferiore, riguarda l’intera adunanza.
+                    Lo <strong>Scostamento</strong> segnala l’anticipo in verde, con segno meno, e il ritardo con segno più:
+                    giallo entro un minuto, rosso oltre il minuto. Modificare una durata, fare una pausa o passare alla parte successiva può cambiare queste stime.</p>
+                <p><strong>Pause</strong> riepiloga il tempo accumulato per le pause e i cambi oratore; un clic sull’indicatore ne azzera il totale.
+                    Durante una pausa, il badge sulla scheda attiva mostra invece la durata della pausa corrente.</p>
+                <h4>Studio biblico e Studio Torre di Guardia adattivi</h4>
+                <p>In <a href="#impostazioni-adunanze">Impostazioni → Adunanze</a> puoi attivare la regolazione automatica per lo Studio biblico
+                    e per lo Studio Torre di Guardia. L’app adegua il tempo disponibile della parte interessata in base all’andamento dell’adunanza,
+                    per aiutarti a rispettare l’orario di conclusione.</p>
+                <p>La regolazione riguarda le parti per cui hai attivato l’opzione. Puoi intervenire sulle durate quando necessario:
+                    le stime vengono ricalcolate in base alla situazione aggiornata.</p>
+            </section>
+            <section class="news-card" id="resoconto-adunanza" style="margin-top: var(--spacing-xl);">
+                <h3>3.8 · Resoconto dell’adunanza</h3>
+                <p>Quando termini l’adunanza con <strong>Stop</strong>, JW Time conserva il riepilogo della sessione. Dal pannello degli orari puoi aprire il PDF oppure copiare gli orari negli appunti.</p>
+                <figure style="max-width: 680px; margin: var(--spacing-lg) auto;"><img src="../images/manual/it/resoconto-pannello-v4-5.png" alt="Pannello del resoconto con Apri PDF e Copia orari" class="manual-image" loading="lazy"></figure>
+                <p>Il resoconto distingue le parti svolte, quelle interrotte e quelle non eseguite, riportando i tempi della sessione. Puoi consultarlo anche se hai fermato l’adunanza prima dell’ultima parte.</p>
+                <p>La stampa della scaletta serve invece a preparare il programma. Dal <a href="#monitor-web-locale">Monitor Web</a> puoi copiare o stampare il riepilogo del programma con i valori disponibili in quel momento.</p>
+            </section>
+        </div>
+
+        <!-- 4. FINESTRA MEDIA -->
+        <div class="content" id="finestra-media">
+            <h2>4 &middot; Finestra Media <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                La finestra Media raccoglie i contenuti collegati alla settimana: cantici, video, immagini e riferimenti utili alla parte.
+                Pu&ograve; aiutare l&rsquo;operatore a preparare l&rsquo;adunanza, controllare i contenuti disponibili e avviarli quando serve.
+            </p>
+            <p>
+                <strong>Nota sull&rsquo;utilizzo:</strong> la finestra Media offre all&rsquo;operatore uno strumento di supporto per preparare, controllare e gestire contenuti multimediali gi&agrave; disponibili. Il suo utilizzo pratico dipende dalle necessit&agrave; locali e deve sempre avvenire in armonia con le indicazioni della congregazione e con le disposizioni. In caso di necessit&agrave; tecnica, pu&ograve; anche essere usata come soluzione di supporto o di riserva.
+            </p>
+
+            <div style="display: flex; gap: var(--spacing-xl); align-items: flex-start; flex-wrap: wrap; margin-top: var(--spacing-xl);">
+                <figure style="flex: 0 1 380px; max-width: 420px; margin: 0;">
+                    <img src="../images/manual/it/media-window-annotata-v4-5.png"
+                         alt="Finestra Media della settimana 19–25 ottobre 2026, con quattro aree numerate e anteprime sfocate"
+                         width="787" height="2041"
+                         class="manual-image"
+                         style="width: 100%; height: auto; display: block;">
+                </figure>
+
+                <div style="flex: 1 1 360px; min-width: 0; display: grid; gap: var(--spacing-md);">
+                    <div class="news-card">
+                        <h4 id="media-sezioni" style="color: var(--text-secondary);">4.1 &#183; Avviso e sezioni media</h4>
+                        <p>
+                            L'area 1 evidenzia l'intestazione di una sezione della scaletta, con titolo colorato, contatore degli elementi e comandi rapidi.
+                            Quando i media ufficiali della settimana non sono ancora disponibili offline, un avviso permette di scaricarli
+                            subito oppure rimandare. Lo stesso comportamento si pu&#242; automatizzare dalle impostazioni
+                            <a href="#impostazioni-media">sezione 13 &middot; Media</a>, attivando il download automatico dei media ufficiali.
+                        </p>
+                        <p>
+                            <strong>Nota:</strong> il download dei media ufficiali richiede che la rete permetta a JW Time di accedere a jw.org e alle risorse usate per i media. Il download alternativo introdotto per i programmi non &egrave; disponibile per i media. Se router, firewall, DNS o filtri contenuti bloccano siti religiosi o l'accesso di JW Time, i media ufficiali potrebbero non essere scaricati; in quel caso puoi usare media gi&agrave; presenti offline o aggiungere file locali manualmente.
+                        </p>
+                    </div>
+                    <div class="news-card">
+                        <h4 id="media-elenco" style="color: var(--text-secondary);">4.2 &#183; Elenco contenuti</h4>
+                        <p>
+                            L'area 2 contiene schede con anteprima, titolo, riferimento e pulsante di avvio. I colori riprendono le aree della scaletta,
+                            cos&#236; puoi individuare velocemente cantici, immagini, video e riferimenti collegati alla parte.
+                        </p>
+                        <p>
+                            Dal menu contestuale puoi segnare manualmente un elemento come usato o non usato. Se l'opzione
+                            <strong>Attenua media gi&agrave; usati</strong> &egrave; attiva, i contenuti gi&agrave; usati restano riconoscibili con uno stile pi&ugrave; discreto.
+                            Le finestre per scegliere video, audio e immagini ufficiali includono anche la modalit&agrave; <strong>Globale</strong>, utile quando devi cercare fuori dalla categoria corrente.
+                        </p>
+                    </div>
+                    <div class="news-card">
+                        <h4 id="media-barra" style="color: var(--text-secondary);">4.3 &#183; Barra inferiore</h4>
+                        <p>
+                            L'area 3 raccoglie i comandi rapidi della finestra Media: contenuti scaricati, anteprima, sincronizzazione,
+                            sottofondo e impostazioni dedicate. Rimane in basso per essere raggiungibile anche quando l'elenco &egrave; lungo.
+                        </p>
+                    </div>
+                    <div class="news-card">
+                        <h4 id="media-zoom" style="color: var(--text-secondary);">4.4 &#183; Controlli Zoom</h4>
+                        <p>
+                            L'area 4 raccoglie i comandi Zoom della finestra Media. Sono pensati per chi mostra i media anche in
+                            videoconferenza e lavora con lo Schermo Pubblico sul monitor della sala.
+                        </p>
+                        <ul class="manual-section">
+                            <li><strong>Condivisione</strong>: invia a Zoom la scorciatoia configurata per avviare o interrompere la condivisione.</li>
+                            <li><strong>Mostra/Nascondi Zoom</strong>: serve per mostrare sul monitor pubblico gli oratori o la finestra di Zoom. JW Time nasconde temporaneamente lo Schermo Pubblico e lascia vedere ci&ograve; che si trova sotto: per questo la finestra degli oratori di Zoom, oppure una schermata duplicata con Zoom, deve essere gi&agrave; posizionata dietro allo Schermo Pubblico prima di premere il tasto.</li>
+                            <li><strong>Zoom Auto</strong>: attiva per la sessione l'automazione Zoom. Quando avvii un media, JW Time pu&ograve; inviare automaticamente la scorciatoia di condivisione e, se configurato, interromperla alla fine.</li>
+                        </ul>
+                        <p>
+                            Prima di usare questi tasti, configura in Zoom una scorciatoia globale per la condivisione schermo e inserisci
+                            la stessa combinazione nella <a href="#impostazioni-zoom">sezione 14 &middot; Zoom</a>. Se le due scorciatoie non coincidono,
+                            JW Time invia il comando ma Zoom non reagisce come previsto.
+                        </p>
+                        <p>Se abiliti <a href="#impostazioni-obs">l’integrazione OBS</a>, Zoom Auto viene sostituito dall’automazione delle scene. I comandi Zoom manuali restano disponibili secondo le preferenze impostate.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3 id="media-musica">4.5 &#183; Musica pre-adunanza, post-adunanza e sottofondo</h3>
+                <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; justify-content: space-between;">
+                    <div style="flex: 1 1 280px; min-width: 0;">
+                        <p>
+                            Il pannello <strong>Sottofondo</strong> gestisce la musica prima dell'adunanza e, se configurata, anche dopo l'adunanza,
+                            senza mescolarla con i media della scaletta. Durante la riproduzione mostra brano corrente, prossimo brano,
+                            avanzamento e durata.
+                        </p>
+                        <p>
+                            Puoi avviare, mettere in pausa, passare al brano precedente o successivo, attivare la riproduzione casuale e aprire
+                            la playlist. Le impostazioni della musica, inclusi comportamento automatico e dissolvenze, si configurano dal pannello
+                            <a href="#impostazioni-media">sezione 13 &middot; Media</a>.
+                        </p>
+                    </div>
+                    <figure style="flex: 0 0 48%; min-width: 320px; max-width: 680px; margin: 0;">
+                        <img src="../images/manual/it/media-window-musica-v4-5.png"
+                             alt="Pannello della finestra Media pronto per avviare la musica post-adunanza"
+                             width="728" height="339"
+                             class="manual-image"
+                             style="width: 100%; height: auto; display: block;">
+                    </figure>
+                </div>
+            </div>
+            <section class="news-card" id="media-importazione" style="margin-top: var(--spacing-xl);">
+                <h3>4.6 · Playlist, pubblicazioni e gallerie</h3>
+                <p>Puoi aggiungere file locali e importare playlist JW Library, playlist JW Time e pubblicazioni JWPUB nella finestra Media. Controlla l’ordine dei contenuti prima dell’adunanza: i gruppi raccolgono più elementi e si aprono con la freccia accanto al titolo.</p>
+                <p>Le pubblicazioni con più immagini possono aprire una galleria: usa i riferimenti e l’indicatore di posizione per scegliere l’immagine da presentare. Se un video importato richiede un file locale, usa la funzione di associazione proposta dalla scheda e seleziona il file corrispondente.</p>
+                <p>Le anteprime aiutano a preparare la sequenza; l’avvio del contenuto rimane un’azione esplicita. Quando passi a un altro media, JW Time gestisce la transizione e il ritorno allo Schermo Pubblico. Lo stato “usato” resta visibile se hai abilitato l’attenuazione nelle impostazioni.</p>
+            </section>
+            <section class="news-card" id="browser-integrato" style="margin-top: var(--spacing-xl);">
+                <h3>4.7 · Browser integrato e JW Stream</h3>
+                <ol class="manual-section">
+                    <li>Aggiungi l’URL nella finestra Media e apri il sito dalla sua scheda.</li>
+                    <li>Nella finestra del browser prepara la pagina o il contenuto di JW Stream. Usa Indietro, Avanti, Aggiorna e Home per navigare e i comandi di zoom per adattare la visualizzazione.</li>
+                    <li>Quando il contenuto è pronto, premi <strong>Mostra sullo schermo pubblico</strong>. Prima di questo passaggio la pagina è in anteprima per l’operatore.</li>
+                    <li>Usa <strong>Stop</strong> per terminare la presentazione pubblica. Il browser e i suoi controlli ti permettono di preparare il contenuto successivo.</li>
+                </ol>
+                <figure style="max-width: 1000px; margin: var(--spacing-lg) auto;"><img src="../images/manual/it/browser-comandi-v4-5.png" alt="Comandi reali del browser integrato con JW Stream in anteprima" class="manual-image" loading="lazy"></figure>
+                <p>Il browser richiede WebView2 e una connessione per le pagine online. Per gli indirizzi HTTPS esterni ai domini consentiti, abilita prima <strong>Consenti URL esterni</strong> in <a href="#impostazioni-media">Impostazioni → Media</a>.</p>
+                <p>Se il sito richiede un accesso, inserisci le credenziali nella finestra operatore prima della proiezione. La sessione di navigazione è privata: leggi <a href="#browser-session-privacy">come vengono gestiti i dati del browser</a>.</p>
+            </section>
+            <section class="news-card" id="media-obs" style="margin-top: var(--spacing-xl);">
+                <h3>4.8 · Gestire le scene OBS dalla finestra Media</h3>
+                <p>Dopo aver configurato <a href="#impostazioni-obs">Impostazioni → OBS</a>, il pannello OBS della finestra Media mostra la scena corrente e i comandi per scegliere una scena, sospendere o riprendere l’automazione e tornare alla scena predefinita.</p>
+                <figure style="max-width: 680px; margin: var(--spacing-lg) auto;"><img src="../images/manual/it/obs-pannello-v4-5.png" alt="Pannello OBS con scena corrente, scelta manuale e conferma del cambio scena" class="manual-image" loading="lazy"></figure>
+                <p>Con l’automazione attiva, l’avvio di un’immagine, un PDF, un video o un sito richiama la scena associata. Nella modalità semi-automatica, immagini e PDF richiedono una conferma: prepari il contenuto e confermi il cambio scena quando sei pronto.</p>
+                <p>La scelta manuale di una scena sospende l’automazione. Premi <strong>Riprendi automazione</strong> quando vuoi tornare ai cambi automatici. Dopo una perdita del collegamento, verifica la scena corrente prima di riprendere.</p>
+            </section>
+        </div>
+
+        <!-- 5. SCHERMI -->
+        <div class="content" id="schermi-contatempo-pubblico">
+            <h2>5 &middot; Schermo Pubblico e Contatempo <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                JW Time separa le visualizzazioni: lo <strong>Schermo Pubblico</strong> serve per contenuti visibili alla sala,
+                mentre lo <strong>Schermo Contatempo</strong> resta dedicato a chi segue i tempi.
+            </p>
+
+            <!-- 5.1 Schermo Pubblico - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h4 id="schermo-pubblico" style="color: var(--text-secondary);">5.1 &#183; Schermo Pubblico</h4>
+                <p>
+                    Lo Schermo Pubblico mostra countdown, messaggio di benvenuto, scrittura dell'anno, logo e contenuti
+                    visuali su una finestra separata.
+                </p>
+                <ul class="manual-section">
+                    <li><strong>Prima dell'adunanza</strong>: mostra il conto alla rovescia e il testo configurato.</li>
+                    <li><strong>Durante l'adunanza</strong>: pu&#242; restare disponibile per contenuti pubblici o scene dedicate.</li>
+                    <li><strong>Impostazioni</strong>: monitor, messaggio, countdown, logo e layout si regolano nella <a href="#impostazioni-adunanze">sezione 11 &middot; Adunanze</a> e nella <a href="#impostazioni-schermo">sezione 12 &middot; Schermo</a>.</li>
+                </ul>
+                <p>
+                    Le immagini seguenti mostrano due configurazioni possibili. Scrittura dell'anno e logo possono essere mostrati o nascosti;
+                    il countdown e il messaggio compaiono quando sono previsti dalla scena e dalla configurazione attiva.
+                </p>
+                <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; margin-top: var(--spacing-lg);">
+                    <figure style="flex: 1 1 420px; margin: 0;">
+                        <img src="../images/manual/it/schermo-pubblico-scrittura-logo-v4-5.png"
+                             alt="Schermo Pubblico con scrittura dell'anno e logo"
+                             width="1004" height="565"
+                             class="manual-image">
+                        <figcaption style="margin-top: var(--spacing-sm); color: var(--text-tertiary);">Scrittura dell'anno e logo.</figcaption>
+                    </figure>
+                    <figure style="flex: 1 1 420px; margin: 0;">
+                        <img src="../images/manual/it/schermo-pubblico-countdown-scrittura-v4-5.png"
+                             alt="Schermo Pubblico con countdown, scrittura dell'anno e logo"
+                             width="1004" height="565"
+                             class="manual-image">
+                        <figcaption style="margin-top: var(--spacing-sm); color: var(--text-tertiary);">Esempio prima dell'adunanza con countdown.</figcaption>
+                    </figure>
+                </div>
+            </div>
+
+            <!-- 5.2 Schermo Contatempo esterno - CARD -->
+            <div class="info-box">
+                L&rsquo;anteprima <strong>Schermo pubblico</strong>, riconoscibile dall&rsquo;icona dei livelli, &egrave; una copia live di ci&ograve; che vede la sala e copre gli altri livelli che le vengono sovrapposti. Per mostrare insieme Timer e media, ridimensiona l&rsquo;anteprima e colloca il Timer in un&rsquo;area separata.
+            </div>
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h4 id="schermo-contatempo" style="color: var(--text-secondary);">5.2 &#183; Schermo Contatempo</h4>
+
+                <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; justify-content: space-between;">
+                    <div style="flex: 1 1 260px; min-width: 0;">
+                        <p>
+                            Lo Schermo Contatempo mostra orologio, countdown della parte in corso, messaggi per l'oratore e stati collegati alla gestione dei tempi.
+                            &Egrave; la vista pi&#249; adatta per podio, presidente o addetti al tempo.
+                        </p>
+                        <ul class="manual-section">
+                            <li>Visualizzazione su monitor selezionato o finestra libera.</li>
+                            <li>Timer della parte corrente e informazioni contestuali.</li>
+                            <li>Messaggi a tutto schermo o parziali inviati dalla finestra principale.</li>
+                            <li>Con il layout <strong>Digitale con anteprima media</strong>, anteprima del contenuto visuale effettivamente mostrato al pubblico.</li>
+                        </ul>
+                    </div>
+                    <figure style="flex: 0 0 48%; min-width: 320px; max-width: 620px; margin: 0; display: flex; align-items: center; justify-content: flex-end;">
+                        <img src="../images/manual/it/schermo-contattempo-v4.png"
+                             alt="Schermo Contatempo su monitor esterno"
+                             class="manual-image"
+                             style="width: 100%; height: auto; display: block;">
+                    </figure>
+                </div>
+                <p style="margin-top: var(--spacing-lg);">L'anteprima è facoltativa e non viene attivata automaticamente sui layout già in uso. Riguarda immagini, video, PDF e siti Web; un contenuto solo audio non sostituisce la normale scena del timer. Quando interrompi il media, il Contatempo torna alla scena prevista.</p>
+                <p>
+                    La personalizzazione del layout &egrave; trattata separatamente nella <a href="#personalizzare-schermo">sezione 5.3 &middot; Personalizzare lo Schermo Contatempo</a>,
+                    cos&#236; l'uso quotidiano dello schermo resta distinto dalle impostazioni grafiche.
+                </p>
+            </div>
+        </div>
+
+        <!-- 5.3 PERSONALIZZARE LO SCHERMO CONTATEMPO -->
+        <div class="content" id="personalizzare-schermo">
+            <h2>5.3 &middot; Personalizzare lo Schermo Contatempo <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                Lo Schermo Contatempo pu&ograve; essere personalizzato dal pulsante <strong>Personalizza</strong> nella <a href="#impostazioni-schermo">sezione 12 &middot; Schermo</a>.
+            </p>
+            <p>
+                Puoi partire da un preset gi&agrave; disponibile oppure modificare il layout in base alle tue esigenze. Lo Schermo Pubblico ha
+                impostazioni proprie nella <a href="#impostazioni-schermo">sezione 12 &middot; Schermo</a>; qui concentriamo il lavoro sul layout del Contatempo.
+            </p>
+
+            <figure style="margin: var(--spacing-xl) auto; max-width: 720px;">
+                <img src="../images/manual/it/personalizzazione_schermo_contatempo_base-v4.png"
+                     alt="Editor di personalizzazione dello Schermo Contatempo"
+                     class="manual-image">
+            </figure>
+
+            <!-- 5.3.1 Partire da un preset -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3>Partire da un preset</h3>
+                <p>
+                    Un preset &egrave; un layout di partenza.
+                </p>
+                <p>
+                    Puoi selezionare un preset nella <a href="#impostazioni-schermo">sezione 12 &middot; Schermo</a> e usarlo cos&igrave; com&rsquo;&egrave;, oppure aprire l&rsquo;editor di personalizzazione per modificarlo. Il preset <strong>Digitale con anteprima media</strong> contiene già la nuova scena dedicata.
+                </p>
+            </div>
+
+            <!-- 5.3.2 Scegliere una scena -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3>Scegliere una scena</h3>
+                <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; justify-content: space-between;">
+                    <div style="flex: 1 1 240px; min-width: 0;">
+                        <p>
+                            Il layout &egrave; organizzato in scene.
+                        </p>
+                        <p>
+                            Ogni scena corrisponde a una situazione diversa dello Schermo Contatempo. Questo permette di mostrare un layout diverso in base al momento o al tipo di parte visualizzata.
+                        </p>
+                        <p>
+                            Prima di fare modifiche, controlla sempre quale scena &egrave; selezionata.
+                        </p>
+                        <p>
+                            La scena <strong>Media</strong> viene usata mentre sullo Schermo Pubblico è in riproduzione un contenuto visuale. Se è vuota, premi <strong>Configura anteprima media</strong>: l'editor aggiunge il livello <strong>Schermo pubblico</strong>, che riproduce sul Contatempo la stessa immagine effettivamente mostrata alla sala.
+                        </p>
+                    </div>
+                    <figure style="flex: 0 0 38%; min-width: 260px; max-width: 420px; margin: 0; display: flex; align-items: center; justify-content: flex-end;">
+                        <img src="../images/manual/it/personalizzazione_schermo_contatempo_media-v4-2.png"
+                             alt="Scena Media e livello Schermo pubblico nell&rsquo;editor del Contatempo"
+                             class="manual-image"
+                             style="width: 100%; height: auto; display: block;">
+                    </figure>
+                </div>
+            </div>
+
+            <!-- 5.3.3 Tipi di livello -->
+            <div class="info-box">
+                Il livello <strong>Schermo pubblico</strong>, contrassegnato dall&rsquo;icona dei livelli che indica il primo piano, resta liberamente spostabile e ridimensionabile. Se copre Timer, titolo o altri elementi, l&rsquo;editor li evidenzia con un bordo arancione senza impedire la sovrapposizione.
+            </div>
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3>Tipi di livello disponibili</h3>
+                <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; justify-content: space-between;">
+                    <div style="flex: 1 1 320px; min-width: 0;">
+                        <p>
+                            Quando premi <strong>+</strong> nel pannello Livelli, JW Time mostra i tipi di elemento che puoi aggiungere alla scena.
+                            Alcuni livelli leggono dati reali dell'adunanza e cambiano automaticamente; altri servono per costruire il layout grafico.
+                        </p>
+                        <p>
+                            Non conviene mostrare nel manuale tutte le propriet&agrave; di ogni livello, perch&eacute; il pannello propriet&agrave; cambia in base
+                            al tipo selezionato. Qui trovi invece cosa fa ogni livello e quando usarlo.
+                        </p>
+                    </div>
+                    <figure style="flex: 0 0 42%; min-width: 300px; max-width: 520px; margin: 0; display: flex; align-items: center; justify-content: flex-end;">
+                        <img src="../images/manual/it/personalizzazione_schermo_contatempo_livelli-v4.png"
+                             alt="Dialog Aggiungi livello con i tipi di elemento disponibili nello Schermo Contatempo"
+                             class="manual-image"
+                             style="width: 100%; height: auto; display: block;">
+                    </figure>
+                </div>
+
+                <h4 style="color: var(--text-secondary); margin-top: var(--spacing-lg);">Livelli dinamici principali</h4>
+                <ul class="manual-section">
+                    <li><strong>Timer</strong>: mostra il tempo della parte attiva. Pu&ograve; essere impostato come conto alla rovescia o conto in avanti.</li>
+                    <li><strong>Cantico</strong>: mostra le informazioni del cantico quando la scena riguarda un cantico.</li>
+                    <li><strong>Messaggi</strong>: mostra i messaggi inviati dalla finestra principale, sia a schermo intero sia in formato parziale.</li>
+                    <li><strong>Orologio</strong>: mostra l'orario digitale.</li>
+                    <li><strong>Orologio analogico</strong>: aggiunge un orologio grafico personalizzabile.</li>
+                </ul>
+
+                <h4 style="color: var(--text-secondary); margin-top: var(--spacing-lg);">Informazioni sull'adunanza</h4>
+                <ul class="manual-section">
+                    <li><strong>Parte corrente</strong>: mostra il titolo della parte in corso.</li>
+                    <li><strong>Prossima parte</strong>: mostra la parte successiva, utile per preparare il cambio.</li>
+                    <li><strong>Parte precedente</strong>: mostra informazioni sulla parte appena conclusa, quando il layout lo prevede.</li>
+                    <li><strong>Fine stimata</strong>: mostra l'orario di fine calcolato dall'app.</li>
+                    <li><strong>Ritardo/Anticipo</strong>: mostra il delta rispetto all'orario previsto.</li>
+                    <li><strong>Info pausa</strong>: mostra informazioni legate alle pause o al tempo tecnico.</li>
+                    <li><strong>Barra progresso</strong>: visualizza graficamente l'avanzamento del tempo.</li>
+                </ul>
+
+                <h4 style="color: var(--text-secondary); margin-top: var(--spacing-lg);">Livelli grafici liberi</h4>
+                <ul class="manual-section">
+                    <li><strong>Sfondo</strong>: aggiunge un riquadro colorato, utile per creare bande, aree di contrasto o contenitori visivi.</li>
+                    <li><strong>Testo</strong>: aggiunge una scritta fissa personalizzata.</li>
+                    <li><strong>Immagine</strong>: aggiunge un logo o un'immagine decorativa.</li>
+                </ul>
+
+                <p>
+                    I livelli <strong>Sfondo</strong>, <strong>Testo</strong> e <strong>Immagine</strong> possono essere aggiunti pi&ugrave; volte.
+                    Per gli altri livelli, se esiste gi&agrave; un elemento dello stesso tipo, l'editor ti propone di collegarlo a un'altra scena
+                    oppure di crearne uno indipendente quando previsto.
+                </p>
+            </div>
+
+            <!-- 5.3.4 Modificare il layout -->
+            <div class="info-box">
+                Nell&rsquo;ordine di sovrapposizione, <strong>Schermo pubblico</strong> &egrave; l&rsquo;eccezione: rimane fissato in cima perch&eacute; anche nella visualizzazione reale &egrave; sempre in primo piano. Gli altri livelli possono essere riordinati liberamente tra loro; i layout esistenti conservano posizioni e dimensioni.
+            </div>
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3>Modificare il layout</h3>
+                <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; justify-content: space-between;">
+                    <div style="flex: 1 1 240px; min-width: 0;">
+                        <p>
+                            Nell&rsquo;editor puoi modificare i livelli presenti nella scena selezionata.
+                        </p>
+                        <p>Per ogni livello puoi intervenire su posizione e dimensioni in tre modi:</p>
+                        <ul class="manual-section">
+                            <li>con il mouse, spostando o ridimensionando il riquadro nell&rsquo;anteprima</li>
+                            <li>con la tastiera, usando le frecce per spostarlo</li>
+                            <li>con i valori di Posizione e Dimensioni mostrati sotto l&rsquo;anteprima</li>
+                        </ul>
+                        <p>
+                            I valori X e Y controllano la posizione del livello.<br>
+                            I valori Larg e Alt controllano la dimensione del livello.
+                        </p>
+                        <p>Tutti questi valori sono espressi in percentuale.</p>
+                        <p>
+                            Nel pannello dei livelli puoi anche gestire l&rsquo;<strong>ordine di sovrapposizione</strong>: ogni livello pu&ograve;
+                            stare sopra o sotto gli altri, determinando quale appare in primo piano in caso di sovrapposizione.
+                            Puoi cambiare l&rsquo;ordine trascinando i livelli nella lista oppure usando i pulsanti
+                            <strong>&#9650;</strong> e <strong>&#9660;</strong> sotto di essa.
+                        </p>
+                    </div>
+                    <figure style="flex: 0 0 38%; min-width: 260px; max-width: 420px; margin: 0; display: flex; align-items: center; justify-content: flex-end;">
+                        <img src="../images/manual/it/personalizzazione_schermo_contatempo_base_layout-v4.png"
+                             alt="Modifica layout nell&rsquo;editor Schermo Contatempo"
+                             class="manual-image"
+                             style="width: 100%; height: auto; display: block;">
+                    </figure>
+                </div>
+            </div>
+
+            <!-- 5.3.5 Spostare, ridimensionare, valori, salvare -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3>Spostare, ridimensionare e ordinare i livelli</h3>
+                <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; justify-content: space-between;">
+                    <div style="flex: 1 1 240px; min-width: 0;">
+                        <p>Dopo aver selezionato un livello, puoi:</p>
+                        <ul class="manual-section">
+                            <li>trascinarlo con il mouse per spostarlo nell&rsquo;anteprima</li>
+                            <li>usare le frecce della tastiera per regolarne la posizione (<strong>frecce</strong>: 0,5% &mdash; <strong>Shift</strong>: 2,0% &mdash; <strong>Ctrl</strong>: 0,1%)</li>
+                            <li>trascinare i bordi o gli angoli del riquadro per ridimensionarlo</li>
+                        </ul>
+                        <p>
+                            Sotto l&rsquo;anteprima trovi i controlli numerici <strong>X</strong>, <strong>Y</strong>, <strong>Larg</strong> e <strong>Alt</strong>
+                            per regolare posizione e dimensioni con precisione.
+                        </p>
+                        <p>
+                            Dopo le modifiche, salva il layout e applicalo. Puoi riaprire l&rsquo;editor in qualsiasi momento per aggiornarlo.
+                        </p>
+                    </div>
+                    <figure style="flex: 0 0 38%; min-width: 260px; max-width: 420px; margin: 0; display: flex; align-items: center; justify-content: flex-end;">
+                        <img src="../images/manual/it/personalizzazione_schermo_contatempo_base_trasformazioni-v4.png"
+                             alt="Spostamento e ridimensionamento livelli nell&rsquo;editor Schermo Contatempo"
+                             class="manual-image"
+                             style="width: 100%; height: auto; display: block;">
+                    </figure>
+                </div>
+            </div>
+        </div>
+
+        <!-- 6. GESTIONE MESSAGGI -->
+        <div class="content" id="gestione-messaggi">
+            <h2>6 &middot; Gestione dei messaggi <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                La funzione Messaggi permette di scegliere la destinazione prima dell'invio: <strong>Schermo Contatempo</strong>, per comunicare
+                con l'oratore durante l'adunanza, oppure <strong>Schermo Pubblico</strong>, per comunicazioni visibili alla sala prima o dopo l'adunanza.
+            </p>
+
+            <div class="image-container">
+                <img src="../images/manual/it/messaggi-elenco-v4-5.png?v=20261023-12"
+                     alt="Pannello Messaggio con Schermo Contatempo selezionato"
+                     class="manual-image">
+            </div>
+
+            <!-- 6.1 Messaggio a tutto schermo - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3 id="messaggio-contatempo-intero">6.1 &#183; Messaggio Contatempo a tutto schermo</h3>
+
+                <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; justify-content: space-between;">
+                    <div style="flex: 1 1 240px; min-width: 0;">
+                        <ol class="manual-section">
+                            <li>Clicca nell'area dove c'&#232; scritto Inserisci messaggio.</li>
+                            <li>Inserisci il testo.</li>
+                            <li>Premi <strong>Tutto schermo</strong> &#8594; il testo appare a pieno schermo sul monitor Contatempo.</li>
+                        </ol>
+                    </div>
+                    <figure style="flex: 0 0 38%; min-width: 260px; max-width: 420px; margin: 0; display: flex; align-items: center; justify-content: flex-end;">
+                        <img src="../images/manual/it/messaggio-tutto-schermo-v4.png"
+                             alt="Messaggio a tutto schermo"
+                             class="manual-image"
+                             style="width: 100%; height: auto; display: block;">
+                    </figure>
+                </div>
+            </div>
+
+            <!-- 6.2 Messaggio a schermo parziale - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3 id="messaggio-contatempo-parziale">6.2 &#183; Messaggio Contatempo a schermo parziale</h3>
+
+                <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; justify-content: space-between;">
+                    <div style="flex: 1 1 240px; min-width: 0;">
+                        <ol class="manual-section">
+                            <li>Clicca nell'area dove c'&#232; scritto Inserisci messaggio.</li>
+                            <li>Inserisci il testo.</li>
+                            <li>Premi <strong>Schermo parziale</strong> &#8594; il testo compare nella finestra Contatempo senza coprirla completamente, permettendo all&rsquo;oratore di vedere sia il messaggio che il timer.</li>
+                        </ol>
+                    </div>
+                    <figure style="flex: 0 0 38%; min-width: 260px; max-width: 420px; margin: 0; display: flex; align-items: center; justify-content: flex-end;">
+                        <img src="../images/manual/it/messaggio-parziale-v4.png"
+                             alt="Messaggio a schermo parziale"
+                             class="manual-image"
+                             style="width: 100%; height: auto; display: block;">
+                    </figure>
+                </div>
+            </div>
+
+            <!-- 6.3 Messaggio Schermo Pubblico - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3 id="messaggio-pubblico">6.3 &#183; Messaggio sullo Schermo Pubblico</h3>
+                <div class="image-container" style="margin-bottom: var(--spacing-lg);">
+                    <img src="../images/manual/it/messaggi-pubblico-elenco-v4-5.png?v=20261023-12"
+                         alt="Pannello Messaggio con Schermo Pubblico selezionato"
+                         class="manual-image">
+                </div>
+                <ol class="manual-section">
+                    <li>Apri il pannello <strong>Messaggio</strong> e scegli <strong>Schermo Pubblico</strong> come destinazione.</li>
+                    <li>Inserisci il testo e scegli <strong>Schermo parziale</strong> oppure <strong>Tutto schermo</strong>.</li>
+                    <li>Usa la funzione prima o dopo l'adunanza: durante il programma il timer e le scene dell'adunanza hanno la precedenza.</li>
+                </ol>
+                <p>Lo Schermo Pubblico deve essere abilitato e aperto. Il messaggio parziale usa l'area Messaggio del layout; la modalità a tutto schermo funziona anche con i preset precedenti. I messaggi sono temporanei: non vengono salvati né esportati e vengono cancellati cambiando congregazione, riavviando JW Time o iniziando l'adunanza.</p>
+                <p>Se avvii un'immagine, un video, un PDF o un sito Web, il media copre temporaneamente il messaggio pubblico; dopo lo Stop il messaggio può ricomparire se la fase dell'adunanza non è cambiata.</p>
+                <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; margin-top: var(--spacing-lg);">
+                    <figure style="flex: 1 1 320px; margin: 0;">
+                        <img src="../images/manual/it/messaggio-pubblico-parziale-v4-5.png" alt="Messaggio parziale visualizzato sullo Schermo Pubblico" width="1004" height="565" class="manual-image">
+                    </figure>
+                    <figure style="flex: 1 1 320px; margin: 0;">
+                        <img src="../images/manual/it/messaggio-pubblico-tutto-schermo-v4-2.png" alt="Messaggio a tutto schermo visualizzato sullo Schermo Pubblico" class="manual-image">
+                    </figure>
+                </div>
+            </div>
+
+            <!-- 6.4 Mirror Contatempo - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl); ">
+                <h3 id="messaggio-mirror">6.4 &#183; Mirror Contatempo</h3>
+                <p>
+                    Quando invii un messaggio allo Schermo Contatempo visualizzato su un monitor diverso da quello principale, compare una
+                    miniatura flottante, ridimensionabile e spostabile, che riproduce ci&#242; che vede l'oratore. I messaggi destinati allo
+                    Schermo Pubblico non aprono questa miniatura, perch&#233; il risultato &#232; gi&#224; visibile direttamente sul relativo schermo.
+                </p>
+                <p>
+                    Questa miniatura dei messaggi &#232; distinta dall'anteprima dei contenuti multimediali incorporata nel layout
+                    <strong>Digitale con anteprima media</strong> dello Schermo Contatempo.
+                </p>
+            </div>
+        </div>
+        <!-- 7. PULSANTE REC -->
+        <div class="content" id="rec-button">
+            <h2>7 &middot; Pulsante REC e pannello registrazione <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                Il tasto <strong>REC</strong> si trova nella barra inferiore accanto a Programma e Messaggio. Il pallino accanto al testo mostra
+                lo stato della registrazione (attesa, attiva, pausa o conversione MP3), mentre il pannello REC fornisce controlli rapidi
+                per aprire la cartella JWTimeREC, gestire le registrazioni manuali e monitorare i livelli audio di PC e microfono.
+            </p>
+
+            <div class="image-container" style="margin-top: var(--spacing-lg);">
+                <img src="../images/manual/it/REC-v4-5.png?v=20261023-12"
+                     alt="Dettaglio pulsante REC e pannello registrazioni"
+                     class="manual-image">
+            </div>
+
+            <!-- 7.1 Indicatori di stato - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3 id="rec-indicatori">7.1 &middot; Indicatori e stati del pulsante</h3>
+                <ul class="manual-section">
+                    <li><strong>In attesa</strong>: il pallino rimane grigio e il pannello riporta "In attesa" / "Nessuna registrazione attiva".</li>
+                    <li><strong>Registrazione in corso</strong>: il pallino diventa rosso lampeggiante e il pannello mostra "Registrazione in corso" con titolo e timer della parte.</li>
+                    <li><strong>Pausa</strong>: il pallino passa all&rsquo;arancione; la registrazione &egrave; sospesa e pu&ograve; essere ripresa.</li>
+                    <li><strong>Conversione MP3</strong>: il pallino diventa blu e il bottone resta disattivato finch&#233; l&rsquo;esportazione del file non termina.</li>
+                </ul>
+            </div>
+
+            <!-- 7.2 Controlli rapidi REC - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3 id="rec-controlli">7.2 &middot; Controlli rapidi REC</h3>
+                <p>Il pannello REC raccoglie i controlli da usare senza entrare nelle impostazioni:</p>
+                <ul class="manual-section">
+                    <li><strong>Apri cartella</strong>: apre direttamente la directory JWTimeREC contenente le registrazioni.</li>
+                    <li><strong>Attiva/Disattiva registrazione</strong>: abilita o arresta la registrazione manuale senza entrare nelle impostazioni.</li>
+                    <li><strong>Pausa/Riprendi</strong>: pulsante visibile durante la registrazione per sospendere temporaneamente l'audio (es. preghiere) e riprenderlo sullo stesso file.</li>
+                    <li><strong>Dettagli in linea</strong>: sotto lo stato compaiono il titolo della riga attiva e la durata aggiornata.</li>
+                    <li><strong>Messaggi automatici</strong>: indica subito quando la registrazione &#232; disabilitata o quando &#232; in corso una conversione.</li>
+                </ul>
+            </div>
+
+            <!-- 7.3 Area toggle e controlli manuali - CARD -->
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3 id="rec-livelli">7.3 &middot; Area toggle con livelli audio</h3>
+                <p>
+                    Quando apri REC nella barra inferiore compare un pannello sempre visibile con stato registrazione e meter audio.
+                    Qui puoi avviare/fermare registrazioni manuali, monitorare i livelli PC/Mic e aprire la cartella JWTimeREC con un solo clic.
+                </p>
+            </div>
+            <section class="news-card" id="registrazioni-in-attesa" style="margin-top: var(--spacing-xl);">
+                <h3>7.4 · Salvataggio e registrazioni in attesa</h3>
+                <p>JW Time registra e prepara l’audio sul PC, poi trasferisce il file completato nella cartella scelta. Questo permette di usare anche una destinazione sincronizzata online, per esempio una cartella di Google Drive, senza affidare al servizio di sincronizzazione la preparazione del file.</p>
+                <figure style="max-width: 680px; margin: var(--spacing-lg) auto;"><img src="../images/manual/it/registrazioni-in-attesa-v4-5.png" alt="Avviso Registrazioni in attesa con Riprova e Mostra registrazioni in attesa" class="manual-image" loading="lazy"></figure>
+                <p>Se la destinazione non è disponibile o il trasferimento non riesce, compare <strong>Registrazioni in attesa</strong>. I file restano nella cartella provvisoria di JW Time e l’app riprova automaticamente, anche alla successiva apertura.</p>
+                <ul class="manual-section">
+                    <li><strong>Riprova</strong>: avvia un nuovo tentativo dopo aver ripristinato l’accesso alla destinazione.</li>
+                    <li><strong>Mostra registrazioni in attesa</strong>: apre la cartella locale dei file ancora da trasferire.</li>
+                    <li>Se cambi cartella o congregazione, le registrazioni già in attesa mantengono la destinazione originale.</li>
+                    <li>Se lo spazio locale scende sotto 2 GB, l’app mostra un avviso: libera spazio prima di continuare a registrare.</li>
+                </ul>
+                <p>Il trasferimento nella cartella scelta e la successiva sincronizzazione online sono passaggi distinti: lo stato della sincronizzazione dipende dal servizio che gestisce quella cartella.</p>
+            </section>
+        </div>
+
+        <!-- 8. MONITOR WEB -->
+        <div class="content" id="monitor-web">
+            <h2>8 &middot; Monitor Web &amp; Server <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                Quando il Server Web &egrave; attivo, puoi aprirlo da un altro dispositivo della stessa rete locale tramite browser.
+                Questo permette di visualizzare il Contatempo su proiettori, tablet o computer esterni, ed &egrave; utile per il presidente
+                che segue il timer delle varie parti.
+            </p>
+
+            <p>Per la configurazione completa del Server Web, del controllo remoto, del link remoto e del QR, vedi la <a href="#impostazioni-connessioni">sezione 15 &middot; Connessione e Server</a>.</p>
+
+            <div class="news-card" id="monitor-web-locale" style="margin-top: var(--spacing-xl);">
+                <h3>8.1 &middot; Visualizzare il Monitor Web nella rete locale</h3>
+
+                <div style="display: flex; gap: 2.5rem; align-items: flex-start; flex-wrap: wrap; margin-top: var(--spacing-lg);">
+                    <div style="flex: 1 1 320px; min-width: 0;">
+                        <p>Dal browser puoi:</p>
+                        <ul class="manual-section">
+                            <li>Visualizzare timer e Contatempo a schermo intero.</li>
+                            <li>Stampare la scaletta.</li>
+                            <li>Controllare l&rsquo;avanzamento dei tempi in tempo reale.</li>
+                            <li>Eseguire operazioni da remoto su timer e programma, se il controllo remoto &egrave; abilitato.</li>
+                        </ul>
+                    </div>
+                    <figure style="flex: 0 0 38%; min-width: 260px; max-width: 420px; margin: 0 0 0 auto; align-self: flex-start;">
+                        <img src="../images/manual/it/monitor-web-v4-5.png"
+                             alt="Monitor Web di JW Time visto da browser"
+                             class="manual-image">
+                    </figure>
+                </div>
+            </div>
+
+            <!-- 8.2 Controllo remoto -->
+            <div class="news-card" id="monitor-web-controllo-remoto" style="margin-top: var(--spacing-xl);">
+                <h3>8.2 &middot; Controllare timer e programma da browser</h3>
+                <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; justify-content: space-between;">
+                    <div style="flex: 1 1 240px; min-width: 0;">
+                        <p>
+                            Se il controllo remoto &egrave; abilitato, dal browser puoi intervenire su timer e programma senza essere
+                            davanti al computer principale.
+                        </p>
+                        <p>Le operazioni disponibili dipendono dai permessi configurati e possono includere:</p>
+                        <ul class="manual-section">
+                            <li>avvio del timer</li>
+                            <li>pausa e ripresa</li>
+                            <li>stop</li>
+                            <li>controllo del programma/scaletta</li>
+                            <li>modifica delle durate o dei valori disponibili nella scaletta, se il ruolo autorizzato lo permette</li>
+                        </ul>
+                        <p>Puoi aprire il Server Web inserendo l&rsquo;indirizzo mostrato nell&rsquo;app, oppure usando il QR se disponibile.</p>
+                        <p>
+                            In base alla configurazione, possono essere previsti diversi livelli di accesso, ad esempio per sola
+                            visualizzazione oppure per controllo e modifica. Se configurato, l&rsquo;accesso pu&ograve; richiedere un PIN.
+                        </p>
+                        <p>Per la configurazione completa, vedi la <a href="#impostazioni-connessioni">sezione 15 &middot; Connessione e Server</a>.</p>
+                    </div>
+                    <figure style="flex: 0 0 38%; min-width: 260px; max-width: 420px; margin: 0; display: flex; align-items: center; justify-content: flex-end;">
+                        <img src="../images/manual/it/monitor-web-controllo-v4-5.png"
+                             alt="Monitor Web con controllo remoto e gestione dei media"
+                             class="manual-image"
+                             style="width: 100%; height: auto; display: block;">
+                    </figure>
+                </div>
+            </div>
+
+            <!-- 8.3 Accesso remoto fuori rete -->
+            <section class="news-card" id="monitor-web-media" style="margin-top: var(--spacing-xl);">
+                <h3>8.2.1 · Controllare i media dal browser</h3>
+                <p>La modalità <strong>Controllo</strong> aggiunge la scheda <strong>Media</strong>. Su uno schermo ampio puoi affiancarla al programma con il pulsante <strong>Programma e media</strong>; sul telefono puoi passare fra le due schede.</p>
+                <figure style="max-width: 1000px; margin: var(--spacing-lg) auto;"><img src="../images/manual/it/monitor-web-controllo-v4-5.png" alt="Controller reale con programma e media affiancati; anteprima sfocata" class="manual-image" loading="lazy"></figure>
+                <ul class="manual-section">
+                    <li><strong>Gruppi:</strong> apri le intestazioni per raggiungere i contenuti, anche se il gruppo è chiuso sul PC. La scelta di aprire o chiudere un gruppo sul dispositivo non modifica la finestra del PC.</li>
+                    <li><strong>Riproduzione:</strong> avvia il media desiderato; i comandi di pausa, ripresa, volume e avanzamento compaiono quando sono applicabili al contenuto attivo.</li>
+                    <li><strong>PDF:</strong> usa i comandi delle pagine del documento. L’anteprima privata permette di consultare il contenuto prima di presentarlo; guardare un’anteprima non equivale ad avviare la proiezione.</li>
+                    <li><strong>Siti web:</strong> Apri sito apre la finestra URL sul PC. La regia prepara la pagina e conferma la presentazione sullo Schermo Pubblico.</li>
+                </ul>
+                <p>I contenuti provengono dalla finestra Media del PC. La regia mantiene il controllo della sessione e può intervenire anche mentre è collegato un Controller.</p>
+            </section>
+            <section class="news-card" id="monitor-web-presentatore" style="margin-top: var(--spacing-xl);">
+                <h3>8.2.2 · Modalità Presentatore</h3>
+                <p>Il Presentatore può controllare soltanto immagini, video e PDF assegnati dalla regia. Non riceve i comandi per gestire l’intero programma.</p>
+                <ol class="manual-section">
+                    <li><strong>Oratore:</strong> apri il Monitor Web, scegli Presentatore dal menu del ruolo, inserisci il nome e premi <strong>Richiedi controllo</strong>.</li>
+                    <li><strong>Regia:</strong> nella finestra Media del PC oppure nella scheda Richieste del Controller, seleziona la richiesta e premi <strong>Scegli media</strong>.</li>
+                    <li>Seleziona i contenuti. Sul PC puoi usare <strong>Ordine</strong> per disporre la sequenza con le frecce; poi premi <strong>Approva e assegna</strong>. L’assegnazione non avvia i media.</li>
+                    <li><strong>Oratore:</strong> dopo l’autorizzazione, usa Telecomando per passare fra i contenuti assegnati e le pagine PDF, mettere in pausa o riprendere un video e fermare il media.</li>
+                </ol>
+                <div style="display:flex; gap:var(--spacing-lg); flex-wrap:wrap; align-items:flex-start;">
+                    <figure style="flex:1 1 520px; min-width:0; margin:0;"><img src="../images/manual/it/monitor-web-assegnazione-v4-5.png" alt="La regia seleziona i media e approva la richiesta del Presentatore" class="manual-image" loading="lazy"></figure>
+                    <figure style="flex:0 1 280px; margin:0;"><img src="../images/manual/it/monitor-web-presentatore-v4-5.png" alt="Telecomando del Presentatore su telefono con controllo autorizzato" class="manual-image" loading="lazy"></figure>
+                </div>
+                <figure style="max-width:440px; margin:var(--spacing-lg) auto;"><img src="../images/manual/it/presentatore-ordine-v4-5.png" alt="Finestra Ordine sul PC: sequenza dei media assegnati" class="manual-image" loading="lazy"></figure>
+                <p>È attivo un solo Presentatore alla volta; il Controller può rimanere collegato. La regia può modificare l’assegnazione, rifiutare una richiesta o premere <strong>Revoca controllo</strong>. Il dispositivo segnala quando il controllo non è più disponibile; lo Stop del media richiede conferma.</p>
+            </section>
+            <section class="news-card" id="monitor-web-preferenze" style="margin-top: var(--spacing-xl);">
+                <h3>8.2.3 · Aspetto, visualizzazione e condivisione</h3>
+                <p>Nel menu <strong>Preferenze</strong> puoi scegliere tema, direzione del timer, dimensione delle righe e del testo e visibilità delle miniature. L’Osservatore dispone anche della visualizzazione compatta; i comandi a schermo intero aiutano a concentrarsi sul programma o sul Contatempo.</p>
+                <p>Dal pulsante <strong>Stampa programma</strong> puoi consultare il riepilogo, copiarne gli orari oppure stamparlo. Per il resoconto salvato al termine sul PC, vedi <a href="#resoconto-adunanza">3.8 · Resoconto dell’adunanza</a>.</p>
+                <div style="display:flex; gap:var(--spacing-lg); flex-wrap:wrap; align-items:flex-start;">
+                    <div style="flex:1 1 340px; min-width:0;">
+                        <p><strong>Condividi accesso Web</strong> mostra il QR e il collegamento della pagina aperta. Puoi copiare il link, salvare o copiare il QR e usare la condivisione del dispositivo quando disponibile.</p>
+                        <p>Un link locale funziona sui dispositivi della stessa rete del PC. Per l’accesso dall’esterno usa <a href="#monitor-web-accesso-remoto">il link remoto</a>. Condividere il collegamento non sostituisce il PIN o l’autorizzazione del Presentatore.</p>
+                        <p>L’immagine mostra un indirizzo locale dimostrativo: usa quello visualizzato nella tua app.</p>
+                    </div>
+                    <figure style="flex:0 1 280px; margin:0;"><img src="../images/manual/it/monitor-web-condividi-v4-5.png" alt="Condividi accesso Web: QR, Copia link, Salva QR e Copia QR su telefono" class="manual-image" loading="lazy"></figure>
+                </div>
+            </section>
+            <div class="news-card" id="monitor-web-accesso-remoto" style="margin-top: var(--spacing-xl);">
+                <h3>8.3 &middot; Accesso remoto per adunanze in videoconferenza</h3>
+                <p>
+                    Quando chi deve seguire o controllare JW Time non si trova nella stessa rete locale, puoi generare un link remoto temporaneo.
+                    Questo scenario &egrave; utile per adunanze in videoconferenza, assistenza da remoto o gestione da un dispositivo collegato
+                    a un'altra rete.
+                </p>
+                <figure style="margin: var(--spacing-lg) 0;">
+                    <img src="../images/manual/it/impostazioni-connessioni-accesso-remoto-v4-5.png"
+                         alt="Pannello Connessioni con accesso remoto evidenziato"
+                         class="manual-image">
+                </figure>
+                <ul class="manual-section">
+                    <li><strong>Stessa interfaccia web</strong>: il link remoto apre il Monitor Web dal browser, come avviene nella rete locale.</li>
+                    <li><strong>Link temporaneo</strong>: il collegamento remoto cambia a ogni attivazione e non va considerato permanente.</li>
+                    <li><strong>PIN remoto</strong>: quando configurato, protegge le funzioni accessibili dall'esterno della rete locale.</li>
+                    <li><strong>Uso con videoconferenza</strong>: permette a chi segue l'adunanza da fuori rete di consultare o controllare il programma secondo i permessi impostati.</li>
+                </ul>
+                <p>
+                    La parte operativa si configura nella <a href="#server-web-remoto">sezione 15.2 &middot; Server Web da remoto</a>.
+                    Le impostazioni Zoom restano separate: Zoom gestisce condivisione e scorciatoie,
+                    mentre il link remoto riguarda il Monitor Web.
+                </p>
+            </div>
+        </div>
+
+        <!-- PARTE II - PANNELLI IMPOSTAZIONI -->
+        <div class="content-section-header">
+            <h2 style="font-size: 2rem; margin: 0 0 var(--spacing-lg) 0; color: var(--text-primary);">Parte II &#183; Pannelli Impostazioni</h2>
+            <p>
+                In questa parte puoi configurare il comportamento dell'app: impostazioni generali, profili congregazione, adunanze,
+                Schermo Contatempo, Media, Zoom, OBS, Monitor Web &amp; Server, Registrazioni e Backup &amp; Ripristino.
+            </p>
+            <p>Il tasto SALVA applica tutte le modifiche.</p>
+        </div>
+
+        <!-- PROTEZIONE IMPOSTAZIONI -->
+        <div class="content" id="protezione-impostazioni">
+            <h2>Protezione delle Impostazioni <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+            <p>La barra <strong>Protezione</strong>, sotto l'elenco dei pannelli, consente di limitare le modifiche accidentali o non autorizzate alla configurazione. È una protezione operativa locale, non una cifratura dei dati né un account online; vale per tutte le congregazioni presenti su questo PC.</p>
+            <div class="settings-panel-layout">
+                <div class="settings-panel-figure">
+                    <img src="../images/manual/it/protezione-impostazioni-v4-5.png" alt="Barra Protezione nella finestra Impostazioni" class="manual-image">
+                </div>
+                <div class="settings-panel-copy">
+                    <h3>Attivazione e accesso</h3>
+                    <ol class="manual-section">
+                        <li>Apri <strong>Protezione</strong>, scegli una password di almeno 8 caratteri e confermala.</li>
+                        <li>Conserva il codice di recupero mostrato una sola volta: puoi copiarlo oppure salvarne il QR fuori dal PC pubblico della sala.</li>
+                        <li>Dopo l'attivazione, ogni nuova apertura delle Impostazioni richiede la password; alla chiusura si bloccano di nuovo.</li>
+                    </ol>
+                    <p>Dal pannello di gestione puoi cambiare password, generare un nuovo codice di recupero o disattivare la protezione. La password e il codice sono locali al PC e non vengono inclusi nei backup.</p>
+                </div>
+            </div>
+            <div style="display: flex; gap: var(--spacing-lg); align-items: flex-start; flex-wrap: wrap; margin-top: var(--spacing-xl);">
+                <figure style="flex: 1 1 320px; margin: 0;">
+                    <img src="../images/manual/it/sblocco-impostazioni-v4-5.png" alt="Richiesta password per sbloccare le Impostazioni" class="manual-image">
+                </figure>
+                <figure style="flex: 1 1 320px; margin: 0;">
+                    <img src="../images/manual/it/codice-recupero-impostazioni-v4-5.png" alt="Codice di recupero e QR della Protezione Impostazioni" class="manual-image">
+                </figure>
+            </div>
+            <div class="news-card" style="margin-top: var(--spacing-xl);">
+                <h3>Se dimentichi le credenziali</h3>
+                <ul class="manual-section">
+                    <li><strong>Hai il codice di recupero:</strong> scegli <strong>Non ricordi la password?</strong>, inserisci il codice e imposta una nuova password. JW Time genera anche un nuovo codice da conservare.</li>
+                    <li><strong>Non hai né password né codice:</strong> crea il backup d'emergenza <code>.jwtimebackup</code> proposto dalla procedura e salvalo fuori dalla cartella privata dell'app.</li>
+                    <li>Apri quindi <strong>Impostazioni di Windows &gt; App &gt; App installate &gt; JW Time &gt; Opzioni avanzate &gt; Reimposta</strong> — non <strong>Ripristina</strong> — poi riapri JW Time, importa il backup e crea una nuova password.</li>
+                </ul>
+                <p>Il backup d'emergenza viene creato senza sbloccare le Impostazioni, così puoi mettere al sicuro la configurazione prima della reimpostazione.</p>
+            </div>
+        </div>
+
+        <!-- 9. GENERALE -->
+        <div class="content" id="impostazioni-generale">
+            <h2>9 &middot; Generale <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <div class="settings-panel-layout">
+                <div class="settings-panel-figure">
+                    <img src="../images/manual/it/impostazioni-generale-v4-5.png"
+                         alt="Pannello Impostazioni Generale di JW Time"
+                         class="manual-image">
+                </div>
+                <div class="settings-panel-copy">
+                    <h3>Aspetto e formato</h3>
+                    <ul class="manual-section">
+                        <li><strong>Seleziona la lingua</strong>: cambia la lingua dell'interfaccia.</li>
+                        <li><strong>Lingue dei programmi</strong>: sceglie la lingua dei programmi e dei contenuti JW. Il selettore include ricerca, recenti e preferiti; vedi <a href="#lingue-contenuti">la guida alle lingue dei contenuti</a>.</li>
+                        <li><strong>Seleziona il tema</strong>: imposta il tema grafico dell'app.</li>
+                        <li><strong>Scala interfaccia</strong>: adatta dimensioni di testi e controlli; il cambio si applica dopo il riavvio.</li>
+                        <li><strong>Formato ora</strong>: alterna formato 24h e formato 12h AM/PM.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">Gestione timer</h3>
+                    <ul class="manual-section">
+                        <li><strong>Pausa automatica</strong>: inserisce automaticamente una pausa tra una parte e la successiva quando premi Start/Next.</li>
+                        <li><strong>Mostra colonna Fine</strong>: visualizza nella tabella l'orario previsto di conclusione della parte in corso e di quelle successive, calcolato in tempo reale dall'ora corrente, dai timer rimanenti e dagli eventuali scostamenti accumulati.</li>
+                    </ul>
+                    <p>Per il conteggio crescente o decrescente e l’aspetto della tabella, usa i comandi della finestra principale:
+                        vedi <a href="#timer-conteggio">modalità di conteggio</a> e <a href="#timer-aspetto">personalizzazione</a>.</p>
+                    <h3 style="margin-top: var(--spacing-lg);">Avvio</h3>
+                    <ul class="manual-section">
+                        <li><strong>Avvia con Windows</strong>: Apre JW Time automaticamente quando accedi a Windows.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">Novit&#224;</h3>
+                    <ul class="manual-section">
+                        <li><strong>Mostra le novit&#224; all'avvio</strong>: apre nell'app un riepilogo sintetico delle funzioni introdotte, cos&#236; chi usa JW Time pu&#242; scoprire rapidamente cosa vale la pena provare.</li>
+                        <li>Puoi disattivarlo quando il gruppo ha gi&#224; preso confidenza con la versione installata.</li>
+                    </ul>
+                </div>
+            </div>
+            <section class="news-card" id="lingue-contenuti" style="margin-top: var(--spacing-xl);">
+                <h3>9.1 · Scegliere la lingua dei contenuti</h3>
+                <p><strong>Seleziona la lingua</strong> cambia i testi e i comandi dell’app. <strong>Lingue dei programmi</strong> sceglie invece la lingua dei contenuti: programmi, media, cantici e scrittura dell’anno. Puoi mantenere l’interfaccia in italiano e preparare contenuti in un’altra lingua.</p>
+                <p>Il catalogo comprende oltre 400 lingue. Apri il selettore e cerca il nome o il codice JW; usa la stella per aggiungere una lingua ai preferiti. Le lingue recenti permettono di ritrovare quelle già utilizzate.</p>
+                <figure style="max-width: 680px; margin: var(--spacing-lg) auto;"><img src="../images/manual/it/lingue-contenuti-v4-5.png" alt="Selettore delle lingue dei contenuti con ricerca e stelle dei preferiti" class="manual-image" loading="lazy"></figure>
+                <p>La disponibilità varia secondo il contenuto e la lingua: la presenza nel catalogo non significa che ogni video, cantico o pubblicazione sia tradotto. Il catalogo completo e i contenuti da scaricare richiedono una connessione; al primo avvio offline può essere disponibile un elenco iniziale più limitato.</p>
+            </section>
+        </div>
+
+        <!-- 10. CONGREGAZIONI -->
+        <div class="content" id="impostazioni-congregazioni">
+            <h2>10 &middot; Congregazioni <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                Questo pannello permette di gestire i profili congregazione. Ogni profilo pu&ograve; mantenere configurazioni dedicate,
+                cos&igrave; JW Time pu&ograve; adattarsi a contesti diversi senza dover riconfigurare ogni volta finestre, media e layout.
+            </p>
+
+            <div class="settings-panel-layout">
+                <div class="settings-panel-figure">
+                    <img src="../images/manual/it/impostazioni-congregazioni-v4-5.png"
+                         alt="Pannello Congregazioni di JW Time"
+                         class="manual-image">
+                </div>
+                <div class="settings-panel-copy">
+                    <h3>Profili congregazione</h3>
+                    <ul class="manual-section">
+                        <li><strong>Elenco congregazioni</strong>: mostra i profili disponibili. Ogni profilo conserva lingua, server, schermi, registrazioni, media e impostazioni proprie.</li>
+                        <li><strong>Nuova congregazione</strong>: crea un profilo separato da configurare.</li>
+                        <li><strong>Rinomina</strong>: cambia il nome del profilo selezionato senza perdere le impostazioni.</li>
+                        <li><strong>Duplica</strong>: crea una copia del profilo corrente, utile quando due configurazioni sono simili.</li>
+                        <li><strong>Elimina</strong>: rimuove il profilo selezionato quando non serve pi&#249;.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">Importa / Esporta</h3>
+                    <ul class="manual-section">
+                        <li><strong>Esporta congregazione</strong>: salva solo il profilo selezionato.</li>
+                        <li><strong>Importa congregazione</strong>: carica un profilo esportato in precedenza.</li>
+                        <li><strong>Esporta</strong>: crea un backup completo di tutte le congregazioni.</li>
+                        <li><strong>Importa</strong>: ripristina un backup che contiene pi&#249; congregazioni.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 11. ADUNANZE -->
+        <div class="content" id="impostazioni-adunanze">
+            <h2>11 &middot; Adunanze (Timer Inizio Adunanza) <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                Questo pannello serve a programmare il conto alla rovescia di inizio adunanza sullo Schermo Pubblico.
+                Imposti giorno, orario e anticipo (in minuti) con cui vuoi far
+                partire il countdown.
+            </p>
+
+            <div class="settings-panel-layout">
+                <div class="settings-panel-figure">
+                    <img src="../images/manual/it/impostazioni-adunanze-v4-5.png"
+                         alt="Pannello Adunanze con timer di inizio in JW Time"
+                         class="manual-image">
+                </div>
+                <div class="settings-panel-copy">
+                    <h3>11.1 &#183; Programmazione (Giorno &#183; Orario &#183; Anticipo)</h3>
+                    <ul class="manual-section">
+                        <li><strong>Aggiungi adunanza</strong>: inserisce una nuova riga nella tabella degli orari.</li>
+                        <li><strong>Giorno</strong>: scegli il giorno della settimana in cui si tiene l'adunanza.</li>
+                        <li><strong>Orario</strong>: imposta l'ora di inizio dell'adunanza.</li>
+                        <li><strong>Anticipo (min)</strong>: quanti minuti prima dell'orario impostato deve comparire il countdown nello Schermo Pubblico.</li>
+                        <li><strong>-</strong>: elimina la riga dell'orario che non serve pi&#249;.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">11.2 &#183; Eventi speciali</h3>
+                    <ul class="manual-section">
+                        <li><strong>Aggiungi evento speciale</strong>: crea eventi come visita del sorvegliante di circoscrizione, Commemorazione o eventi manuali.</li>
+                        <li><strong>Visita SC</strong>: applica le regole e gli orari dedicati alla visita.</li>
+                        <li><strong>Commemorazione</strong>: registra un appuntamento speciale con data e orario specifici.</li>
+                        <li><strong>Modifica / elimina</strong>: i pulsanti a destra permettono di aggiornare o rimuovere l'evento.</li>
+                        <li><strong>Eventi manuali:</strong> puoi scegliere se un evento sostituisce l'adunanza oppure si aggiunge ai programmi della settimana ed è disponibile dal pulsante <strong>Evento</strong>.</li>
+
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">11.3 &#183; Adattamento durate</h3>
+                    <ul class="manual-section">
+                        <li><strong>Studio biblico adattivo</strong>: regola automaticamente lo Studio biblico di congregazione per aiutare a rispettare l'orario finale.</li>
+                        <li><strong>Studio torre di guardia adattivo</strong>: applica la stessa logica allo Studio Torre di Guardia.</li>
+                    </ul>
+
+                    <p style="margin-top: var(--spacing-md); font-size: 0.9rem; color: var(--text-tertiary);">
+                        <strong>Nota:</strong> gli orari di inizio servono al countdown pubblico; l'Orario Fine Stimato dipende invece dalla scaletta e dagli eventuali adattamenti durata.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 12. SCHERMO -->
+        <div class="content" id="impostazioni-schermo">
+            <h2>12 &middot; Schermo <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                Questo pannello raccoglie le impostazioni dedicate allo Schermo Contatempo e allo Schermo Pubblico. Da qui puoi
+                scegliere dove mostrare le informazioni, come presentarle e quali elementi rendere visibili durante l'adunanza.
+            </p>
+
+            <div class="settings-panel-layout">
+                <div class="settings-panel-figure">
+                    <img src="../images/manual/it/impostazioni-schermo-v4-5.png"
+                         alt="Pannello Schermo con Protezione puntatore"
+                         class="manual-image">
+                </div>
+                <div class="settings-panel-copy">
+                    <ul class="manual-section">
+                        <li><strong>Abilita</strong>: attiva o disattiva lo Schermo Contatempo.</li>
+                        <li><strong>Seleziona monitor</strong>: sceglie il monitor o la finestra in cui visualizzare il Contatempo.</li>
+                        <li><strong>Identifica</strong>: mostra un riferimento sul monitor selezionato, utile quando sono collegati pi&#249; schermi.</li>
+                        <li><strong>Modalità</strong>: scegli tra <strong>Schermo intero</strong>, <strong>Finestra libera</strong> e <strong>Finestra libera trasparente</strong>.</li>
+                        <li><strong>Layout</strong>: seleziona il preset grafico dello Schermo Contatempo. Scegli <strong>Digitale con anteprima media</strong> per vedere sul Contatempo immagini, video, PDF e siti Web mostrati al pubblico.</li>
+                        <li><strong>Personalizza</strong>: apre l'editor del layout selezionato.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">Schermo pubblico</h3>
+                    <ul class="manual-section">
+                        <li><strong>Attiva Schermo Pubblico</strong>: abilita la finestra dedicata ai contenuti visibili alla sala.</li>
+                        <li><strong>Attiva conto alla rovescia per il pubblico</strong>: mostra il countdown di inizio adunanza sullo Schermo Pubblico.</li>
+                        <li><strong>Monitor</strong>: seleziona dove aprire la finestra pubblica.</li>
+                        <li><strong>Layout</strong>: sceglie il preset grafico dello Schermo Pubblico.</li>
+                        <li><strong>Mostra scrittura dell'anno</strong>: abilita o nasconde la scrittura dell'anno.</li>
+                        <li><strong>Mostra logo JW</strong>: mostra o nasconde il logo nella scena pubblica.</li>
+                        <li><strong>Testo scrittura anno</strong>: permette di inserire un testo personalizzato; se resta vuoto viene usata la scrittura dell'anno nella lingua del programma.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">Protezione puntatore</h3>
+                    <ul class="manual-section">
+                        <li><strong>Protezione puntatore</strong>: impedisce al mouse di entrare nello Schermo Pubblico e nello Schermo Contatempo mentre sono visibili a schermo intero. La protezione agisce solo quando queste finestre sono a schermo intero.</li>
+                        <li><strong>Ctrl+Alt+Shift+M</strong>: sospende temporaneamente la protezione; premi di nuovo la scorciatoia per riattivarla. JW Time mostra per alcuni secondi lo stato nella finestra principale.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 13. MEDIA -->
+        <div class="content" id="impostazioni-media">
+            <h2>13 &middot; Media <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+            <p class="info-box" id="browser-session-privacy">La finestra URL utilizza una sessione privata. Password, indirizzi e-mail, credenziali, cronologia e altri dati di navigazione non vengono conservati tra un avvio di JWTime e il successivo. Durante la stessa esecuzione WebView2 può mostrare temporaneamente suggerimenti inseriti in precedenza. Alla chiusura dell’app e nuovamente all’avvio, JWTime elimina il profilo privato del browser. Viene ricordata la preferenza del tema di JW.org.</p>
+
+            <p>
+                Questo pannello gestisce il comportamento della finestra Media, la cache locale e le opzioni collegate ai contenuti
+                usati durante o dopo l'adunanza.
+            </p>
+
+            <div class="settings-panel-layout">
+                <div class="settings-panel-figure">
+                    <img src="../images/manual/it/impostazioni-media-v4-5.png"
+                         alt="Pannello Media di JW Time"
+                         class="manual-image">
+                </div>
+                <div class="settings-panel-copy">
+                    <h3>Funzioni media</h3>
+                    <ul class="manual-section">
+                        <li><strong>Tasto e funzione media</strong>: mostra o nasconde il pulsante Media e abilita le funzioni collegate.</li>
+                        <li><strong>Attenua media gi&agrave; usati</strong>: rende pi&ugrave; riconoscibili i contenuti gi&agrave; usati nella finestra Media.</li>
+                        <li><strong>Consenti URL esterni</strong>: dopo conferma permette di aggiungere URL HTTPS esterni a jw.org e wol.jw.org e di mostrarli nel browser integrato.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">Media Adunanza</h3>
+                    <ul class="manual-section">
+                        <li><strong>Scarica automaticamente i media ufficiali</strong>: aiuta a rendere disponibili in anticipo i media ufficiali della settimana, quando la rete lo permette.</li>
+                        <li>Migliorata la gestione dei programmi manuali e dei download automatici dei media ufficiali: i download restano ancorati alla settimana corrente e il progresso delle settimane successive &#232; mostrato in modo pi&#249; chiaro.</li>
+                        <li><strong>Aggiorna automaticamente i cantici offline</strong>: mantiene aggiornato il catalogo dei cantici scaricati.</li>
+                        <li><strong>Qualit&#224; video</strong>: sceglie la risoluzione dei video ufficiali.</li>
+                        <li><strong>Settimane</strong>: indica quante settimane mantenere o preparare.</li>
+                        <li><strong>Spazio max</strong>: limita lo spazio usato dalla cache dei media.</li>
+                        <li><strong>Cartella / elimina</strong>: apre la cartella dei contenuti o pulisce i file scaricati.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">Cantici e musica</h3>
+                    <ul class="manual-section">
+                        <li><strong>Cantici Video Adunanza</strong>: gestisce download, qualit&#224; e cartella dei video dei cantici.</li>
+                        <li><strong>Cantici - Musica prima/dopo adunanza</strong>: gestisce la musica usata come sottofondo.</li>
+                        <li><strong>Riproduzione casuale</strong>: avvia i brani in ordine casuale.</li>
+                        <li><strong>Ferma automaticamente all'inizio adunanza</strong>: interrompe la musica quando parte il programma.</li>
+                        <li><strong>Stop musica prima dell'inizio adunanza</strong>: definisce quanti secondi prima fermare il sottofondo.</li>
+                        <li><strong>Durata dissolvenza</strong>: regola la dissolvenza audio in chiusura o cambio brano.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 14. ZOOM -->
+        <div class="content" id="impostazioni-zoom">
+            <h2>14 &middot; Zoom <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                Questo pannello contiene le impostazioni utili quando JW Time viene usato insieme a Zoom o ad altre configurazioni
+                di sala che richiedono controlli audio/video dedicati. Le opzioni qui sotto alimentano i tasti Zoom della
+                <a href="#finestra-media">sezione 4 &middot; Finestra Media</a>.
+            </p>
+
+            <div class="settings-panel-layout">
+                <div class="settings-panel-figure">
+                    <img src="../images/manual/it/impostazioni-zoom-v4-5.png"
+                         alt="Pannello Zoom di JW Time"
+                         class="manual-image">
+                </div>
+                <div class="settings-panel-copy">
+                    <h3>Zoom</h3>
+                    <ul class="manual-section">
+                        <li><strong>Controlli Zoom</strong>: mostra nella finestra Media i tasti dedicati a Zoom.</li>
+                        <li><strong>Condivisione Zoom</strong>: abilita il tasto che invia a Zoom la scorciatoia di condivisione.</li>
+                        <li><strong>Mostra Zoom al pubblico</strong>: abilita il tasto che nasconde temporaneamente lo Schermo Pubblico di JW Time per mostrare gli oratori o la finestra di Zoom gi&agrave; posizionata sotto, sul monitor della sala.</li>
+                        <li><strong>Scorciatoia condivisione</strong>: deve essere la stessa scorciatoia globale configurata dentro Zoom per avviare o interrompere la condivisione schermo.</li>
+                        <li><strong>Test</strong>: invia la scorciatoia e controlla se Zoom apre o cambia lo stato della condivisione.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">Scorciatoia Zoom</h3>
+                    <p>
+                        JW Time non sceglie al posto tuo la finestra o lo schermo da condividere in Zoom: invia la combinazione tasti
+                        che hai indicato in questo pannello. Per questo la stessa scorciatoia deve essere attiva anche nelle impostazioni
+                        di Zoom, preferibilmente come scorciatoia globale. Se in Zoom usi una combinazione diversa, il tasto
+                        <strong>Condivisione</strong> e la modalit&agrave; <strong>Zoom Auto</strong> non possono funzionare in modo affidabile.
+                    </p>
+                    <p>
+                        Prima dell'adunanza verifica il flusso completo: prepara Zoom sul monitor pubblico, posiziona sotto lo Schermo Pubblico
+                        la finestra degli oratori o la schermata duplicata di Zoom, prova la scorciatoia con <strong>Test</strong> e poi
+                        usa i controlli dalla finestra Media.
+                    </p>
+                    <p>La versione 4.2.0 rende più affidabile il coordinamento tra cambio media, stato dello Schermo Pubblico e avvio o arresto della condivisione Zoom.</p>
+
+                    <h3 style="margin-top: var(--spacing-lg);">Automazione media</h3>
+                    <ul class="manual-section">
+                        <li><strong>Avvio automatico</strong>: quando il tasto <strong>Zoom Auto</strong> &egrave; attivo nella finestra Media, avvia la condivisione quando parte un media.</li>
+                        <li><strong>Interrompi alla chiusura del media</strong>: chiude la condivisione Zoom quando il media viene chiuso o termina, solo se la condivisione era stata avviata da JW Time.</li>
+                        <li><strong>Pausa iniziale</strong>: prepara il media in pausa dopo l'avvio della condivisione.</li>
+                        <li><strong>Ripristino focus</strong>: riporta il focus alla finestra Media dopo l'azione su Zoom.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">Uso con adunanze in videoconferenza</h3>
+                    <p>
+                        Se qualcuno deve consultare o controllare JW Time da fuori rete durante un'adunanza in videoconferenza,
+                        non si configura da Zoom: si usa la <a href="#monitor-web-accesso-remoto">sezione 8.3 &middot; Accesso remoto per adunanze in videoconferenza</a>.
+                        In questo pannello restano solo scorciatoie, condivisione e gestione della finestra Zoom.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="content" id="impostazioni-obs">
+            <h2>14.1 · OBS <a href="#indice" class="back-to-index-link">↑ Indice</a></h2>
+            <p>L’integrazione è facoltativa e collega JW Time a OBS sullo stesso PC. Prepara prima in OBS le scene che catturano lo Schermo Pubblico di JW Time.</p>
+            <div class="settings-panel-layout">
+                <div class="settings-panel-figure"><img src="../images/manual/it/impostazioni-obs-v4-5.png" alt="Impostazioni OBS: collegamento locale, scene automatiche e comandi rapidi" class="manual-image" loading="lazy"></div>
+                <div class="settings-panel-copy">
+                    <h3>Collegamento e scene</h3>
+                    <ol class="manual-section">
+                        <li>Abilita il server WebSocket di OBS e inserisci in JW Time la porta e la password corrispondenti. L’indirizzo è locale, <code>127.0.0.1</code>; la porta proposta è <code>4455</code>.</li>
+                        <li>Premi <strong>Verifica collegamento e leggi scene</strong>.</li>
+                        <li>Associa le scene a immagini, PDF, video e cantici video, siti web e scena predefinita. Lascia <strong>Nessun cambio automatico</strong> per i tipi che preferisci gestire a mano.</li>
+                        <li>Scegli se, al termine del media, tornare alla scena precedente oppure a quella predefinita.</li>
+                        <li>Attiva <strong>Abilita integrazione OBS</strong> e salva.</li>
+                    </ol>
+                    <h3>Modalità semi-automatica e comandi rapidi</h3>
+                    <p>La modalità semi-automatica richiede conferma per immagini e PDF; video e siti web usano il cambio automatico. Le scorciatoie opzionali nella finestra Media sono <strong>Ctrl+Alt+O</strong> per il pannello, <strong>Ctrl+Alt+A</strong> per l’automazione e <strong>Ctrl+Alt+N</strong> per la scena predefinita.</p>
+                    <p>Audio, registrazione e camera virtuale restano gestiti da OBS e Zoom. JW Time non avvia la camera virtuale. L’integrazione sostituisce Zoom Auto senza cancellarne le impostazioni.</p>
+                    <p>Porta e password OBS restano su questo PC, protette dall’account Windows; non vengono esportate con la congregazione. Per l’uso quotidiano vedi <a href="#media-obs">il pannello OBS della finestra Media</a>.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 15. CONNESSIONE E SERVER -->
+        <div class="content" id="impostazioni-connessioni">
+            <h2>15 &middot; Connessione e Server <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                Questo pannello gestisce la connettivit&agrave; dell&rsquo;app: il Monitor Web e il Server Web per la visualizzazione e il controllo da browser,
+                il QR per l&rsquo;accesso rapido, il controllo remoto, i test di connessione avanzati e la gestione dei log.
+            </p>
+
+            <div class="settings-panel-layout">
+                <div class="settings-panel-figure">
+                    <img src="../images/manual/it/impostazioni-connessioni-v4-5.png"
+                         alt="Pannello Connessioni di JW Time"
+                         class="manual-image">
+                </div>
+                <div class="settings-panel-copy">
+                    <h3>15.1 &middot; Monitor Web e Server Web</h3>
+                    <ul class="manual-section">
+                        <li><strong>JW Time - Monitor Web</strong>: attiva o disattiva il server interno.</li>
+                        <li><strong>Indirizzo Server</strong>: mostra l'URL da aprire nella rete locale. Nel manuale usiamo un indirizzo generico, ad esempio <code>http://192.168.1.100:8000</code>.</li>
+                        <li><strong>Copia indirizzo</strong>: copia l'URL negli appunti.</li>
+                        <li><strong>QR</strong>: mostra un QR code per aprire pi&#249; velocemente il Monitor Web da telefono o tablet.</li>
+                        <li><strong>Porta server</strong>: imposta la porta HTTP, normalmente 8000.</li>
+                        <li><strong>Editor / Controller</strong>: abilita le password per modificare o controllare timer e programma dal browser. Con il ruolo Controller il Monitor Web diventa anche un pannello operativo: pu&ograve; avviare, mettere in pausa, fermare e aggiornare i valori disponibili senza tornare al computer principale.</li>
+                        <li>Aggiunta nel Monitor Web la possibilit&#224; di modificare il numero dei cantici e il nome delle parti, sia in modalit&#224; Editor sia in modalit&#224; Controller.</li>
+                    </ul>
+                    <p>
+                        Quando il Server Web &egrave; attivo, JW Time pu&ograve; essere aperto da un altro dispositivo della stessa rete locale tramite browser,
+                        per usare il Monitor Web da telefono, tablet o da un altro computer.
+                    </p>
+
+                    <h3 id="server-web-remoto" style="margin-top: var(--spacing-lg);">15.2 &middot; Server Web da remoto</h3>
+                    <p>
+                        Questa sezione serve per rendere raggiungibile il Monitor Web anche fuori dalla rete locale, ad esempio durante
+                        adunanze in videoconferenza. Per il contesto d'uso, vedi la <a href="#monitor-web-accesso-remoto">sezione 8.3 &middot; Accesso remoto per adunanze in videoconferenza</a>;
+                        qui trovi i controlli pratici.
+                    </p>
+                    <ul class="manual-section">
+                        <li><strong>Genera link remoto</strong>: crea un link temporaneo tramite componente Cloudflare quando serve accesso fuori dalla rete locale.</li>
+                        <li><strong>Scarica componente</strong>: scarica il componente necessario per il collegamento remoto.</li>
+                        <li><strong>Link remoto</strong>: mostra il collegamento generato e i pulsanti Copia/QR.</li>
+                        <li><strong>PIN Remoto</strong>: protegge l'accesso alle funzioni remote quando configurato.</li>
+                        <li><strong>Stato collegamento</strong>: indica se il componente remoto, le connessioni attive e Cloudflare sono disponibili.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">15.3 &middot; Controllo remoto</h3>
+                    <p>
+                        Se la funzione &egrave; abilitata, il Server Web pu&ograve; essere usato non solo per la visualizzazione, ma anche per eseguire
+                        da remoto operazioni del timer e del programma. Quando &egrave; abilitato il ruolo Controller, la schermata web mostra
+                        anche i controlli per intervenire sui valori disponibili, ad esempio la durata di una parte.
+                    </p>
+                    <p>Tra queste possono essere disponibili:</p>
+                    <ul class="manual-section">
+                        <li>avvio del timer</li>
+                        <li>pausa e ripresa</li>
+                        <li>stop</li>
+                        <li>controllo del programma/scaletta</li>
+                    </ul>
+                    <p>
+                        A seconda della configurazione, possono essere disponibili diversi livelli di accesso, in modo da distinguere
+                        la semplice consultazione dalle funzioni di controllo o modifica.
+                    </p>
+
+                    <h3 style="margin-top: var(--spacing-lg);">15.4 &middot; Test di Connessione</h3>
+                    <ul class="manual-section">
+                        <li><strong>Test connessione</strong>: controlla rete, JW.org, proxy e permessi di scrittura.</li>
+                        <li><strong>Copia esito</strong>: copia il risultato del test per assistenza o diagnosi.</li>
+                        <li><strong>Apri cartella log</strong>: apre direttamente la cartella dei log dell'app.</li>
+                        <li><strong>Conservazione dei log</strong>: i registri tecnici recenti vengono conservati per sette giorni, evitando che i file si accumulino nel tempo.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 16. REGISTRAZIONE -->
+        <div class="content" id="impostazioni-registrazioni">
+            <h2>16 &middot; Registrazioni <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                Funzione di registrazione audio delle adunanze, accessibile dalla scheda "Registrazioni" nelle impostazioni e dal tasto REC nella finestra principale.
+            </p>
+
+            <div class="settings-panel-layout">
+                <div class="settings-panel-figure">
+                    <img src="../images/manual/it/impostazioni-registrazioni-v4-5.png"
+                         alt="Pannello Registrazioni di JW Time"
+                         class="manual-image">
+                </div>
+                <div class="settings-panel-copy">
+                    <h3>Registrazione automatica</h3>
+                    <ul class="manual-section">
+                        <li><strong>Registrazione automatica attiva</strong>: avvia la registrazione quando parte il timer, se la funzione &egrave; abilitata.</li>
+                        <li><strong>Metti in pausa la registrazione quando il timer va in pausa</strong>: sospende anche la registrazione durante le pause del timer.</li>
+                        <li><strong>Modalit&#224; registrazione</strong>: sceglie tra un file per parte o un file unico per la sessione.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">Percorso e dispositivi</h3>
+                    <ul class="manual-section">
+                        <li><strong>Percorso</strong>: indica la destinazione finale dei file completati. La preparazione avviene prima sul PC; vedi <a href="#registrazioni-in-attesa">salvataggio e registrazioni in attesa</a>. Nel manuale viene mostrato un percorso generico.</li>
+                        <li><strong>Scegli percorso</strong>: seleziona la cartella di destinazione.</li>
+                        <li><strong>Apri percorso</strong>: apre la cartella delle registrazioni.</li>
+                        <li><strong>Audio PC</strong>: seleziona la sorgente audio del computer.</li>
+                        <li><strong>Microfono</strong>: seleziona il microfono da registrare insieme all'audio PC.</li>
+                        <li><strong>Volume PC / Volume mic</strong>: regola il livello registrato delle due sorgenti.</li>
+                        <li><strong>Soglia PC</strong>: definisce quando l'audio PC deve essere considerato attivo.</li>
+                        <li><strong>Riduzione Mic.</strong>: abbassa automaticamente il microfono quando l'audio PC supera la soglia.</li>
+                        <li><strong>Test registrazione</strong>: verifica dispositivi e livelli prima dell'adunanza.</li>
+                        <li><strong>Statistiche</strong>: mostra informazioni sulle registrazioni effettuate.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 17. PACCHETTI E BACKUP OFFLINE -->
+        <div class="content" id="impostazioni-backup">
+            <h2>17 &middot; Pacchetti e backup offline <a href="#indice" class="back-to-index-link">&uarr; Indice</a></h2>
+
+            <p>
+                Questo pannello prepara i programmi settimanali per l'uso offline e permette di esportare o importare i pacchetti salvati.
+            </p>
+
+            <div class="settings-panel-layout">
+                <div class="settings-panel-figure">
+                    <img src="../images/manual/it/impostazioni-backup-v4-5.png"
+                         alt="Pannello Backup e ripristino di JW Time"
+                         class="manual-image">
+                </div>
+                <div class="settings-panel-copy">
+                    <h3>17.1 &#183; Sorgenti download programmi</h3>
+                    <ul class="manual-section">
+                        <li><strong>Scarica da WOL (primario)</strong>: usa la sorgente primaria quando disponibile.</li>
+                        <li><strong>Scarica da server 2 (backup)</strong>: usa la sorgente alternativa per i download dei programmi.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">17.2 &#183; Backup programmi settimanali</h3>
+                    <ul class="manual-section">
+                        <li><strong>Scarica in background</strong>: aggiorna i pacchetti senza richiedere un'azione manuale.</li>
+                        <li><strong>Infrasettimanale</strong>: include i programmi delle adunanze infrasettimanali.</li>
+                        <li><strong>Fine settimana</strong>: include i programmi del fine settimana.</li>
+                        <li><strong>Settimane da scaricare</strong>: indica quante settimane preparare.</li>
+                        <li><strong>Scarica</strong>: avvia subito il download dei pacchetti.</li>
+                        <li><strong>Stop</strong>: interrompe il download in corso.</li>
+                    </ul>
+
+                    <h3 style="margin-top: var(--spacing-lg);">17.3 &#183; Settimane scaricate</h3>
+                    <ul class="manual-section">
+                        <li><strong>Elenco settimane</strong>: mostra i pacchetti disponibili localmente.</li>
+                        <li><strong>Esporta tutto</strong>: salva i pacchetti in un file trasferibile.</li>
+                        <li><strong>Importa</strong>: carica pacchetti preparati su un altro PC.</li>
+                        <li><strong>Svuota</strong>: rimuove i pacchetti locali non pi&#249; necessari.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>JW Time</h3>
+                <p>Progetto indipendente, gratuito e non commerciale per la gestione dei tempi delle adunanze.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Risorse</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="manual.html">Manuale d'Uso</a></li>
+                    <li><a href="news.html">Novit&#224;</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contacts.html">Contatti</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Informazioni</h3>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025-2026 JW Time - Progetto indipendente, gratuito e non commerciale creato da volontari</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js?v=20260630-2"></script>
+    <script src="../js/manual-index.js?v=20261023-1"></script>
+</body>
+</html>

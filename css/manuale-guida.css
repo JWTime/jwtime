@@ -1,6 +1,6 @@
 @import url('prova-timer.css');
 
-/* Il manuale di confronto e la prova timer mantengono i propri file invariati. */
+/* Manuale italiano approvato; gli stili del confronto restano separati. */
 .guide { --guide-reading-bg: linear-gradient(115deg, #ffffff, #e9f0f5); --guide-check-bg: #e7f2fa; --guide-check-border: #8ab8d5; }
 .guide.dark-theme { --guide-reading-bg: linear-gradient(115deg, #2d3338, #202224); --guide-check-bg: #2b3a46; --guide-check-border: #55758d; }
 @media (prefers-color-scheme: dark) {
@@ -10,7 +10,7 @@
 .guide .trial-layout main { position: relative; isolation: isolate; }
 /* La trasparenza riguarda solo lo sfondo, non testi, immagini o richiami. */
 .guide .trial-layout main::before { content: ""; position: absolute; inset: -1.25rem -1.25rem; z-index: -1; pointer-events: none; border-radius: 16px; background: var(--guide-reading-bg); opacity: .3; }
-.guide-sidebar { position: sticky; top: 90px; max-height: calc(100dvh - 110px); overflow: auto; scrollbar-width: thin; scrollbar-color: var(--border-color) transparent; padding: 0 .5rem .5rem 0; }
+.guide-sidebar { position: sticky; top: calc(var(--site-header-height, 73px) + 17px); max-height: calc(100dvh - var(--site-header-height, 73px) - 37px); overflow: auto; scrollbar-width: thin; scrollbar-color: var(--border-color) transparent; padding: 0 .5rem .5rem 0; }
 .guide-index > .guide-index-title { margin: 0; font-size: 1rem; font-weight: 700; padding: .5rem 0; }
 .guide-index-group { padding: .4rem 0; border-top: 1px solid var(--border-color); }
 .guide-index-group h3 { color: var(--text-primary); font-size: .83rem; line-height: 1.5; margin: .4rem 0; }
@@ -26,9 +26,12 @@
 .guide-index .index-toggle[aria-expanded="true"] span { transform: translateY(2px) rotate(225deg); }
 .guide-index .index-subtopics { margin: .15rem 0 .25rem .5rem; padding-left: .55rem; border-left: 1px solid var(--border-color); }
 .guide-index .index-subtopics a { font-size: .8rem; }
+.guide-index .index-subtopic-child { padding-inline-start: .75rem; }
+.guide-index .index-subtopic-child > a { font-size: .75rem; }
 .guide-index [hidden] { display: none; }
-.guide-chapter { margin-top: 1rem; padding: 2.5rem 0 2rem; scroll-margin-top: 95px; }
-.guide .guide-preflight { margin: 1.25rem 0 2.25rem; padding: 1.5rem; border: 1px solid var(--guide-check-border); border-left: 4px solid var(--accent-primary); border-radius: 12px; background: var(--guide-check-bg); }
+/* L'ancora tiene conto del padding: il titolo arriva sotto la barra, senza sommare due spazi. */
+.guide-chapter { margin-top: 1rem; padding: 2.5rem 0 2rem; scroll-margin-top: calc(var(--site-anchor-offset, 95px) - 2.5rem); }
+.guide .guide-preflight { margin: 1.25rem 0 2.25rem; padding: 1.5rem; border: 1px solid var(--guide-check-border); border-left: 4px solid var(--accent-primary); border-radius: 12px; background: var(--guide-check-bg); scroll-margin-top: var(--site-anchor-offset, 95px); }
 .guide-chapter > h2, .guide-chapter > .trial-intro h2 { font-size: clamp(1.6rem, 2.2vw, 2rem); line-height: 1.25; margin-bottom: 1rem; }
 .guide-chapter .guide-chapter-title { padding: .8rem 1rem; border-left: 4px solid var(--accent-primary); border-radius: 8px; background: var(--accent-primary-soft); font-size: clamp(1.6rem, 2.2vw, 2rem); line-height: 1.25; margin: 0 0 1.25rem; }
 .guide-chapter > .trial-intro { padding-bottom: .25rem; }
@@ -49,6 +52,10 @@
 .guide-chapter .trial-detail:not(.guide-area):hover, .guide-chapter .trial-detail:not(.guide-area):focus-within { border-color: var(--accent-primary); }
 .guide-chapter .trial-detail:not(.guide-area) > summary::marker { color: var(--accent-primary); }
 .guide-chapter .trial-detail summary { font-size: 1rem; }
+/* Il terzo livello conserva la leggibilità del testo e rientra rispetto al punto padre. */
+.guide-chapter .guide-subsection { margin-inline-start: 1.5rem; }
+.guide-chapter .guide-subsection > summary, .guide-chapter .guide-subsection > h4 { font-size: .95rem; }
+.guide-chapter .guide-subsection > summary { padding-block: .75rem; }
 .guide-chapter .guide-overview { margin: 1.25rem 0 1.75rem; }
 .guide-chapter .guide-area { border-left: 4px solid var(--area-color); }
 .guide-area-badge { display: inline-block; min-width: 1.65em; padding: .05em .3em; margin-right: .55em; border-radius: 5px; background: var(--area-color); color: #111; font-weight: 750; line-height: 1.5; text-align: center; vertical-align: baseline; }
@@ -56,7 +63,7 @@
 .guide-chapter .trial-detail summary h3 { display: inline; font: inherit; margin: 0; }
 .guide-chapter .trial-detail-body { min-width: 0; }
 .guide-chapter .trial-detail-body > div { min-width: 0; }
-.guide-chapter [id] { scroll-margin-top: 95px; }
+.guide-chapter [id], .guide #contenuto { scroll-margin-top: var(--site-anchor-offset, 95px); }
 .guide-chapter .guide-compare { margin: 1rem 0 0; font-size: .8rem; }
 .guide-chapter .guide-compare a { color: var(--text-secondary); }
 .guide-chapter code { overflow-wrap: anywhere; }
@@ -92,15 +99,17 @@
     .guide-index a { padding: .4rem .25rem; font-size: .95rem; }
     .guide-index .index-toggle { flex-basis: 44px; width: 44px; height: 44px; }
     .guide-index .index-subtopics a { font-size: .9rem; }
+    .guide-index .index-subtopic-child > a { font-size: .85rem; }
     .guide .trial-layout main { max-width: none; }
 }
 @media (max-width: 600px) {
     .guide .trial-layout main::before { inset: -.5rem; border-radius: 10px; }
     .guide .guide-preflight { padding: 1rem; }
     .guide-chapter .guide-chapter-title { padding: .7rem .8rem; }
-    .guide-chapter { padding: 1.5rem 0; }
+    .guide-chapter { padding: 1.5rem 0; scroll-margin-top: calc(var(--site-anchor-offset, 95px) - 1.5rem); }
     .guide-chapter .trial-section h3 { font-size: 1.3rem; }
     .guide-chapter .trial-detail summary { padding: .8rem; }
+    .guide-chapter .guide-subsection { margin-inline-start: .75rem; }
     .guide .trial-header-links > a { max-width: 125px; }
 }
 @media print {

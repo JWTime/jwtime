@@ -1,8 +1,8 @@
 # JW Time 4.5.0 — Mappa delle modifiche al sito italiano
 
-Stato: **bozza italiana estesa, da valutare insieme**. Aggiornata il 23 ottobre 2026.
+Stato: **nuova versione del manuale approvata; stile delle pagine italiane uniformato in locale**. Aggiornata il 23 ottobre 2026.
 
-Questa mappa conserva la ricognizione iniziale e le decisioni concordate. Lo stato corrente è nella sezione 12: la bozza è stata estesa agli altri capitoli e alle pagine italiane. Le traduzioni inizieranno dopo l’approvazione della versione italiana completa.
+Questa mappa conserva la ricognizione iniziale e le decisioni concordate. Lo stato corrente è nella sezione 14. Le traduzioni inizieranno dopo l’approvazione della versione italiana completa.
 
 ## 1. Base di partenza e decisioni già concordate
 
@@ -11,12 +11,16 @@ Questa mappa conserva la ricognizione iniziale e le decisioni concordate. Lo sta
 - Sito: repository Git separato in `website`, ramo `codex/manuale-media-remoti`, commit di partenza `62fbd848e3212d61189638abc5740284314e08da`.
 - Fonte delle novità: le 45 voci italiane delle sezioni 4.2.3–4.2.9 del precedente `resources/release_notes/current.json`, recuperabile dal commit dell'app indicato sopra.
 - Il nuovo `current` riunisce queste versioni in **nove punti**; la cronologia pubblica continua direttamente con la 4.2.2 e le versioni precedenti.
+- Nella pagina Novità, ogni funzione di ciascuna versione mantiene un badge **NUOVO** o **MIGLIORATO**, usando lo stile esistente. Anche i nove punti della 4.5.0 seguono questo criterio.
 - Il controllo dei media dal Monitor Web è **una funzione aggiunta** rispetto alla 4.2.2. La modalità Presentatore è inclusa nello stesso punto delle novità, ma avrà una spiegazione dedicata nel manuale.
+- Nel manuale, **8.2 · Timer e programma** e **8.3 · Media** sono voci allo stesso livello, con immagini distinte. Seguono 8.4 Presentatore, 8.5 Aspetto e condivisione, 8.6 Accesso remoto fuori rete. Il punto **16.3 · Controllo remoto di timer e media** riassume i due ambiti con rimandi alle istruzioni operative.
+- L’immagine introduttiva del capitolo Monitor Web mostra programma e timer a sinistra e media a destra, con anteprime sfocate, per rendere subito visibili entrambe le funzioni.
 - La scelta fra conteggio crescente e decrescente rientra nel punto sul timer.
+- OBS è un capitolo autonomo, allo stesso livello di Zoom: **14 · Zoom, 15 · OBS, 16 · Connessione e Server, 17 · Registrazioni, 18 · Pacchetti e backup offline**. Indice, sottopunti e rimandi del manuale italiano seguono questa numerazione.
 - Nessun punto autonomo nelle novità per trasparenza dello Schermo Pubblico o singole piccole correzioni. Il manuale deve comunque descrivere il comportamento corrente dove serve.
 - Le immagini delle vecchie sezioni Novità sono documentazione storica: conservarle senza modificarne i file o i riferimenti. Per la 4.5.0 aggiungere immagini distinte. Se un asset storico è usato anche dal manuale, creare un nuovo file per il manuale aggiornato.
 - Il codice dell'app include 411 lingue in `VERIFIED_WRITTEN_CONTENT_CODES`: la formulazione concordata è **«oltre 400 lingue per i contenuti JW»**. Distinguere sempre lingua dell'interfaccia e lingua dei contenuti; non promettere ogni singolo media in ogni lingua.
-- La disponibilità pubblica della 4.5.0 e i metadati online verranno annunciati quando la versione sarà effettivamente disponibile nello Store.
+- Le pagine presentano le funzioni della 4.5.0 senza indicare disponibilità o date di rilascio nello Store, come richiesto. Il feed delle comunicazioni dell’app è distinto e non viene modificato da una revisione grafica del sito.
 
 ## 2. Mappa delle pagine italiane
 
@@ -40,7 +44,7 @@ Gli identificativi P1–P9 corrispondono all'ordine approvato nel `current`. I n
 | --- | --- | --- | --- |
 | **P1 — Interfaccia del timer migliorata e personalizzabile** | [Schermata principale](it/manual.html#schermata-principale), [Manipolazione dei timer](it/manual.html#manipolazione-timer), [Generale](it/manual.html#impostazioni-generale). | Tabella, parte attiva, avanzamento e fine; conteggio crescente/decrescente; vista ridotta; parte attiva fissa durante lo scorrimento e ritorno alla sua posizione; pausa; personalizzazione di testo, spazi e trasparenza con preferenze distinte per tipo di programma. | Nuova panoramica annotata, dettagli della parte attiva e della pausa, vista ridotta, personalizzazione, confronto dei due conteggi. Rivedere i ritagli numerati. |
 | **P2 — Nuove funzionalità del Monitor Web** | [Monitor Web](it/manual.html#monitor-web), [Controllo remoto](it/manual.html#monitor-web-controllo-remoto), [Controller e Presentatore](it/manual.html#monitor-web-media), [Connessioni](it/manual.html#impostazioni-connessioni). | Distinguere ruoli e permessi. Spiegare il nuovo controllo dei media: gruppi, riproduzione, volume, immagini e pagine PDF. Mostrare programma e media affiancati, Osservatore compatto, aspetto, schermo intero, QR e copia link dal dispositivo. Aggiungere una sezione Presentatore: richiesta, assegnazione e ordine, autorizzazione, controllo e revoca. | Monitor Web reale su desktop/tablet e telefono, controlli media/PDF, Osservatore compatto, QR/link, assegnazione dal PC e telecomando Presentatore. |
-| **P3 — Integrazione con OBS** | Nuova sezione operativa accanto a [Finestra Media](it/manual.html#finestra-media) e nuova sezione di configurazione collegata a [Zoom](it/manual.html#impostazioni-zoom). | Collegamento a OBS e scene già configurate; pannello manuale; cambio automatico; modalità semi-automatica e conferma; scena di ritorno. Chiarire che con OBS viene nascosto Zoom Auto, mentre restano disponibili i comandi manuali previsti dalle preferenze. Indicare cosa resta locale al PC e cosa segue il profilo/backup. | Pannello scene, configurazione OBS, scelta automatica/semi-automatica e conferma immagini/PDF. |
+| **P3 — Integrazione con OBS** | Nuova sezione operativa accanto a [Finestra Media](it/manual.html#finestra-media) e capitolo autonomo di configurazione [15 · OBS](it/manual.html#impostazioni-obs). | Collegamento a OBS e scene già configurate; pannello manuale; cambio automatico; modalità semi-automatica e conferma; scena di ritorno. Chiarire che con OBS viene nascosto Zoom Auto, mentre restano disponibili i comandi manuali previsti dalle preferenze. Indicare cosa resta locale al PC e cosa segue il profilo/backup. | Pannello scene, configurazione OBS, scelta automatica/semi-automatica e conferma immagini/PDF. |
 | **P4 — Oltre 400 lingue per i contenuti JW** | [Primo avvio](it/manual.html#primo-avvio-guidato), [Generale](it/manual.html#impostazioni-generale), [Media](it/manual.html#impostazioni-media), [Schermo](it/manual.html#impostazioni-schermo). | Distinzione interfaccia/contenuti; selettore con ricerca, recenti e preferiti; programmi, media, cantici e scrittura dell'anno. Spiegare la disponibilità effettiva dei contenuti. Mostrare un esempio di alfabeto non latino o scrittura da destra a sinistra. | Selettore aperto con ricerca e preferiti; eventuale esempio dello Schermo Pubblico in altra scrittura. Rivedere wizard e impostazioni Generale. |
 | **P5 — Browser integrato e JW Stream** | Nuova sottosezione di [Finestra Media](it/manual.html#finestra-media); aggiornare la nota già presente in [Media](it/manual.html#impostazioni-media). | Aprire una pagina, navigare, preparare e presentare un video o JW Stream; spiegare il rapporto fra finestra operatore e Schermo Pubblico. Integrare le indicazioni già presenti sulla sessione privata con il flusso pratico. | Finestra browser con i comandi correnti e relativa presentazione pubblica; usare dati dimostrativi senza credenziali personali. |
 | **P6 — Salvataggio delle registrazioni audio migliorato** | [REC](it/manual.html#rec-button), [Registrazioni](it/manual.html#impostazioni-registrazioni), FAQ. | Preparazione locale, conversione e trasferimento finale; cartelle sincronizzate; registrazioni in attesa, nuovo tentativo e apertura della cartella; segnaposti; spazio locale. Spiegare che cambiando destinazione o congregazione i file già in attesa conservano quella originale. | Impostazioni aggiornate, avviso registrazioni in attesa e relativi comandi; dettaglio spazio disponibile se utile. |
@@ -342,3 +346,14 @@ Verifica finale: 307 riferimenti locali validi, 54 casi automatici pertinenti pa
 e profilo pulito. Il controllo tipi del vecchio generatore segnala gli stessi 117 errori
 prima e dopo la modifica; nessun errore in `feature_capture.py`. Non è una verifica
 completa dell'app o del pacchetto. Ricevuta aggiornata in `revisione-lettura-manuale.json`.
+
+
+## 14. Manuale approvato, navigazione e stile comune italiano
+
+- L’utente ha confermato l’adozione della nuova lettura guidata. `it/manual.html` contiene ora questa versione, con tutti i 23 capitoli, 92 approfondimenti, immagini, riferimenti numerati e sfocature già concordati.
+- `it/manuale-anteprima.html` e `it/prova-timer.html` reindirizzano al manuale principale, mantenendo query e capitolo. La versione precedente resta consultabile in `it/manuale-confronto.html`, esclusa dall’indicizzazione.
+- Barra comune: Home, Manuale, Novità, FAQ, Contatti, selettore della lingua e cambio tema. Privacy resta nel piè di pagina. `css/site-it.css` e `js/site-it.js` sono caricati solo dalle sei pagine italiane aggiornate.
+- Fino a 980 pixel i collegamenti alle pagine sono nel pannello «Menu»; nel manuale il pulsante separato «Indice» apre i capitoli a sinistra. Nessuna apertura al passaggio del mouse, nessuna chiusura automatica dei capitoli vicini. Focus da tastiera contenuto nel pannello, chiusura con Escape e ripristino della navigazione al ridimensionamento.
+- Home, Novità, FAQ, Contatti e Privacy riprendono fasce blu, sfumatura discreta, schede semplici e spaziature del manuale. Le immagini storiche delle Novità e i file delle altre lingue non cambiano. Il feed `it/communications.html` resta invariato.
+- Nessuna pubblicazione online, traduzione o modifica al codice di cattura dell’app in questo passaggio. I file modificati appartengono al repository del sito; le ricevute restano nella diagnostica già indicizzata dell’app.
+- Verifica: 723 riferimenti locali validi, 84 ancoraggi precedenti conservati, immagini del manuale identiche a quelle della versione approvata. Verifiche browser su sei pagine a 320, 390, 839 e 1440 pixel senza overflow orizzontale; controllati menu, tastiera, collegamenti, tema chiaro/scuro e ridimensionamento.

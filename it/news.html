@@ -6,30 +6,21 @@
     <meta name="description" content="Novit&#224; e aggiornamenti di JW Time - Scopri le ultime funzionalit&#224; aggiunte all'app">
     <title>Novit&#224; - JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
+<body class="site-it">
     <!-- Header / Navigation -->
-    <header class="header">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Time Logo" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="32" height="32" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Pagine del sito">
                 <a href="index.html">Home</a>
                 <a href="manual.html">Manuale</a>
-                <a href="news.html" class="active">Novit&#224;</a>
+                <a href="news.html" aria-current="page">Novità</a>
                 <a href="faq.html">FAQ</a>
                 <a href="contacts.html">Contatti</a>
-
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Italiano</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
+                <details class="site-language"><summary>Italiano</summary>
+                    <div class="site-language-list">
                         <a href="../en/news.html" data-lang="en">English</a>
                         <a href="../es/news.html" data-lang="es">Español</a>
                         <a href="../de/news.html" data-lang="de">Deutsch</a>
@@ -41,16 +32,18 @@
                         <a href="../tl/news.html" data-lang="tl">Filipino</a>
                         <a href="../ja/news.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-<!-- Theme Toggle -->
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menu</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambia tema"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Pagine del sito</h2><button class="site-button" type="button" data-close-drawer aria-label="Chiudi menu">Chiudi ×</button></div>
+    </dialog>
 
     <!-- Hero Section -->
     <section class="hero">
@@ -65,23 +58,23 @@
 
         <!-- Presentazione italiana delle novità 4.5.0. -->
         <article class="news-item" id="versione-4-5-0">
-            <div class="news-header"><h2 class="news-version">JW Time 4.5.0 <span class="feature-badge new">ANTEPRIMA</span></h2></div>
+            <div class="news-header"><h2 class="news-version">JW Time 4.5.0</h2></div>
             <div class="news-content">
                 <p>Un unico aggiornamento raccoglie le novità sviluppate dopo la 4.2.2: timer personalizzabile, media dal Monitor Web, Presentatore, OBS e nuovi strumenti per preparare e seguire l’adunanza.</p>
-                <p>La 4.5.0 è presentata qui in anteprima.</p>
+
                 <div class="news-cards-grid">
-                    <div class="news-card"><h3>Interfaccia del timer migliorata e personalizzabile</h3><p>Migliorata la visualizzazione del programma, con nuove possibilità di personalizzazione e la scelta tra conteggio crescente e decrescente.</p><p><a href="manual.html#manipolazione-timer">Approfondisci nel manuale →</a></p></div>
-                    <div class="news-card"><h3>Nuove funzionalità del Monitor Web</h3><p>Migliorato il controllo da telefono e tablet e aggiunta la possibilità di gestire i media direttamente dal browser. Introdotta anche la modalità Presentatore, che permette all’oratore di controllare i contenuti assegnati dalla regia.</p><p><a href="manual.html#monitor-web-media">Approfondisci nel manuale →</a></p></div>
-                    <div class="news-card"><h3>Integrazione con OBS</h3><p>Puoi gestire le scene di OBS in modo automatico o manuale, coordinandole con i media presentati.</p><p><a href="manual.html#impostazioni-obs">Approfondisci nel manuale →</a></p></div>
-                    <div class="news-card"><h3>Oltre 400 lingue per i contenuti JW</h3><p>Puoi scegliere tra oltre 400 lingue per programmi, media, cantici e scrittura dell’anno, con ricerca, lingue recenti e preferiti.</p><p><a href="manual.html#lingue-contenuti">Approfondisci nel manuale →</a></p></div>
-                    <div class="news-card"><h3>Browser integrato e JW Stream</h3><p>Rinnovato il browser integrato per una migliore compatibilità con i video dei siti e JW Stream. Migliorata anche la presentazione sullo Schermo Pubblico.</p><p><a href="manual.html#browser-integrato">Approfondisci nel manuale →</a></p></div>
-                    <div class="news-card"><h3>Salvataggio delle registrazioni audio migliorato</h3><p>Risolti i problemi di salvataggio legati alle cartelle sincronizzate online, come Google Drive. Le registrazioni vengono preparate sul PC e trasferite nella cartella scelta al termine; se il trasferimento non riesce, vengono conservate e il tentativo viene ripetuto automaticamente.</p><p><a href="manual.html#registrazioni-in-attesa">Approfondisci nel manuale →</a></p></div>
-                    <div class="news-card"><h3>Resoconto dell’adunanza</h3><p>Al termine dell’adunanza puoi consultare gli orari, aprire un riepilogo in PDF o copiarli. Dal Monitor Web puoi anche copiare o stampare il riepilogo del programma.</p><p><a href="manual.html#resoconto-adunanza">Approfondisci nel manuale →</a></p></div>
-                    <div class="news-card"><h3>Media e transizioni migliorati</h3><p>Passaggi più fluidi tra i contenuti e correzioni nella gestione, importazione, riproduzione e download dei media.</p><p><a href="manual.html#media-importazione">Approfondisci nel manuale →</a></p></div>
-                    <div class="news-card"><h3>Miglioramenti e correzioni di bug</h3><p>Migliorata l’affidabilità generale dell’app e corretti diversi problemi nell’interfaccia, nei salvataggi e nel recupero dell’adunanza.</p><p><a href="manual.html#ripristino-adunanza">Approfondisci nel manuale →</a></p></div>
+                    <div class="news-card"><h3>Interfaccia del timer migliorata e personalizzabile <span class="feature-badge improved">MIGLIORATO</span></h3><p>Migliorata la visualizzazione del programma, con nuove possibilità di personalizzazione e la scelta tra conteggio crescente e decrescente.</p><p><a href="manual.html#manipolazione-timer">Approfondisci nel manuale →</a></p></div>
+                    <div class="news-card"><h3>Nuove funzionalità del Monitor Web <span class="feature-badge new">NUOVO</span></h3><p>Migliorato il controllo da telefono e tablet e aggiunta la possibilità di gestire i media direttamente dal browser. Introdotta anche la modalità Presentatore, che permette all’oratore di controllare i contenuti assegnati dalla regia.</p><p><a href="manual.html#monitor-web-media">Approfondisci nel manuale →</a></p></div>
+                    <div class="news-card"><h3>Integrazione con OBS <span class="feature-badge new">NUOVO</span></h3><p>Puoi gestire le scene di OBS in modo automatico o manuale, coordinandole con i media presentati.</p><p><a href="manual.html#impostazioni-obs">Approfondisci nel manuale →</a></p></div>
+                    <div class="news-card"><h3>Oltre 400 lingue per i contenuti JW <span class="feature-badge new">NUOVO</span></h3><p>Puoi scegliere tra oltre 400 lingue per programmi, media, cantici e scrittura dell’anno, con ricerca, lingue recenti e preferiti.</p><p><a href="manual.html#lingue-contenuti">Approfondisci nel manuale →</a></p></div>
+                    <div class="news-card"><h3>Browser integrato e JW Stream <span class="feature-badge improved">MIGLIORATO</span></h3><p>Rinnovato il browser integrato per una migliore compatibilità con i video dei siti e JW Stream. Migliorata anche la presentazione sullo Schermo Pubblico.</p><p><a href="manual.html#browser-integrato">Approfondisci nel manuale →</a></p></div>
+                    <div class="news-card"><h3>Salvataggio delle registrazioni audio migliorato <span class="feature-badge improved">MIGLIORATO</span></h3><p>Risolti i problemi di salvataggio legati alle cartelle sincronizzate online, come Google Drive. Le registrazioni vengono preparate sul PC e trasferite nella cartella scelta al termine; se il trasferimento non riesce, vengono conservate e il tentativo viene ripetuto automaticamente.</p><p><a href="manual.html#registrazioni-in-attesa">Approfondisci nel manuale →</a></p></div>
+                    <div class="news-card"><h3>Resoconto dell’adunanza <span class="feature-badge new">NUOVO</span></h3><p>Al termine dell’adunanza puoi consultare gli orari, aprire un riepilogo in PDF o copiarli. Dal Monitor Web puoi anche copiare o stampare il riepilogo del programma.</p><p><a href="manual.html#resoconto-adunanza">Approfondisci nel manuale →</a></p></div>
+                    <div class="news-card"><h3>Media e transizioni migliorati <span class="feature-badge improved">MIGLIORATO</span></h3><p>Passaggi più fluidi tra i contenuti e correzioni nella gestione, importazione, riproduzione e download dei media.</p><p><a href="manual.html#media-importazione">Approfondisci nel manuale →</a></p></div>
+                    <div class="news-card"><h3>Miglioramenti e correzioni di bug <span class="feature-badge improved">MIGLIORATO</span></h3><p>Migliorata l’affidabilità generale dell’app e corretti diversi problemi nell’interfaccia, nei salvataggi e nel recupero dell’adunanza.</p><p><a href="manual.html#ripristino-adunanza">Approfondisci nel manuale →</a></p></div>
                 </div>
                 <div style="display:flex; flex-wrap:wrap; gap:var(--spacing-lg); align-items:flex-start; margin-top:var(--spacing-xl);">
-                    <figure style="flex:1 1 300px; margin:0;"><img src="../images/manual/it/timer-panoramica-annotata-v4-5.png?v=20261023-12" alt="Nuova interfaccia del timer 4.5.0 con le aree principali numerate" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                    <figure style="flex:1 1 300px; margin:0;"><img src="../images/manual/it/timer-panoramica-v4-5.png" alt="Nuova interfaccia del timer 4.5.0" style="max-width:100%; height:auto;" loading="lazy"></figure>
                     <figure style="flex:1 1 420px; margin:0;"><img src="../images/manual/it/monitor-web-controllo-v4-5.png" alt="Programma e gestione dei media affiancati nel Monitor Web 4.5.0" style="max-width:100%; height:auto;" loading="lazy"></figure>
                 </div>
             </div>
@@ -90,7 +83,7 @@
         <!-- Serie 4.2 -->
         <article class="news-item">
             <div class="news-header">
-                <h2 class="news-version">Ultima versione disponibile nello Store: 4.2.2</h2>
+                <h2 class="news-version">JW Time 4.2.2</h2>
             </div>
 
             <div class="news-content">
@@ -560,7 +553,7 @@
                 <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
                     Una versione completamente rinnovata con funzionalit&#224; avanzate per la gestione delle adunanze.
                 </p>
-                
+
                 <div class="highlight-box">
                     <h3>&#9888;&#65039; Consiglio Backup</h3>
                     <p>
@@ -814,5 +807,6 @@
 
     <!-- JavaScript -->
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

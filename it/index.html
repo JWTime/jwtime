@@ -6,51 +6,44 @@
     <meta name="description" content="JW Time - Gestione completa dei tempi dell'adunanza con precisione e flessibilit&#224;">
     <title>JW Time - Italiano</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
+<body class="site-it">
     <!-- Header / Navigation -->
-    <header class="header">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Time Logo" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
-                <a href="index.html" class="active">Home</a>
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="32" height="32" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Pagine del sito">
+                <a href="index.html" aria-current="page">Home</a>
                 <a href="manual.html">Manuale</a>
-                <a href="news.html">Novit&#224;</a>
+                <a href="news.html">Novità</a>
                 <a href="faq.html">FAQ</a>
                 <a href="contacts.html">Contatti</a>
-
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Italiano</span>
-                        <span>&#9662;</span>
+                <details class="site-language"><summary>Italiano</summary>
+                    <div class="site-language-list">
+                        <a href="../en/index.html" data-lang="en">English</a>
+                        <a href="../es/index.html" data-lang="es">Español</a>
+                        <a href="../de/index.html" data-lang="de">Deutsch</a>
+                        <a href="../nl/index.html" data-lang="nl">Nederlands</a>
+                        <a href="../fr/index.html" data-lang="fr">Français</a>
+                        <a href="../pt_BR/index.html" data-lang="pt_BR">Português (Brasil)</a>
+                        <a href="../hu/index.html" data-lang="hu">Magyar</a>
+                        <a href="../pl/index.html" data-lang="pl">Polski</a>
+                        <a href="../tl/index.html" data-lang="tl">Filipino</a>
+                        <a href="../ja/index.html" data-lang="ja">日本語</a>
                     </div>
-                    <div class="lang-dropdown">
-                        <a href="../en/" data-lang="en">English</a>
-                        <a href="../es/" data-lang="es">Español</a>
-                        <a href="../de/" data-lang="de">Deutsch</a>
-                        <a href="../nl/" data-lang="nl">Nederlands</a>
-                        <a href="../fr/" data-lang="fr">Français</a>
-                        <a href="../pt_BR/" data-lang="pt_BR">Português (Brasil)</a>
-                        <a href="../hu/" data-lang="hu">Magyar</a>
-                        <a href="../pl/" data-lang="pl">Polski</a>
-                        <a href="../tl/" data-lang="tl">Filipino</a>
-                        <a href="../ja/" data-lang="ja">日本語</a>
-                    </div>
-                </div>
-<!-- Theme Toggle -->
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menu</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambia tema"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Pagine del sito</h2><button class="site-button" type="button" data-close-drawer aria-label="Chiudi menu">Chiudi ×</button></div>
+    </dialog>
 
     <!-- Hero Section -->
     <section class="hero hero-with-bg">
@@ -71,10 +64,10 @@
     <!-- Main Content -->
     <div class="container">
         <section class="content" id="anteprima-4-5">
-            <h2>In arrivo con JW Time 4.5.0</h2>
+            <h2>Le novità di JW Time 4.5.0</h2>
             <p>Un timer più personalizzabile, con conteggio crescente o decrescente; nuovi controlli dei media dal Monitor Web e modalità Presentatore per l’oratore.</p>
             <p>Si aggiungono l’integrazione con OBS, oltre 400 lingue per i contenuti, un browser integrato rinnovato e un salvataggio audio più affidabile anche nelle cartelle sincronizzate.</p>
-            <p><a href="news.html#versione-4-5-0">Scopri i nove punti dell’aggiornamento →</a> · <a href="manual.html">Consulta l’anteprima del manuale italiano →</a></p>
+            <p><a href="news.html#versione-4-5-0">Scopri i nove punti dell’aggiornamento →</a> · <a href="manual.html">Consulta il manuale italiano →</a></p>
         </section>
         <!-- Features Section -->
         <section>
@@ -171,7 +164,7 @@
         <!-- Call to Action -->
         <section class="content text-center">
             <h2>Inizia Subito</h2>
-            <p>JW Time 4.2.2: la serie 4.2 migliora Schermo Contatempo, Schermo Pubblico e protezione delle Impostazioni.</p>
+            <p>Prepara il programma, gestisci i media e segui i tempi dell’adunanza con JW Time.</p>
             <div class="hero-buttons">
                 <a href="https://apps.microsoft.com/detail/9ns057zl8jsn?hl=it-IT&gl=IT" class="btn btn-primary" target="_blank" rel="noopener">
                     Scarica Ora
@@ -221,5 +214,6 @@
 
     <!-- JavaScript -->
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>
