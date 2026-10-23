@@ -1,0 +1,1364 @@
+{
+  "version": "v4.5",
+  "app_version": "4.5.0",
+  "language": "it",
+  "allow_online_sources": false,
+  "default_scenario": "midweek",
+  "default_position": [
+    20,
+    20
+  ],
+  "default_main_size": [
+    680,
+    760
+  ],
+  "clock_text": "19:46:35",
+  "output_root": "website/images/manual/it",
+  "scenarios": {
+    "midweek": {
+      "program_key": "midweek",
+      "week_start": "2026-05-18",
+      "rows_by_lang": {
+        "it": [
+          [
+            "cantico",
+            "Cantico 44",
+            "5:00"
+          ],
+          [
+            "commento_introduttivo",
+            "Commenti introduttivi",
+            "1:00"
+          ],
+          [
+            "parte_numerata",
+            "1. Un Vasaio che agisce con amore e compassione",
+            "10:00"
+          ],
+          [
+            "parte_numerata",
+            "2. Gemme spirituali",
+            "10:00"
+          ],
+          [
+            "lettura_biblica",
+            "3. Lettura biblica",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "4. Iniziare una conversazione",
+            "3:00"
+          ],
+          [
+            "parte_numerata",
+            "5. Coltivare l'interesse",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "6. Fare discepoli",
+            "5:00"
+          ],
+          [
+            "cantico",
+            "Cantico 115",
+            "5:00"
+          ],
+          [
+            "parte_numerata",
+            "7. Preparati per un disastro: non farti prendere alla sprovvista",
+            "15:00"
+          ],
+          [
+            "parte_numerata",
+            "8. Studio biblico di congregazione",
+            "30:00"
+          ],
+          [
+            "commento_conclusivo",
+            "Commenti conclusivi",
+            "3:00"
+          ],
+          [
+            "cantico",
+            "Cantico 151",
+            "5:00"
+          ]
+        ]
+      }
+    }
+  },
+  "captures": [
+    {
+      "id": "timer_overview",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-panoramica-v4-5.png",
+      "timer_demo": {
+        "auto_pause": true
+      },
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli"
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli"
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli"
+        }
+      ]
+    },
+    {
+      "id": "timer_controls",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-comandi-v4-5.png",
+      "timer_demo": {
+        "auto_pause": false
+      },
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli"
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli"
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli"
+        }
+      ],
+      "crop": [
+        10,
+        661,
+        660,
+        91
+      ]
+    },
+    {
+      "id": "timer_controls_auto",
+      "source": "timer_overview",
+      "crop": [
+        500,
+        660,
+        170,
+        55
+      ],
+      "output": "timer-comandi-pausa-automatica-v4-5.png"
+    },
+    {
+      "id": "timer_overview_annotated",
+      "source": "timer_overview",
+      "output": "timer-panoramica-annotata-v4-5.png",
+      "annotations": [
+        {
+          "rect": [
+            10,
+            43,
+            660,
+            39
+          ],
+          "color": "#ff1d1d",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            9,
+            83,
+            662,
+            542
+          ],
+          "color": "#2f9cff",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            10,
+            664,
+            200,
+            47
+          ],
+          "color": "#ff40ff",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            217,
+            664,
+            100,
+            47
+          ],
+          "color": "#ffaa00",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            460,
+            662,
+            210,
+            50
+          ],
+          "color": "#48dc48",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            14,
+            626,
+            653,
+            36
+          ],
+          "color": "#2dd4bf",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            10,
+            713,
+            115,
+            36
+          ],
+          "color": "#a88cff",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            127,
+            713,
+            399,
+            36
+          ],
+          "color": "#31c565",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "color": "#ff1d1d",
+          "label": "1",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            475,
+            46,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#2f9cff",
+          "label": "2",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            340,
+            341,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#ff40ff",
+          "label": "3",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            169,
+            654,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#ffaa00",
+          "label": "4",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            280,
+            654,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#48dc48",
+          "label": "5",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            473,
+            673,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#2dd4bf",
+          "label": "6",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            500,
+            630,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#a88cff",
+          "label": "7",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            48,
+            718,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#31c565",
+          "label": "8",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            487,
+            718,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_1_header",
+      "source": "timer_overview",
+      "output": "area-1-titolo-orologio-v4-5.png",
+      "crop": [
+        0,
+        22,
+        680,
+        88
+      ],
+      "blur_except": [
+        [
+          10,
+          21,
+          660,
+          39
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            10,
+            21,
+            660,
+            39
+          ],
+          "color": "#ff1d1d",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_2_table",
+      "source": "timer_overview",
+      "output": "area-2-tabella-timer-v4-5.png",
+      "crop": [
+        0,
+        60,
+        680,
+        586
+      ],
+      "blur_except": [
+        [
+          9,
+          23,
+          662,
+          542
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            9,
+            23,
+            662,
+            542
+          ],
+          "color": "#2f9cff",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_3_end_time",
+      "source": "timer_overview",
+      "output": "area-3-orario-fine-v4-5.png",
+      "crop": [
+        0,
+        625,
+        332,
+        135
+      ],
+      "blur_except": [
+        [
+          10,
+          39,
+          200,
+          47
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            10,
+            39,
+            200,
+            47
+          ],
+          "color": "#ff40ff",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_4_pause_time",
+      "source": "timer_overview",
+      "output": "area-4-tempo-pausa-v4-5.png",
+      "crop": [
+        174,
+        625,
+        205,
+        135
+      ],
+      "blur_except": [
+        [
+          43,
+          39,
+          100,
+          47
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            43,
+            39,
+            100,
+            47
+          ],
+          "color": "#ffaa00",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_5_controls",
+      "source": "timer_overview",
+      "output": "area-5-tasti-principali-v4-5.png",
+      "crop": [
+        444,
+        625,
+        236,
+        135
+      ],
+      "blur_except": [
+        [
+          16,
+          37,
+          210,
+          50
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            16,
+            37,
+            210,
+            50
+          ],
+          "color": "#48dc48",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_6_news",
+      "source": "timer_overview",
+      "output": "area-6-notizie-v4-5.png",
+      "crop": [
+        0,
+        605,
+        680,
+        111
+      ],
+      "blur_except": [
+        [
+          14,
+          21,
+          653,
+          36
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            14,
+            21,
+            653,
+            36
+          ],
+          "color": "#2dd4bf",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_7_tools",
+      "source": "timer_overview",
+      "output": "area-7-strumenti-v4-5.png",
+      "crop": [
+        0,
+        679,
+        185,
+        81
+      ],
+      "blur_except": [
+        [
+          10,
+          34,
+          115,
+          36
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            10,
+            34,
+            115,
+            36
+          ],
+          "color": "#a88cff",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_8_modes",
+      "source": "timer_overview",
+      "output": "area-8-modalita-v4-5.png",
+      "crop": [
+        99,
+        679,
+        459,
+        81
+      ],
+      "blur_except": [
+        [
+          28,
+          34,
+          399,
+          36
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            28,
+            34,
+            399,
+            36
+          ],
+          "color": "#31c565",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_countdown",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-decrescente-v4-5.png",
+      "timer_demo": {},
+      "crop": [
+        10,
+        83,
+        660,
+        212
+      ],
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli"
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli"
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli"
+        }
+      ]
+    },
+    {
+      "id": "timer_countup",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-crescente-v4-5.png",
+      "timer_demo": {
+        "mode": "countup"
+      },
+      "crop": [
+        10,
+        83,
+        660,
+        212
+      ],
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli"
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli"
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli"
+        }
+      ]
+    },
+    {
+      "id": "timer_appearance",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-personalizzazione-v4-5.png",
+      "timer_demo": {
+        "view": "appearance"
+      },
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli"
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli"
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli"
+        }
+      ]
+    },
+    {
+      "id": "timer_pause",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-pausa-v4-5.png",
+      "timer_demo": {
+        "paused": true
+      },
+      "crop": [
+        10,
+        185,
+        660,
+        110
+      ],
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli"
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli"
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli"
+        }
+      ]
+    },
+    {
+      "id": "timer_menu",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-menu-riga-v4-5.png",
+      "timer_demo": {},
+      "row_options_menu": 3,
+      "row_options_menu_pos": [
+        370,
+        210
+      ],
+      "crop": [
+        10,
+        83,
+        660,
+        420
+      ],
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli"
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli"
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli"
+        }
+      ]
+    },
+    {
+      "id": "timer_pinned",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "",
+      "output": "timer-parte-fissa-v4-5.png",
+      "timer_demo": {
+        "view": "pinned",
+        "scroll_row": 10
+      },
+      "size": [
+        680,
+        460
+      ],
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli"
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli"
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli"
+        }
+      ]
+    },
+    {
+      "id": "timer_compact",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "",
+      "output": "timer-vista-ridotta-v4-5.png",
+      "timer_demo": {
+        "view": "compact"
+      },
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli"
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli"
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli"
+        }
+      ]
+    },
+    {
+      "id": "startup_wizard",
+      "widget": "wizard",
+      "size": [
+        1020,
+        825
+      ],
+      "wizard_page": 0,
+      "output": "primo-avvio-guidato-v4-5.png"
+    },
+    {
+      "id": "settings_general",
+      "widget": "settings",
+      "settings_tab": "general",
+      "output": "impostazioni-generale-v4-5.png"
+    },
+    {
+      "id": "settings_congregations",
+      "widget": "settings",
+      "settings_tab": "congregations",
+      "output": "impostazioni-congregazioni-v4-5.png"
+    },
+    {
+      "id": "settings_popup",
+      "widget": "settings",
+      "settings_tab": "popup",
+      "output": "impostazioni-adunanze-v4-5.png"
+    },
+    {
+      "id": "settings_screen",
+      "widget": "settings",
+      "settings_tab": "screen",
+      "output": "impostazioni-schermo-v4-5.png"
+    },
+    {
+      "id": "settings_media",
+      "widget": "settings",
+      "settings_tab": "media",
+      "output": "impostazioni-media-v4-5.png"
+    },
+    {
+      "id": "settings_zoom",
+      "widget": "settings",
+      "settings_tab": "zoom",
+      "output": "impostazioni-zoom-v4-5.png"
+    },
+    {
+      "id": "settings_connections",
+      "widget": "settings",
+      "settings_tab": "connections",
+      "output": "impostazioni-connessioni-v4-5.png"
+    },
+    {
+      "id": "settings_recording",
+      "widget": "settings",
+      "settings_tab": "recording",
+      "output": "impostazioni-registrazioni-v4-5.png"
+    },
+    {
+      "id": "settings_backup",
+      "widget": "settings",
+      "settings_tab": "backup",
+      "output": "impostazioni-backup-v4-5.png"
+    },
+    {
+      "id": "settings_obs",
+      "widget": "settings",
+      "settings_tab": "obs",
+      "output": "impostazioni-obs-v4-5.png",
+      "size": [
+        1116,
+        1290
+      ]
+    },
+    {
+      "id": "feature_obs",
+      "widget": "documentation_feature",
+      "feature": "obs",
+      "output": "obs-pannello-v4-5.png"
+    },
+    {
+      "id": "feature_presenter_order",
+      "widget": "documentation_feature",
+      "feature": "presenter_order",
+      "output": "presentatore-ordine-v4-5.png"
+    },
+    {
+      "id": "feature_delivery",
+      "widget": "documentation_feature",
+      "feature": "delivery",
+      "output": "registrazioni-in-attesa-v4-5.png"
+    },
+    {
+      "id": "feature_report",
+      "widget": "documentation_feature",
+      "feature": "report",
+      "output": "resoconto-pannello-v4-5.png"
+    },
+    {
+      "id": "feature_language",
+      "widget": "documentation_feature",
+      "feature": "language",
+      "output": "lingue-contenuti-v4-5.png"
+    },
+    {
+      "id": "feature_browser",
+      "widget": "documentation_feature",
+      "feature": "browser",
+      "output": "browser-comandi-v4-5.png"
+    },
+    {
+      "id": "settings_protection_crop",
+      "source": "settings_general",
+      "output": "protezione-impostazioni-v4-5.png",
+      "crop": [
+        14,
+        640,
+        272,
+        160
+      ],
+      "blur_except": [
+        [
+          6,
+          76,
+          254,
+          66
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 4,
+      "annotations": [
+        {
+          "rect": [
+            6,
+            76,
+            254,
+            66
+          ],
+          "color": "#2dd4bf",
+          "radius": 6,
+          "line_width": 2
+        }
+      ]
+    },
+    {
+      "id": "settings_access_unlock_dialog",
+      "widget": "settings_access_unlock",
+      "settings_tab": "general",
+      "size": [
+        900,
+        620
+      ],
+      "dialog_width": 520,
+      "output": "sblocco-impostazioni-v4-5.png"
+    },
+    {
+      "id": "settings_access_recovery_dialog",
+      "widget": "settings_access_recovery",
+      "settings_tab": "general",
+      "size": [
+        900,
+        760
+      ],
+      "dialog_width": 570,
+      "dialog_max_height": 720,
+      "recovery_code": "23456-789AB-CDEFG-HJKMN",
+      "output": "codice-recupero-impostazioni-v4-5.png"
+    },
+    {
+      "id": "settings_connections_remote_highlight",
+      "source": "settings_connections",
+      "output": "impostazioni-connessioni-accesso-remoto-v4-5.png",
+      "blur_except": [
+        [
+          294,
+          432,
+          792,
+          370
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 95,
+      "annotations": [
+        {
+          "rect": [
+            294,
+            432,
+            792,
+            370
+          ],
+          "color": "#2dd4bf",
+          "radius": 8,
+          "line_width": 4
+        }
+      ]
+    },
+    {
+      "id": "main_program_panel",
+      "widget": "documentation_feature",
+      "size": [
+        1020,
+        1200
+      ],
+      "toggle_panel": "programma",
+      "save": true,
+      "feature": "panel",
+      "output": "navigazione-settimanale-v4-5.png",
+      "include_controls": true
+    },
+    {
+      "id": "program_panel_detail_crop",
+      "widget": "week_calendar",
+      "output": "navigazione-settimanale-pannello-v4-5.png",
+      "size": [
+        460,
+        380
+      ],
+      "dialog_size": [
+        484,
+        404
+      ]
+    },
+    {
+      "id": "main_manual_program_panel",
+      "widget": "documentation_feature",
+      "size": [
+        1020,
+        1200
+      ],
+      "toggle_panel": "programma",
+      "program_mode": "manuale",
+      "manual_create_table": true,
+      "display_title": "Scaletta personalizzata\nProgramma manuale",
+      "display_title_by_lang": {
+        "it": "Scaletta personalizzata\nProgramma manuale",
+        "en": "Custom schedule\nManual program",
+        "es": "Programa personalizado\nModo manual",
+        "de": "Individuelles Programm\nManueller Modus",
+        "nl": "Aangepast programma\nHandmatig programma",
+        "fr": "Programme personnalisé\nMode manuel",
+        "pt_BR": "Programa personalizado\nModo manual",
+        "hu": "Egyéni lejátszási lista\nProgram kézikönyve",
+        "pl": "Własny harmonogram\nProgram ręczny",
+        "tl": "Pasadyang iskedyul\nManu-manong programa",
+        "ja": "カスタム進行表\n手動プログラム"
+      },
+      "display_timer": "14:00:35",
+      "display_timer_is_clock": true,
+      "display_timer_color": "#ffffff",
+      "save": true,
+      "feature": "panel",
+      "output": "programma-manuale-pannello-v4-5.png",
+      "include_controls": true
+    },
+    {
+      "id": "manual_save_popup",
+      "widget": "manual_save_dialog",
+      "size": [
+        900,
+        520
+      ],
+      "background_size": [
+        1244,
+        1088
+      ],
+      "background_crop": [
+        0,
+        368,
+        1244,
+        720
+      ],
+      "background_blur_radius": 5,
+      "background_dim_alpha": 92,
+      "dialog_max_width": 760,
+      "toggle_panel": "programma",
+      "program_mode": "manuale",
+      "manual_create_table": true,
+      "display_title": "Scaletta personalizzata\nProgramma manuale",
+      "display_title_by_lang": {
+        "it": "Scaletta personalizzata\nProgramma manuale",
+        "en": "Custom schedule\nManual program",
+        "es": "Programa personalizado\nModo manual",
+        "de": "Individuelles Programm\nManueller Modus",
+        "nl": "Aangepast programma\nHandmatig programma",
+        "fr": "Programme personnalisé\nMode manuel",
+        "pt_BR": "Programa personalizado\nModo manual",
+        "hu": "Egyéni lejátszási lista\nProgram kézikönyve",
+        "pl": "Własny harmonogram\nProgram ręczny",
+        "tl": "Pasadyang iskedyul\nManu-manong programa",
+        "ja": "カスタム進行表\n手動プログラム"
+      },
+      "display_timer": "14:00:35",
+      "display_timer_is_clock": true,
+      "display_timer_color": "#ffffff",
+      "output": "programma-manuale-salvataggio-popup-v4-5.png"
+    },
+    {
+      "id": "main_message_panel",
+      "widget": "documentation_feature",
+      "size": [
+        1020,
+        1200
+      ],
+      "toggle_panel": "messaggio",
+      "message_text": "Commento da casa - par. 7",
+      "message_text_by_lang": {
+        "it": "Commento da casa - par. 7",
+        "en": "Home comment 7",
+        "es": "Coment. casa 7",
+        "de": "Kommentar daheim 7",
+        "nl": "Commentaar thuis 7",
+        "fr": "Comment. dist. 7",
+        "pt_BR": "Coment. casa 7",
+        "hu": "Hozzászólás otthonról - par. 7",
+        "pl": "Komentarz z domu - ak. 7",
+        "tl": "Komento mula sa bahay - par. 7",
+        "ja": "自宅からのコメント - 7節"
+      },
+      "save": true,
+      "feature": "panel",
+      "output": "messaggi-elenco-v4-5.png",
+      "include_controls": true
+    },
+    {
+      "id": "main_public_message_panel",
+      "widget": "documentation_feature",
+      "size": [
+        1020,
+        1200
+      ],
+      "toggle_panel": "messaggio",
+      "message_destination": "public",
+      "message_text": "Benvenuti all'adunanza",
+      "message_text_by_lang": {
+        "it": "Benvenuti all'adunanza",
+        "en": "Welcome to the meeting",
+        "es": "Bienvenidos a la reunión",
+        "de": "Willkommen zur Zusammenkunft",
+        "nl": "Welkom op de vergadering",
+        "fr": "Bienvenue à la réunion",
+        "pt_BR": "Bem-vindos à reunião",
+        "hu": "Üdvözöljük az összejövetelen",
+        "pl": "Witamy na zebraniu",
+        "tl": "Maligayang pagdating sa pulong",
+        "ja": "集会へようこそ"
+      },
+      "save": true,
+      "feature": "panel",
+      "output": "messaggi-pubblico-elenco-v4-5.png",
+      "include_controls": true
+    },
+    {
+      "id": "main_rec_panel",
+      "widget": "documentation_feature",
+      "size": [
+        1020,
+        1200
+      ],
+      "toggle_panel": "registrazione",
+      "estimated_finish": "13:57:42",
+      "estimated_delta": "-0:00",
+      "estimated_delta_color": "#2ecc71",
+      "main_controls_state": "paused",
+      "recording_status": {
+        "state": "active",
+        "row_title": "Cantico 88",
+        "row_title_by_lang": {
+          "it": "Cantico 88",
+          "en": "Song 88",
+          "es": "Canción 88",
+          "de": "Lied 88",
+          "nl": "Lied 88",
+          "fr": "Cantique 88",
+          "pt_BR": "Cântico 88",
+          "hu": "88. ének",
+          "pl": "Pieśń 88",
+          "tl": "Awit 88",
+          "ja": "88番の歌"
+        },
+        "duration": "00:05",
+        "is_enabled": false,
+        "meters_percent": {
+          "pc": 0,
+          "mic": 28
+        }
+      },
+      "save": true,
+      "feature": "panel",
+      "output": "REC-v4-5.png",
+      "include_controls": true
+    }
+  ],
+  "default_settings_size": [
+    1116,
+    1088
+  ]
+}

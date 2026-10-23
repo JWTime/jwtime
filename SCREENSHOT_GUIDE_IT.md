@@ -1,0 +1,136 @@
+# Immagini del manuale italiano
+
+## Capitolo timer 4.5.0
+
+Ricetta corrente: `screenshot-fixtures/v4.5/manifest.json`, versionata insieme al sito. Produce diciannove immagini in `images/manual/it/`, con suffisso `-v4-5`. Il codice di acquisizione è nel repository dell’app: `scripts/run_website_screenshots.py`, `tools/website_screenshots/runner.py` e `tools/website_screenshots/timer_capture.py`.
+
+Dalla cartella dell’app, con PySide6:
+
+```powershell
+$env:JW_TIME_TEST_RUN_ID = [guid]::NewGuid().ToString("N").Substring(0, 16)
+$timerReports = & .\.venv-pyside6\Scripts\python.exe -B -c "from scripts.test_workspace import run_path; print(run_path('reports', 'website-timer'))"
+$timerManifest = Get-Content website/screenshot-fixtures/v4.5/manifest.json -Raw | ConvertFrom-Json
+$timerIds = ($timerManifest.captures | Where-Object { $_.id -like 'timer_*' } | ForEach-Object { $_.id }) -join ','
+$env:QT_SCREEN_SCALE_FACTORS = '1'
+.\.venv-pyside6\Scripts\python.exe -B scripts/run_website_screenshots.py --version v4.5 --languages it --captures $timerIds --no-user-data --offscreen --text-audit --report-root $timerReports
+```
+
+Per i simboli del pulsante Successiva, la cattura offscreen carica MS UI Gothic come fallback di Lucida Console: è il font verificato con il renderer nativo Windows. Noto Sans JP produceva frecce errate, circa due volte più alte. Testo, stile, dimensioni e stati dei pulsanti provengono dai controllori reali dell’app; la pausa automatica si imposta nel profilo isolato. Non forzare le icone né la visibilità dei pulsanti.
+
+La finestra completa viene acquisita a **680 × 760 pixel**, ridimensionando il widget reale prima della cattura. La larghezza compatta segue il riferimento fornito dall’utente; l’altezza include la barra Novità e mantiene visibile l’intera scaletta. La barra conserva la sua altezza normale. Non comprimere orizzontalmente un’immagine già acquisita. Ritagli, cornici, numeri e sfocature sono riferiti a queste dimensioni; per le altre viste usare le misure specifiche del manifest.
+
+La cattura usa i widget e i pittori reali dell’app, un profilo isolato e dati dimostrativi. Non legge il profilo personale, non scarica contenuti e non occupa il desktop. I tempi sono fissati: nella stessa parte di 10 minuti, 6:45 rimanenti corrispondono a 3:15 trascorsi. Le proiezioni Fine sono coerenti con il tempo residuo delle righe. Il badge Pausa mostra 1:15.
+
+| Cattura | Contenuto |
+| --- | --- |
+| `timer_overview` | Finestra completa, scaletta, scheda attiva e colonna Fine |
+| `timer_overview_annotated` | Otto aree numerate sulla panoramica, con i colori già usati dal manuale |
+| `timer_area_1_header` … `timer_area_8_modes` | Otto dettagli: area nitida con bordo colorato, contesto sfocato e attenuato |
+| `timer_controls` | Comandi inferiori con pausa manuale, acquisiti dai widget reali |
+| `timer_controls_auto` | Stop e Successiva con pausa automatica; deriva da `timer_overview` |
+| `timer_countdown`, `timer_countup` | Confronto decrescente / crescente |
+| `timer_appearance` | Pannello reale Aspetto della tabella |
+| `timer_pause` | Scheda della parte in pausa |
+| `timer_menu` | Menu reale della riga, composto con la cattura della finestra |
+| `timer_pinned` | Scheda fissa durante lo scorrimento |
+| `timer_compact` | Vista ridotta con parte successiva |
+
+Per rigenerare solo alcune immagini, aggiungere ad esempio `--captures timer_overview,timer_overview_annotated,timer_controls_auto`. I ritagli e le dimensioni sono nel manifest. Non modificare i PNG a mano: aggiornare la ricetta, rigenerare e verificare visivamente. Le schermate sono illustrate nel manuale con didascalie e collegamenti alla versione a dimensione intera.
+
+Nella panoramica annotata disegnare prima tutte le otto cornici e poi gli otto
+marcatori numerati. In questo modo il bordo della barra Novità non attraversa
+i numeri 3 e 4. Posizioni, dimensioni e colori restano quelli della ricetta.
+
+## Revisione delle immagini Media e Schermo Pubblico
+
+Le cinque immagini `media-window-annotata-v4-5.png`, `media-window-musica-v4-5.png`,
+`schermo-pubblico-scrittura-logo-v4-5.png`, `schermo-pubblico-countdown-scrittura-v4-5.png`
+e `messaggio-pubblico-parziale-v4-5.png`
+si rigenerano dalla cartella dell'app con:
+
+```powershell
+.\.venv-pyside6\Scripts\python.exe -B website/screenshot-fixtures/v4.5/prepare-media-assets.py
+```
+
+La finestra Media proviene dalla schermata reale fornita dall'utente, relativa al 19–25 ottobre 2026.
+La ricetta conserva solo il sorgente con le sei anteprime già sfocate, quindi applica i quattro riferimenti
+numerati con gli stessi colori del manuale e ritaglia il pannello musica. Per reimportare l'originale,
+passare il suo percorso come unico argomento: l'hash deve corrispondere a quello registrato nella ricetta.
+L'originale non sfocato non viene copiato nel sito. Titoli, comandi e geometria restano quelli della cattura.
+
+Le tre immagini dello Schermo Pubblico, compreso il messaggio di benvenuto, derivano dagli asset al commit sito
+`62fbd848e3212d61189638abc5740284314e08da`. Cambia soltanto il testo del segnaposto da `JW` a `LOGO`.
+Il quadratino conserva posizione `(846, 406)`, dimensioni **84 × 84 pixel**, bordo e colore;
+tutti i pixel esterni restano identici. La ricetta modifica esclusivamente le immagini del manuale italiano,
+non il logo dell'app o gli asset delle altre lingue e delle Novità storiche.
+
+## Pulizia e immagini storiche
+
+Quando una nuova immagine sostituisce una precedente, aggiornare tutti i lettori interessati ed eliminare il vecchio file se non è più usato. Controllare i percorsi risolti delle pagine in tutte le lingue, gli script di generazione e le dipendenze indirette. Non creare cartelle di copie obsolete.
+
+Le immagini delle vecchie Novità sono storiche e devono restare identiche, anche se sono condivise con altre pagine. In italiano sono `schermata-principale-v4-news.png` e `media-window-v4-1-real.png`. Per documentare una nuova versione usare file distinti.
+
+La vecchia ricetta locale `v4` resta necessaria per le parti del manuale e le lingue ancora da aggiornare. Non rigenerare in blocco gli asset italiani da quella ricetta: ricreerebbe immagini del timer già ritirate. Le sue vecchie gallerie di lavoro non sono pagine pubblicate del sito.
+
+Per gli altri capitoli mantenere le immagini attuali fino alla loro revisione. Dopo l’approvazione italiana, estendere la nuova ricetta alle altre lingue e verificare testi e impaginazione. Nessuna traduzione del sito è autorizzata da una semplice rigenerazione italiana.
+
+I rapporti temporanei rimangono nell’area esterna gestita dal progetto. Dopo una cattura riuscita il runner pulisce il profilo isolato; conservare solo la prova utile e rimuovere gli altri temporanei propri con i controlli di proprietà previsti dal repository.
+
+
+## Altri capitoli italiani 4.5.0
+
+La stessa ricetta contiene ora anche Impostazioni, wizard, pannelli Programma/Messaggio/REC,
+OBS, ordine dei media del Presentatore, registrazioni in attesa, resoconto e selettore lingue.
+Il codice è `tools/website_screenshots/feature_capture.py`. I widget sono quelli reali:
+solo dati e servizi collegati sono dimostrativi. Nessuna modifica ai controlli dell'app.
+
+Per questi gruppi usare `QT_SCREEN_SCALE_FACTORS=1.5`: è il fattore verificato nel rapporto
+(devicePixelRatio 1.5). `QT_SCALE_FACTOR` viene invece sovrascritto dall'avvio dell'app.
+Le dimensioni del manifest sono fisiche; le Impostazioni sono 1116 × 1088, OBS 1116 × 1290.
+La barra Novità usa il contenuto corrente 4.5.0 e il blu del prodotto; OBS compare nella barra laterale.
+Non cambiare il fattore delle diciannove catture timer già approvate.
+
+Selezionare esplicitamente gli ID con `--captures`. I ritagli `settings_protection_crop` e
+`settings_connections_remote_highlight` richiedono nella stessa esecuzione rispettivamente
+`settings_general` e `settings_connections`. I pannelli inferiori vengono ritagliati dalla cattura
+completa della finestra reale, così il testo non viene reso su uno sfondo trasparente.
+Il catalogo lingue del profilo offline mostra ricerca, preferiti e recenti; non simula 400 download.
+
+Le cinque catture `main_program_panel`, `main_manual_program_panel`, `main_message_panel`,
+`main_public_message_panel` e `main_rec_panel` usano `include_controls: true`: il ritaglio
+comprende anche la barra reale Media / Programma / Messaggio / REC e il pulsante selezionato.
+L'immagine risultante misura 990 × 146 pixel. Il pannello conserva la propria geometria;
+si aggiungono i 58 pixel di contesto superiore. Nei manuali aggiornare anche le dimensioni
+HTML, se presenti, e la revisione dell'URL immagine per evitare anteprime rimaste in cache.
+
+Le catture della modalità Manuale devono creare la tabella reale (`manual_create_table: true`),
+anche quando il ritaglio mostra solo il pannello: altrimenti la chiusura tenta di salvare
+una bozza con il gestore della tabella precedente. Durante la preparazione della finestra
+il generatore cede il controllo a qasync senza chiamate annidate a `processEvents()`.
+La verifica del gruppo di sei catture, incluso il popup di salvataggio, termina con exit 0;
+i due tentativi precedenti e le cause corrette restano documentati nella ricevuta dell'app.
+
+`feature_browser` richiede il renderer nativo Windows: **non includerlo nei gruppi offscreen**.
+Concordare la disponibilità del desktop, usare il profilo isolato senza credenziali personali,
+selezionare solo questo ID e omettere `--offscreen`. Il file documenta i comandi reali del browser;
+non contiene pagine autenticate o credenziali. La cattura autorizzata del 23 ottobre è conclusa.
+
+## Monitor Web e indice
+
+`python -B -m tools.website_screenshots.web_preview` espone solo su `127.0.0.1:8767` il server,
+le pagine e gli script reali, con dati dimostrativi isolati. PIN dimostrativo: 2468.
+Non collega un'app, OBS, microfoni o profili personali. Le anteprime derivano dal sorgente già sfocato.
+Usare il browser per scegliere i ruoli e percorrere richiesta, assegnazione e autorizzazione.
+Le viste desktop sono 1100 × 860, Presentatore e condivisione 390 × 844.
+Alla fine chiudere il server con Ctrl+C. I QR delle immagini sono dimostrativi: il manuale
+specifica di usare i collegamenti della propria app.
+
+L'indice italiano usa `js/manual-index.js`: capitoli principali sempre visibili, sottoargomenti
+al movimento del mouse, frecce con clic/tocco e tastiera, Escape per chiudere. Si apre un capitolo
+alla volta. Il titolo resta un collegamento al capitolo. Senza JavaScript e in stampa tutti i link
+restano disponibili. Le altre lingue non caricano questo script fino alla revisione approvata.
+
+Verifiche e limiti della sessione sono registrati in
+`diagnostica/timer-manuale-it-450-20261023/revisione-sito-italiano.json` nel repository dell'app.
+Un'esecuzione ha prodotto i sei PNG dei pannelli/lingue ma è terminata con codice 1: non viene
+registrata come cattura riuscita; rapporto e profilo minimo restano disponibili per diagnosi.

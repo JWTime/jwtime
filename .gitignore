@@ -1,3 +1,7 @@
-screenshot-fixtures/
-SCREENSHOT_GUIDE_IT.md
+screenshot-fixtures/*
+!screenshot-fixtures/v4.5/
+screenshot-fixtures/v4.5/*
+!screenshot-fixtures/v4.5/manifest.json
+!screenshot-fixtures/v4.5/prepare-media-assets.py
+!screenshot-fixtures/v4.5/media-source-blurred.png
 SITE_UPDATE_HANDOFF.md
