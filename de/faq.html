@@ -3,34 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="JW Time FAQ - Datenschutz, Inhalte, Medien, Cache und Verbindungen">
-    <title>FAQ - JW Time</title>
+    <meta name="description" content="JW Time FAQ – Datenschutz, Inhalte, Medien, Cache und Verbindungen">
+    <title>FAQ – JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
-    <header class="header">
+<body class="site-it">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Time Logo" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
-                <a href="index.html">Home</a>
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Seiten der Website">
+                <a href="index.html">Startseite</a>
                 <a href="manual.html">Handbuch</a>
                 <a href="news.html">Neuigkeiten</a>
-                <a href="faq.html" class="active">FAQ</a>
+                <a href="faq.html" aria-current="page">FAQ</a>
                 <a href="contacts.html">Kontakt</a>
-
-                                                                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Deutsch</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/faq.html" data-lang="it">Italiano</a>
+                <details class="site-language"><summary>Deutsch</summary>
+                    <div class="site-language-list">
                         <a href="../en/faq.html" data-lang="en">English</a>
                         <a href="../es/faq.html" data-lang="es">Español</a>
+                        <a href="../it/faq.html" data-lang="it">Italiano</a>
                         <a href="../nl/faq.html" data-lang="nl">Nederlands</a>
                         <a href="../fr/faq.html" data-lang="fr">Français</a>
                         <a href="../pt_BR/faq.html" data-lang="pt_BR">Português (Brasil)</a>
@@ -39,16 +31,18 @@
                         <a href="../tl/faq.html" data-lang="tl">Filipino</a>
                         <a href="../ja/faq.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-
-<button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menü</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Darstellung wechseln"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Seiten der Website</h2><button class="site-button" type="button" data-close-drawer aria-label="Menü schließen">Schließen ×</button></div>
+    </dialog>
 
     <section class="hero">
         <div class="hero-content">
@@ -63,11 +57,11 @@
             <div class="features">
                 <div class="feature-card">
                     <h3>Ist JW Time eine offizielle App?</h3>
-                    <p>Nein. JW Time ist ein unabhängiges, kostenloses und nicht-kommerzielles Projekt von Freiwilligen. Es ist weder verbunden mit noch gesponsert oder offiziell genehmigt von einer Organisation.</p>
+                    <p>Nein. JW Time ist ein unabhängiges, kostenloses und nicht kommerzielles Projekt von Freiwilligen. Es ist keiner Organisation angeschlossen und wird von keiner Organisation gesponsert oder offiziell anerkannt.</p>
                 </div>
                 <div class="feature-card">
                     <h3>Ist JW Time kommerziell?</h3>
-                    <p>Nein. JW Time wird kostenlos verteilt und enthält keine Werbung, In-App-Käufe oder kostenpflichtigen Funktionen.</p>
+                    <p>Nein. JW Time wird kostenlos angeboten und enthält weder Werbung noch In-App-Käufe oder kostenpflichtige Funktionen.</p>
                 </div>
             </div>
         </section>
@@ -76,12 +70,12 @@
             <h2 class="text-center">Inhalte und Medien</h2>
             <div class="features">
                 <div class="feature-card">
-                    <h3>Berücksichtigt JW Time offizielle Hinweise?</h3>
-                    <p>JW Time ist für lokale, persönliche, kostenlose und nicht-kommerzielle Nutzung gedacht und respektiert offizielle Hinweise zur Verwendung von Inhalten. Die App enthält keine offiziellen Inhalte im Installer und verteilt sie nicht über eigene Server weiter.</p>
+                    <h3>Hält sich JW Time an die offiziellen Vorgaben?</h3>
+                    <p>JW Time ist für die lokale, persönliche, kostenlose und nicht kommerzielle Nutzung unter Beachtung der offiziellen Vorgaben zur Verwendung von Inhalten konzipiert. Die App enthält keine offiziellen Inhalte im Installationspaket und verteilt sie nicht über eigene Server weiter.</p>
                 </div>
                 <div class="feature-card">
-                    <h3>Wie werden Mediendateien abgerufen?</h3>
-                    <p>Wenn du das Medienfenster verwendest, kann JW Time Dateien über öffentlich verfügbare offizielle Wege anfordern und im lokalen Cache speichern. Du kannst auch lokale Dateien hinzufügen, die bereits auf dem Computer vorhanden sind.</p>
+                    <h3>Wie werden Medien abgerufen?</h3>
+                    <p>Wenn du das Medienfenster verwendest, kann JW Time Dateien über öffentlich verfügbare offizielle Kanäle anfordern und im lokalen Cache speichern. Alternativ kannst du lokale Dateien hinzufügen, die sich bereits auf dem Computer befinden.</p>
                 </div>
             </div>
         </section>
@@ -91,15 +85,15 @@
             <div class="features">
                 <div class="feature-card">
                     <h3>Sammelt JW Time personenbezogene Daten oder Telemetrie?</h3>
-                    <p>Nein. JW Time sammelt oder sendet dem Entwickler nicht automatisch personenbezogene Daten, Telemetrie, Nutzungsberichte, Absturzberichte oder Protokolle. Einstellungen, Profile, Programme, Aufnahmen, Protokolle und Cache bleiben auf dem Computer des Benutzers.</p>
+                    <p>Nein. JW Time erhebt keine personenbezogenen Daten, Telemetrie, Nutzungsberichte, Absturzberichte oder Protokolle und sendet solche Daten nicht automatisch an den Entwickler. Einstellungen, Profile, Programme, Aufnahmen, Protokolle und Cache bleiben auf dem Computer des Benutzers.</p>
                 </div>
                 <div class="feature-card">
                     <h3>Sendet der Verbindungstest Daten an den Entwickler?</h3>
-                    <p>Nein. Der Verbindungstest zeigt das Ergebnis in der App an. Du kannst es in die Zwischenablage kopieren und nur bei Bedarf manuell für Unterstützung weitergeben.</p>
+                    <p>Nein. Der Verbindungstest zeigt das Ergebnis in der App an. Du kannst es in die Zwischenablage kopieren und nur dann manuell weitergeben, wenn du Unterstützung möchtest.</p>
                 </div>
                 <div class="feature-card">
                     <h3>Welche Internetverbindungen kann JW Time herstellen?</h3>
-                    <p>JW Time kann sich mit offiziellen Quellen für Programme und Medien, mit der JW Time-Website für Dokumentation, Mitteilungen und Supportdateien sowie mit externen Diensten nur für ausdrückliche Funktionen wie Netzwerkdiagnose oder temporären Fernzugriff verbinden, wenn der Benutzer diese aktiviert.</p>
+                    <p>JW Time kann offizielle Quellen für Programme und Medien sowie die JW Time-Website für Anleitungen, Mitteilungen und Hilfsdateien aufrufen. Externe Dienste werden nur für ausdrücklich vorgesehene Funktionen wie Netzwerkdiagnose oder vorübergehenden Fernzugriff verwendet, wenn der Benutzer diese aktiviert.</p>
                 </div>
             </div>
         </section>
@@ -108,29 +102,36 @@
             <h2 class="text-center">Lokale Dateien und Cache</h2>
             <div class="features">
                 <div class="feature-card">
-                    <h3>Bleiben heruntergeladene Dateien dauerhaft erhalten?</h3>
-                    <p>Nein. Heruntergeladene Dateien dienen als lokaler Cache oder Offline-Pakete. Einige temporäre oder alte Dateien werden automatisch bereinigt, wo dies unterstützt wird; außerdem kannst du Cache, Pakete und Offline-Medien in den App-Einstellungen leeren. Manuell hinzugefügte lokale Dateien bleiben an dem Ort, den der Benutzer gewählt hat.</p>
+                    <h3>Bleiben heruntergeladene Dateien für immer gespeichert?</h3>
+                    <p>Nein. Heruntergeladene Dateien dienen als lokaler Cache oder Offline-Pakete. Einige temporäre oder alte Dateien werden automatisch bereinigt, soweit vorgesehen. Außerdem kannst du Cache, Pakete und Offline-Medien in den App-Einstellungen leeren. Manuell hinzugefügte lokale Dateien bleiben an dem vom Benutzer gewählten Speicherort.</p>
                 </div>
                 <div class="feature-card">
                     <h3>Kann ich JW Time offline verwenden?</h3>
-                    <p>Ja, für Inhalte, die bereits heruntergeladen, importiert oder manuell hinzugefügt wurden. Der erste Download und Inhaltsaktualisierungen benötigen eine Internetverbindung.</p>
+                    <p>Ja, für bereits heruntergeladene, importierte oder manuell hinzugefügte Inhalte. Der erste Download und Inhaltsaktualisierungen benötigen eine Internetverbindung.</p>
                 </div>
             </div>
         </section>
 
+        <section id="faq-4-5"><h2 class="text-center">Die neuen Funktionen von 4.5.0</h2><p>Antworten zu den Funktionen von JW Time 4.5.0.</p><div class="features"><div class="feature-card"><h3>Kann ich einen synchronisierten Ordner für Aufnahmen verwenden?</h3><p>Ja. In 4.5.0 bereitet JW Time das Audio auf dem PC vor und überträgt die fertige Datei an das gewählte Ziel, auch wenn dieses durch einen Dienst wie Google Drive synchronisiert wird. Die anschließende Onlinesynchronisierung übernimmt dieser Dienst.</p><p><a href="manual.html#registrazioni-in-attesa">Anleitung im Handbuch →</a></p></div>
+<div class="feature-card"><h3>Was bedeutet „Ausstehende Aufnahmen“?</h3><p>Die Übertragung zum Ziel ist fehlgeschlagen, aber die Datei bleibt lokal gespeichert. JW Time versucht es automatisch erneut, auch beim nächsten Öffnen. Du kannst Erneut versuchen oder Ausstehende Aufnahmen anzeigen verwenden. Bereits ausstehende Dateien behalten ihr ursprüngliches Ziel, auch wenn du Ordner oder Versammlung wechselst.</p><p><a href="manual.html#registrazioni-in-attesa">Anleitung im Handbuch →</a></p></div>
+<div class="feature-card"><h3>Was unterscheidet Steuerung und Präsentator?</h3><p>Die Rolle Steuerung (Controller in den Einstellungen) steuert Programm, Timer und Medien. Präsentatoren fordern die Steuerung an und verwenden nur Bilder, Videos und PDF-Dateien, die die Regie zugewiesen hat, also die Person, die JW Time am Saal-PC bedient. Die Regie kann die Zuweisung ändern oder die Steuerung entziehen.</p><p><a href="manual.html#monitor-web-presentatore">Anleitung im Handbuch →</a></p></div>
+<div class="feature-card"><h3>Brauche ich OBS, um JW Time zu verwenden?</h3><p>Nein. Die Integration ist optional. Wenn du sie aktivierst, kannst du Medientypen Szenen zuordnen und automatisch, halbautomatisch oder manuell wechseln. Audio, Aufnahme und virtuelle Kamera werden weiterhin von OBS und Zoom gesteuert.</p><p><a href="manual.html#impostazioni-obs">Anleitung im Handbuch →</a></p></div>
+<div class="feature-card"><h3>Bedeuten über 400 Sprachen, dass sich auch die App-Sprache ändert?</h3><p>Oberflächensprache und Inhaltssprache werden getrennt ausgewählt. Der Inhaltskatalog umfasst über 400 Sprachen mit Suche und Favoriten. Die Verfügbarkeit jedes Programms, Videos oder Liedes hängt von der Sprache ab.</p><p><a href="manual.html#lingue-contenuti">Anleitung im Handbuch →</a></p></div>
+<div class="feature-card"><h3>Merkt sich der integrierte Browser meine Anmeldung bei JW Stream?</h3><p>Nein. Nach einem Neustart von JW Time musst du dich für Inhalte, die eine Anmeldung erfordern, erneut anmelden. Die Sitzung ist privat, und Browserdaten werden nicht von einem App-Start zum nächsten gespeichert. Während derselben Ausführung können vorübergehende Vorschläge erscheinen. Die ausgewählte Darstellung von JW.org wird gespeichert.</p><p><a href="manual.html#browser-session-privacy">Anleitung im Handbuch →</a></p></div>
+</div></section>
     </div>
 
     <footer class="footer">
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>Unabhängiges, kostenloses und nicht-kommerzielles Projekt zur Verwaltung von Zusammenkunftszeiten.</p>
+                <p>Unabhängiges, kostenloses und nicht kommerzielles Projekt zur Zeitsteuerung von Zusammenkünften.</p>
             </div>
 
             <div class="footer-section">
                 <h3>Ressourcen</h3>
                 <ul>
-                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html">Startseite</a></li>
                     <li><a href="manual.html">Benutzerhandbuch</a></li>
                     <li><a href="news.html">Neuigkeiten</a></li>
                     <li><a href="faq.html">FAQ</a></li>
@@ -141,16 +142,17 @@
             <div class="footer-section">
                 <h3>Informationen</h3>
                 <ul>
-                    <li><a href="privacy-policy.html">Datenschutzrichtlinie</a></li>
+                    <li><a href="privacy-policy.html">Datenschutzerklärung</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2025-2026 JW Time - Unabhängiges, kostenloses und nicht-kommerzielles Projekt von Freiwilligen</p>
+            <p>© 2025–2026 JW Time – Unabhängiges, kostenloses und nicht kommerzielles Projekt von Freiwilligen</p>
         </div>
     </footer>
 
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

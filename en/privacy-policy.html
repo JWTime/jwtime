@@ -6,28 +6,20 @@
     <meta name="description" content="JW Time Privacy Policy - Local data, connections and user control">
     <title>Privacy Policy - JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
-    <header class="header">
+<body class="site-it">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Time Logo" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Site pages">
                 <a href="index.html">Home</a>
                 <a href="manual.html">Manual</a>
                 <a href="news.html">News</a>
                 <a href="faq.html">FAQ</a>
                 <a href="contacts.html">Contacts</a>
-
-                                                                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>English</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
+                <details class="site-language"><summary>English</summary>
+                    <div class="site-language-list">
                         <a href="../it/privacy-policy.html" data-lang="it">Italiano</a>
                         <a href="../es/privacy-policy.html" data-lang="es">Español</a>
                         <a href="../de/privacy-policy.html" data-lang="de">Deutsch</a>
@@ -39,16 +31,18 @@
                         <a href="../tl/privacy-policy.html" data-lang="tl">Filipino</a>
                         <a href="../ja/privacy-policy.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-
-<button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menu</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Change theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Site pages</h2><button class="site-button" type="button" data-close-drawer aria-label="Close menu">Close ×</button></div>
+    </dialog>
 
     <section class="hero">
         <div class="hero-content">
@@ -59,7 +53,7 @@
 
     <div class="container">
         <div class="content">
-            <p><strong>Last update: 20 June 2026</strong></p>
+            <p><strong>Last updated: October 23, 2026</strong></p>
         </div>
 
         <div class="content">
@@ -70,6 +64,7 @@
 
         <div class="content">
             <h2>2. Data Stored Locally</h2>
+            <p>In version 4.5.0, recordings are prepared in a temporary local folder and then transferred to the chosen destination. If the transfer fails, they are retained for later attempts. If you choose an online-synced folder, its service may synchronize the files according to your settings.</p>
             <p>JW Time may store app settings, congregation profiles, programs, imported files, media cache, program cache, audio recordings if enabled, backups and technical logs on the computer.</p>
             <p>This data is used to run the app, keep preferences, work offline and help the user diagnose local problems.</p>
         </div>
@@ -82,19 +77,22 @@
 
         <div class="content">
             <h2>4. Internet Connections</h2>
+            <p>The built-in browser opens websites requested by the user, including JW Stream. It uses a private profile, deleted when JW Time closes and again at startup: credentials, history and entered data are not retained between runs. Temporary suggestions may appear during the same session. The JW.org theme preference is remembered.</p>
             <p>JW Time may connect to official sources to download or update public programs and media, to the JW Time site for documentation, communications and support files, and to external services only for explicit features such as network diagnostics or temporary remote access.</p>
             <p>These requests are used to retrieve content or check connectivity. They are not telemetry sent to the developer.</p>
         </div>
 
         <div class="content">
             <h2>5. Local Web Server and Remote Access</h2>
+            <p>In 4.5.0, an authorized Controller can view the media catalog and previews and send playback commands. The Presenter sees assigned content after the operator's approval; the entered name identifies their request. The operator can revoke control.</p>
+            <p>OBS integration communicates with OBS on the same PC. The connection port and password remain local, protected by the Windows account, and are not included in congregation exports.</p>
             <p>If enabled, the JW Time Web Server publishes monitoring and control functions on the local network. Devices on the same LAN can see operational data such as part title, remaining time and timer status.</p>
             <p>If the user enables temporary remote access, traffic passes through the external service needed to create that link. The user controls activation and available protections, such as PINs or roles.</p>
         </div>
 
         <div class="content">
             <h2>6. Retention and Deletion</h2>
-            <p>Data remains on the user’s computer. Some temporary files, cache files or old packages are cleaned automatically where supported by the app; others can be deleted manually from settings or by removing the app’s local folders.</p>
+            <p>App data remains on the computer, except for the user-selected destinations and sharing described above. Some temporary files, caches or old packages are cleaned up automatically where the app provides for this; others can be deleted manually in Settings or by deleting the app's local folders.</p>
             <p>Local files added manually remain where the user chose to keep them and are not removed by JW Time without an explicit action.</p>
         </div>
 
@@ -134,10 +132,11 @@
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2025-2026 JW Time - Independent, free, non-commercial project created by volunteers</p>
+            <p>© 2025-2026 JW Time - Independent, free, non-commercial project created by volunteers</p>
         </div>
     </footer>
 
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

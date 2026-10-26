@@ -4,31 +4,22 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="JW TimeのFAQ - プライバシー、コンテンツ、メディア、キャッシュ、接続">
-    <title>FAQ - JW Time</title>
+    <title>よくある質問 - JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
-    <header class="header">
+<body class="site-it">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Timeロゴ" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="サイト内のページ">
                 <a href="index.html">ホーム</a>
                 <a href="manual.html">マニュアル</a>
                 <a href="news.html">新機能</a>
-                <a href="faq.html" class="active">FAQ</a>
+                <a href="faq.html" aria-current="page">よくある質問</a>
                 <a href="contacts.html">お問い合わせ</a>
-
-                                                                                                                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>日本語</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/faq.html" data-lang="it">Italiano</a>
+                <details class="site-language"><summary>日本語</summary>
+                    <div class="site-language-list">
                         <a href="../en/faq.html" data-lang="en">English</a>
                         <a href="../es/faq.html" data-lang="es">Español</a>
                         <a href="../de/faq.html" data-lang="de">Deutsch</a>
@@ -38,36 +29,39 @@
                         <a href="../hu/faq.html" data-lang="hu">Magyar</a>
                         <a href="../pl/faq.html" data-lang="pl">Polski</a>
                         <a href="../tl/faq.html" data-lang="tl">Filipino</a>
+                        <a href="../it/faq.html" data-lang="it">Italiano</a>
                     </div>
-                </div>
-
-<button id="theme-toggle" class="theme-toggle" aria-label="テーマを切り替え">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>メニュー</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="テーマを切り替える"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">サイト内のページ</h2><button class="site-button" type="button" data-close-drawer aria-label="メニューを閉じる">閉じる ×</button></div>
+    </dialog>
 
     <section class="hero">
         <div class="hero-content">
-            <h1>FAQ</h1>
+            <h1>よくある質問</h1>
             <p>プライバシー、コンテンツ、キャッシュ、接続についての簡単な回答</p>
         </div>
     </section>
 
     <div class="container">
         <section>
-            <h2 class="text-center">プロジェクトの状態</h2>
+            <h2 class="text-center">プロジェクトについて</h2>
             <div class="features">
                 <div class="feature-card">
-                    <h3>JW Timeは公式アプリですか。</h3>
-                    <p>いいえ。JW Timeは、ボランティアによって作成された、独立した無料の非営利プロジェクトです。いかなる組織とも提携しておらず、スポンサー提供や公式承認も受けていません。</p>
+                    <h3>JW Timeは公式アプリですか？</h3>
+                    <p>いいえ。JW Timeは、ボランティアが作る独立した無料の非営利プロジェクトです。どの組織にも所属しておらず、どの組織からも後援や公式の承認を受けていません。</p>
                 </div>
                 <div class="feature-card">
-                    <h3>JW Timeは商用ですか。</h3>
-                    <p>いいえ。JW Timeは無料で配布されており、広告、アプリ内購入、有料機能は含まれていません。</p>
+                    <h3>JW Timeは商用アプリですか？</h3>
+                    <p>いいえ。JW Timeは無料で配布され、広告、アプリ内購入、有料機能はありません。</p>
                 </div>
             </div>
         </section>
@@ -76,12 +70,12 @@
             <h2 class="text-center">コンテンツとメディア</h2>
             <div class="features">
                 <div class="feature-card">
-                    <h3>JW Timeは公式の指示を尊重していますか。</h3>
-                    <p>JW Timeは、コンテンツの使用に関する公式の指示を尊重しつつ、ローカル、個人、無料、非営利での使用を想定して設計されています。このアプリはインストーラーに公式コンテンツを含めず、独自サーバーを通じて再配布することもありません。</p>
+                    <h3>JW Timeは公式の指示に従っていますか？</h3>
+                    <p>JW Timeは、コンテンツの使用に関する公式の指示を尊重し、ローカル環境で個人が無料かつ非商用で使うために設計されています。インストーラーには公式コンテンツを含めず、独自のサーバーを通じた再配布も行いません。</p>
                 </div>
                 <div class="feature-card">
-                    <h3>メディアはどのように取得されますか。</h3>
-                    <p>メディアウィンドウを使うと、JW Timeは公開されている公式チャンネルを通じてファイルを要求し、ローカルキャッシュに保存できます。代わりに、コンピューター上にすでにあるローカルファイルを追加することもできます。</p>
+                    <h3>メディアはどのように取得しますか？</h3>
+                    <p>メディアウィンドウを使う際、JW Timeは一般に公開されている公式の配信経路を通じてファイルを取得し、ローカルキャッシュに保存することがあります。PC上に既にあるローカルファイルを追加することもできます。</p>
                 </div>
             </div>
         </section>
@@ -90,16 +84,16 @@
             <h2 class="text-center">プライバシーと接続</h2>
             <div class="features">
                 <div class="feature-card">
-                    <h3>JW Timeは個人データやテレメトリを収集しますか。</h3>
-                    <p>いいえ。JW Timeは、個人データ、テレメトリ、使用状況レポート、クラッシュレポート、ログを開発者へ自動的に収集または送信しません。設定、プロフィール、プログラム、録音、ログ、キャッシュはユーザーのコンピューター上に残ります。</p>
+                    <h3>JW Timeは個人情報やテレメトリーを収集しますか？</h3>
+                    <p>いいえ。JW Timeは、個人情報、テレメトリー、使用状況レポート、クラッシュレポート、ログを収集したり、自動で開発者に送信したりしません。設定、プロファイル、プログラム、録音、ログ、キャッシュは利用者のPCに保持されます。</p>
                 </div>
                 <div class="feature-card">
-                    <h3>接続テストは開発者にデータを送信しますか。</h3>
-                    <p>いいえ。接続テストは結果をアプリ内に表示します。サポートが必要な場合に限り、結果をクリップボードにコピーして手動で共有できます。</p>
+                    <h3>接続テストは開発者にデータを送信しますか？</h3>
+                    <p>いいえ。接続テストの結果はアプリ内に表示されます。サポートを希望する場合に限り、自分でクリップボードにコピーして手動で共有できます。</p>
                 </div>
                 <div class="feature-card">
-                    <h3>JW Timeはどのようなインターネット接続を行うことがありますか。</h3>
-                    <p>JW Timeは、プログラムやメディアのための公式ソース、案内・お知らせ・サポートファイルのためのJW Timeサイトに接続することがあります。また、ユーザーが有効にした場合に限り、ネットワーク診断や一時的なリモートアクセスなど明示的な機能のために外部サービスへ接続することがあります。</p>
+                    <h3>JW Timeはどのようなインターネット接続を行いますか？</h3>
+                    <p>JW Timeは、プログラムやメディアの公式の取得元、ガイド・お知らせ・サポートファイルを提供するJW Timeのサイトに接続することがあります。外部サービスへの接続は、利用者が有効にしたネットワーク診断や一時的なリモートアクセスなど、明示的な機能のために限られます。</p>
                 </div>
             </div>
         </section>
@@ -108,30 +102,37 @@
             <h2 class="text-center">ローカルファイルとキャッシュ</h2>
             <div class="features">
                 <div class="feature-card">
-                    <h3>ダウンロードしたファイルはずっと残りますか。</h3>
-                    <p>いいえ。ダウンロードしたファイルは、ローカルキャッシュまたはオフラインパッケージとして使われます。一部の一時ファイルや古いファイルは、アプリで想定されている場合に自動的に削除されます。さらに、アプリの設定からキャッシュ、パッケージ、オフラインメディアを空にできます。手動で追加したローカルファイルは、ユーザーが選んだ場所に残ります。</p>
+                    <h3>ダウンロードしたファイルはずっと残りますか？</h3>
+                    <p>いいえ。ダウンロードしたファイルはローカルキャッシュやオフラインパッケージとして使われます。アプリの仕様に従って、一部の一時ファイルや古いファイルは自動で削除されます。また、アプリの設定からキャッシュ、パッケージ、オフラインメディアを空にできます。手動で追加したローカルファイルは、利用者が選んだ場所に残ります。</p>
                 </div>
                 <div class="feature-card">
-                    <h3>JW Timeをオフラインで使えますか。</h3>
-                    <p>はい。すでにダウンロード、インポート、または手動追加されたコンテンツについては使えます。最初のダウンロードとコンテンツの更新にはインターネット接続が必要です。</p>
+                    <h3>JW Timeはオフラインで使えますか？</h3>
+                    <p>はい。既にダウンロード、インポート、手動追加したコンテンツは使えます。初回のダウンロードとコンテンツの更新にはインターネット接続が必要です。</p>
                 </div>
             </div>
         </section>
 
+        <section id="faq-4-5"><h2 class="text-center">4.5.0の新機能</h2><p>JW Time 4.5.0の機能についての回答です。</p><div class="features"><div class="feature-card"><h3>録音に同期フォルダーを使えますか？</h3><p>はい。4.5.0では、JW TimeがPC上で音声ファイルを作成し、完成後に選択した保存先へ転送します。Google Driveなどのサービスで同期するフォルダーでも使えます。その後のオンライン同期は、そのサービスが処理します。</p><p><a href="manual.html#registrazioni-in-attesa">手順はマニュアルへ →</a></p></div>
+<div class="feature-card"><h3>「保留中の録音」とは何ですか？</h3><p>保存先への転送は失敗しましたが、ファイルはPC内に保持されています。JW Timeは自動で再試行し、次回起動時にも再試行します。「再試行」や「保留中の録音を表示」を使えます。フォルダーや会衆を変えても、既に保留中のファイルの保存先は元のままです。</p><p><a href="manual.html#registrazioni-in-attesa">手順はマニュアルへ →</a></p></div>
+<div class="feature-card"><h3>「操作」と「発表者」はどう違いますか？</h3><p>「操作」の役割（設定ではコントローラー）は、プログラム、タイマー、メディアを管理します。発表者は操作をリクエストし、会場のPCでJW Timeを操作する担当者から割り当てられた画像、動画、PDFだけを使います。会場の操作担当者は割り当てを変更したり、操作権限を取り消したりできます。</p><p><a href="manual.html#monitor-web-presentatore">手順はマニュアルへ →</a></p></div>
+<div class="feature-card"><h3>JW Timeを使うにはOBSが必要ですか？</h3><p>いいえ。OBSとの連携は任意です。有効にすると、メディアの種類にシーンを関連付け、自動、半自動、手動で切り替えられます。音声、録画、仮想カメラは引き続きOBSとZoomで管理します。</p><p><a href="manual.html#impostazioni-obs">手順はマニュアルへ →</a></p></div>
+<div class="feature-card"><h3>400を超える言語とは、アプリの言語も変わるということですか？</h3><p>インターフェースの言語とコンテンツの言語は別に選びます。コンテンツのカタログには400を超える言語があり、検索とお気に入りを使えます。各プログラム、動画、歌が利用できるかどうかは言語によって異なります。</p><p><a href="manual.html#lingue-contenuti">手順はマニュアルへ →</a></p></div>
+<div class="feature-card"><h3>内蔵ブラウザーはJW Streamへのログインを記憶しますか？</h3><p>いいえ。JW Timeを再起動した後は、認証が必要なコンテンツに再度ログインする必要があります。セッションはプライベートで、閲覧データは次回起動に引き継がれません。同じ起動中は、一時的な入力候補が表示されることがあります。JW.orgのテーマの設定は記憶されます。</p><p><a href="manual.html#browser-session-privacy">手順はマニュアルへ →</a></p></div>
+</div></section>
     </div>
 
     <footer class="footer">
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>集会の時間管理のための、独立した無料の非営利プロジェクトです。</p>
+                <p>集会の時間管理を支援する、独立した無料の非営利プロジェクトです。</p>
             </div>
 
             <div class="footer-section">
-                <h3>リソース</h3>
+                <h3>関連情報</h3>
                 <ul>
                     <li><a href="index.html">ホーム</a></li>
-                    <li><a href="manual.html">ユーザーマニュアル</a></li>
+                    <li><a href="manual.html">使用マニュアル</a></li>
                     <li><a href="news.html">新機能</a></li>
                     <li><a href="faq.html">FAQ</a></li>
                     <li><a href="contacts.html">お問い合わせ</a></li>
@@ -139,7 +140,7 @@
             </div>
 
             <div class="footer-section">
-                <h3>情報</h3>
+                <h3>このサイトについて</h3>
                 <ul>
                     <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
                 </ul>
@@ -147,10 +148,11 @@
         </div>
 
         <div class="footer-bottom">
-            <p>© 2025-2026 JW Time - ボランティアによって作成された、独立した無料の非営利プロジェクト</p>
+            <p>© 2025-2026 JW Time - ボランティアによる、独立した無料の非営利プロジェクト</p>
         </div>
     </footer>
 
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

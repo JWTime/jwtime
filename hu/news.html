@@ -3,248 +3,274 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="JW Time Hírek és frissítések – Tekintse meg az alkalmazáshoz hozzáadott legújabb szolgáltatásokat">
-    <title>Hírek - JW Time</title>
+    <meta name="description" content="A JW Time újdonságai és frissítései. Ismerd meg az alkalmazás legújabb funkcióit.">
+    <title>Újdonságok - JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
+<body class="site-it">
     <!-- Header / Navigation -->
-    <header class="header">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Time logó" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="A webhely oldalai">
                 <a href="index.html">Kezdőlap</a>
                 <a href="manual.html">Kézikönyv</a>
-                <a href="news.html" class="active">Újdonságok</a>
+                <a href="news.html" aria-current="page">Újdonságok</a>
                 <a href="faq.html">GYIK</a>
                 <a href="contacts.html">Kapcsolat</a>
-
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Magyar</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/news.html" data-lang="it">Italiano</a>
+                <details class="site-language"><summary>Magyar</summary>
+                    <div class="site-language-list">
                         <a href="../en/news.html" data-lang="en">English</a>
                         <a href="../es/news.html" data-lang="es">Español</a>
                         <a href="../de/news.html" data-lang="de">Deutsch</a>
                         <a href="../nl/news.html" data-lang="nl">Nederlands</a>
                         <a href="../fr/news.html" data-lang="fr">Français</a>
                         <a href="../pt_BR/news.html" data-lang="pt_BR">Português (Brasil)</a>
+                        <a href="../it/news.html" data-lang="it">Italiano</a>
                         <a href="../pl/news.html" data-lang="pl">Polski</a>
                         <a href="../tl/news.html" data-lang="tl">Filipino</a>
                         <a href="../ja/news.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-<!-- Theme Toggle -->
-                <button id="theme-toggle" class="theme-toggle" aria-label="Téma váltása">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menü</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Téma váltása"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">A webhely oldalai</h2><button class="site-button" type="button" data-close-drawer aria-label="Menü bezárása">Bezárás ×</button></div>
+    </dialog>
 
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
             <h1>Újdonságok</h1>
-            <p>Fedezze fel a JW Time legújabb funkcióit és fejlesztéseit</p>
+            <p>Ismerd meg a JW Time legújabb funkcióit és fejlesztéseit</p>
         </div>
     </section>
 
     <!-- Main Content -->
     <div class="container">
 
-        <!-- 4.2-es sorozat -->
-        <article class="news-item">
-            <div class="news-header"><h2 class="news-version">A Microsoft Store-ban elérhető legújabb verzió: 4.2.2</h2></div>
+        <!-- Presentazione italiana delle novità 4.5.0. -->
+        <article class="news-item" id="versione-4-5-0">
+            <div class="news-header"><h2 class="news-version">JW Time 4.5.0</h2></div>
             <div class="news-content">
-                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">A JW Time 4.2-es sorozata média-előnézetet ad az Időzítő kijelzőhöz, üzeneteket a Nyilvános képernyőhöz és védelmet a Beállításokhoz.</p>
-                <h3 style="margin-bottom: var(--spacing-lg);">Ebben a 4.2.2-es verzióban</h3>
+                <p>Egyetlen frissítés foglalja össze a 4.2.2 után készült újdonságokat: testreszabható időzítő, média a Webmonitorból, Előadó mód, OBS és új eszközök az összejövetel előkészítéséhez és követéséhez.</p>
+
+                <div class="news-cards-grid">
+                    <div class="news-card"><h3>Az időzítő felülete és testreszabása <span class="feature-badge improved">FEJLESZTVE</span></h3><p>Jobb programmegjelenítés, új testreszabási lehetőségek és választható előre- vagy visszaszámlálás.</p><p><a href="manual.html#manipolazione-timer">Részletek a kézikönyvben →</a></p></div>
+                    <div class="news-card"><h3>A Webmonitor új funkciói <span class="feature-badge new">ÚJ</span></h3><p>Javult a telefonos és táblagépes vezérlés, és a média most már közvetlenül a böngészőből is kezelhető. Megjelent az Előadó mód is: az előadó vezérelheti azokat a tartalmakat, amelyeket a terem számítógépén a JW Time-ot kezelő személy hozzárendelt.</p><p><a href="manual.html#monitor-web-media">Részletek a kézikönyvben →</a></p></div>
+                    <div class="news-card"><h3>OBS-integráció <span class="feature-badge new">ÚJ</span></h3><p>Az OBS jeleneteit automatikusan vagy kézzel kezelheted, a bemutatott médiával összehangolva.</p><p><a href="manual.html#impostazioni-obs">Részletek a kézikönyvben →</a></p></div>
+                    <div class="news-card"><h3>Több mint 400 nyelv a JW-tartalmakhoz <span class="feature-badge new">ÚJ</span></h3><p>Több mint 400 nyelv közül választhatsz a programokhoz, médiához, énekekhez és az éviszöveghez. Keresés, legutóbbi nyelvek és kedvencek segítik a választást.</p><p><a href="manual.html#lingue-contenuti">Részletek a kézikönyvben →</a></p></div>
+                    <div class="news-card"><h3>Beépített böngésző és JW Stream <span class="feature-badge improved">FEJLESZTVE</span></h3><p>A megújult beépített böngésző jobban kezeli a webhelyek videóit és a JW Streamet. A Nyilvános képernyőn való megjelenítés is javult.</p><p><a href="manual.html#browser-integrato">Részletek a kézikönyvben →</a></p></div>
+                    <div class="news-card"><h3>Hangfelvételek mentése <span class="feature-badge improved">FEJLESZTVE</span></h3><p>Javítottuk az online szinkronizált mappákhoz, például a Google Drive-hoz kapcsolódó mentési hibákat. A felvételek a számítógépen készülnek el, majd a befejezés után a kiválasztott mappába kerülnek. Ha az átvitel sikertelen, a fájlok megmaradnak, és az alkalmazás automatikusan újrapróbálkozik.</p><p><a href="manual.html#registrazioni-in-attesa">Részletek a kézikönyvben →</a></p></div>
+                    <div class="news-card"><h3>Összejöveteli kimutatás <span class="feature-badge new">ÚJ</span></h3><p>Az összejövetel végén megtekintheted az időpontokat, PDF-ben megnyithatod a kimutatást, vagy kimásolhatod az időpontokat. A Webmonitorból a program időbeli összesítőjét is másolhatod vagy nyomtathatod.</p><p><a href="manual.html#resoconto-adunanza">Részletek a kézikönyvben →</a></p></div>
+                    <div class="news-card"><h3>Média és átmenetek <span class="feature-badge improved">FEJLESZTVE</span></h3><p>Simább váltás a tartalmak között, valamint javítások a média kezelésében, importálásában, lejátszásában és letöltésében.</p><p><a href="manual.html#media-importazione">Részletek a kézikönyvben →</a></p></div>
+                    <div class="news-card"><h3>Megbízhatóság és hibajavítások <span class="feature-badge improved">FEJLESZTVE</span></h3><p>Javult az alkalmazás általános megbízhatósága, és több hibát kijavítottunk a felületen, a mentésben és az összejövetel helyreállításában.</p><p><a href="manual.html#ripristino-adunanza">Részletek a kézikönyvben →</a></p></div>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:var(--spacing-lg); align-items:flex-start; margin-top:var(--spacing-xl);">
+                    <figure style="flex:1 1 300px; margin:0;"><img src="../images/manual/hu/timer-panoramica-v4-5.png" alt="Az időzítő új felülete a 4.5.0-ban" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                    <figure style="flex:1 1 420px; margin:0;"><img src="../images/manual/hu/monitor-web-controllo-v4-5.png" alt="A program és a médiavezérlés egymás mellett a 4.5.0 Webmonitorában" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                </div>
+            </div>
+        </article>
+
+        <!-- Serie 4.2 -->
+        <article class="news-item">
+            <div class="news-header">
+                <h2 class="news-version">JW Time 4.2.2</h2>
+            </div>
+
+            <div class="news-content">
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
+                    A JW Time 4.2 sorozat médiaelőnézetet ad az Időzítő képernyőhöz, üzeneteket a Nyilvános képernyőhöz és védelmet a Beállításokhoz.
+                </p>
+
+                <h3 style="margin-bottom: var(--spacing-lg);">A 4.2.2 verzióban</h3>
                 <div class="news-cards-grid" style="margin-bottom: var(--spacing-xl);">
                     <div class="news-card">
-                        <h3>Médiastabilitás <span class="feature-badge improved">FEJLESZTVE</span></h3>
-                        <p>Kijavítottunk egy ritka hibát, amely miatt a JW Time egy videó végén, a Nyilvános képernyőre való visszatéréskor váratlanul bezáródhatott. A videók, képek, PDF-ek, weboldalak és hanganyagok bezárása, illetve a közöttük való váltás is biztonságosabb lett.</p>
+                        <h3>A média stabilitása <span class="feature-badge improved">FEJLESZTVE</span></h3>
+                        <p>Javítottunk egy ritka hibát, amely a videó végén, a Nyilvános képernyőre visszatéréskor váratlanul bezárhatta a JW Time-ot. Biztonságosabb lett az ablakok bezárása és a videó, kép, PDF, webhely és hang közötti váltás is.</p>
                     </div>
                     <div class="news-card">
                         <h3>Diagnosztika <span class="feature-badge improved">FEJLESZTVE</span></h3>
-                        <p>A legutóbbi műszaki naplókat hét napig őrizzük meg, így az esetleges problémák könnyebben elemezhetők anélkül, hogy idővel fájlok halmozódnának fel.</p>
+                        <p>A friss technikai naplók hét napig maradnak meg, így az esetleges hibák könnyebben elemezhetők anélkül, hogy a fájlok idővel felhalmozódnának.</p>
                     </div>
                 </div>
 
-                <h3 style="margin-bottom: var(--spacing-lg);">Ebben a 4.2.1-es verzióban</h3>
+                <h3 style="margin-bottom: var(--spacing-lg);">A 4.2.1 verzióban</h3>
                 <div class="news-cards-grid" style="margin-bottom: var(--spacing-xl);">
                     <div class="news-card">
-                        <h3>Pontosabb Időzítő kijelző-szerkesztő <span class="feature-badge improved">FEJLESZTVE</span></h3>
-                        <p>A szerkesztő mostantól a Nyilvános képernyő előnézetének tényleges működését tükrözi: mindig az előtérben tartja, és narancssárgával jelöli a takarásba kerülő elemeket.</p>
+                        <h3>Pontosabb Időzítő képernyő-szerkesztő <span class="feature-badge improved">FEJLESZTVE</span></h3>
+                        <p>A szerkesztő most a Nyilvános képernyő előnézetének tényleges működését követi: mindig legfelül tartja, és narancssárgával jelöli az eltakarásra kerülő elemeket.</p>
                         <p>Az előnézet továbbra is szabadon mozgatható és átméretezhető.</p>
                     </div>
                 </div>
-                <h3 style="margin-bottom: var(--spacing-lg);">Ebben a 4.2.0-s verzióban</h3>
+
+                <h3 style="margin-bottom: var(--spacing-lg);">A 4.2.0 verzióban</h3>
                 <div class="news-cards-grid">
                     <div class="news-card">
-                        <h3>Média előnézete az időzítő kijelzőn <span class="feature-badge new">Újdonságok</span></h3>
-                        <p>A Nyilvános képernyőn megjelenő képek, videók, PDF-ek és weboldalak az Időzítő kijelzőn is láthatók.</p>
-                        <p>A funkció opcionális: válassza a <strong>Digitális média-előnézettel</strong> elrendezést, vagy állítsa be az új <strong>Média</strong> jelenetet az Időzítő kijelző szerkesztőjében.</p>
+                        <h3>Médiaelőnézet az Időzítő képernyőn <span class="feature-badge new">ÚJ</span></h3>
+                        <p>A Nyilvános képernyőn bemutatott képek, videók, PDF-ek és webhelyek az Időzítő képernyőn is megjeleníthetők.</p>
+                        <p>A funkció választható: használd a <strong>Digitális média-előnézettel</strong> elrendezést, vagy állítsd be az új <strong>Média</strong> jelenetet az Időzítő képernyő szerkesztőjében.</p>
                     </div>
                     <div class="news-card">
-                        <h3>Üzenetek a Nyilvános képernyőn <span class="feature-badge new">Újdonságok</span></h3>
-                        <p>Az Üzenet panelen célként az <strong>Időzítő kijelző</strong> vagy a <strong>Nyilvános képernyő</strong> választható.</p>
-                        <p>A nyilvános üzenetek az összejövetel előtti és utáni időszakra készültek, és részleges vagy teljes képernyős módban jeleníthetők meg.</p>
+                        <h3>Üzenetek a Nyilvános képernyőn <span class="feature-badge new">ÚJ</span></h3>
+                        <p>Az Üzenet panelen célhelyként választhatod az <strong>Időzítő képernyőt</strong> vagy a <strong>Nyilvános képernyőt</strong>.</p>
+                        <p>A nyilvános üzenetek az összejövetel előtti és utáni időszakra szolgálnak, és részlegesen vagy teljes képernyőn jeleníthetők meg.</p>
                     </div>
                     <div class="news-card">
-                        <h3>A Beállítások védelme <span class="feature-badge new">Újdonságok</span></h3>
-                        <p>A Beállításokhoz való hozzáférést jelszóval védheti. Az egyszer, QR-kódként is megjelenő helyreállítási kóddal elfelejtés esetén új jelszó állítható be.</p>
-                        <p>Ha már sem a jelszó, sem a kód nincs meg, a JW Time lehetővé teszi vészhelyzeti mentés készítését az alkalmazás alaphelyzetbe állítása előtt.</p>
+                        <h3>A Beállítások védelme <span class="feature-badge new">ÚJ</span></h3>
+                        <p>Jelszóval védheted a Beállítások elérését. Az egyszer, QR-kódként is megjelenő helyreállítási kóddal új jelszót állíthatsz be, ha elfelejted a régit.</p>
+                        <p>Ha már sem a jelszó, sem a kód nincs meg, a JW Time vészhelyzeti mentést készíthet az alkalmazás alaphelyzetbe állítása előtt.</p>
                     </div>
                     <div class="news-card">
-                        <h3>Megbízhatóság és teljesítmény <span class="feature-badge improved">Fejlesztések</span></h3>
+                        <h3>Megbízhatóság és teljesítmény <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <ul>
                             <li>Az összejövetel pontosabb helyreállítása újraindítás után.</li>
-                            <li>A média és a Zoom-megosztás gyorsabb, megbízhatóbb kezelése.</li>
-                            <li>Jobb teljesítmény, gördülékenyebb működés és nagyobb biztonság számos belső fejlesztésnek köszönhetően.</li>
+                            <li>Gyorsabban reagáló és megbízhatóbb médiakezelés és Zoom-megosztás.</li>
+                            <li>Számos belső fejlesztés javítja a teljesítményt, a gördülékeny működést és a biztonságot.</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </article>
 
-        <!-- Legújabb elérhető verzió -->
+        <!-- Versioni precedenti della serie 4.1 -->
         <article class="news-item">
             <div class="news-header">
-                <h2 class="news-version">A 4.1-es sorozat korábbi verziói</h2>
+                <h2 class="news-version">A 4.1 sorozat korábbi verziói</h2>
             </div>
 
             <div class="news-content">
-                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">A 4.1-es sorozatban kiadott frissítések összefoglalása.</p>
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
+                    A 4.1 sorozatban megjelent frissítések összefoglalója.
+                </p>
 
-                <h3 style="margin-bottom: var(--spacing-lg);">Frissítések a 4.1.3-es verzióig</h3>
+                <h3 style="margin-bottom: var(--spacing-lg);">Frissítések a 4.1.3 verzióig</h3>
 
                 <div class="news-cards-grid">
                     <!-- Version 4.1.3 -->
                     <div class="news-card">
-                        <h3>Ebben a 4.1.3-es verzióban <span class="feature-badge improved">FEJLESZTVE</span></h3>
+                        <h3>A 4.1.3 verzióban <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <ul>
-                            <li><strong>Összejövetel helyreállítása:</strong> ha a számítógép vagy a JW Time újraindul egy összejövetel közben, ott folytathatod, ahol abbahagytad, különleges események esetén is.</li>
-                            <li><strong>Kézi események:</strong> kiválaszthatod, hogy egy esemény felváltsa az összejövetelt, vagy bekerüljön a heti programok közé, és az <strong>Esemény</strong> gombbal elérhető maradjon.</li>
-                            <li><strong>Zoom-megosztás:</strong> a média megosztása most egyszerűbb és megbízhatóbb. A világoskék keret és a monitor száma gyorsabban eltűnik.</li>
-                            <li><strong>Időpontok és kézi programok:</strong> egyszerűbb lett az időpontok megadása és a program mentése. A módosított címeket az alkalmazás megjegyzi, és egyértelműbb, hogy a mentés tartalmazza-e a médiát.</li>
+                            <li><strong>Az összejövetel helyreállítása:</strong> ha az összejövetel közben újraindul a számítógép vagy a JW Time, onnan folytathatod, ahol abbahagytad, különleges eseményeknél is.</li>
+                            <li><strong>Kézi események:</strong> kiválaszthatod, hogy az esemény az összejövetel helyébe lépjen, vagy hozzáadódjon a hét programjaihoz, és elérhető legyen az <strong>Esemény</strong> gombbal.</li>
+                            <li><strong>Zoom-megosztás:</strong> egyszerűbb és megbízhatóbb lett a média megosztása. A kék szegély és a monitor száma gyorsabban eltűnik.</li>
+                            <li><strong>Időpontok és kézi programok:</strong> egyszerűbb az időpontok megadása és az ütemterv mentése. A módosított címek megmaradnak, és egyértelműbb a média mentésének kiválasztása.</li>
                         </ul>
                     </div>
 
 
                     <!-- Version 4.1.2 -->
                     <div class="news-card">
-                        <h3>Ebben a 4.1.2-es verzióban <span class="feature-badge improved">FEJLESZTVE</span></h3>
+                        <h3>A 4.1.2 verzióban <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <ul>
-                                <li><strong>A gyülekezeti bibliatanulmányozás képei:</strong> javítottuk a képek betöltését. Most már a képernyőhöz megfelelő formátumú képek is megjelennek.</li>
-                                <li><strong>Különleges események:</strong> több ülésszakból álló Körzetkongresszust és Kongresszust is előkészíthetsz, például délelőtti és délutáni ülésszakkal. Minden ülésszaknak lehet saját dátuma, időpontja, programja és médiája.</li>
-                                <li><strong>Mutatóvédelem:</strong> hozzáadtuk a Mutatóvédelem funkciót, amely megakadályozza, hogy az egérmutató a Nyilvános képernyőre vagy az Időzítő képernyőre kerüljön, amikor azok teljes képernyőn láthatók. A Beállítások &gt; Képernyő menüpontban kapcsolhatod be, a Ctrl+Alt+Shift+M billentyűkombinációval pedig ideiglenesen felfüggesztheted.</li>
-                                <li><strong>Beállítások:</strong> a Beállítások ablak most gyorsabb és gördülékenyebb.</li>
+                                <li><strong>Képek a bibliatanulmányozáshoz:</strong> javítottuk a képek lekérését. Most a képernyőhöz illő formátumú képek is megjelennek.</li>
+                                <li><strong>Különleges események:</strong> több ülésszakos kongresszusokat készíthetsz elő, például délelőtti és délutáni ülésszakkal. Mindegyiknek lehet saját dátuma, időpontja, programja és médiája.</li>
+                                <li><strong>Mutatóvédelem:</strong> az új Mutatóvédelem funkció megakadályozza, hogy az egérmutató a teljes képernyőn megjelenített Nyilvános képernyőre vagy Időzítő képernyőre kerüljön. A Beállítások &gt; Képernyő alatt kapcsolható be, és a Ctrl+Alt+Shift+M kombinációval ideiglenesen felfüggeszthető.</li>
+                                <li><strong>Beállítások:</strong> a Beállítások ablaka gyorsabb és jobban reagál.</li>
                         </ul>
                     </div>
 
                     <!-- Version 4.1.1 -->
                     <div class="news-card">
-                        <h3>Ebben a 4.1.1-es verzióban <span class="feature-badge improved">FEJLESZTVE</span></h3>
+                        <h3>A 4.1.1 verzióban <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <ul>
-                            <li><strong>Zoom-megosztás:</strong> amikor a JW Time elindítja a megosztást, a világoskék kijelölőkeret és a monitor száma nem marad látható a Nyilvános képernyőn vagy az Időzítő képernyőn. A Zoom nem kínál magyar nyelvű kezelőfelületet; a megosztást jelző zöld keret elrejtéséhez a “Show green border around my shared content” nevű opciót kell kikapcsolni. Bekapcsolt videóoptimalizálás mellett azonban a Zoom továbbra is megjelenítheti a keretet.</li>
-                            <li><strong>Média:</strong> kijavítottuk a képek és PDF-ek előnézetét, valamint elhelyezési vezérlőit, továbbfejlesztettük a zenepanelt, a letöltéseket és a webhelyek szinkronizálását; a nem elérhető énekek mostantól egyértelműen elkülönülnek a kapcsolati hibáktól.</li>
-                            <li><strong>Gyülekezetek:</strong> a program gyülekezetenként megbízhatóbban menti és állítja vissza az ablakok helyzetét, méretét és méretezési arányát, eltérő monitorok és DPI-értékek használata esetén is.</li>
-                            <li><strong>Angol fordítás:</strong> egységesítettük az összejövetelekre, a javaslatokra, a program állapotára és a körzetfelvigyázó látogatásaira vonatkozó angol terminológiát.</li>
-                            <li><strong>Lejátszás:</strong> stabilabbá vált a közvetlen váltás a hanganyagok, videók, képek, PDF-ek és webhelyek között; az előző médiatartalom késve érkező eseményei többé nem zavarják az aktuális médiatartalom lejátszását.</li>
-                            <li><strong>Körzetfelvigyázói látogatás:</strong> ha egy ütemezett esemény aktiválja a látogatást, a gomb továbbra is aktívként jelenik meg, de a látogatás csak a különleges esemény beállításainál módosítható, így elkerülhetők a véletlen módosítások.</li>
-                            <li><strong>Hozzáférés biztonsága:</strong> a számítógépen mentett PIN-kódokat mostantól a Windows-fiók védi. Ha a biztonsági mentést egy másik számítógépen vagy másik fiókkal állítod vissza, a JW Time csak azokat a hozzáféréseket tiltja le, amelyek PIN-kódja nem állítható vissza, és végigvezet az érintett PIN-kódok újbóli beállításán.</li>
+                            <li><strong>Zoom-megosztás:</strong> amikor a JW Time indítja a megosztást, a kék kijelölőszegély és a monitor száma nem marad látható a Nyilvános képernyőn vagy az Időzítő képernyőn. A zöld megosztási keret elrejtéséhez kapcsold ki a Zoomban a megosztott tartalom körüli zöld keret megjelenítését. Aktív videóoptimalizálás mellett a Zoom mégis megjelenítheti.</li>
+                            <li><strong>Média:</strong> javítottuk a képek és PDF-ek előnézetét és pozicionáló vezérlőit, valamint a zenepanelt, a letöltéseket és a webhelyek szinkronizálását. A nem elérhető énekeket az alkalmazás most megkülönbözteti a kapcsolati hibáktól.</li>
+                            <li><strong>Gyülekezetek:</strong> az ablakok helye, mérete és méretezése gyülekezetenként megbízhatóbban mentődik és áll helyre, különböző monitorok és DPI-értékek között is.</li>
+                            <li><strong>Angol fordítás:</strong> egységessé vált az összejövetelek, tanácsok, programállapotok és körzetfelvigyázói látogatások szóhasználata.</li>
+                            <li><strong>Lejátszás:</strong> stabilabb a közvetlen váltás hang, videó, kép, PDF és webhely között. Az előző média későn érkező eseményei már nem zavarják meg az aktuálisat.</li>
+                            <li><strong>KF-látogatás:</strong> ha egy tervezett esemény kapcsolja be, a gomb aktívként látható marad, de a különleges eseményből módosítható, megelőzve a véletlen változtatásokat.</li>
+                            <li><strong>Hozzáférés védelme:</strong> a számítógépen mentett PIN-kódokat most a Windows-fiók védi. Másik gépen vagy fiókban történő visszaállításkor a JW Time csak a nem helyreállítható hozzáféréseket tiltja le, és végigvezet a hozzájuk tartozó PIN-kódok újbóli beállításán.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>4.1.0-es verzió  <span class="feature-badge new">ÚJ</span></h3>
+                        <h3>4.1.0 verzió <span class="feature-badge new">ÚJ</span></h3>
                         <ul>
-                            <li>Hozzá lett adva a <strong>holland</strong> fordítás.</li>
-                            <li>Hozzá lett adva a <strong>magyar</strong> fordítás.</li>
-                            <li>Hozzá lett adva a <strong>lengyel</strong> fordítás.</li>
-                            <li>Hozzá lett adva a <strong>filippínó/tagalog</strong> fordítás.</li>
-                            <li>Hozzá lett adva a <strong>japán</strong> fordítás, jobb szövegmegjelenítéssel a Nyilvános képernyőn.</li>
-                            <li>Javult a kézi programok és az automatikus hivatalos média-letöltések kezelése: a letöltések az aktuális héthez maradnak kötve, a következő hetek előrehaladása pedig áttekinthetőbben jelenik meg.</li>
-                            <li>A Médiaablak jobban használja a már letöltött hivatalos médiatartalmakat: a részletek, bélyegképek és helyi fájlok kapcsolat nélkül is elérhetők maradnak.</li>
-                            <li>A Web Monitorban hozzá lett adva az énekszámok és a programrészek nevének módosítása, Editor módban és Controller módban is.</li>
-                            <li>Az általános beállításokhoz hozzá lett adva az Indítás Windowszal opció, hogy a JW Time automatikusan megnyíljon Windows-bejelentkezéskor.</li>
-                            <li>Javult a videók indításának stabilitása az automatikus Zoom-megosztással.</li>
+                            <li>Elérhetővé vált a <strong>holland</strong> fordítás.</li>
+                            <li>Elérhetővé vált a <strong>magyar</strong> fordítás.</li>
+                            <li>Elérhetővé vált a <strong>lengyel</strong> fordítás.</li>
+                            <li>Elérhetővé vált a <strong>filippínó/tagalog</strong> fordítás.</li>
+                            <li>Elérhetővé vált a <strong>japán</strong> fordítás, és javult a szövegek megjelenítése a Nyilvános képernyőn.</li>
+                            <li>Átláthatóbb a hivatalos média automatikus letöltése: az aktuális héthez kötődik, és a következő hetek állapota is könnyebben követhető.</li>
+                            <li>A Média ablak jobban használja a már letöltött hivatalos médiát: a részletek, bélyegképek és helyi fájlok kapcsolat nélkül is elérhetők maradnak.</li>
+                            <li>Simább és természetesebb a képek és PDF-ek nagyítása és mozgatása.</li>
+                            <li>A Webmonitorban a Szerkesztő és a Vezérlő módosíthatja az énekek számát és a részek nevét.</li>
+                            <li>Megjelent az <strong>Indítás Windows-zal</strong> beállítás, és javult a videók és az automatikus Zoom működésének stabilitása.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>4.0.7-es verzió <span class="feature-badge improved">FEJLESZTVE</span></h3>
+                        <h3>4.0.7 verzió <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <ul>
-                            <li>Az új <strong>Befejezés</strong> oszlop meg tudja mutatni az egyes programrészek várható befejezési idejét.</li>
-                            <li>Az újdonságokról szóló sáv csak akkor jelenik meg, ha az online közlemény újabb verzióról szól.</li>
-                            <li>A profilok, biztonsági mentések, ablakok és felvételi eszközök megbízhatóbban állnak vissza.</li>
-                            <li>A médiacsoportok kiszámíthatóbban működnek, amikor elemeket helyezel át csoportba, csoportból vagy csoporton belül.</li>
+                            <li>Az új <strong>Befejezés</strong> oszlop a program minden részének várható befejezési időpontját megmutathatja.</li>
+                            <li>Az újdonságok értesítése csak akkor jelenik meg, ha az online közlemény újabb verzióra vonatkozik.</li>
+                            <li>Megbízhatóbban állnak helyre a profilok, mentések, ablakok és felvételi eszközök.</li>
+                            <li>Kiszámíthatóbb a médiacsoportok működése az elemek csoportba, csoportból vagy csoporton belüli áthelyezésekor.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>4.0.6-os verzió <span class="feature-badge new">ÚJ</span></h3>
+                        <h3>4.0.6 verzió <span class="feature-badge new">ÚJ</span></h3>
                         <ul>
-                            <li>A Média ablakban engedélyezheted a jw.org-on és wol.jw.org-on kívüli külső HTTPS URL-eket, ha ezt bekapcsolod a beállításokban.</li>
-                            <li>A Kapcsolatteszt részletesebben ellenőrzi a helyi szervert, a beépített böngészőt, a külső URL-eket és a médiamappákat.</li>
-                            <li>A Zoom-megosztás jobban kezeli a várakozó videókat, amikor a kiválasztóablak nyitva marad.</li>
-                            <li>A helyi menüből kézzel is megjelölheted, hogy egy médiaelem használva volt-e vagy sem.</li>
+                            <li>A Média ablakban a jw.org és wol.jw.org oldalakon kívüli HTTPS URL-eket is engedélyezheted, ha ezt a beállítások lehetővé teszik.</li>
+                            <li>A Kapcsolat tesztelése alaposabban ellenőrzi a helyi szervert, a beépített böngészőt, a külső URL-eket és a média által használt mappákat.</li>
+                            <li>A Zoom-megosztás jobban kezeli a várakozó videókat, ha a választóablak nyitva marad.</li>
+                            <li>A helyi menüben kézzel is megjelölheted a médiát használtként vagy még nem használtként.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>4.0.5-ös verzió <span class="feature-badge improved">FEJLESZTVE</span></h3>
+                        <h3>4.0.5 verzió <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <ul>
-                            <li>Gyülekezet váltásakor a Média ablak és a Nyilvános képernyő jobban követi a profilban mentett állapotot.</li>
-                            <li>A kép- és PDF-előnézet jobban kezeli a nem mentett módosításokat.</li>
-                            <li>A Média ablak bezárásakor a JW Time egyértelműbb lehetőségeket ad az aktív Nyilvános képernyő kezelésére.</li>
-                            <li>A Zoom-megosztás gomb csak akkor indítja el a megosztást, ha az még nem aktív.</li>
+                            <li>Gyülekezetváltáskor a Média ablak és a Nyilvános képernyő pontosabban követi a profil mentett állapotát.</li>
+                            <li>A képek és PDF-ek előnézete jobban kezeli a nem mentett módosításokat.</li>
+                            <li>A Média ablak bezárásakor a JW Time egyértelműbb lehetőségeket kínál az aktív Nyilvános képernyő további kezelésére.</li>
+                            <li>A Zoom-megosztás gomb csak akkor indít megosztást, ha az még nem aktív.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>4.0.4-es verzió <span class="feature-badge improved">FEJLESZTVE</span></h3>
+                        <h3>4.0.4 verzió <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <ul>
-                            <li>Ha egy programrész túllépi a tervezett időt, az időzítő <strong>+</strong> jellel mutatja a túllépést, például <strong>+0:20</strong>.</li>
-                            <li>A Következő gomb egyértelműbben jelzi, ha a következő kattintás az automatikus szünetre vált.</li>
-                            <li>A Web Monitor jobban megőrzi a kiválasztott beállításokat, és tisztább használatot ad időzítő módban vagy teljes képernyőn.</li>
-                            <li>Egyetlen gyülekezet importálásakor az időzítőablak pozíciója és mérete is visszaáll.</li>
+                            <li>Ha egy rész túllépi a tervezett időt, az időzítő a túllépést <strong>+</strong> jellel mutatja, például <strong>+0:20</strong>.</li>
+                            <li>A Következő gomb jobban jelzi, amikor a következő kattintás automatikus szünetet indít.</li>
+                            <li>A Webmonitor megbízhatóbban őrzi meg a kiválasztott beállításokat, és rendezettebb az időzítő- és teljes képernyős módja.</li>
+                            <li>Egyetlen gyülekezet importálása az időzítő ablakának helyét és méretét is visszaállítja.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>4.0.3-as verzió <span class="feature-badge improved">FEJLESZTVE</span></h3>
+                        <h3>4.0.3 verzió <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <ul>
-                            <li>A képek és videók közvetlenül lecserélhetik az aktív tartalmat a Média ablakban, anélkül hogy előbb meg kellene nyomni a Stop gombot.</li>
-                            <li>A Web Monitor jobban megőrzi a felhasználó által választott beállítást frissítések, migrációk és profilmentések közben.</li>
+                            <li>A képek és videók közvetlenül felválthatják az aktív tartalmat a Média ablakban, anélkül, hogy előbb megnyomnád a Stop gombot.</li>
+                            <li>A Webmonitor jobban megőrzi a választott beállítást frissítések, adatmigrációk és profilmentések során.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>4.0.2-es verzió <span class="feature-badge improved">FEJLESZTVE</span></h3>
+                        <h3>4.0.2 verzió <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <ul>
-                            <li>Javult a JW Library lejátszási listák importálása, beleértve a kiterjesztés nélkül, de megadott fájltípussal mentett médiákat is.</li>
-                            <li>Ha szerepel a lejátszási listában, a JW Time jobban felismeri a nyilvános előadás kezdőénekét.</li>
-                            <li>A médiaablakok feliratai és egyes/többes számú alakjai jobban követik az alkalmazás nyelvét.</li>
+                            <li>Javult a JW Library-lejátszási listák importálása, beleértve a kiterjesztés nélkül, de megadott fájltípussal mentett médiát is.</li>
+                            <li>Ha szerepel a lejátszási listában, a JW Time megbízhatóbban felismeri a nyilvános előadás kezdőénekét.</li>
+                            <li>A médiához kapcsolódó ablakok feliratai és egyes/többes számú alakjai pontosabban követik az alkalmazás nyelvét.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>4.0.1-es verzió <span class="feature-badge improved">FEJLESZTVE</span></h3>
+                        <h3>4.0.1 verzió <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <ul>
-                            <li>Javult a hivatalos Őrtorony-médiák lekérése, amikor a tanulmányozási hét két lapszám határára esik.</li>
-                            <li>A Média ablak a JW Library lejátszási listák és a JW Time lejátszási listák behúzását is elfogadja.</li>
-                            <li>A kezdő varázslóban nyelvváltáskor a Nyilvános képernyő évi szövege azonnal frissül a tényleges nyelvre.</li>
+                            <li>Javult az Őrtorony hivatalos médiájának lekérése, ha a tanulmányozás hete két lapszám határára esik.</li>
+                            <li>A Média ablakba most JW Library- és JW Time-lejátszási listákat is behúzhatsz.</li>
+                            <li>A kezdeti varázslóban nyelvváltáskor a Nyilvános képernyő éviszövege azonnal a ténylegesen használt nyelvre frissül.</li>
                         </ul>
                     </div>
                 </div>
@@ -259,162 +285,162 @@
 
             <div class="news-content">
                 <p class="version-4-subtitle">
-                    Integrált média, nyilvános képernyő, gyülekezeti profilok, Web Monitor távoli vezérléssel, rugalmasabb rögzítés és átfogóbb eszközök az összejövetel előkészítéséhez.
+                    Beépített médiakezelés, Nyilvános képernyő, gyülekezeti profilok, Webmonitor távoli vezérléssel, rugalmasabb felvétel és teljesebb eszköztár az összejövetel előkészítéséhez.
                 </p>
 
                 <p class="version-4-intro">
-                    A 4.0.0-s verzió támogatási eszközöket tartalmaz az elérhető tartalom előkészítéséhez és vezérléséhez, a nyilvános képernyőn való megjelenítéséhez, valamint az időzítők, a média és a felvételek kezeléséhez kevesebb kézi lépéssel.
+                    A 4.0.0 verzió segédeszközöket ad az elérhető tartalmak előkészítéséhez, ellenőrzéséhez és a Nyilvános képernyőn való bemutatásához, valamint az időzítők, média és felvétel kevesebb kézi lépéssel történő kezeléséhez.
                 </p>
                 <p class="version-4-intro">
-                    A 3.0-ra előirányzott funkciók beolvadtak a 4.0.0-ba, az új Médiarendszerrel, a Nyilvános Képernyővel és a gyülekezeti profilokkal együtt. Ez az oka annak, hogy az előzmények közvetlenül a 2.1.0-ról a 4.0.0-ra haladnak át.
+                    A 3.0-ra tervezett funkciók a 4.0.0-ba kerültek, az új médiarendszerrel, Nyilvános képernyővel és gyülekezeti profilokkal együtt. Ezért a verziótörténet közvetlenül a 2.1.0-ról a 4.0.0-ra ugrik.
                 </p>
                 <p class="version-4-intro">
-                    Az alábbiakban megtalálja a főbb újításokat, konkrét példákkal arra vonatkozóan, hogy mi változik az alkalmazás valós használatában.
+                    Alább a fő újdonságokat találod, gyakorlati példákkal arra, mi változik az alkalmazás tényleges használatában.
                 </p>
 
                 <div class="image-container news-showcase-container">
                     <div class="news-showcase">
                         <figure class="news-showcase-main">
                             <img src="../images/manual/hu/schermata-principale-v4-news.png"
-                                 alt="Új kezelőfelület előnézete JW Time 4.0"
+                                 alt="A JW Time 4.0 új felületének előnézete"
                                  class="manual-image news-showcase-image">
                         </figure>
                         <figure class="news-showcase-media">
                             <img src="../images/manual/hu/media-window-v4-1-real.png"
-                                 alt="Új ablak JW Time 4.0 átlaga"
+                                 alt="A JW Time 4.0 új Média ablaka"
                                  class="manual-image news-showcase-image">
                         </figure>
                     </div>
-                    <p class="image-caption">A JW Time 4.0 új felületének és médiaablakának előnézete.</p>
+                    <p class="image-caption">A JW Time 4.0 új felületének és Média ablakának előnézete.</p>
                 </div>
 
                 <div class="news-cards-grid">
                     <div class="news-card">
-                        <h3>Röviden <span class="feature-badge new">NUOVO</span></h3>
+                        <h3>Röviden <span class="feature-badge new">ÚJ</span></h3>
                         <ul>
-                            <li>A Média ablak támogatásával megtekintheti és rendezheti a képeket, videókat, PDF, URL, dalokat és hivatalos tartalmakat.</li>
-                            <li>A média és a vizuális tartalom megjelenítése az Időzítő képernyőtól elkülönített nyilvános képernyőn.</li>
-                            <li>Testreszabhatja az Időzítő képernyőt előre beállított beállításokkal, szerkesztőkkel, hátterekkel, színekkel, logóval, órával és szintekkel.</li>
-                            <li>Használjon külön gyülekezeti profilokat a képernyőkhöz, ablakokhoz, szerverekhez, felvételekhez, médiához és elrendezéshez.</li>
-                            <li>Nyissa meg a Web Monitort a QR segítségével, és ha engedélyezte, ellenőrizze az időzítőt és a lejátszási listát a böngészőből.</li>
-                            <li>Készítsen teljesebb csomagokat és biztonsági másolatokat az offline munkavégzéshez vagy a konfiguráció áthelyezéséhez.</li>
+                            <li>A Média ablak segítségével megtekinthetsz és rendezhetsz képeket, videókat, PDF-eket, URL-eket, énekeket és már elérhető hivatalos tartalmakat.</li>
+                            <li>Médiát és vizuális tartalmakat mutathatsz be az Időzítő képernyőtől különálló Nyilvános képernyőn.</li>
+                            <li>Testreszabhatod az Időzítő képernyőt sablonokkal, szerkesztővel, hátterekkel, színekkel, logóval, órával és rétegekkel.</li>
+                            <li>Külön gyülekezeti profilokat használhatsz a képernyők, ablakok, szerver, felvétel, média és elrendezések beállításaihoz.</li>
+                            <li>QR-kóddal nyithatod meg a Webmonitort, és engedély birtokában böngészőből vezérelheted az időzítőt és az ütemtervet.</li>
+                            <li>Teljesebb csomagokat és mentéseket készíthetsz offline munkához vagy a beállítások átviteléhez.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Média és az összejövetel előkészítése <span class="feature-badge new">NUOVO</span></h3>
+                        <h3>Média és az összejövetel előkészítése <span class="feature-badge new">ÚJ</span></h3>
                         <p>
-                            A Média ablak támogatási eszközt kínál az elérhető tartalom könnyebb előkészítéséhez és ellenőrzéséhez.
+                            A Média ablak segédeszköz az elérhető tartalmak könnyebb előkészítéséhez és ellenőrzéséhez.
                         </p>
                         <p>
-                            <strong>Megjegyzés:</strong> A Media ablak egy technikai támogatási szolgáltatás. Lehetővé teszi az elérhető tartalmak könnyebb elkészítését és ellenőrzését, de a gyakorlati felhasználás mindig a helyi igényekhez, a gyülekezeti jelzésekhez és az ellátáshoz kötődik.
+                            <strong>Megjegyzés:</strong> a Média ablak technikai segédfunkció. Könnyebbé teszi az elérhető tartalmak előkészítését és ellenőrzését, de gyakorlati használatát mindig a helyi szükségletek, a gyülekezet útmutatása és az előírások határozzák meg.
                         </p>
                         <ul>
-                            <li>Helyi fájlok, képek, videók, PDF és URL hozzáadása.</li>
-                            <li>A héthez kapcsolódó dalok, hivatalos média és tartalmak megtekintése.</li>
-                            <li>A kézi tartalmat csoportokba rendezheti, és program szerint átrendezheti az elemeket.</li>
-                            <li>Előzetesen ellenőrizze, mi áll rendelkezésre és mi hiányzik.</li>
-                            <li>Tartalom megnyitása vagy megjelenítése a Nyilvános képernyőn anélkül, hogy különböző mappákban keresné.</li>
+                            <li>Adj hozzá helyi fájlokat, képeket, videókat, PDF-eket és URL-eket.</li>
+                            <li>Tekintsd meg az énekeket, a hivatalos médiát és a héthez kapcsolódó tartalmakat.</li>
+                            <li>Rendezd csoportokba a kézi tartalmakat, és állítsd sorrendbe az elemeket a program szerint.</li>
+                            <li>Előre ellenőrizd, mi érhető el, és mi hiányzik.</li>
+                            <li>Nyiss meg vagy mutass be tartalmat a Nyilvános képernyőn anélkül, hogy különböző mappákban kellene keresned.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Hivatalos média, lejátszási listák és csomagok <span class="feature-badge new">NUOVO</span></h3>
+                        <h3>Hivatalos média, lejátszási listák és csomagok <span class="feature-badge new">ÚJ</span></h3>
                         <p>
-                            A JW Time segíthet a meglévő hivatalos és helyi tartalmak rendezettebb megszervezésében és újrafelhasználásában, még akkor is, ha offline kell dolgoznia.
+                            A JW Time segíthet rendezettebben kezelni és újra felhasználni a már elérhető hivatalos és helyi tartalmakat, offline munka esetén is.
                         </p>
                         <ul>
-                            <li>Töltse le és használja újra a helyileg már meglévő hivatalos médiát.</li>
-                            <li>Dedikált gyorsítótár kezelése a hivatalos dalokhoz, elérhetőség-ellenőrzéssel.</li>
-                            <li>Lejátszási listák importálása és a már elkészített anyagok csatlakoztatása.</li>
-                            <li>Hozzon létre vagy használjon médiacsomagokat helyi fájlokkal, URL, képekkel és hivatalos tartalommal.</li>
-                            <li>Nyissa meg a Médiaellenőrzőt a hiányzó fájlok, offline tartalmak, problémák és helyi méretek megtekintéséhez.</li>
-                            <li>Másolja ki a csekk részleteit, ha ellenőriznie kell vagy meg kell osztania egy problémát.</li>
+                            <li>Tölts le hivatalos médiát, és használd újra a helyben már meglévőt.</li>
+                            <li>Kezeld a hivatalos énekek külön gyorsítótárát az elérhetőség ellenőrzésével.</li>
+                            <li>Importálj lejátszási listákat, és társíts már előkészített anyagokat.</li>
+                            <li>Készíts vagy használj médiacsomagokat helyi fájlokkal, URL-ekkel, képekkel és hivatalos tartalmakkal.</li>
+                            <li>Nyisd meg a Médiaellenőrzést a hiányzó fájlok, offline tartalmak, problémák és helyi méretek megtekintéséhez.</li>
+                            <li>Másold ki az ellenőrzés részleteit, ha egy problémát vizsgálnál vagy megosztanál.</li>
                         </ul>
                         <p>
-                            <strong>Fontos megjegyzés:</strong> a JW Time 2.1.0-ban bevezetett alternatív útvonal heti és hétvégi programokra vonatkozik. A hivatalos média számára nincs második letöltési szerver. Ha az útválasztók, tűzfalak, DNS vagy tartalomszűrők megakadályozzák, hogy JW Time hozzáférjen a jw.org-hoz vagy vallási oldalakhoz, előfordulhat, hogy a Médiaablak nem tudja letölteni a hivatalos médiát. A már letöltött fájlok, a helyi média és a manuálisan hozzáadott tartalom továbbra is használható marad.
+                            <strong>Fontos megjegyzés:</strong> a JW Time 2.1.0-ban bevezetett alternatív útvonal a heti és hétvégi programokra vonatkozik. A hivatalos médiához nincs második letöltőszerver. Ha az útválasztó, tűzfal, DNS vagy tartalomszűrő megakadályozza, hogy a JW Time elérje a jw.org-ot vagy a vallási webhelyeket, a Média ablak nem feltétlenül tudja letölteni a hivatalos médiát. A már letöltött fájlok, a helyi média és a kézzel hozzáadott tartalmak továbbra is használhatók.
                         </p>
                     </div>
 
                     <div class="news-card">
-                        <h3>Időzítő képernyő és nyilvános képernyő <span class="feature-badge new">NUOVO</span></h3>
+                        <h3>Időzítő képernyő és Nyilvános képernyő <span class="feature-badge new">ÚJ</span></h3>
                         <p>
-                            A kijelzőket szétválasztottuk: az Időzítő képernyő a vezetőé, a Nyilvános képernyő a teremé.
+                            A megjelenítések különváltak: az Időzítő képernyő a programot vezetőknek, a Nyilvános képernyő a teremnek szól.
                         </p>
                         <ul>
-                            <li>Induljon kész Időzítő képernyő-presetekből.</li>
-                            <li>Szerkessze az elrendezést, a rétegeket, a színeket, a háttereket, a logót, az órát és a szövegeket a szerkesztővel.</li>
-                            <li>Képek, PDF, videók és vizuális tartalmak megjelenítése a nyilvános képernyőn.</li>
-                            <li>Tartsa elkülönítve az összejövetelt vezető személy számára látható időzítőt a nyilvánosan megjelenített tartalomtól.</li>
-                            <li>Jobban helyreállítja a képernyőn kívüli ablakokat és a megváltozott monitorkonfigurációkat.</li>
+                            <li>Indulj az Időzítő képernyő kész sablonjaiból.</li>
+                            <li>A szerkesztővel módosítsd az elrendezést, rétegeket, színeket, háttereket, logót, órát és szövegeket.</li>
+                            <li>Jeleníts meg képeket, PDF-eket, videókat és más vizuális tartalmakat a Nyilvános képernyőn.</li>
+                            <li>Tartsd külön a levezetőnek látható időzítőt és a közönségnek megjelenített tartalmakat.</li>
+                            <li>Könnyebben hozhatod vissza a képernyőn kívülre került ablakokat, és helyreállíthatod az elrendezést a monitorok megváltoztatása után.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Gyülekezetek, profilok és biztonsági másolatok <span class="feature-badge new">NUOVO</span></h3>
+                        <h3>Gyülekezetek, profilok és biztonsági mentés <span class="feature-badge new">ÚJ</span></h3>
                         <p>
-                            A gyülekezeti profilok elkerülik a JW Time újrakonfigurálását, ha az alkalmazást különböző környezetekben használják.
+                            A gyülekezeti profilokkal elkerülhető, hogy a JW Time-ot minden alkalommal újra be kelljen állítani, amikor más környezetben használod.
                         </p>
                         <ul>
-                            <li>Tartsa külön a nyelvet, a témát, az interfész léptékét, a képernyőket és az ablakokat.</li>
-                            <li>Különféle konfigurációk mentése a webszerverhez, a felvételhez, a médiához és az elrendezéshez.</li>
-                            <li>Profilok importálása, exportálása és másolása hasonló konfigurációk elkészítéséhez.</li>
-                            <li>Vigye át a beállításokat egy másik számítógépre teljesebb biztonsági mentéssel.</li>
-                            <li>A meglévő beállítások átkerülnek az első profilba.</li>
+                            <li>Külön tárolhatod a nyelv, a téma, a felület méretezése, a képernyők és az ablakok beállításait.</li>
+                            <li>Eltérő beállításokat menthetsz a Webkiszolgálóhoz, a felvételhez, a médiához és az elrendezéshez.</li>
+                            <li>Profilokat importálhatsz, exportálhatsz és másolhatsz hasonló beállítások előkészítéséhez.</li>
+                            <li>Teljesebb biztonsági mentésekkel viheted át a beállításokat egy másik számítógépre.</li>
+                            <li>A meglévő beállítások az első profilba kerülnek át.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Webszerver és távoli vezérlés <span class="feature-badge new">NUOVO</span></h3>
+                        <h3>Webkiszolgáló és távvezérlés <span class="feature-badge new">ÚJ</span></h3>
                         <p>
-                            A webszerver csak a program megtekintésére, illetve jogosultság esetén a böngészőből történő beavatkozásra használható.
+                            A Webkiszolgáló használható csupán a program megtekintésére, vagy megfelelő jogosultsággal a böngészőből végzett módosításokra is.
                         </p>
                         <ul>
-                            <li>Nyissa meg a Web Monitort telefonjáról, táblagépéről vagy más, ugyanabban a hálózatban lévő számítógépéről.</li>
-                            <li>A QR használatával gyorsabban elérheti a webszerver címét.</li>
-                            <li>Kövesse az időzítőt, a programot és a becsült befejezési időt valós időben.</li>
-                            <li>A Controller szerepkörrel elindíthatod, leállíthatod, a következő részre léphetsz, és megváltoztathatod a programban elérhető értékeket.</li>
-                            <li>Védje meg a szerkesztőt, a vezérlőt és a távoli hozzáférést a PIN segítségével, amikor szüksége van rá.</li>
+                            <li>Nyisd meg a Webmonitort az ugyanahhoz a hálózathoz csatlakozó telefonról, táblagépről vagy másik számítógépről.</li>
+                            <li>A QR-kóddal gyorsabban megnyithatod a Webkiszolgáló címét.</li>
+                            <li>Valós időben követheted az időzítőt, a programot és a várható befejezési időpontot.</li>
+                            <li>A Vezérlő szerepkörrel elindíthatod és leállíthatod az időzítőt, a következő részre léphetsz, és módosíthatod az ütemterv erre alkalmas értékeit.</li>
+                            <li>Szükség esetén védd PIN-kóddal a Szerkesztő és a Vezérlő szerepkört, valamint a távoli hozzáférést.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Felvétel és hang <span class="feature-badge improved">MIGLIORATO</span></h3>
+                        <h3>Felvétel és hang <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <p>
-                            A felvételt jobban hozzáigazították az összejövetel aktuális folyamatához, ahol a szünetek, folytatások és gyors ellenőrzések hasznosak lehetnek.
+                            A felvételkészítés jobban igazodik az összejövetel tényleges menetéhez, amely során szünetekre, folytatásra és gyors ellenőrzésekre lehet szükség.
                         </p>
                         <ul>
-                            <li>Közvetlenül kezelheti a szüneteltetést és a felvétel folytatását.</li>
-                            <li>Jobban vezérelheti a konfigurált audioeszközöket.</li>
-                            <li>Hasznos információkat talál a REC gombról és a hangszintekről.</li>
-                            <li>Integrálja a felvételt, a médiát és az időzítőt a szükségtelen panelek kinyitása nélkül.</li>
+                            <li>Közvetlenebbül kezelheted a felvétel szüneteltetését és folytatását.</li>
+                            <li>Könnyebben ellenőrizheted a beállított hangeszközöket.</li>
+                            <li>Hasznos információkat láthatsz a REC gombon és a hangszintjelzőkön.</li>
+                            <li>Együtt használhatod a felvételt, a médiát és az időzítőt, felesleges panelek megnyitása nélkül.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Beállítások, indítási varázsló és felület <span class="feature-badge improved">MIGLIORATO</span></h3>
+                        <h3>Beállítások, kezdeti beállítóvarázsló és felület <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <p>
-                            A beállítások terület szerint át vannak rendezve, és az indítási varázsló segít a lényeges részek konfigurálásában.
+                            A beállítások témakörök szerint rendezve jelennek meg, a kezdeti beállítóvarázsló pedig segít a legfontosabb funkciók beállításában.
                         </p>
                         <ul>
-                            <li>Konfigurálja a nyelvet, a kijelzőket, a szervert, a biztonsági mentést és a fő beállításokat az első rendszerindítás során.</li>
-                            <li>Könnyebben megtalálhatja a program témáját, interfész skáláját és nyelvét.</li>
-                            <li>Használjon külön beállítási paneleket a Média, a Zoom, a Webszerver, a Felvételek és a Biztonsági másolatok számára.</li>
-                            <li>Tekintse meg az Újdonságok ablakot az alkalmazáson belül még az első indítás után is.</li>
+                            <li>Az első indításkor beállíthatod a nyelvet, a képernyőket, a kiszolgálót, a biztonsági mentést és a főbb opciókat.</li>
+                            <li>Könnyebben megtalálhatod a témát, a felület méretezését és a program nyelvét.</li>
+                            <li>Külön beállítási panelek állnak rendelkezésre a Média, a Zoom, a Webkiszolgáló, a Felvételek és a Biztonsági mentés számára.</li>
+                            <li>Az Újdonságok ablakot az első indítás után is megnyithatod az alkalmazásban.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Stabilitás és javítások <span class="feature-badge fixed">CORRETTO</span></h3>
+                        <h3>Stabilitás és javítások <span class="feature-badge fixed">JAVÍTVA</span></h3>
                         <p>
-                            Sok javítás a heti használat során előforduló gyakorlati helyzetekre vonatkozik.
+                            Számos javítás a heti használat során előforduló gyakorlati helyzeteket érinti.
                         </p>
                         <ul>
-                            <li>Jobban megjegyezhető ablakok és megbízhatóbb helyreállítás a monitor módosítása után.</li>
-                            <li>Tisztább alkalmazás bezárása, még akkor is, ha a szerverek, a média és a képernyők nyitva vannak.</li>
-                            <li>A nyilvános képernyő, a webszerver, a média és a felvétel stabilabb kezelése.</li>
-                            <li>Továbbfejlesztett letöltések, média-gyorsítótár, helyi elérési utak és ideiglenes fájlok.</li>
-                            <li>Következetesebb alkalmazásállapotok a hetek, nyelvek, gyülekezetek vagy programok módosításakor.</li>
+                            <li>Az alkalmazás pontosabban megjegyzi az ablakok helyét, és megbízhatóbban állítja helyre az elrendezést a monitorok megváltoztatása után.</li>
+                            <li>Rendezettebb az alkalmazás bezárása akkor is, ha a kiszolgáló, a média és több képernyő is nyitva van.</li>
+                            <li>Stabilabb a Nyilvános képernyő, a Webkiszolgáló, a média és a felvétel kezelése.</li>
+                            <li>Javult a letöltések, a média gyorsítótára, a helyi elérési utak és az ideiglenes fájlok kezelése.</li>
+                            <li>Következetesebb az alkalmazás állapota a hét, a nyelv, a gyülekezet vagy a program váltásakor.</li>
                         </ul>
                     </div>
                 </div>
@@ -424,93 +450,93 @@
         <!-- Versione 2.1.0 -->
         <article class="news-item">
             <div class="news-header">
-                <h2 class="news-version">2.1.0 verzió</h2>
+                <h2 class="news-version">2.1.0-s verzió</h2>
             </div>
 
             <div class="news-content">
                 <p style="font-weight: 700; margin-bottom: var(--spacing-sm);">
-                    MEGOLDÁS MINDEN GYÜLEKEZETE SZÁMÁRA, AMELYEK NEM TUDJÁK LETÖLTENI A PROGRAMOKAT.
+                    MEGOLDÁS MINDEN OLYAN GYÜLEKEZET SZÁMÁRA, AMELY NEM TUDTA LETÖLTENI A PROGRAMOKAT.
                 </p>
                 <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
-                    Mindig elérhető programok, új letöltési lehetőségekkel.
+                    A programok mindig elérhetők, új letöltési lehetőségekkel.
                 </p>
 
                 <div class="highlight-box">
                 <details>
                 <summary style="cursor: pointer; font-weight: bold;">
-                <h3 style="display: inline; margin: 0;">⚠️ Problémák vannak a webszerverrel?</h3>
+                <h3 style="display: inline; margin: 0;">⚠️ Gond van a Webkiszolgálóval?</h3>
                 </summary>
                 <div style="margin-top: 15px;">
                 <p style="font-weight: bold; margin-bottom: 15px;">
-                FIGYELMEZTETÉS: A folytatás előtt készítsen biztonsági másolatot az alkalmazásról, mert el kell távolítania.
+                FIGYELEM: Mielőtt folytatnád, készíts biztonsági mentést az alkalmazásról, mert el kell távolítanod.
                 </p>
                 <p>
-                Egyes felhasználók, akik a korábbi verziókra frissítenek, problémákat tapasztalhatnak a funkcióval kapcsolatban <strong>Webszerver</strong>. Ha a webszerver nem válaszol, kövesse az alábbi lépéseket a tűzfalszabályok megtisztításához:
+                A korábbi verziókról frissítő felhasználók egy részénél gond lehet a következő funkcióval: <strong>Webkiszolgáló</strong>. Ha a Webkiszolgáló nem válaszol, a következő lépésekkel törölheted a tűzfalszabályokat:
                 </p>
-                <p><strong>Megoldás (csak egyszer kell végrehajtani):</strong></p>
+                <p><strong>Megoldás (csak egyszer kell elvégezni):</strong></p>
                 <ol style="margin-left: 20px; margin-bottom: 10px;">
-                <li>Nyomja meg <strong>Indítás</strong> és keressen rá: "Windows Defender Firewall with Advanced Security". Nyissa ki.</li>
-                <li>A bal oldalon kattintson a gombra <strong>Bejövő csatlakozási szabályok</strong>.</li>
-                <li>Keresse meg a listában azokat a bejegyzéseket, amelyek tartalmazzák <strong>JWTime</strong>.</li>
-                <li>Törölje mindet (jobb klikk a szabályra → Törlés).</li>
+                <li>Nyisd meg a <strong>Start menüt</strong>, majd keress rá a „Fokozott biztonságú Windows Defender tűzfal” kifejezésre, és nyisd meg.</li>
+                <li>A bal oldalon kattints erre: <strong>Bejövő szabályok</strong>.</li>
+                <li>Keresd meg a listában azokat a bejegyzéseket, amelyek tartalmazzák ezt: <strong>JWTime</strong>.</li>
+                <li>Töröld mindegyiket (jobb gombbal kattints a szabályra → Törlés).</li>
                 </ol>
                 <p>
-                A szabályok törlése után telepítse újra a JWTime-ot, és töltse be újra a beállításokat. Ezután próbálja meg használni a WEB Monitort.
-                <br><em>Ha ezt a műveletet végrehajtotta, többé nem szükséges megismételni.</em>
+                A szabályok törlése után telepítsd újra a JW Time-ot, és töltsd vissza a beállításokat. Ezután próbáld használni a Webmonitort.
+                <br><em>Ezt a műveletet csak egyszer kell elvégezni, utána nem szükséges megismételni.</em>
                 </p>
                 </div>
                 </details>
                 </div>
                 <div class="news-cards-grid">
                     <div class="news-card">
-                        <h3>Automatikus alternatív letöltés <span class="feature-badge new">NUOVO</span></h3>
+                        <h3>Automatikus alternatív letöltés <span class="feature-badge new">ÚJ</span></h3>
                         <p>
-                            További útvonal a heti vagy hétvégi programok letöltéséhez, ha az útválasztók vagy a tűzfalak korlátozzák.
+                            További letöltési útvonal a hétközi és hétvégi programokhoz, ha az útválasztó vagy a tűzfal korlátozza a hozzáférést.
                         </p>
                         <p>
-                            <strong>A Kapcsolatok lapon kényszerítheti a programok letöltését egy adott szerverről.</strong>
+                            <strong>A Kapcsolatok lapon azt is megadhatod, hogy a programok letöltése egy meghatározott kiszolgálóról történjen.</strong>
                         </p>
                         <p>
-                            <strong>Megjegyzés:</strong> a második szervernek csak 12 hét a memóriája.
+                            <strong>Megjegyzés:</strong> a második kiszolgáló csak 12 hét programját tárolja.
                         </p>
                         <p>
-                            <em>Köszönet Maurónak, hogy értékes támogatást nyújtott a WOL egyes router-konfigurációk által okozott csatlakozási problémák elemzéséhez.</em>
+                            <em>Köszönet Maurónak a segítségért a WOL kapcsolódási hibáinak elemzésében, amelyeket az útválasztók egyes beállításai okoztak.</em>
                         </p>
                     </div>
 
                     <div class="news-card">
-                        <h3>Továbbfejlesztett webfigyelő <span class="feature-badge new">NUOVO</span></h3>
+                        <h3>Továbbfejlesztett Webmonitor <span class="feature-badge new">ÚJ</span></h3>
                         <ul>
-                            <li>Dalok megtekintése és üzenetek küldése a képernyőn részleges vagy teljes képernyős módban.</li>
-                            <li>Automatikus újracsatlakozás megszakadás esetén és képernyővédő a csatlakoztatott kijelző védelmére.</li>
+                            <li>Énekek megjelenítése és üzenetek küldése a képernyő egy részére vagy a teljes képernyőre.</li>
+                            <li>Automatikus újracsatlakozás a kapcsolat megszakadása után, valamint képernyőkímélő a csatlakoztatott kijelző védelmére.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Felvétel szüneteltetése/folytatása gomb <span class="feature-badge improved">MIGLIORATO</span></h3>
+                        <h3>Szünet/Folytatás gomb a felvételnél <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <p>
-                           Mostantól szüneteltetheti a felvételt, és később folytathatja, miközben egyetlen fájlt tárol. Ideális bizonyos időpontok, például imák kizárására, vagy váratlan megszakítások kezelésére.
+                           Most szüneteltetheted a felvételt, és később folytathatod úgy, hogy egyetlen fájl maradjon. Így kihagyhatsz bizonyos részeket, például az imákat, vagy kezelheted a váratlan megszakításokat.
                         </p>
                     </div>
 
                     <div class="news-card">
-                        <h3>Képernyő- és ablakkezelés <span class="feature-badge improved">MIGLIORATO</span></h3>
+                        <h3>Képernyők és ablakok kezelése <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <p>
-                            A teljes képernyős ablakok (Időzítő képernyő és Összejövetel indítása) továbbfejlesztett kezelése. Mostantól a rendszer megakadályozza a véletlen átfedéseket a fő interfészen, még a külső monitor hirtelen lekapcsolása esetén is, mindig garantálva az alkalmazás teljes irányítását.
+                            Javult a teljes képernyős ablakok kezelése (Időzítő képernyő és Összejövetel kezdete). A rendszer most megakadályozza, hogy véletlenül eltakarják a fő felületet, még a külső monitor hirtelen lecsatlakoztatásakor is, így mindig teljesen kézben tarthatod az alkalmazás vezérlését.
                         </p>
                     </div>
 
                     <div class="news-card">
-                        <h3>Továbbfejlesztett diagnosztika <span class="feature-badge improved">MIGLIORATO</span></h3>
+                        <h3>Diagnosztika <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <p>
-                            Kapcsolódási teszt hasznosabb adatokkal és tisztább hibaüzenetekkel, amikor az online programok letöltése sikertelen.
+                            A kapcsolatteszt több hasznos adatot és világosabb hibaüzeneteket ad, ha nem sikerül letölteni az online programokat.
                         </p>
                     </div>
 
                     <div class="news-card">
-                        <h3>Különféle fejlesztések és hibajavítások</h3>
+                        <h3>További fejlesztések és hibajavítások</h3>
                         <p>
-                            Általános optimalizálás, kozmetikai fejlesztések és kisebb javítások a stabilitás és az áttekinthetőség érdekében.
+                            Általános optimalizálás, megjelenésbeli fejlesztések és kisebb javítások a stabilabb és áttekinthetőbb működésért.
                         </p>
                     </div>
                 </div>
@@ -520,18 +546,18 @@
         <!-- Versione 2.0.0 -->
         <article class="news-item">
             <div class="news-header">
-                <h2 class="news-version">2.0.0 verzió</h2>
+                <h2 class="news-version">2.0.0-s verzió</h2>
             </div>
 
             <div class="news-content">
                 <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
-                    Teljesen felújított verzió fejlett összejövetel-kezelési funkciókkal.
+                    Teljesen megújult verzió az összejövetelek kezelését segítő fejlett funkciókkal.
                 </p>
 
                 <div class="highlight-box">
-                    <h3>⚠️ Biztonsági tanácsok</h3>
+                    <h3>⚠️ Javaslat a biztonsági mentéshez</h3>
                     <p>
-                        Ezzel a verzióval számos olyan új lehetőség került hozzáadásra, amelyek nem szerepelnek a régi biztonsági mentésekben: az új mentési formátum <strong>.jwtimesettings</strong>, de továbbra is feltölthet régi biztonsági mentési fájlokat.json formátumban is. A 2.0-s verzió új beállításainak konfigurálása után célszerű egy új mentést is készíteni.jwtimesettings formátumban, így az összes új opció is eltárolódik.
+                        Ez a verzió számos olyan új beállítást tartalmaz, amely a régi biztonsági mentésekben még nem szerepel. Az új mentési formátum: <strong>.jwtimesettings</strong>. A régi, .json formátumú biztonsági mentéseket továbbra is betöltheted. Miután megadtad a 2.0-s verzió új beállításait, érdemes új, .jwtimesettings formátumú biztonsági mentést készíteni, hogy minden új opció is bekerüljön.
                     </p>
                 </div>
 
@@ -539,113 +565,113 @@
                 <div class="news-cards-grid">
                     <!-- Card 1: Lingua Portoghese -->
                     <div class="news-card">
-                        <h3>Portugál nyelv hozzáadva (Brazília) <span class="feature-badge new">NUOVO</span></h3>
+                        <h3>Portugál (Brazília) nyelv hozzáadása <span class="feature-badge new">ÚJ</span></h3>
                         <p>
-                            A portugál (Brazília) nyelv hozzáadásra került, amely a Beállítások menüből választható.
+                            Elérhetővé vált a portugál (Brazília) nyelv, amelyet a Beállítások menüből választhatsz ki.
                         </p>
                     </div>
 
                     <!-- Card 2: Registrazione -->
                     <div class="news-card">
-                        <h3>Az összejövetelek rögzítése <span class="feature-badge new">NUOVO</span></h3>
+                        <h3>Összejövetelek felvétele <span class="feature-badge new">ÚJ</span></h3>
                         <p>
-                            A 2.0-s verzió új összejövetel-hangrögzítési funkciót vezet be.
+                            A 2.0-s verzió új funkcióval bővült az összejövetelek hangfelvételéhez.
                         </p>
-                        <p><strong>Hol van:</strong></p>
+                        <p><strong>Hol találod:</strong></p>
                         <ul>
-                            <li>Beállítások ablak: új lap <strong>"Regisztráció"</strong></li>
-                            <li>Főablak: új gomb <strong>REC</strong></li>
+                            <li>A Beállítások ablak új lapja: <strong>„Felvétel”</strong></li>
+                            <li>Új gomb a főablakban: <strong>REC</strong></li>
                         </ul>
-                        <p><strong>Főbb jellemzők:</strong></p>
+                        <p><strong>Fő funkciók:</strong></p>
                         <ul>
-                            <li>Válassza ki a célmappát</li>
-                            <li>Felvételi teszt</li>
-                            <li>Mikrofon és PC hangerő beállítása</li>
-                            <li>Automatikus "behúzás" funkció</li>
-                            <li>Tér- és fájlstatisztika</li>
-                            <li>Kézi vezérlés REC gombbal</li>
+                            <li>Célmappa kiválasztása</li>
+                            <li>Felvétel tesztelése</li>
+                            <li>A mikrofon és a számítógép hangerejének beállítása</li>
+                            <li>Automatikus halkítás („ducking”)</li>
+                            <li>Tárhely- és fájlstatisztikák</li>
+                            <li>Kézi vezérlés a REC gombbal</li>
                         </ul>
                     </div>
 
                     <!-- Card 3: Backup OFFLINE -->
                     <div class="news-card">
-                        <h3>Biztonsági mentés OFFLINE módhoz <span class="feature-badge new">NUOVO</span></h3>
-                        <p><strong>A heti programok automatikus mentése:</strong></p>
+                        <h3>Biztonsági mentés az OFFLINE használathoz <span class="feature-badge new">ÚJ</span></h3>
+                        <p><strong>A heti programok automatikus biztonsági mentése:</strong></p>
                         <ul>
-                            <li>Akár 12 hétig automatikusan tárolva</li>
-                            <li>Programhelyreállítás kapcsolat nélkül is</li>
-                            <li>A háttérben fut</li>
+                            <li>Legfeljebb 12 hét automatikus tárolása</li>
+                            <li>A program internetkapcsolat nélkül is elérhető</li>
+                            <li>A háttérben működik</li>
                         </ul>
-                        <p><strong>OFFLINE használatra exportált biztonsági másolatok:</strong></p>
+                        <p><strong>Exportált biztonsági mentések OFFLINE használatra:</strong></p>
                         <ul>
                             <li>Programcsomagok kézi exportálása</li>
-                            <li>Átvihető más számítógépekre internet nélkül</li>
-                            <li>Ideális olyan helyiségben lévő számítógépekhez, amelyek nem csatlakoznak a hálózathoz</li>
+                            <li>Internet nélküli számítógépekre is átvihetők</li>
+                            <li>Hasznos a teremben használt, hálózathoz nem csatlakozó számítógépeken</li>
                         </ul>
-                        <p><strong>Többnyelvű kezelés:</strong></p>
+                        <p><strong>Több nyelv kezelése:</strong></p>
                         <ul>
-                            <li>Külön biztonsági mentések minden nyelvhez (IT, EN, ES, DE, pt_BR)</li>
-                            <li>Nincs átfedés a különböző nyelvek között</li>
+                            <li>Nyelvenként külön biztonsági mentések (IT, EN, ES, DE, pt_BR)</li>
+                            <li>A különböző nyelvek nem keverednek</li>
                         </ul>
                     </div>
 
                     <!-- Card 4: Connessione e Log -->
                     <div class="news-card">
-                        <h3>Kapcsolat, webszerver és napló <span class="feature-badge improved">MIGLIORATO</span></h3>
-                        <p><strong>Speciális kapcsolatteszt:</strong></p>
+                        <h3>Kapcsolat, Webkiszolgáló és naplók <span class="feature-badge improved">FEJLESZTVE</span></h3>
+                        <p><strong>Részletes kapcsolatteszt:</strong></p>
                         <ul>
-                            <li>Ellenőrizze az internetkapcsolatot és a szükséges oldalakat</li>
-                            <li>Ellenőrizze a HTTPS és a tanúsítványokat</li>
-                            <li>Ellenőrizze a rendszerproxyt</li>
-                            <li>Időszinkronizálás vezérlése</li>
-                            <li>Mappaírási teszt (napló, gyorsítótár, biztonsági mentés)</li>
+                            <li>Az internetkapcsolat és a szükséges webhelyek ellenőrzése</li>
+                            <li>A HTTPS és a tanúsítványok ellenőrzése</li>
+                            <li>A rendszer proxybeállításainak ellenőrzése</li>
+                            <li>Az időszinkronizálás ellenőrzése</li>
+                            <li>A mappák írhatóságának tesztelése (napló, gyorsítótár, biztonsági mentés)</li>
                         </ul>
                         <p><strong>Továbbfejlesztett naplók:</strong></p>
                         <ul>
                             <li>A naplómappa közvetlen megnyitása a beállításokból</li>
                             <li>Világosabb és hasznosabb üzenetek</li>
                         </ul>
-                        <p><strong>Webszerver oldal:</strong></p>
+                        <p><strong>Webkiszolgáló-oldal:</strong></p>
                         <ul>
-                            <li>Világos/sötét téma támogatása</li>
+                            <li>Világos és sötét téma támogatása</li>
                         </ul>
                     </div>
 
                     <!-- Card 5: Elenchi Manuali -->
                     <div class="news-card">
-                        <h3>Kézi listák mentése <span class="feature-badge new">NUOVO</span></h3>
+                        <h3>Kézi listák mentése <span class="feature-badge new">ÚJ</span></h3>
                         <p>
-                            Ha megnyomja a "Kézi" gombot a Programok lapon, két új gomb jelenik meg:
+                            Amikor a Programok lapon a „Kézi” gombra kattintasz, most két új gomb jelenik meg:
                         </p>
                         <ul>
-                            <li><strong>"Kézi lista mentése"</strong> - Mentse el egyéni listáját</li>
-                            <li><strong>"Kézi lista betöltése"</strong> - Mentett lista előhívása</li>
+                            <li><strong>„Kézi lista mentése”</strong> – Elmenti az egyéni listádat</li>
+                            <li><strong>„Kézi lista betöltése”</strong> – Betölt egy korábban mentett listát</li>
                         </ul>
                         <p><strong>Előnyök:</strong></p>
                         <ul>
-                            <li>Teljesen testreszabott listák létrehozása</li>
-                            <li>Mentés azonosító névvel</li>
-                            <li>Visszahívás anélkül, hogy újragépelne</li>
-                            <li>A gombok eltűnnek, ha visszatér a Hétközi/Hétvége menühöz</li>
+                            <li>Teljesen egyéni listákat készíthetsz</li>
+                            <li>Könnyen felismerhető néven mentheted őket</li>
+                            <li>Újabb begépelés nélkül betöltheted őket</li>
+                            <li>A gombok eltűnnek, amikor visszaváltasz a Hétközi vagy a Hétvége módra</li>
                         </ul>
                     </div>
 
                     <!-- Card 6: Tema Chiaro -->
                     <div class="news-card">
-                        <h3>Új fény téma <span class="feature-badge improved">MIGLIORATO</span></h3>
+                        <h3>Új világos téma <span class="feature-badge improved">FEJLESZTVE</span></h3>
                         <p>
-                            Bemutatták az új világos témát, amely teljes egészében a 2.0-s verzióhoz került.
+                            A 2.0-s verzióban teljeskörűen elérhetővé vált az új világos téma.
                         </p>
                         <p><strong>A világos téma fejlesztései:</strong></p>
                         <ul>
-                            <li>Olvashatóbb színek a keresztény élethez és gyakorlatokhoz</li>
-                            <li>Nyilvánvalóbb cellakiválasztás</li>
-                            <li>Javított szövegszínek a táblázatban és az aktív kijelzőn</li>
-                            <li>Javítva az előadó énekéhez kapcsolódó felugró ablak hibája</li>
+                            <li>Jobban olvasható színek a Keresztényi életünk és a Fejlődjünk a szolgálatban részeknél</li>
+                            <li>Jobban látható cellakijelölés</li>
+                            <li>Javított szövegszínek a táblázatban és az aktív rész kijelzőjén</li>
+                            <li>Javítva az előadó énekének felugró ablakában jelentkező hiba</li>
                         </ul>
-                        <p><strong>Általános interfész:</strong></p>
+                        <p><strong>A felület általános fejlesztései:</strong></p>
                         <ul>
-                            <li>Javítások az áttekinthetőség érdekében</li>
+                            <li>Áttekinthetőbb megjelenés</li>
                             <li>Egységesebb és következetesebb kialakítás</li>
                         </ul>
                     </div>
@@ -660,29 +686,29 @@
                 <span class="news-date">Fontos frissítés</span>
             </div>
             <div class="news-content">
-                <h3>Adaptív Őrtorony-tanulmány</h3>
+                <h3>Adaptív Őrtorony-tanulmányozás</h3>
                 <p>
-                    Az alkalmazás automatikusan beállítja az Őrtorony-tanulmányozás időtartamát, hogy segítsen az összejövetelt a tervezett időben befejezni. Ez a funkció innen aktiválható <strong>Általános beállítások</strong>.
+                    Az alkalmazás automatikusan igazítja az Őrtorony-tanulmányozás időtartamát, hogy az összejövetel a tervezett időpontban érjen véget. A funkció itt kapcsolható be: <strong>Általános beállítások</strong>.
                 </p>
 
-                <h3>Időeltolás jelző</h3>
+                <h3>Időeltérés-jelző</h3>
                 <p>
-                    Valós idejű jelzőrendszer, amely megmutatja, hogy az összejövetel:
+                    Valós idejű jelzés, amely mutatja, hogyan halad az összejövetel:
                 </p>
                 <ul>
-                    <li><strong style="color: #ef4444;">Késő (piros):</strong> Több mint 1 perc késés</li>
-                    <li><strong style="color: #fbbf24;">Késői (sárga):</strong> Akár 1 perces késés</li>
-                    <li><strong class="accent-text">Előzetesen (zöld):</strong> Az összejövetel a vártnál gyorsabban halad</li>
-                    <li><strong>Tökéletesen időben:</strong> Nem jelenik meg szín</li>
+                    <li><strong style="color: #ef4444;">Késés (piros):</strong> Több mint 1 perc késés</li>
+                    <li><strong style="color: #fbbf24;">Késés (sárga):</strong> Legfeljebb 1 perc késés</li>
+                    <li><strong class="accent-text">Előny (zöld):</strong> Az összejövetel a tervezettnél gyorsabban halad</li>
+                    <li><strong>Pontosan a tervezett idő szerint:</strong> Nem jelenik meg szín</li>
                 </ul>
-                <p>A jelző automatikusan, valós időben frissül az összejövetel során.</p>
+                <p>A jelző az összejövetel során automatikusan, valós időben frissül.</p>
 
                 <h3>Műszaki fejlesztések</h3>
                 <ul>
-                    <li>Optimalizált időzítő szinkronizálás a nagyobb pontosság érdekében</li>
-                    <li>Az Időzítő képernyő jobb stabilitása külső monitorokon</li>
-                    <li>Kisebb grafikus javítások a felületen</li>
-                    <li>Optimalizált általános teljesítmény</li>
+                    <li>Az időzítők pontosabb szinkronizálása</li>
+                    <li>Az Időzítő képernyő stabilabb működése külső monitorokon</li>
+                    <li>Kisebb grafikai javítások a felületen</li>
+                    <li>Jobb általános teljesítmény</li>
                 </ul>
             </div>
         </article>
@@ -691,30 +717,30 @@
         <article class="news-item">
             <div class="news-header">
                 <h2 class="news-version">1.8.0-s verzió</h2>
-                <span class="news-date">A funkció szüneteltetése</span>
+                <span class="news-date">Szünet funkció</span>
             </div>
             <div class="news-content">
                 <h3>Szünet funkció</h3>
                 <p>
-                    Bevezetett funkció <strong>Szünet (ZZ)</strong> , amely a ⏸ jelzés megjelenítésével szünetelteti az aktuális időzítőt. Az alkalmazás követi a „Teljes szünet/előadó kapcsolási időt”.
+                    Megjelent a <strong>Szünet (ZZ)</strong> funkció, amely szünetelteti az aktuális időzítőt, és megjeleníti a ⏸ jelzést. Az alkalmazás nyilvántartja a szünetek és az előadóváltások teljes idejét.
                 </p>
                 <p>
-                    A következőket teheti:
+                    Lehetőségek:
                 </p>
                 <ul>
-                    <li><strong>Folytatás:</strong> Ott folytatódik, ahol abbahagyta</li>
-                    <li><strong>Visszaállítás:</strong> Visszaállítja a felhalmozott technikai időt</li>
+                    <li><strong>Folytatás:</strong> Folytatás onnan, ahol az időzítő megállt</li>
+                    <li><strong>Nullázás:</strong> A szünetek és az előadóváltások összesített idejének nullázása</li>
                 </ul>
 
-                <h3>Adaptív bibliatanulmányozás</h3>
+                <h3>Adaptív Gyülekezeti bibliatanulmányozás</h3>
                 <p>
-                    Az adaptív funkció első változata, amelyet a Gyülekezeti bibliatanulmányozásra alkalmaztak. Az alkalmazás automatikusan beállítja az időtartamot, hogy tartsa a tervezett befejezési időt.
+                    Az adaptív funkció első változata a Gyülekezeti bibliatanulmányozásnál vált elérhetővé. Az alkalmazás automatikusan igazítja az időtartamot a tervezett befejezési időpont megtartásához.
                 </p>
 
                 <h3>Hibajavítások</h3>
                 <ul>
-                    <li>Javítva a szinkronizálási problémák a főképernyő és a külső monitor között</li>
-                    <li>Javult az alkalmazás általános stabilitása</li>
+                    <li>Javítva a főképernyő és a külső monitor közötti szinkronizálás hibái</li>
+                    <li>Az alkalmazás általános stabilitása javult</li>
                 </ul>
             </div>
         </article>
@@ -726,13 +752,13 @@
                 <span class="news-date">Kompatibilitási frissítés</span>
             </div>
             <div class="news-content">
-                <h3>Létrák frissítése</h3>
+                <h3>Ütemtervek frissítése</h3>
                 <p>
-                    Az Időzítő képernyő táblázattal kapcsolatos hibák javítása a hivatalos jw.org webhelyen végrehajtott változtatásokkal összhangban.
+                    Javítva az időmérő táblázat hibái a hivatalos jw.org webhely módosításaival összhangban.
                 </p>
                 <ul>
-                    <li>Frissített szinkronizálás új ütemterv-formátummal</li>
-                    <li>Kompatibilitás az összejövetelek programjai legújabb változásaival</li>
+                    <li>A szinkronizálás igazítása az ütemtervek új formátumához</li>
+                    <li>Kompatibilitás az összejöveteli programok legújabb módosításaival</li>
                     <li>Kisebb megjelenítési javítások</li>
                 </ul>
             </div>
@@ -744,14 +770,14 @@
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>Független, ingyenes és nem kereskedelmi projekt az összejövetelek időkezeléséhez.</p>
+                <p>Független, ingyenes és nem kereskedelmi célú projekt az összejövetelek időkezeléséhez.</p>
             </div>
 
             <div class="footer-section">
-                <h3>Erőforrások</h3>
+                <h3>Hasznos oldalak</h3>
                 <ul>
                     <li><a href="index.html">Kezdőlap</a></li>
-                    <li><a href="manual.html">Felhasználói kézikönyv</a></li>
+                    <li><a href="manual.html">Használati útmutató</a></li>
                     <li><a href="news.html">Újdonságok</a></li>
                     <li><a href="faq.html">GYIK</a></li>
                     <li><a href="contacts.html">Kapcsolat</a></li>
@@ -759,19 +785,20 @@
             </div>
 
             <div class="footer-section">
-                <h3>Információ</h3>
+                <h3>Információk</h3>
                 <ul>
-                    <li><a href="privacy-policy.html">Adatvédelmi szabályzat</a></li>
+                    <li><a href="privacy-policy.html">Adatvédelmi tájékoztató</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>© 2025-2026 JW Time - Önkéntesek által létrehozott független, ingyenes és nem kereskedelmi projekt</p>
+            <p>© 2025-2026 JW Time - Önkéntesek által készített, független, ingyenes és nem kereskedelmi célú projekt</p>
         </div>
     </footer>
 
     <!-- JavaScript -->
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

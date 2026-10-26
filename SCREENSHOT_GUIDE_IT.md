@@ -146,3 +146,47 @@ Verifiche e limiti della sessione sono registrati in
 `diagnostica/timer-manuale-it-450-20261023/revisione-sito-italiano.json` nel repository dell'app.
 Un'esecuzione ha prodotto i sei PNG dei pannelli/lingue ma è terminata con codice 1: non viene
 registrata come cattura riuscita; rapporto e profilo minimo restano disponibili per diagnosi.
+
+
+## Edizione multilingue 4.5.0
+
+Le lingue EN, ES, DE, NL, FR, PT_BR, HU, PL, TL e JA usano le stesse ricette con `--languages` e stringhe dimostrative esplicite per lingua. Usare `python -X utf8 -B` e `PYTHONUTF8=1` anche nel processo chiamante: l’output ungherese o giapponese non è rappresentabile nella code page Windows 1252.
+
+I 19 asset timer usano scala 1. Le cornici dei valori Fine prevista/Scostamento e Pause sono ricavate dalle metriche del pittore reale, per includere etichette lunghe e AM/PM. Cambiano soltanto cornici, marcatori e zone di sfocatura; i comandi non vengono ricostruiti. La versione italiana approvata conserva la propria ricetta.
+
+I 27 asset Impostazioni/funzioni e i cinque asset Media/Schermo Pubblico usano scala 1.5. Per le lingue estere la finestra Media viene acquisita dal widget reale con la settimana dimostrativa 18–24 maggio 2026, alla dimensione 812 × 2248, per mostrare anche l’ultimo cantico e il pannello musica. La schermata italiana resta quella del 19–25 ottobre fornita dall’utente. Il generatore individua le miniature dai widget e le sfoca; limita la sfocatura all’area effettivamente visibile per non coprire il pannello musica sovrapposto. I riferimenti 1–4 conservano i colori del manuale. Il segnaposto LOGO mantiene 84 × 84 pixel.
+
+Le didascalie, gli attributi alt e le etichette di ingrandimento devono indicare la settimana realmente illustrata: maggio nelle catture localizzate, ottobre nella schermata italiana conservata. La differenza dei dati dimostrativi è documentata nelle ricevute di revisione contestuale. Il pannello musica illustra la modalità post-adunanza, con il titolo tradotto già presente nell’app; non confonderlo con la modalità pre-adunanza.
+
+I marcatori del timer seguono la geometria reale anche quando le etichette tradotte sono più lunghe: 3 si trova nello spazio tra fine prevista e scostamento, 4 accanto alla cornice delle pause. Il marcatore 2 resta nella colonna del titolo e non copre la durata. Sono modifiche alle annotazioni, non ai controlli dell’app.
+
+Gli ID aggiunti sono `media_overview_450`, `media_music_450`, `public_yeartext_450`, `public_countdown_450` e `public_message_450`. Lo Schermo Pubblico usa le scritture dell’anno già presenti nelle fonti dell’app per ciascuna lingua.
+
+Per il Monitor Web, avviare dal repository dell’app:
+
+```powershell
+.\.venv-pyside6\Scripts\python.exe -X utf8 -B -m tools.website_screenshots.web_preview --language en --port 8768
+```
+
+In un secondo terminale, con Node e Playwright disponibili, eseguire `tools/website_screenshots/web_capture.cjs` passando URL locale, cartella immagini della lingua e percorso del rapporto esterno. Il percorso attraversa i controlli reali: accesso Controllo, vista Programma, vista affiancata, richiesta Presentatore e assegnazione, autorizzazione e condivisione QR. Produce cinque immagini; la selezione dei tre contenuti richiede 1100 × 1040 pixel, le altre viste desktop 1100 × 860 e quelle telefoniche 390 × 844. Arrestare il server dimostrativo prima di avviare un’altra lingua, così non restano richieste della precedente cattura.
+
+`feature_browser` resta una cattura nativa separata con desktop concordato. Tutte le altre catture si eseguono fuori schermo. Dopo la rigenerazione aggiornare gli attributi numerici width/height degli HTML alle dimensioni reali, conservando testi alternativi e riferimenti.
+
+La revisione del sito si verifica con `tools/add_language.py --certify --language all --surface website` dal repository dell’app. Richiede ricevute semantiche correnti e trap-test ciechi, oltre ai controlli strutturali; non certifica l’app, il pacchetto MSIX o i testi Store. Le vecchie ricevute del sito vengono ritirate soltanto dopo la revisione completa del nuovo contenuto, preservando in quelle miste le altre superfici.
+
+Gli screenshot sostituiti senza lettori vengono rimossi. Restano le immagini storiche delle Novità e gli asset ancora letti dai generatori Store/sfondi: questi ultimi non vanno eliminati soltanto perché non compaiono nel manuale corrente.
+
+### Controlli dopo una correzione linguistica
+
+Il campo dimostrativo dell'indirizzo Server usa la traduzione del contesto
+`SettingsDialog`; si sostituisce solo l'indirizzo con quello dimostrativo. Non inserire
+etichette italiane nel generatore. Anche i titoli della musica nel manifest sono testo
+da revisionare nella lingua target, indipendentemente dai TS.
+
+I ritagli dei livelli e delle trasformazioni dell'editor includono i widget indicati
+da `include_widgets`: il runner estende il ritaglio concordato alle geometrie reali
+dei pulsanti e dei quattro campi, tenendo conto della scala. Se un controllo è fuori
+dall'immagine completa la cattura fallisce; non si deve accettare un campo tagliato.
+Dopo una modifica a questi helper verificare i consumatori interessati nelle altre
+lingue, non solo la prima immagine che mostrava il difetto, e aggiornare width/height
+negli HTML alle dimensioni effettive.

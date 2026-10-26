@@ -3,106 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A JW Time adatvédelmi szabályzata - Helyi adatok, kapcsolatok és felhasználói vezérlés">
-    <title>Adatvédelmi irányelvek - JW Time</title>
+    <meta name="description" content="A JW Time adatvédelmi tájékoztatója – Helyi adatok, kapcsolatok és felhasználói felügyelet">
+    <title>Adatvédelmi tájékoztató - JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
-    <header class="header">
+<body class="site-it">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Time logó" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="A webhely oldalai">
                 <a href="index.html">Kezdőlap</a>
                 <a href="manual.html">Kézikönyv</a>
                 <a href="news.html">Újdonságok</a>
                 <a href="faq.html">GYIK</a>
                 <a href="contacts.html">Kapcsolat</a>
-
-                                                                                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Magyar</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/privacy-policy.html" data-lang="it">Italiano</a>
+                <details class="site-language"><summary>Magyar</summary>
+                    <div class="site-language-list">
                         <a href="../en/privacy-policy.html" data-lang="en">English</a>
                         <a href="../es/privacy-policy.html" data-lang="es">Español</a>
                         <a href="../de/privacy-policy.html" data-lang="de">Deutsch</a>
                         <a href="../nl/privacy-policy.html" data-lang="nl">Nederlands</a>
                         <a href="../fr/privacy-policy.html" data-lang="fr">Français</a>
                         <a href="../pt_BR/privacy-policy.html" data-lang="pt_BR">Português (Brasil)</a>
+                        <a href="../it/privacy-policy.html" data-lang="it">Italiano</a>
                         <a href="../pl/privacy-policy.html" data-lang="pl">Polski</a>
                         <a href="../tl/privacy-policy.html" data-lang="tl">Filipino</a>
                         <a href="../ja/privacy-policy.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-
-<button id="theme-toggle" class="theme-toggle" aria-label="Téma váltása">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menü</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Téma váltása"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">A webhely oldalai</h2><button class="site-button" type="button" data-close-drawer aria-label="Menü bezárása">Bezárás ×</button></div>
+    </dialog>
 
     <section class="hero">
         <div class="hero-content">
-            <h1>Adatvédelmi szabályzat</h1>
-            <p>Hogyan kezeli a JW Time a helyi adatokat, kapcsolatokat és diagnosztikát</p>
+            <h1>Adatvédelmi tájékoztató</h1>
+            <p>Hogyan kezeli a JW Time a helyi adatokat, kapcsolatokat és diagnosztikát?</p>
         </div>
     </section>
 
     <div class="container">
         <div class="content">
-            <p><strong>Utolsó frissítés: 2026. június 20</strong></p>
+            <p><strong>Utolsó frissítés: 2026. október 23.</strong></p>
         </div>
 
         <div class="content">
             <h2>1. Bevezetés</h2>
-            <p>A JW Time egy független, ingyenes és nem kereskedelmi projekt. Ez a házirend elmagyarázza, hogy milyen adatok kerülnek mentésre helyileg, milyen internetkapcsolatok hozhatók létre, és milyen ellenőrzési lehetőségei vannak a felhasználónak.</p>
-            <p>A JW Time nem gyűjt és nem küld automatikusan személyes adatokat, telemetriai adatokat, használati jelentéseket, hibajelentéseket vagy naplókat a fejlesztőnek.</p>
+            <p>A JW Time független, ingyenes és nem kereskedelmi célú projekt. Ez a tájékoztató ismerteti, milyen adatokat ment helyben, milyen internetkapcsolatokat kezdeményezhet, és mit szabályozhat a felhasználó.</p>
+            <p>A JW Time nem gyűjt és nem küld automatikusan a fejlesztőnek személyes adatokat, telemetriát, használati jelentéseket, összeomlási jelentéseket vagy naplókat.</p>
         </div>
 
         <div class="content">
-            <h2>2. Helyileg mentett adatok</h2>
-            <p>A JW Time mentheti az alkalmazásbeállításokat, gyülekezeti profilokat, programokat, importált fájlokat, média-gyorsítótárat, program-gyorsítótárat, hangfelvételeket, ha engedélyezve van, biztonsági mentéseket és műszaki naplókat a számítógépére.</p>
-            <p>Ezeket az adatokat az alkalmazás működtetésére, a beállítások karbantartására, az offline munkavégzésre és a helyi problémák diagnosztizálására használjuk fel.</p>
+            <h2>2. Helyben mentett adatok</h2>
+            <p>A 4.5.0-ban a felvételek egy helyi ideiglenes mappában készülnek el, majd a kiválasztott célhelyre kerülnek. Ha az átvitel nem sikerül, a fájlok megmaradnak a későbbi próbálkozásokhoz. Ha online szinkronizált mappát választasz, az adott szolgáltatás a beállításaid szerint szinkronizálhatja a benne lévő fájlokat.</p>
+            <p>A JW Time a számítógépen mentheti az alkalmazás beállításait, a gyülekezeti profilokat, programokat, importált fájlokat, média- és programgyorsítótárat, az engedélyezett hangfelvételeket, biztonsági mentéseket és technikai naplókat.</p>
+            <p>Ezek az adatok az alkalmazás működését, a beállítások megőrzését, az offline munkát és a helyi problémák diagnosztizálását segítik.</p>
         </div>
 
         <div class="content">
-            <h2>3. Adatmegosztás csak az Ön döntése alapján</h2>
-            <p>A JW Time nem küld automatikusan személyes adatokat, használati statisztikákat, telemetriai adatokat, hibajelentéseket, naplókat vagy kapcsolatteszt eredményeit a fejlesztőnek.</p>
-            <p>Ha segítséget kér, eldöntheti, hogy manuálisan másolja és küldje el a naplókat, képernyőképeket vagy diagnosztikai eredményeket. Ebben az esetben a megosztott adatokat csak támogatásra használjuk fel.</p>
+            <h2>3. Adatmegosztás csak a te döntésed alapján</h2>
+            <p>A JW Time nem küld automatikusan a fejlesztőnek személyes adatokat, használati statisztikákat, telemetriát, összeomlási jelentéseket, naplókat vagy kapcsolatteszt-eredményeket.</p>
+            <p>Ha segítséget kérsz, te döntöd el, hogy kézzel kimásolod és elküldöd-e a naplókat, képernyőképeket vagy diagnosztikai eredményeket. Ilyenkor a megosztott adatokat kizárólag a segítségnyújtáshoz használjuk.</p>
         </div>
 
         <div class="content">
             <h2>4. Internetkapcsolatok</h2>
-            <p>A JW Time hivatalos forrásokhoz kapcsolódhat nyilvános programok és médiák letöltéséhez vagy frissítéséhez, a JW Time webhelyhez dokumentációs, kommunikációs és támogatási fájlokhoz, valamint külső szolgáltatásokhoz csak olyan kifejezett funkciókhoz, mint például a hálózati diagnosztika vagy az ideiglenes távoli hozzáférés.</p>
-            <p>Ezeket a kéréseket a tartalom lekérésére vagy a kapcsolat ellenőrzésére használják. Ezek nem telemetriai adatok, amelyeket a fejlesztőnek küldenek.</p>
+            <p>A beépített böngésző a felhasználó által kért webhelyeket nyitja meg, köztük a JW Streamet. Privát profilt használ, amelyet a JW Time bezárásakor és következő indításakor is töröl: a bejelentkezési adatok, előzmények és beírt adatok nem maradnak meg két futás között. Ugyanazon munkamenetben átmeneti beviteli javaslatok jelenhetnek meg. A JW.org témapreferenciáját az alkalmazás megjegyzi.</p>
+            <p>A JW Time kapcsolódhat hivatalos forrásokhoz nyilvános programok és média letöltéséhez vagy frissítéséhez, a JW Time webhelyéhez dokumentációért, közleményekért és támogató fájlokért, valamint külső szolgáltatásokhoz kizárólag kifejezett funkciók, például hálózati diagnosztika vagy ideiglenes távoli hozzáférés céljából.</p>
+            <p>Ezek a kérések tartalmak lekérésére vagy a kapcsolat ellenőrzésére szolgálnak. Nem a fejlesztőnek küldött telemetriai adatok.</p>
         </div>
 
         <div class="content">
             <h2>5. Helyi webszerver és távoli hozzáférés</h2>
-            <p>A JW Time webszerver, ha aktiválva van, felügyeleti és vezérlési funkciókat tesz közzé a helyi hálózaton. Az ugyanazon a LAN-on lévő eszközök láthatják a működési adatokat, például a rész címét, a hátralévő időt és az időzítő állapotát.</p>
-            <p>Ha a felhasználó engedélyezi az ideiglenes távoli hozzáférést, a forgalom a kapcsolat létrehozásához szükséges külső szolgáltatáson keresztül halad át. A felhasználó szabályozza az aktiválást és az elérhető védelmeket, például PIN-kódot vagy szerepköröket.</p>
+            <p>A 4.5.0-ban az engedélyezett Vezérlő megtekintheti a médiakatalógust és az előnézeteket, és lejátszási parancsokat küldhet. Az Előadó a kezelő jóváhagyása után látja a hozzárendelt tartalmakat; a beírt neve a kérés azonosítására szolgál. A kezelő visszavonhatja a vezérlést.</p>
+            <p>Az OBS-integráció az ugyanazon számítógépen futó OBS-sel kommunikál. A kapcsolat portja és jelszava helyben marad, a Windows-fiók védelme alatt, és nem szerepel a gyülekezet exportjában.</p>
+            <p>Ha engedélyezed a JW Time webszerverét, az a helyi hálózaton elérhetővé teszi a megfigyelési és vezérlési funkciókat. Az azonos LAN-on lévő eszközök láthatják a működési adatokat, például a rész címét, a hátralévő időt és az időzítő állapotát.</p>
+            <p>Ha a felhasználó ideiglenes távoli hozzáférést engedélyez, a forgalom a kapcsolat létrehozásához szükséges külső szolgáltatáson halad át. A felhasználó szabályozza az engedélyezést és az elérhető védelmeket, például a PIN-kódokat és szerepköröket.</p>
         </div>
 
         <div class="content">
-            <h2>6. Tárolás és törlés</h2>
-            <p>Az adatok a felhasználó számítógépén maradnak. Egyes ideiglenes fájlok, gyorsítótárak vagy régi csomagok automatikusan törlődnek, ahol az alkalmazás így van beállítva; mások manuálisan törölhetők a beállításokból vagy az alkalmazás helyi mappáinak törlésével.</p>
-            <p>A manuálisan hozzáadott helyi fájlok a felhasználó által kiválasztott helyen maradnak, és a JW Time nem távolítja el őket kifejezett művelet nélkül.</p>
+            <h2>6. Megőrzés és törlés</h2>
+            <p>Az alkalmazás adatai a számítógépen maradnak, kivéve a felhasználó által választott, fent ismertetett célhelyeket és megosztásokat. Bizonyos ideiglenes fájlokat, gyorsítótárakat vagy régi csomagokat az alkalmazás automatikusan töröl, ahol ezt a működése előírja. Más adatokat a beállításokból vagy az alkalmazás helyi mappáinak törlésével lehet kézzel eltávolítani.</p>
+            <p>A kézzel hozzáadott helyi fájlok a felhasználó által kiválasztott helyen maradnak, és a JW Time nem távolítja el őket kifejezett művelet nélkül.</p>
         </div>
 
         <div class="content">
-            <h2>7. Felhasználói jogok</h2>
-            <p>Mivel a JW Time nem tart fenn távoli archívumot a felhasználó adatairól, adatait közvetlenül a saját számítógépén kezelheti, javíthatja vagy törölheti: az alkalmazás beállításaiból, a helyi mappákból, illetve az alkalmazás eltávolításával és a helyi adatok törlésével.</p>
-            <p>A tartalommal, a médiával és a gyorsítótárral kapcsolatos gyakorlati részletekért tekintse meg a <a href="faq.html">GYIK</a>.</p>
-            <p>Segítséget kérhet <a href="contacts.html">lépjen kapcsolatba velünk</a>.</p>
+            <h2>7. A felhasználó jogai</h2>
+            <p>Mivel a JW Time nem tart fenn távoli adattárat a felhasználó adatairól, közvetlenül a saját számítógépeden kezelheted, javíthatod vagy törölheted őket: az alkalmazás beállításaiban, a helyi mappákban, vagy az alkalmazás eltávolításával és a helyi adatok törlésével.</p>
+            <p>A tartalmakról, médiáról és gyorsítótárról szóló gyakorlati részletekért lásd a <a href="faq.html">GYIK</a> oldalt is.</p>
+            <p>Ha segítségre van szükséged, <a href="contacts.html">lépj kapcsolatba velünk</a>.</p>
         </div>
 
     </div>
@@ -111,14 +109,14 @@
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>Független, ingyenes és nem kereskedelmi projekt az összejövetelek időkezeléséhez.</p>
+                <p>Független, ingyenes és nem kereskedelmi célú projekt az összejövetelek időkezeléséhez.</p>
             </div>
 
             <div class="footer-section">
-                <h3>Erőforrások</h3>
+                <h3>Hasznos oldalak</h3>
                 <ul>
                     <li><a href="index.html">Kezdőlap</a></li>
-                    <li><a href="manual.html">Felhasználói kézikönyv</a></li>
+                    <li><a href="manual.html">Használati útmutató</a></li>
                     <li><a href="news.html">Újdonságok</a></li>
                     <li><a href="faq.html">GYIK</a></li>
                     <li><a href="contacts.html">Kapcsolat</a></li>
@@ -126,18 +124,19 @@
             </div>
 
             <div class="footer-section">
-                <h3>Információ</h3>
+                <h3>Információk</h3>
                 <ul>
-                    <li><a href="privacy-policy.html">Adatvédelmi szabályzat</a></li>
+                    <li><a href="privacy-policy.html">Adatvédelmi tájékoztató</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>© 2025-2026 JW Time - Önkéntesek által létrehozott független, ingyenes és nem kereskedelmi projekt</p>
+            <p>© 2025-2026 JW Time - Önkéntesek által készített, független, ingyenes és nem kereskedelmi célú projekt</p>
         </div>
     </footer>
 
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

@@ -1,32 +1,26 @@
-html
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="Notícias e atualizações do JW Time - Confira os recursos mais recentes adicionados ao aplicativo" name="description"/>
-<title>O que há de novo - JW Time</title>
-<link href="../css/style.css" rel="stylesheet"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Notícias e atualizações do JW Time - Confira os recursos mais recentes adicionados ao aplicativo">
+    <title>Novidades - JW Time</title>
+    <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
-<!-- Header / Navigation -->
-<header class="header">
-<div class="header-content">
-<a class="logo" href="index.html">
-<img alt="Logotipo do JW Time" src="../images/jwtime-logo.png" style="height: 32px; margin-right: 8px;"/>
-                JW Time
-            </a>
-<nav class="nav">
-<a href="index.html">Home</a>
-<a href="manual.html">Manual</a>
-<a class="active" href="news.html">Novidades</a>
-<a href="contacts.html">Contatos</a>
-<!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Português (Brasil)</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
+<body class="site-it">
+    <!-- Header / Navigation -->
+    <header class="header site-header">
+        <div class="header-content">
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Páginas do site">
+                <a href="index.html">Início</a>
+                <a href="manual.html">Manual</a>
+                <a href="news.html" aria-current="page">Novidades</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contacts.html">Contatos</a>
+                <details class="site-language"><summary>Português (Brasil)</summary>
+                    <div class="site-language-list">
                         <a href="../it/news.html" data-lang="it">Italiano</a>
                         <a href="../en/news.html" data-lang="en">English</a>
                         <a href="../es/news.html" data-lang="es">Español</a>
@@ -38,36 +32,70 @@ html
                         <a href="../tl/news.html" data-lang="tl">Filipino</a>
                         <a href="../ja/news.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-<!-- Theme Toggle -->
-<button aria-label="Alternar tema" class="theme-toggle" id="theme-toggle">
-<svg fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"></path>
-</svg>
-</button>
-</nav>
-</div>
-</header>
-<!-- Hero Section -->
-<section class="hero">
-<div class="hero-content">
-<h1>Novidades</h1>
-<p>Descubra os recursos e melhorias mais recentes do JW Time</p>
-</div>
-</section>
-<!-- Main Content -->
-<div class="container">
+                </details>
+            </nav>
+            <div class="site-actions">
 
-        <!-- Série 4.2 -->
-        <article class="news-item">
-            <div class="news-header"><h2 class="news-version">Versão mais recente disponível na Microsoft Store: 4.2.2</h2></div>
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menu</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Alterar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
+        </div>
+    </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Páginas do site</h2><button class="site-button" type="button" data-close-drawer aria-label="Fechar menu">Fechar ×</button></div>
+    </dialog>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Novidades</h1>
+            <p>Descubra os recursos e melhorias mais recentes do JW Time</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Presentazione italiana delle novità 4.5.0. -->
+        <article class="news-item" id="versione-4-5-0">
+            <div class="news-header"><h2 class="news-version">JW Time 4.5.0</h2></div>
             <div class="news-content">
-                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">A série JW Time 4.2 adiciona a pré-visualização de mídia na Tela do Cronômetro, mensagens na Tela Pública e a proteção das Configurações.</p>
+                <p>Uma única atualização reúne as novidades desenvolvidas após a 4.2.2: cronômetro personalizável, mídias pelo Monitor Web, Apresentador, OBS e novas ferramentas para preparar e acompanhar a reunião.</p>
+
+                <div class="news-cards-grid">
+                    <div class="news-card"><h3>Interface do cronômetro e personalização <span class="feature-badge improved">MELHORADO</span></h3><p>Visualização do programa aprimorada, com novas possibilidades de personalização e a escolha entre contagem progressiva e regressiva.</p><p><a href="manual.html#manipolazione-timer">Saiba mais no manual →</a></p></div>
+                    <div class="news-card"><h3>Novas funções do Monitor Web <span class="feature-badge new">NOVO</span></h3><p>Controle por telefone e tablet aprimorado e possibilidade de gerenciar as mídias diretamente pelo navegador. Também foi introduzido o modo Apresentador, que permite ao orador controlar os conteúdos atribuídos pelo operador, ou seja, quem usa o JW Time no PC do salão.</p><p><a href="manual.html#monitor-web-media">Saiba mais no manual →</a></p></div>
+                    <div class="news-card"><h3>Integração com OBS <span class="feature-badge new">NOVO</span></h3><p>Você pode gerenciar as cenas do OBS de forma automática ou manual, coordenando-as com as mídias apresentadas.</p><p><a href="manual.html#impostazioni-obs">Saiba mais no manual →</a></p></div>
+                    <div class="news-card"><h3>Mais de 400 idiomas para os conteúdos JW <span class="feature-badge new">NOVO</span></h3><p>Você pode escolher entre mais de 400 idiomas para programas, mídias, cânticos e texto do ano, com pesquisa, idiomas recentes e favoritos.</p><p><a href="manual.html#lingue-contenuti">Saiba mais no manual →</a></p></div>
+                    <div class="news-card"><h3>Navegador integrado e JW Stream <span class="feature-badge improved">MELHORADO</span></h3><p>Navegador integrado renovado para melhorar a compatibilidade com vídeos de sites e o JW Stream. A apresentação na Tela pública também foi aprimorada.</p><p><a href="manual.html#browser-integrato">Saiba mais no manual →</a></p></div>
+                    <div class="news-card"><h3>Salvamento das gravações de áudio <span class="feature-badge improved">MELHORADO</span></h3><p>Resolvidos os problemas de salvamento relacionados a pastas sincronizadas online, como o Google Drive. As gravações são preparadas no PC e transferidas para a pasta escolhida ao final; se a transferência falhar, elas são conservadas e a tentativa é repetida automaticamente.</p><p><a href="manual.html#registrazioni-in-attesa">Saiba mais no manual →</a></p></div>
+                    <div class="news-card"><h3>Relatório da reunião <span class="feature-badge new">NOVO</span></h3><p>Ao terminar a reunião, você pode consultar os horários, abrir um resumo em PDF ou copiá-los. Pelo Monitor Web, também pode copiar ou imprimir o resumo do programa.</p><p><a href="manual.html#resoconto-adunanza">Saiba mais no manual →</a></p></div>
+                    <div class="news-card"><h3>Mídias e transições <span class="feature-badge improved">MELHORADO</span></h3><p>Transições mais suaves entre os conteúdos e correções no gerenciamento, na importação, na reprodução e no download das mídias.</p><p><a href="manual.html#media-importazione">Saiba mais no manual →</a></p></div>
+                    <div class="news-card"><h3>Confiabilidade e correções de erros <span class="feature-badge improved">MELHORADO</span></h3><p>Confiabilidade geral do aplicativo aprimorada e vários problemas corrigidos na interface, nos salvamentos e na recuperação da reunião.</p><p><a href="manual.html#ripristino-adunanza">Saiba mais no manual →</a></p></div>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:var(--spacing-lg); align-items:flex-start; margin-top:var(--spacing-xl);">
+                    <figure style="flex:1 1 300px; margin:0;"><img src="../images/manual/pt_BR/timer-panoramica-v4-5.png" alt="Nova interface do cronômetro 4.5.0" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                    <figure style="flex:1 1 420px; margin:0;"><img src="../images/manual/pt_BR/monitor-web-controllo-v4-5.png" alt="Programa e gerenciamento de mídias lado a lado no Monitor Web 4.5.0" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                </div>
+            </div>
+        </article>
+
+        <!-- Serie 4.2 -->
+        <article class="news-item">
+            <div class="news-header">
+                <h2 class="news-version">JW Time 4.2.2</h2>
+            </div>
+
+            <div class="news-content">
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
+                    A série JW Time 4.2 adiciona a pré-visualização de mídia na Tela do Cronômetro, mensagens na Tela pública e a proteção das Configurações.
+                </p>
+
                 <h3 style="margin-bottom: var(--spacing-lg);">Nesta versão 4.2.2</h3>
                 <div class="news-cards-grid" style="margin-bottom: var(--spacing-xl);">
                     <div class="news-card">
                         <h3>Estabilidade da mídia <span class="feature-badge improved">MELHORADO</span></h3>
-                        <p>Foi corrigido um problema raro que podia fazer o JW Time fechar inesperadamente ao final de um vídeo, durante o retorno à Tela Pública. O fechamento e a alternância entre vídeos, imagens, PDFs, sites e áudios também ficaram mais seguros.</p>
+                        <p>Foi corrigido um problema raro que podia fazer o JW Time fechar inesperadamente ao final de um vídeo, durante o retorno à Tela pública. O fechamento e a alternância entre vídeos, imagens, PDFs, sites e áudios também ficaram mais seguros.</p>
                     </div>
                     <div class="news-card">
                         <h3>Diagnóstico <span class="feature-badge improved">MELHORADO</span></h3>
@@ -79,29 +107,30 @@ html
                 <div class="news-cards-grid" style="margin-bottom: var(--spacing-xl);">
                     <div class="news-card">
                         <h3>Editor da Tela do Cronômetro mais fiel <span class="feature-badge improved">MELHORADO</span></h3>
-                        <p>O editor agora reproduz o comportamento real da pré-visualização da Tela Pública: mantém essa camada sempre em primeiro plano e destaca em laranja os elementos que serão cobertos.</p>
+                        <p>O editor agora reproduz o comportamento real da pré-visualização da Tela pública: mantém essa camada sempre em primeiro plano e destaca em laranja os elementos que serão cobertos.</p>
                         <p>A pré-visualização continua podendo ser movida e redimensionada livremente.</p>
                     </div>
                 </div>
+
                 <h3 style="margin-bottom: var(--spacing-lg);">Nesta versão 4.2.0</h3>
                 <div class="news-cards-grid">
                     <div class="news-card">
-                        <h3>Pré-visualização de mídia na Tela do Cronômetro <span class="feature-badge new">Novidades</span></h3>
-                        <p>Imagens, vídeos, PDFs e sites exibidos na Tela Pública também podem aparecer na Tela do Cronômetro.</p>
+                        <h3>Pré-visualização de mídia na Tela do Cronômetro <span class="feature-badge new">NOVO</span></h3>
+                        <p>Imagens, vídeos, PDFs e sites exibidos na Tela pública também podem aparecer na Tela do Cronômetro.</p>
                         <p>O recurso é opcional: escolha o layout <strong>Digital com pré-visualização de mídia</strong> ou configure a nova cena <strong>Mídia</strong> no editor da Tela do Cronômetro.</p>
                     </div>
                     <div class="news-card">
-                        <h3>Mensagens na Tela Pública <span class="feature-badge new">Novidades</span></h3>
-                        <p>No painel Mensagem, você pode escolher como destino a <strong>Tela do Cronômetro</strong> ou a <strong>Tela Pública</strong>.</p>
+                        <h3>Mensagens na Tela pública <span class="feature-badge new">NOVO</span></h3>
+                        <p>No painel Mensagem, você pode escolher como destino a <strong>Tela do Cronômetro</strong> ou a <strong>Tela pública</strong>.</p>
                         <p>As mensagens públicas foram pensadas para antes e depois da reunião e podem ser mostradas em modo parcial ou em tela inteira.</p>
                     </div>
                     <div class="news-card">
-                        <h3>Proteção das Configurações <span class="feature-badge new">Novidades</span></h3>
+                        <h3>Proteção das Configurações <span class="feature-badge new">NOVO</span></h3>
                         <p>Você pode proteger o acesso às Configurações com uma senha. O código de recuperação, mostrado uma única vez e também como QR code, permite definir uma nova senha se você esquecê-la.</p>
                         <p>Se você não tiver mais a senha nem o código, o JW Time permite criar um backup de emergência antes de redefinir o aplicativo.</p>
                     </div>
                     <div class="news-card">
-                        <h3>Confiabilidade e desempenho <span class="feature-badge improved">Melhorias</span></h3>
+                        <h3>Confiabilidade e desempenho <span class="feature-badge improved">MELHORADO</span></h3>
                         <ul>
                             <li>Restauração mais precisa da reunião após uma reinicialização.</li>
                             <li>Gerenciamento de mídia e do compartilhamento do Zoom mais responsivo e confiável.</li>
@@ -111,15 +140,21 @@ html
                 </div>
             </div>
         </article>
-<!-- Última versão disponível -->
-<article class="news-item">
-<div class="news-header">
-<h2 class="news-version">Versões anteriores da série 4.1</h2>
-</div>
-<div class="news-content">
-<p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">Resumo das atualizações publicadas na série 4.1.</p>
-<h3 style="margin-bottom: var(--spacing-lg);">Atualizações até a versão 4.1.3</h3>
-<div class="news-cards-grid">
+
+        <!-- Versioni precedenti della serie 4.1 -->
+        <article class="news-item">
+            <div class="news-header">
+                <h2 class="news-version">Versões anteriores da série 4.1</h2>
+            </div>
+
+            <div class="news-content">
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
+                    Resumo das atualizações publicadas na série 4.1.
+                </p>
+
+                <h3 style="margin-bottom: var(--spacing-lg);">Atualizações até a versão 4.1.3</h3>
+
+                <div class="news-cards-grid">
                     <!-- Version 4.1.3 -->
                     <div class="news-card">
                         <h3>Nesta versão 4.1.3 <span class="feature-badge improved">MELHORADO</span></h3>
@@ -152,7 +187,7 @@ html
                             <li><strong>Congregações:</strong> a posição, o tamanho e a escala das janelas são salvos e restaurados com mais confiabilidade para cada congregação, inclusive ao alternar entre monitores ou valores de DPI diferentes.</li>
                             <li><strong>Tradução em inglês:</strong> foi padronizada a terminologia em inglês para reuniões, conselhos, status do programa e visitas do superintendente de circuito.</li>
                             <li><strong>Reprodução:</strong> maior estabilidade ao alternar diretamente entre áudio, vídeo, imagens, PDFs e sites; eventos atrasados da mídia anterior não interferem mais na mídia atual.</li>
-                            <li><strong>Visita do superintendente de circuito:</strong> quando a visita é aplicada por um evento agendado, o botão continua aparecendo como ativo, mas as alterações são feitas no evento especial, evitando mudanças involuntárias.</li>
+                            <li><strong>Visita SC:</strong> quando a visita é aplicada por um evento agendado, o botão continua aparecendo como ativo, mas as alterações são feitas no evento especial, evitando mudanças involuntárias.</li>
                             <li><strong>Segurança de acesso:</strong> os PINs salvos no PC agora são protegidos pela conta do Windows. Ao restaurar um backup em outro PC ou outra conta, o JW Time desativa somente os acessos cujos PINs não podem ser recuperados e orienta você a reconfigurar os PINs correspondentes.</li>
                         </ul>
                     </div>
@@ -165,561 +200,605 @@ html
                             <li>Adicionada a tradução em <strong>polonês</strong>.</li>
                             <li>Adicionada a tradução em <strong>filipino/tagalo</strong>.</li>
                             <li>Adicionada a tradução em <strong>japonês</strong>, com melhor renderização dos textos na Tela pública.</li>
-                            <li>Melhorado o gerenciamento de programas manuais e downloads automáticos de mídias oficiais: os downloads permanecem vinculados à semana atual e o progresso das semanas seguintes aparece com mais clareza.</li>
+                            <li>Downloads automáticos das mídias oficiais mais claros, vinculados à semana atual e mais fáceis de acompanhar nas semanas seguintes.</li>
                             <li>A janela Mídia aproveita melhor as mídias oficiais já baixadas: detalhes, miniaturas e arquivos locais continuam disponíveis mesmo sem conexão.</li>
-                            <li>Adicionada no Monitor Web a possibilidade de alterar o número dos cânticos e o nome das partes, tanto no modo Editor quanto no modo Controlador.</li>
-                            <li>As configurações gerais agora incluem Iniciar com o Windows, para abrir o JW Time automaticamente ao entrar no Windows.</li>
-                            <li>Melhorada a estabilidade ao iniciar vídeos com compartilhamento automático do Zoom.</li>
+                            <li>Imagens e PDFs têm zoom e movimentação mais suaves e naturais.</li>
+                            <li>No Monitor Web, você pode alterar o número dos cânticos e o nome das partes pelas funções Editor e Controlador.</li>
+                            <li>Adicionada a opção <strong>Iniciar com o Windows</strong> e aprimorada a estabilidade com vídeos e Zoom automático.</li>
                         </ul>
                     </div>
 
-<div class="news-card">
-<h3>Versão 4.0.7 <span class="feature-badge improved">MELHORADO</span></h3>
-<ul>
-<li>A nova coluna <strong>Fim</strong> pode mostrar o horário previsto de término de cada parte do programa.</li>
-<li>O banner de novidades aparece somente quando a comunicação online se refere a uma versão mais recente.</li>
-<li>Perfis, backups, janelas e dispositivos de gravação são restaurados com mais confiabilidade.</li>
-<li>Os grupos de mídia se comportam de modo mais previsível ao mover itens para dentro, para fora ou dentro do próprio grupo.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Versão 4.0.6 <span class="feature-badge new">NOVO</span></h3>
-<ul>
-<li>Na janela de Mídia, você pode permitir URLs HTTPS externos a jw.org e wol.jw.org, se habilitar a opção nas configurações.</li>
-<li>O Teste de conexão inclui verificações mais completas para o servidor local, navegador integrado, URLs externos e pastas de mídia.</li>
-<li>O compartilhamento pelo Zoom lida melhor com vídeos em espera quando a janela de seleção permanece aberta.</li>
-<li>Você pode marcar manualmente um item de mídia como usado ou não usado pelo menu de contexto.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Versão 4.0.5 <span class="feature-badge improved">MELHORADO</span></h3>
-<ul>
-<li>Ao mudar de congregação, a janela de Mídia e a Tela Pública respeitam melhor o estado salvo no perfil.</li>
-<li>A pré-visualização de imagens e PDFs lida melhor com alterações não salvas.</li>
-<li>Ao fechar a janela de Mídia, o JW Time oferece escolhas mais claras sobre o que fazer com a Tela Pública ativa.</li>
-<li>O botão Compartilhar no Zoom inicia o compartilhamento somente se ele ainda não estiver ativo.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Versão 4.0.4 <span class="feature-badge improved">MELHORADO</span></h3>
-<ul>
-<li>Quando uma parte passa do tempo previsto, o timer mostra o excesso com o sinal <strong>+</strong>, por exemplo <strong>+0:20</strong>.</li>
-<li>O botão Próximo indica melhor quando o próximo clique entrará na pausa automática.</li>
-<li>O Web Monitor mantém melhor as configurações escolhidas e oferece uso mais limpo no modo timer ou em tela cheia.</li>
-<li>A importação de uma única congregação também restaura a posição e o tamanho da janela do timer.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Versão 4.0.3 <span class="feature-badge improved">MELHORADO</span></h3>
-<ul>
-<li>Imagens e vídeos podem substituir diretamente o conteúdo ativo na janela de Mídia, sem precisar pressionar Stop antes.</li>
-<li>O Web Monitor mantém melhor a configuração escolhida pelo usuário durante atualizações, migrações e salvamentos de perfis.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Versão 4.0.2 <span class="feature-badge improved">MELHORADO</span></h3>
-<ul>
-<li>Importação melhorada de playlists do JW Library, incluindo mídia salva sem extensão, mas com tipo de arquivo declarado.</li>
-<li>Quando presente na playlist, o JW Time reconhece melhor o cântico inicial do discurso público.</li>
-<li>Rótulos e formas singular/plural nas janelas ligadas à mídia seguem melhor o idioma do aplicativo.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Versão 4.0.1 <span class="feature-badge improved">MELHORADO</span></h3>
-<ul>
-<li>Melhor recuperação da mídia oficial da Sentinela quando a semana de estudo fica no limite entre duas edições.</li>
-<li>A janela de Mídia também aceita arrastar playlists do JW Library e playlists do JW Time.</li>
-<li>No assistente inicial, ao mudar o idioma, o texto do ano da Tela Pública é atualizado imediatamente no idioma efetivo.</li>
-</ul>
-</div>
-</div>
-</div>
-</article>
-<!-- Versão 4.0.0 -->
-<article class="news-item version-4-card">
-<div class="news-header">
-<h2 class="news-version version-4-title">Versão 4.0.0</h2>
-</div>
-<div class="news-content">
-<p class="version-4-subtitle">
-                    Mídia integrada, Tela Pública, perfis de congregação, Web Monitor controlado remotamente, gravação mais flexível e ferramentas mais abrangentes para preparação de reuniões.
+                    <div class="news-card">
+                        <h3>Versão 4.0.7 <span class="feature-badge improved">MELHORADO</span></h3>
+                        <ul>
+                            <li>A nova coluna <strong>Fim</strong> pode mostrar o horário previsto de término de cada parte do programa.</li>
+                            <li>O banner de novidades aparece somente quando a comunicação online se refere a uma versão mais recente.</li>
+                            <li>Perfis, backups, janelas e dispositivos de gravação são restaurados com mais confiabilidade.</li>
+                            <li>Os grupos de mídia se comportam de modo mais previsível ao mover itens para dentro, para fora ou dentro do próprio grupo.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Versão 4.0.6 <span class="feature-badge new">NOVO</span></h3>
+                        <ul>
+                            <li>Na janela de Mídia, você pode permitir URLs HTTPS externos a jw.org e wol.jw.org, se habilitar a opção nas configurações.</li>
+                            <li>O Teste de conexão inclui verificações mais completas para o servidor local, navegador integrado, URLs externos e pastas de mídia.</li>
+                            <li>O compartilhamento pelo Zoom lida melhor com vídeos em espera quando a janela de seleção permanece aberta.</li>
+                            <li>Você pode marcar manualmente um item de mídia como usado ou não usado pelo menu de contexto.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Versão 4.0.5 <span class="feature-badge improved">MELHORADO</span></h3>
+                        <ul>
+                            <li>Ao mudar de congregação, a janela de Mídia e a Tela pública respeitam melhor o estado salvo no perfil.</li>
+                            <li>A pré-visualização de imagens e PDFs lida melhor com alterações não salvas.</li>
+                            <li>Ao fechar a janela de Mídia, o JW Time oferece escolhas mais claras sobre o que fazer com a Tela pública ativa.</li>
+                            <li>O botão Compartilhar no Zoom inicia o compartilhamento somente se ele ainda não estiver ativo.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Versão 4.0.4 <span class="feature-badge improved">MELHORADO</span></h3>
+                        <ul>
+                            <li>Quando uma parte ultrapassa o tempo previsto, o cronômetro mostra o excesso com o sinal <strong>+</strong>, por exemplo <strong>+0:20</strong>.</li>
+                            <li>O botão Próximo indica melhor quando o próximo clique entrará na pausa automática.</li>
+                            <li>O Monitor Web conserva melhor as configurações escolhidas e torna mais simples o uso no modo de cronômetro ou em tela cheia.</li>
+                            <li>A importação de uma única congregação também restaura a posição e o tamanho da janela do cronômetro.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Versão 4.0.3 <span class="feature-badge improved">MELHORADO</span></h3>
+                        <ul>
+                            <li>Imagens e vídeos podem substituir diretamente o conteúdo ativo na janela Mídia, sem precisar pressionar Parar antes.</li>
+                            <li>O Monitor Web conserva melhor a configuração escolhida durante atualizações, migrações e salvamentos dos perfis.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Versão 4.0.2 <span class="feature-badge improved">MELHORADO</span></h3>
+                        <ul>
+                            <li>Importação melhorada de playlists do JW Library, incluindo mídia salva sem extensão, mas com tipo de arquivo declarado.</li>
+                            <li>Quando presente na playlist, o JW Time reconhece melhor o cântico inicial do discurso público.</li>
+                            <li>Rótulos e formas singular/plural nas janelas ligadas à mídia seguem melhor o idioma do aplicativo.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Versão 4.0.1 <span class="feature-badge improved">MELHORADO</span></h3>
+                        <ul>
+                            <li>Melhor recuperação da mídia oficial da Sentinela quando a semana de estudo fica no limite entre duas edições.</li>
+                            <li>A janela de Mídia também aceita arrastar playlists do JW Library e playlists do JW Time.</li>
+                            <li>No assistente inicial, ao mudar o idioma, o texto do ano da Tela pública é atualizado imediatamente no idioma efetivo.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- Versione 4.0.0 -->
+        <article class="news-item version-4-card">
+            <div class="news-header">
+                <h2 class="news-version version-4-title">Versão 4.0.0</h2>
+            </div>
+
+            <div class="news-content">
+                <p class="version-4-subtitle">
+                    Mídias integradas, Tela pública, perfis de congregação, Monitor Web com controle remoto, gravação mais flexível e ferramentas mais completas para preparar a reunião.
                 </p>
-<p class="version-4-intro">
-                    A versão 4.0.0 adiciona ao JW Time ferramentas de suporte para preparar e conferir os conteúdos disponíveis, exibi-los na Tela Pública e gerenciar cronômetros, mídia e gravação com menos etapas manuais.
+
+                <p class="version-4-intro">
+                    A versão 4.0.0 adiciona ao JW Time ferramentas de suporte para preparar e conferir os conteúdos disponíveis, exibi-los na Tela pública e gerenciar cronômetros, mídia e gravação com menos etapas manuais.
                 </p>
-<p class="version-4-intro">
-                    As funções previstas para 3.0 foram fundidas na 4.0.0, juntamente com o novo sistema de Mídia, a Tela Pública e os perfis de congregação. É por isso que a história vai diretamente de 2.1.0 para 4.0.0.
+                <p class="version-4-intro">
+                    As funções previstas para a 3.0 foram incorporadas à 4.0.0, junto com o novo sistema Mídia, a Tela pública e os perfis de congregação. Por isso, o histórico passa diretamente da 2.1.0 para a 4.0.0.
                 </p>
-<p class="version-4-intro">
+                <p class="version-4-intro">
                     Abaixo você encontra as principais novidades, com exemplos concretos do que muda no uso real do app.
                 </p>
-<div class="image-container news-showcase-container">
-<div class="news-showcase">
-<figure class="news-showcase-main">
-<img alt="Pré-visualização da nova interface do JW Time 4.0" class="manual-image news-showcase-image" src="../images/manual/pt_BR/schermata-principale-v4-news.png"/>
-</figure>
-<figure class="news-showcase-media">
-<img alt="Nova janela de mídia do JW Time 4.0" class="manual-image news-showcase-image" src="../images/manual/pt_BR/media-window-v4-1-real.png"/>
-</figure>
-</div>
-<p class="image-caption">Prévia da nova interface e janela de mídia do JW Time 4.0.</p>
-</div>
-<div class="news-cards-grid">
-<div class="news-card">
-<h3>Resumo <span class="feature-badge new">NOVO</span></h3>
-<ul>
-<li>Veja e organize imagens, vídeos, PDFs, URLs, músicas e conteúdo oficial já disponível com o suporte da janela Mídia.</li>
-<li>Mostrar mídia e conteúdo visual em uma Tela Pública separada do contador de tempo.</li>
-<li>Personalize a tela do contador de tempo com predefinições, editores, planos de fundo, cores, logotipo, relógio e níveis.</li>
-<li>Use perfis de congregação separados para telas, janelas, servidores, gravação, mídia e layout.</li>
-<li>Abra o Web Monitor via QR e, se autorizado, verifique o cronômetro e a playlist do navegador.</li>
-<li>Prepare pacotes e backups mais completos para trabalhar offline ou mover sua configuração.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Preparação de mídia e reunião <span class="feature-badge new">NOVO</span></h3>
-<p>
+
+                <div class="image-container news-showcase-container">
+                    <div class="news-showcase">
+                        <figure class="news-showcase-main">
+                            <img src="../images/manual/pt_BR/schermata-principale-v4-news.png"
+                                 alt="Pré-visualização da nova interface do JW Time 4.0"
+                                 class="manual-image news-showcase-image">
+                        </figure>
+                        <figure class="news-showcase-media">
+                            <img src="../images/manual/pt_BR/media-window-v4-1-real.png"
+                                 alt="Nova janela de mídia do JW Time 4.0"
+                                 class="manual-image news-showcase-image">
+                        </figure>
+                    </div>
+                    <p class="image-caption">Prévia da nova interface e janela de mídia do JW Time 4.0.</p>
+                </div>
+
+                <div class="news-cards-grid">
+                    <div class="news-card">
+                        <h3>Resumo <span class="feature-badge new">NOVO</span></h3>
+                        <ul>
+                            <li>Você pode visualizar e organizar imagens, vídeos, PDFs, URLs, cânticos e conteúdos oficiais já disponíveis com o apoio da janela Mídia.</li>
+                            <li>Mostre mídias e conteúdos visuais em uma Tela pública separada do Cronômetro.</li>
+                            <li>Personalize a Tela do Cronômetro com predefinições, editor, fundos, cores, logotipo, relógio e camadas.</li>
+                            <li>Use perfis de congregação separados para telas, janelas, servidores, gravação, mídia e layout.</li>
+                            <li>Abra o Monitor Web por QR e, se autorizado, controle o cronômetro e a programação pelo navegador.</li>
+                            <li>Prepare pacotes e backups mais completos para trabalhar offline ou mover sua configuração.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Preparação de mídia e reunião <span class="feature-badge new">NOVO</span></h3>
+                        <p>
                             A janela Mídia oferece uma ferramenta de suporte para preparar e conferir com mais facilidade os conteúdos disponíveis.
                         </p>
-<p>
-<strong>Nota:</strong> a janela Mídia é uma função de suporte técnico. Ela permite preparar e conferir com mais facilidade os conteúdos disponíveis, mas o uso prático sempre permanece ligado às necessidades locais, às orientações da congregação e às disposições.
+                        <p>
+                            <strong>Nota:</strong> a janela Mídia é uma função de suporte técnico. Ela permite preparar e conferir com mais facilidade os conteúdos disponíveis, mas o uso prático sempre permanece ligado às necessidades locais, às orientações da congregação e às disposições.
                         </p>
-<ul>
-<li>Adicione arquivos locais, imagens, vídeos, PDFs e URLs.</li>
-<li>Veja músicas, mídias oficiais e conteúdos vinculados à semana.</li>
-<li>Organize o conteúdo do manual em grupos e reordene os itens de acordo com a programação.</li>
-<li>Verifique com antecedência o que está disponível e o que falta.</li>
-<li>Abrir ou mostrar conteúdo na Tela Pública sem procurá-lo em pastas diferentes.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Mídia oficial, playlists e pacotes <span class="feature-badge new">NOVO</span></h3>
-<p>
+                        <ul>
+                            <li>Adicione arquivos locais, imagens, vídeos, PDFs e URLs.</li>
+                            <li>Visualize cânticos, mídias oficiais e conteúdos vinculados à semana.</li>
+                            <li>Organize os conteúdos adicionados manualmente em grupos e reordene os itens conforme o programa.</li>
+                            <li>Verifique com antecedência o que está disponível e o que falta.</li>
+                            <li>Abrir ou mostrar conteúdo na Tela pública sem procurá-lo em pastas diferentes.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Mídia oficial, playlists e pacotes <span class="feature-badge new">NOVO</span></h3>
+                        <p>
                             O JW Time pode ajudar a organizar e reutilizar conteúdo oficial já disponível e conteúdo local de maneira mais ordenada, mesmo quando é necessário trabalhar offline.
                         </p>
-<ul>
-<li>Baixe e reutilize mídias oficiais já presentes localmente.</li>
-<li>Gerencie um cache dedicado para músicas oficiais, com verificações de disponibilidade.</li>
-<li>Importe playlists e conecte material já preparado.</li>
-<li>Crie ou use pacotes de mídia com arquivos locais, URLs, imagens e conteúdo oficial.</li>
-<li>Abra o Media Checker para ver arquivos ausentes, conteúdo offline, problemas e tamanhos locais.</li>
-<li>Copie os detalhes do cheque quando precisar verificar ou compartilhar um problema.</li>
-</ul>
-<p>
-<strong>Nota importante:</strong> o caminho alternativo introduzido no JW Time 2.1.0 se aplica aos programas semanais e de fim de semana. Para a m&iacute;dia oficial n&atilde;o existe um segundo servidor de recupera&ccedil;&atilde;o. Se roteador, firewall, DNS ou filtro de conte&uacute;do bloquear o acesso do JW Time ao jw.org ou a sites religiosos, a janela de m&iacute;dia talvez n&atilde;o consiga baixar a m&iacute;dia oficial. Arquivos j&aacute; baixados, m&iacute;dia local e conte&uacute;do adicionado manualmente continuam utiliz&aacute;veis.
-</p>
-</div>
-<div class="news-card">
-<h3>Tela do Contador de Tempo e Tela Pública <span class="feature-badge new">NOVO</span></h3>
-<p>
-                            Os displays foram separados: o Contador de Tempo é para o condutor, a Tela Pública é para a sala.
+                        <ul>
+                            <li>Baixe e reutilize mídias oficiais já presentes localmente.</li>
+                            <li>Gerencie um cache específico para os cânticos oficiais, com verificações de disponibilidade.</li>
+                            <li>Importe playlists e conecte material já preparado.</li>
+                            <li>Crie ou use pacotes de mídia com arquivos locais, URLs, imagens e conteúdo oficial.</li>
+                            <li>Abra a Verificação de mídias para ver arquivos ausentes, conteúdos offline, problemas e tamanhos locais.</li>
+                            <li>Copie os detalhes da verificação quando precisar verificar ou compartilhar um problema.</li>
+                        </ul>
+                        <p>
+                            <strong>Nota importante:</strong> o caminho alternativo introduzido no JW Time 2.1.0 se aplica aos programas semanais e de fim de semana. Para a mídia oficial não existe um segundo servidor de recuperação. Se roteador, firewall, DNS ou filtro de conteúdo bloquear o acesso do JW Time ao jw.org ou a sites religiosos, a janela de mídia talvez não consiga baixar a mídia oficial. Arquivos já baixados, mídia local e conteúdo adicionado manualmente continuam utilizáveis.
                         </p>
-<ul>
-<li>Comece com predefinições prontas para a tela do contador de tempo.</li>
-<li>Edite layout, camadas, cores, planos de fundo, logotipo, relógio e textos com o editor.</li>
-<li>Mostre imagens, PDFs, vídeos e conteúdo visual na Tela Pública.</li>
-<li>Mantenha o cronômetro visível para o anfitrião separado do conteúdo mostrado ao público.</li>
-<li>Recupera melhor janelas fora da tela e alterações nas configurações do monitor.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Congregações, perfis e backups <span class="feature-badge new">NOVO</span></h3>
-<p>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Tela do Cronômetro e Tela pública <span class="feature-badge new">NOVO</span></h3>
+                        <p>
+                            As visualizações foram separadas: o Cronômetro serve a quem dirige a reunião, e a Tela pública serve ao salão.
+                        </p>
+                        <ul>
+                            <li>Comece com predefinições prontas para a Tela do Cronômetro.</li>
+                            <li>Edite layout, camadas, cores, planos de fundo, logotipo, relógio e textos com o editor.</li>
+                            <li>Mostre imagens, PDFs, vídeos e conteúdo visual na Tela pública.</li>
+                            <li>Mantenha o cronômetro visível para quem dirige a reunião separado dos conteúdos mostrados ao público.</li>
+                            <li>Recupera melhor janelas fora da tela e alterações nas configurações do monitor.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Congregações, perfis e backups <span class="feature-badge new">NOVO</span></h3>
+                        <p>
                             Os perfis de congregação evitam a necessidade de reconfigurar o JW Time quando o aplicativo é usado em diferentes contextos.
                         </p>
-<ul>
-<li>Mantenha o idioma, o tema, a escala da interface, as telas e as janelas separadas.</li>
-<li>Salve diferentes configurações de servidor Web, gravação, mídia e layout.</li>
-<li>Importe, exporte e duplique perfis para preparar configurações semelhantes.</li>
-<li>Transfira as configurações para outro computador com backups mais completos.</li>
-<li>As configurações existentes são migradas para o primeiro perfil.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Servidor web e controle remoto <span class="feature-badge new">NOVO</span></h3>
-<p>
+                        <ul>
+                            <li>Mantenha o idioma, o tema, a escala da interface, as telas e as janelas separadas.</li>
+                            <li>Salve diferentes configurações de servidor Web, gravação, mídia e layout.</li>
+                            <li>Importe, exporte e duplique perfis para preparar configurações semelhantes.</li>
+                            <li>Transfira as configurações para outro computador com backups mais completos.</li>
+                            <li>As configurações existentes são migradas para o primeiro perfil.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Servidor web e controle remoto <span class="feature-badge new">NOVO</span></h3>
+                        <p>
                             O Servidor web só pode ser utilizado para visualizar o programa ou, se autorizado, para intervir a partir do navegador.
                         </p>
-<ul>
-<li>Abra o Web Monitor em seu telefone, tablet ou outro computador na mesma rede.</li>
-<li>Use o QR para acessar o endereço do servidor Web mais rapidamente.</li>
-<li>Acompanhe o cronômetro, a programação e o horário estimado de término em tempo real.</li>
-<li>Com a função Controller você pode iniciar, parar, passar para a próxima parte e alterar valores disponíveis na playlist.</li>
-<li>Proteja o Editor, o Controlador e o acesso remoto com PIN quando necessário.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Gravação e áudio <span class="feature-badge improved">MELHORADO</span></h3>
-<p>
+                        <ul>
+                            <li>Abra o Monitor Web no telefone, tablet ou outro computador da mesma rede.</li>
+                            <li>Use o QR para acessar o endereço do servidor Web mais rapidamente.</li>
+                            <li>Acompanhe o cronômetro, o programa e o horário estimado de término em tempo real.</li>
+                            <li>Com a função Controlador, você pode iniciar, parar, passar para a próxima parte e alterar os valores disponíveis na programação.</li>
+                            <li>Proteja o Editor, o Controlador e o acesso remoto com PIN quando necessário.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Gravação e áudio <span class="feature-badge improved">MELHORADO</span></h3>
+                        <p>
                             A gravação foi melhor adaptada ao fluxo real da reunião, onde pausas, retomadas e verificações rápidas podem ser úteis.
                         </p>
-<ul>
-<li>Gerencie a pausa e retome a gravação de forma mais direta.</li>
-<li>Melhor controle dos dispositivos de áudio configurados.</li>
-<li>Veja informações úteis do botão REC e dos níveis de áudio.</li>
-<li>Integre gravação, mídia e timer sem abrir painéis desnecessários.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Configurações, Assistente de Inicialização e Interface <span class="feature-badge improved">MELHORADO</span></h3>
-<p>
-                            As configurações foram reorganizadas por região e o Assistente de Inicialização ajuda você a configurar as partes essenciais.
+                        <ul>
+                            <li>Gerencie a pausa e a retomada da gravação de forma mais direta.</li>
+                            <li>Melhor controle dos dispositivos de áudio configurados.</li>
+                            <li>Veja informações úteis do botão REC e dos níveis de áudio.</li>
+                            <li>Integre gravação, mídias e cronômetro sem abrir painéis desnecessários.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Configurações, Assistente de Inicialização e Interface <span class="feature-badge improved">MELHORADO</span></h3>
+                        <p>
+                            As configurações foram reorganizadas por áreas, e o assistente de início ajuda a configurar os elementos essenciais.
                         </p>
-<ul>
-<li>Configure idioma, displays, servidor, backup e opções principais durante a primeira inicialização.</li>
-<li>Encontre o tema, a escala da interface e a linguagem do programa com mais facilidade.</li>
-<li>Use painéis de configurações separados para Mídia, Zoom, Servidor web, Gravações e Backups.</li>
-<li>Consulte a janela Novidades do aplicativo mesmo após o primeiro lançamento.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Estabilidade e correções <span class="feature-badge fixed">CORRETO</span></h3>
-<p>
+                        <ul>
+                            <li>Configure idioma, telas, servidor, backup e opções principais durante o primeiro início.</li>
+                            <li>Encontre com mais facilidade o tema, a escala da interface e o idioma do programa.</li>
+                            <li>Use painéis de configurações separados para Mídia, Zoom, Servidor web, Gravações e Backups.</li>
+                            <li>Consulte a janela Novidades dentro do aplicativo mesmo depois do primeiro início.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Estabilidade e correções <span class="feature-badge fixed">CORRIGIDO</span></h3>
+                        <p>
                             Muitas correções dizem respeito a situações práticas que podem ocorrer durante o uso semanal.
                         </p>
-<ul>
-<li>Janelas mais lembradas e recuperação mais confiável após alterações no monitor.</li>
-<li>Fechamento de app mais limpo, mesmo com servidores, mídias e telas abertas.</li>
-<li>Gerenciamento mais estável de Tela Pública, Servidor web, mídia e gravação.</li>
-<li>Downloads, cache de mídia, caminhos locais e arquivos temporários aprimorados.</li>
-<li>Estados de aplicativos mais consistentes ao alterar semanas, idiomas, congregações ou horários.</li>
-</ul>
-</div>
-</div>
-</div>
-</article>
-<!-- Versão 2.1.0 -->
-<article class="news-item">
-<div class="news-header">
-<h2 class="news-version">Versão 2.1.0</h2>
-</div>
-<div class="news-content">
-<p style="font-weight: 700; margin-bottom: var(--spacing-sm);">
-                    SOLUÇÃO PARA TODAS AS CONGREGAÇÕES QUE NÃO CONSEGUEM BAIXAR OS PROGRAMAS.
+                        <ul>
+                            <li>Janelas lembradas melhor e recuperação mais confiável depois de trocas de monitor.</li>
+                            <li>Fechamento de app mais limpo, mesmo com servidores, mídias e telas abertas.</li>
+                            <li>Gerenciamento mais estável de Tela pública, Servidor web, mídia e gravação.</li>
+                            <li>Downloads, cache de mídia, caminhos locais e arquivos temporários aprimorados.</li>
+                            <li>Estados do aplicativo mais coerentes durante mudanças de semana, idioma, congregação ou programa.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- Versione 2.1.0 -->
+        <article class="news-item">
+            <div class="news-header">
+                <h2 class="news-version">Versão 2.1.0</h2>
+            </div>
+
+            <div class="news-content">
+                <p style="font-weight: 700; margin-bottom: var(--spacing-sm);">
+                    SOLUÇÃO PARA TODAS AS CONGREGAÇÕES QUE NÃO CONSEGUIAM BAIXAR OS PROGRAMAS.
                 </p>
-<p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
                     Programas sempre acessíveis, com novas opções de download.
                 </p>
-<div class="highlight-box">
-<details>
-<summary style="cursor: pointer; font-weight: bold;">
-<h3 style="display: inline; margin: 0;">⚠️ Problemas com o Servidor web?</h3>
-</summary>
-<div style="margin-top: 15px;">
-<p style="font-weight: bold; margin-bottom: 15px;">
+
+                <div class="highlight-box">
+                <details>
+                <summary style="cursor: pointer; font-weight: bold;">
+                <h3 style="display: inline; margin: 0;">⚠️ Problemas com o Servidor web?</h3>
+                </summary>
+                <div style="margin-top: 15px;">
+                <p style="font-weight: bold; margin-bottom: 15px;">
                 AVISO: Antes de continuar, faça um backup do aplicativo, pois será necessário desinstalá-lo.
                 </p>
-<p>
-                Alguns usuários que atualizam de versões anteriores podem enfrentar problemas com o recurso <strong>Servidor web</strong>.                Se o servidor Web não responder, siga estas etapas para limpar as regras de firewall:
+                <p>
+                Alguns usuários que atualizam de versões anteriores podem enfrentar problemas com o recurso <strong>Servidor Web</strong>. Se o servidor Web não responder, siga estas etapas para limpar as regras de firewall:
                 </p>
-<p><strong>Solução (uso único):</strong></p>
-<ol style="margin-left: 20px; margin-bottom: 10px;">
-<li>Pressione <strong>Inicie</strong> e procure por: "Firewall do Windows Defender com Segurança Avançada". Abra.</li>
-<li>À esquerda, clique em <strong>Regras de conexão de entrada</strong>.</li>
-<li>Na lista, procure por entradas que contenham <strong>JWTime</strong>.</li>
-<li>Exclua todas elas (clique com o botão direito na regra → Excluir).</li>
-</ol>
-<p>
-                Após excluir as regras, reinstale o JWTime e recarregue as configurações. Em seguida, tente usar o WEB Monitor.
-                <br/><em>Depois de realizar esta operação, você não precisará mais fazê-la novamente.</em>
-</p>
-</div>
-</details>
-</div>
-<div class="news-cards-grid">
-<div class="news-card">
-<h3>Download alternativo automático <span class="feature-badge new">NOVO</span></h3>
-<p>
+                <p><strong>Solução (a executar uma única vez):</strong></p>
+                <ol style="margin-left: 20px; margin-bottom: 10px;">
+                <li>Pressione <strong>Iniciar</strong> e procure por: "Firewall do Windows Defender com Segurança Avançada". Abra.</li>
+                <li>À esquerda, clique em <strong>Regras de conexão de entrada</strong>.</li>
+                <li>Na lista, procure por entradas que contenham <strong>JWTime</strong>.</li>
+                <li>Exclua todas elas (clique com o botão direito na regra → Excluir).</li>
+                </ol>
+                <p>
+                Depois de excluir as regras, reinstale o JW Time e carregue novamente as configurações. Em seguida, tente usar o Monitor Web.
+                <br><em>Depois de realizar esta operação, você não precisará mais fazê-la novamente.</em>
+                </p>
+                </div>
+                </details>
+                </div>
+                <div class="news-cards-grid">
+                    <div class="news-card">
+                        <h3>Download alternativo automático <span class="feature-badge new">NOVO</span></h3>
+                        <p>
                             Caminho adicional para baixar programas semanais ou de fim de semana quando roteadores ou firewalls são restritivos.
                         </p>
-<p>
-<strong>Na aba Conexões você também pode forçar o download de programas de um servidor específico.</strong>
-</p>
-<p>
-<strong>Nota:</strong> o segundo servidor tem apenas 12 semanas de memória.
+                        <p>
+                            <strong>Na aba Conexões você também pode forçar o download de programas de um servidor específico.</strong>
                         </p>
-<p>
-<em>Obrigado ao Mauro pelo precioso suporte na análise de problemas de conectividade WOL causados ​​por configurações específicas de roteadores.</em>
-</p>
-</div>
-<div class="news-card">
-<h3>Monitor web aprimorado <span class="feature-badge new">NOVO</span></h3>
-<ul>
-<li>Visualize músicas e envie mensagens na tela em modo de tela parcial ou cheia.</li>
-<li>Reconexão automática após desconexão e proteção de tela para proteger o monitor conectado.</li>
-</ul>
-</div>
-<div class="news-card">
-<h3>Botão Pausar/Retomar gravação <span class="feature-badge improved">MELHORADO</span></h3>
-<p>
-                           Agora você pode pausar a gravação e retomá-la mais tarde, mantendo um único arquivo. Ideal para excluir horários específicos, como orações, ou gerenciar interrupções inesperadas.
+                        <p>
+                            <strong>Nota:</strong> o segundo servidor tem apenas 12 semanas armazenadas.
                         </p>
-</div>
-<div class="news-card">
-<h3>Gerenciamento de Telas e Janelas <span class="feature-badge improved">MELHORADO</span></h3>
-<p>
+                        <p>
+                            <em>Obrigado ao Mauro pelo precioso suporte na análise de problemas de conectividade WOL causados ​​por configurações específicas de roteadores.</em>
+                        </p>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Monitor web aprimorado <span class="feature-badge new">NOVO</span></h3>
+                        <ul>
+                            <li>Visualização de cânticos e envio de mensagens para a tela em modo parcial ou de tela cheia.</li>
+                            <li>Reconexão automática após desconexão e proteção de tela para proteger o monitor conectado.</li>
+                        </ul>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Botão Pausar/Retomar gravação <span class="feature-badge improved">MELHORADO</span></h3>
+                        <p>
+                           Agora você pode pausar a gravação e retomá-la mais tarde, mantendo um único arquivo. Ideal para excluir momentos específicos, como as orações, ou gerenciar interrupções inesperadas.
+                        </p>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Gerenciamento de Telas e Janelas <span class="feature-badge improved">MELHORADO</span></h3>
+                        <p>
                             Melhor gerenciamento de janelas em tela cheia (Contador de Tempo e Início de Reunião). Agora o sistema evita sobreposições acidentais na interface principal, mesmo em caso de desconexão repentina do monitor externo, garantindo sempre o controle total do app.
                         </p>
-</div>
-<div class="news-card">
-<h3>Diagnóstico aprimorado <span class="feature-badge improved">MELHORADO</span></h3>
-<p>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Diagnóstico <span class="feature-badge improved">MELHORADO</span></h3>
+                        <p>
                             Teste de conexão com dados mais úteis e mensagens de erro mais claras quando a recuperação do programa online falha.
                         </p>
-</div>
-<div class="news-card">
-<h3>Várias melhorias e correções de bugs</h3>
-<p>
+                    </div>
+
+                    <div class="news-card">
+                        <h3>Várias melhorias e correções de bugs</h3>
+                        <p>
                             Otimizações gerais, melhorias cosméticas e pequenas correções para estabilidade e clareza.
                         </p>
-</div>
-</div>
-</div>
-</article>
-<!-- Versão 2.0.0 -->
-<article class="news-item">
-<div class="news-header">
-<h2 class="news-version">Versão 2.0.0</h2>
-</div>
-<div class="news-content">
-<p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- Versione 2.0.0 -->
+        <article class="news-item">
+            <div class="news-header">
+                <h2 class="news-version">Versão 2.0.0</h2>
+            </div>
+
+            <div class="news-content">
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
                     Uma versão totalmente renovada com recursos avançados para gerenciamento de reuniões.
                 </p>
-<div class="highlight-box">
-<h3>⚠️ Conselhos de backup</h3>
-<p>
-                        Com esta versão são adicionadas muitas novas opções que não estão presentes nos backups antigos:
-                        o novo formato de salvamento é <strong>.jwtimesettings</strong>, mas você ainda pode carregar o
-                        arquivos de backup antigos no formato .json. Depois de definir as configurações da nova versão 2.0,
-                        é aconselhável criar também um novo backup no formato .jwtimesettings, para que sejam armazenados
-                        todas as novas opções também.
+
+                <div class="highlight-box">
+                    <h3>⚠️ Recomendação de backup</h3>
+                    <p>
+                        Com esta versão são adicionadas muitas novas opções que não estão presentes nos backups antigos: o novo formato de salvamento é <strong>.jwtimesettings</strong>, mas você ainda pode carregar os arquivos de backup antigos no formato .json. Depois de definir as novas configurações da versão 2.0, é recomendável criar também um novo backup no formato .jwtimesettings, para que todas as novas opções sejam armazenadas.
                     </p>
-</div>
-<!-- News Cards Grid -->
-<div class="news-cards-grid">
-<!-- Card 1: Lingua Portoghese -->
-<div class="news-card">
-<h3>Adicionado Idioma Português (Brasil) <span class="feature-badge new">NOVO</span></h3>
-<p>
+                </div>
+
+                <!-- News Cards Grid -->
+                <div class="news-cards-grid">
+                    <!-- Card 1: Lingua Portoghese -->
+                    <div class="news-card">
+                        <h3>Adicionado Idioma Português (Brasil) <span class="feature-badge new">NOVO</span></h3>
+                        <p>
                             O idioma Português (Brasil) foi adicionado, selecionável no menu Configurações.
                         </p>
-</div>
-<!-- Card 2: Gravação -->
-<div class="news-card">
-<h3>Gravação de Reuniões <span class="feature-badge new">NOVO</span></h3>
-<p>
+                    </div>
+
+                    <!-- Card 2: Registrazione -->
+                    <div class="news-card">
+                        <h3>Gravação de Reuniões <span class="feature-badge new">NOVO</span></h3>
+                        <p>
                             A versão 2.0 introduz uma nova função para gravação de áudio de reuniões.
                         </p>
-<p><strong>Onde está:</strong></p>
-<ul>
-<li>Janela de configurações: nova aba <strong>"Gravação"</strong></li>
-<li>Janela principal: novo botão <strong>REC</strong></li>
-</ul>
-<p><strong>Principais características:</strong></p>
-<ul>
-<li>Escolha a pasta de destino</li>
-<li>Teste de gravação</li>
-<li>Microfone e ajuste de volume de áudio do PC</li>
-<li>Função de "ducking" automática</li>
-<li>Estatísticas de espaço e arquivo</li>
-<li>Controle manual com botão REC</li>
-</ul>
-</div>
-<!-- Card 3: Backup OFFLINE -->
-<div class="news-card">
-<h3>Backup para modo OFFLINE <span class="feature-badge new">NOVO</span></h3>
-<p><strong>Backup de programas semanais automáticos:</strong></p>
-<ul>
-<li>Até 12 semanas armazenadas automaticamente</li>
-<li>Recuperação do programa mesmo sem conexão</li>
-<li>Funciona em segundo plano</li>
-</ul>
-<p><strong>Backups exportados para uso OFFLINE:</strong></p>
-<ul>
-<li>Exportação manual de pacotes de programas</li>
-<li>Transferível para outros PCs sem internet</li>
-<li>Ideal para PCs de sala não conectados à rede</li>
-</ul>
-<p><strong>Gerenciamento multilíngue:</strong></p>
-<ul>
-<li>Backups separados para cada idioma (IT, EN, ES, DE, pt_BR)</li>
-<li>Sem sobreposição entre diferentes idiomas</li>
-</ul>
-</div>
-<!-- Card 4: Connessione e Log -->
-<div class="news-card">
-<h3>Conexão, Servidor web e Log <span class="feature-badge improved">MELHORADO</span></h3>
-<p><strong>Teste de conexão avançado:</strong></p>
-<ul>
-<li>Verifique a conexão com a Internet e os sites necessários</li>
-<li>HTTPS e verificação de certificado</li>
-<li>Verifique o proxy do sistema</li>
-<li>Verificação de sincronização de tempo</li>
-<li>Teste de escrita de pasta (log, cache, backup)</li>
-</ul>
-<p><strong>Logs aprimorados:</strong></p>
-<ul>
-<li>Abrindo diretamente a pasta de log de configurações</li>
-<li>Mensagens mais claras e úteis</li>
-</ul>
-<p><strong>Página do servidor Web:</strong></p>
-<ul>
-<li>Suporte a tema claro/escuro</li>
-</ul>
-</div>
-<!-- Card 5: Elenchi Manuali -->
-<div class="news-card">
-<h3>Salvando listas manuais <span class="feature-badge new">NOVO</span></h3>
-<p>
+                        <p><strong>Onde está:</strong></p>
+                        <ul>
+                            <li>Janela de configurações: nova aba <strong>"Gravação"</strong></li>
+                            <li>Janela principal: novo botão <strong>REC</strong></li>
+                        </ul>
+                        <p><strong>Principais características:</strong></p>
+                        <ul>
+                            <li>Escolha a pasta de destino</li>
+                            <li>Teste de gravação</li>
+                            <li>Ajuste dos volumes do microfone e do áudio do PC</li>
+                            <li>Função de "ducking" automática</li>
+                            <li>Estatísticas de espaço e arquivo</li>
+                            <li>Controle manual com botão REC</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 3: Backup OFFLINE -->
+                    <div class="news-card">
+                        <h3>Backup para modo OFFLINE <span class="feature-badge new">NOVO</span></h3>
+                        <p><strong>Backup automático dos programas semanais:</strong></p>
+                        <ul>
+                            <li>Até 12 semanas armazenadas automaticamente</li>
+                            <li>Recuperação do programa mesmo sem conexão</li>
+                            <li>Funciona em segundo plano</li>
+                        </ul>
+                        <p><strong>Backups exportados para uso OFFLINE:</strong></p>
+                        <ul>
+                            <li>Exportação manual de pacotes de programas</li>
+                            <li>Transferível para outros PCs sem internet</li>
+                            <li>Ideal para PCs de sala não conectados à rede</li>
+                        </ul>
+                        <p><strong>Gerenciamento multilíngue:</strong></p>
+                        <ul>
+                            <li>Backups separados para cada idioma (IT, EN, ES, DE, pt_BR)</li>
+                            <li>Sem sobreposição entre diferentes idiomas</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 4: Connessione e Log -->
+                    <div class="news-card">
+                        <h3>Conexão, Servidor web e Log <span class="feature-badge improved">MELHORADO</span></h3>
+                        <p><strong>Teste de conexão avançado:</strong></p>
+                        <ul>
+                            <li>Verifique a conexão com a Internet e os sites necessários</li>
+                            <li>HTTPS e verificação de certificado</li>
+                            <li>Verifique o proxy do sistema</li>
+                            <li>Verificação de sincronização de tempo</li>
+                            <li>Teste de escrita de pasta (log, cache, backup)</li>
+                        </ul>
+                        <p><strong>Logs aprimorados:</strong></p>
+                        <ul>
+                            <li>Abertura direta da pasta de logs pelas configurações</li>
+                            <li>Mensagens mais claras e úteis</li>
+                        </ul>
+                        <p><strong>Página do servidor Web:</strong></p>
+                        <ul>
+                            <li>Suporte a tema claro/escuro</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 5: Elenchi Manuali -->
+                    <div class="news-card">
+                        <h3>Salvando listas manuais <span class="feature-badge new">NOVO</span></h3>
+                        <p>
                             Quando você pressiona o botão "Manual" na guia Programas, agora você tem dois novos botões:
                         </p>
-<ul>
-<li><strong>"Salvar lista manual"</strong> - Salve sua lista personalizada</li>
-<li><strong>"Carregar lista manual"</strong> - Recuperar uma lista salva</li>
-</ul>
-<p><strong>Vantagens:</strong></p>
-<ul>
-<li>Cria listas totalmente personalizadas</li>
-<li>Salve com um nome identificador</li>
-<li>Recupere sem precisar digitar novamente</li>
-<li>Os botões desaparecem quando você retorna para Meio de Semana/Fim de Semana</li>
-</ul>
-</div>
-<!-- Card 6: Tema Chiaro -->
-<div class="news-card">
-<h3>Novo Tema Light <span class="feature-badge improved">MELHORADO</span></h3>
-<p>
-                            O novo tema light foi introduzido, totalmente adicionado na versão 2.0.
+                        <ul>
+                            <li><strong>"Salvar lista manual"</strong> - Salve sua lista personalizada</li>
+                            <li><strong>"Carregar lista manual"</strong> - Recuperar uma lista salva</li>
+                        </ul>
+                        <p><strong>Vantagens:</strong></p>
+                        <ul>
+                            <li>Cria listas totalmente personalizadas</li>
+                            <li>Salve com um nome identificador</li>
+                            <li>Recupere sem precisar digitar novamente</li>
+                            <li>Os botões desaparecem quando você retorna para Meio de Semana/Fim de Semana</li>
+                        </ul>
+                    </div>
+
+                    <!-- Card 6: Tema Chiaro -->
+                    <div class="news-card">
+                        <h3>Novo tema claro <span class="feature-badge improved">MELHORADO</span></h3>
+                        <p>
+                            Foi introduzido o novo tema claro, totalmente incluído na versão 2.0.
                         </p>
-<p><strong>Melhorias no tema claro:</strong></p>
-<ul>
-<li>Cores mais legíveis para a vida e os exercícios cristãos</li>
-<li>Seleção de células mais óbvia</li>
-<li>Cores de texto corrigidas na tabela e exibição ativa</li>
-<li>Corrigido defeito no pop-up do hino do orador</li>
-</ul>
-<p><strong>Interface geral:</strong></p>
-<ul>
-<li>Melhorias para maior clareza</li>
-<li>Design mais suave e consistente</li>
-</ul>
-</div>
-</div>
-</div>
-</article>
-<!-- Versão 1.8.4 -->
-<article class="news-item">
-<div class="news-header">
-<h2 class="news-version">Versão 1.8.4</h2>
-<span class="news-date">Atualização principal</span>
-</div>
-<div class="news-content">
-<h3>Estudo Adaptativo da Torre de Vigia</h3>
-<p>
-                    O aplicativo ajusta automaticamente a duração do Estudo de A Sentinela para ajudar a fechar
-                    no horário agendado da reunião. Esta função é ativada a partir do <strong>Configurações Gerais</strong>.
+                        <p><strong>Melhorias no tema claro:</strong></p>
+                        <ul>
+                            <li>Cores mais legíveis para Nossa vida cristã e as designações dos estudantes</li>
+                            <li>Seleção de células mais óbvia</li>
+                            <li>Cores de texto corrigidas na tabela e exibição ativa</li>
+                            <li>Corrigido um defeito na janela do cântico do orador</li>
+                        </ul>
+                        <p><strong>Interface geral:</strong></p>
+                        <ul>
+                            <li>Melhorias para maior clareza</li>
+                            <li>Design mais uniforme e coerente</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <!-- Versione 1.8.4 -->
+        <article class="news-item">
+            <div class="news-header">
+                <h2 class="news-version">Versão 1.8.4</h2>
+                <span class="news-date">Atualização importante</span>
+            </div>
+            <div class="news-content">
+                <h3>Estudo de A Sentinela adaptativo</h3>
+                <p>
+                    O aplicativo ajusta automaticamente a duração do Estudo de A Sentinela para ajudar a terminar no horário previsto da reunião. Essa função é ativada nas <strong>Configurações Gerais</strong>.
                 </p>
-<h3>Indicador de Compensação de Tempo</h3>
-<p>
-                    Sistema de relatórios em tempo real que mostra se a reunião está:
+
+                <h3>Indicador de desvio de horário</h3>
+                <p>
+                    Sistema de indicação em tempo real que mostra se a reunião está:
                 </p>
-<ul>
-<li><strong style="color: #ef4444;">Atrasada (Vermelho):</strong> Mais de 1 minuto de atraso</li>
-<li><strong style="color: #fbbf24;">Atrasada (Amarelo):</strong> Até 1 minuto de atraso</li>
-<li><strong class="accent-text">Adiante (Verde):</strong> A reunião prossegue mais rápido que o esperado</li>
-<li><strong>Na hora certa:</strong> Nenhuma cor exibida</li>
-</ul>
-<p>O indicador é atualizado automaticamente em tempo real durante a reunião.</p>
-<h3>Melhorias técnicas</h3>
-<ul>
-<li>Sincronização otimizada do temporizador para maior precisão</li>
-<li>Estabilidade aprimorada da tela do contador de tempo em monitores externos</li>
-<li>Pequenas correções gráficas na interface</li>
-<li>Desempenho geral otimizado</li>
-</ul>
-</div>
-</article>
-<!-- Versão 1.8.0 -->
-<article class="news-item">
-<div class="news-header">
-<h2 class="news-version">Versão 1.8.0</h2>
-<span class="news-date">Funcionalidade de pausa</span>
-</div>
-<div class="news-content">
-<h3>Função de pausa</h3>
-<p>
-                    Introduzida a função <strong>Pausa (ZZ)</strong> que pausa o cronômetro atual
-                    mostrando o indicador ⏸. O aplicativo rastreia “Tempo total de pausa/troca de alto-falante”.
+                <ul>
+                    <li><strong style="color: #ef4444;">Atrasada (Vermelho):</strong> Mais de 1 minuto de atraso</li>
+                    <li><strong style="color: #fbbf24;">Atrasada (Amarelo):</strong> Até 1 minuto de atraso</li>
+                    <li><strong class="accent-text">Adiantada (verde):</strong> A reunião prossegue mais rápido que o esperado</li>
+                    <li><strong>Na hora certa:</strong> Nenhuma cor exibida</li>
+                </ul>
+                <p>O indicador é atualizado automaticamente em tempo real durante a reunião.</p>
+
+                <h3>Melhorias técnicas</h3>
+                <ul>
+                    <li>Sincronização otimizada do temporizador para maior precisão</li>
+                    <li>Estabilidade aprimorada da Tela do Cronômetro em monitores externos</li>
+                    <li>Pequenas correções gráficas na interface</li>
+                    <li>Desempenho geral otimizado</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- Versione 1.8.0 -->
+        <article class="news-item">
+            <div class="news-header">
+                <h2 class="news-version">Versão 1.8.0</h2>
+                <span class="news-date">Funcionalidade de pausa</span>
+            </div>
+            <div class="news-content">
+                <h3>Função de pausa</h3>
+                <p>
+                    Introduzida a função <strong>Pausa (ZZ)</strong> que pausa o cronômetro atual mostrando o indicador ⏸. O aplicativo acompanha o "Tempo total de pausa/troca de orador".
                 </p>
-<p>
+                <p>
                     É possível:
                 </p>
-<ul>
-<li><strong>Retomar:</strong> Continuar do ponto onde foi interrompido</li>
-<li><strong>Redefinir:</strong> Zerar o tempo técnico acumulado</li>
-</ul>
-<h3>Estudo Bíblico Adaptativo</h3>
-<p>
-                    Primeira versão da função adaptativa, aplicada a o Estudo Bíblico de Congregação.
-                    O aplicativo ajusta automaticamente a duração para manter o horário de fechamento programado.
-                </p>
-<h3>Correções de bugs</h3>
-<ul>
-<li>Resolvidos problemas de sincronização entre a tela principal e o monitor externo</li>
-<li>Melhorou a estabilidade geral do aplicativo</li>
-</ul>
-</div>
-</article>
-<!-- Versão 1.1.6 -->
-<article class="news-item">
-<div class="news-header">
-<h2 class="news-version">Versão 1.1.6</h2>
-<span class="news-date">Atualização de compatibilidade</span>
-</div>
-<div class="news-content">
-<h3>Atualização da lista de reprodução</h3>
-<p>
-                    Corrigido questões relativas à tabela de contador de tempo, em linha com as alterações
-                    realizado no site oficial jw.org.
-                </p>
-<ul>
-<li>Sincronização atualizada com o novo formato de lista de reprodução</li>
-<li>Compatibilidade com as últimas alterações nos programas de reunião</li>
-<li>Pequenas correções de exibição</li>
-</ul>
-</div>
-</article>
-</div>
+                <ul>
+                    <li><strong>Retomar:</strong> Continuar do ponto onde foi interrompido</li>
+                    <li><strong>Redefinir:</strong> Zerar o tempo técnico acumulado</li>
+                </ul>
 
-<!-- Footer -->
-<footer class="footer">
-<div class="footer-content">
-<div class="footer-section">
-<h3>JW Time</h3>
-<p>Projeto independente, gratuito e não comercial para gerenciamento dos tempos de reunião.</p>
-</div>
-<div class="footer-section">
-<h3>Recursos</h3>
-<ul>
-<li><a href="index.html">Home</a></li>
-<li><a href="manual.html">Manual do usuário</a></li>
-<li><a href="news.html">Novidades</a></li>
+                <h3>Estudo Bíblico Adaptativo</h3>
+                <p>
+                    Primeira versão da função adaptativa, aplicada ao Estudo bíblico de congregação. O aplicativo ajusta automaticamente a duração para manter o horário previsto de término.
+                </p>
+
+                <h3>Correções de bugs</h3>
+                <ul>
+                    <li>Resolvidos problemas de sincronização entre a tela principal e o monitor externo</li>
+                    <li>Melhorou a estabilidade geral do aplicativo</li>
+                </ul>
+            </div>
+        </article>
+
+        <!-- Versione 1.1.6 -->
+        <article class="news-item">
+            <div class="news-header">
+                <h2 class="news-version">Versão 1.1.6</h2>
+                <span class="news-date">Atualização de compatibilidade</span>
+            </div>
+            <div class="news-content">
+                <h3>Atualização das programações</h3>
+                <p>
+                    Corrigidos problemas na tabela do cronômetro, de acordo com as alterações feitas no site oficial jw.org.
+                </p>
+                <ul>
+                    <li>Sincronização atualizada com o novo formato das programações</li>
+                    <li>Compatibilidade com as últimas alterações nos programas de reunião</li>
+                    <li>Pequenas correções de exibição</li>
+                </ul>
+            </div>
+        </article>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>JW Time</h3>
+                <p>Projeto independente, gratuito e não comercial para gerenciamento dos tempos de reunião.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Recursos</h3>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="manual.html">Manual do usuário</a></li>
+                    <li><a href="news.html">Novidades</a></li>
                     <li><a href="faq.html">FAQ</a></li>
-<li><a href="contacts.html">Contatos</a></li>
-</ul>
-</div>
-<div class="footer-section">
-<h3>Informações</h3>
-<ul>
-<li><a href="privacy-policy.html">Política de Privacidade</a></li>
-</ul>
-</div>
-</div>
-<div class="footer-bottom">
-<p>&copy; 2025-2026 JW Time - Projeto independente, gratuito e não comercial criado por voluntários</p>
-</div>
-</footer>
-<!-- JavaScript -->
-<script src="../js/main.js?v=20260630-2"></script>
+                    <li><a href="contacts.html">Contatos</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Informações</h3>
+                <ul>
+                    <li><a href="privacy-policy.html">Política de Privacidade</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025-2026 JW Time - Projeto independente, gratuito e não comercial criado por voluntários</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

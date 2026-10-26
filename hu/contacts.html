@@ -8,85 +8,62 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Forduljon hozzánk visszajelzésért, javaslatokért és támogatásért a JW Time">
+    <meta name="description" content="Kapcsolatfelvétel a JW Time-mal visszajelzés, javaslat és segítségkérés céljából">
 
-    <title>Névjegyek - JW Time</title>
+    <title>Kapcsolat - JW Time</title>
 
     <link rel="stylesheet" href="../css/style.css">
 
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
 
-<body>
+<body class="site-it">
 
     <!-- Header / Navigation -->
 
-    <header class="header">
-
+    <header class="header site-header">
         <div class="header-content">
-
-            <a href="index.html" class="logo">
-
-                <img src="../images/jwtime-logo.png" alt="JW Time logó" style="height: 32px; margin-right: 8px;">
-
-                JW Time
-
-            </a>
-            <nav class="nav">
-
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="A webhely oldalai">
                 <a href="index.html">Kezdőlap</a>
-
                 <a href="manual.html">Kézikönyv</a>
-
                 <a href="news.html">Újdonságok</a>
-
                 <a href="faq.html">GYIK</a>
-
-                <a href="contacts.html" class="active">Kapcsolat</a>
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Magyar</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/contacts.html" data-lang="it">Italiano</a>
+                <a href="contacts.html" aria-current="page">Kapcsolat</a>
+                <details class="site-language"><summary>Magyar</summary>
+                    <div class="site-language-list">
                         <a href="../en/contacts.html" data-lang="en">English</a>
                         <a href="../es/contacts.html" data-lang="es">Español</a>
                         <a href="../de/contacts.html" data-lang="de">Deutsch</a>
                         <a href="../nl/contacts.html" data-lang="nl">Nederlands</a>
                         <a href="../fr/contacts.html" data-lang="fr">Français</a>
                         <a href="../pt_BR/contacts.html" data-lang="pt_BR">Português (Brasil)</a>
+                        <a href="../it/contacts.html" data-lang="it">Italiano</a>
                         <a href="../pl/contacts.html" data-lang="pl">Polski</a>
                         <a href="../tl/contacts.html" data-lang="tl">Filipino</a>
                         <a href="../ja/contacts.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-<!-- Theme Toggle -->
-
-                <button id="theme-toggle" class="theme-toggle" aria-label="Téma váltása">
-
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-
-                    </svg>
-
-                </button>
-
+                </details>
             </nav>
+            <div class="site-actions">
 
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menü</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Téma váltása"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
-
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">A webhely oldalai</h2><button class="site-button" type="button" data-close-drawer aria-label="Menü bezárása">Bezárás ×</button></div>
+    </dialog>
     <!-- Hero Section -->
 
     <section class="hero">
 
         <div class="hero-content">
 
-            <h1>Lépjen kapcsolatba velünk</h1>
+            <h1>Lépj kapcsolatba velünk</h1>
 
-            <p>Visszajelzése segít nekünk, hogy mindenki számára tökéletesítsük a JW Time</p>
+            <p>Visszajelzéseddel segítesz, hogy a JW Time mindenki számára jobb legyen</p>
 
         </div>
 
@@ -99,23 +76,23 @@
 
         <div class="content">
 
-            <h2>Sziasztok!</h2>
+            <h2>Szia!</h2>
 
             <p>
 
-                Továbbra is dolgozom ezen a gyülekezetek számára tervezett projekten, és nagyon örülök, hogy sokan használják.
+                Tovább dolgozom ezen a gyülekezeteknek szánt projekten, és nagyon örülök, hogy sokan használják.
 
             </p>
 
             <p>
 
-                Ha van <strong>javaslatokat, visszajelzéseket vagy ötleteket</strong> javításához forduljon hozzám bizalommal!
+                Ha van <strong>javaslatod, visszajelzésed vagy ötleted</strong> a fejlesztéséhez, bátran írj nekem!
 
             </p>
 
             <p style="color: var(--text-tertiary); font-size: 0.9rem; margin-top: var(--spacing-lg);">
 
-                <em>A JW Time egy független, ingyenes és nem kereskedelmi projekt, amelyet önkéntesek hoztak létre.</em>
+                <em>A JW Time önkéntesek által készített, független, ingyenes és nem kereskedelmi célú projekt.</em>
 
             </p>
 
@@ -124,7 +101,7 @@
 
         <section>
 
-            <h2 class="text-center">Hogyan érhet el minket</h2>
+            <h2 class="text-center">Elérhetőségünk</h2>
 
             <div class="features contact-grid">
 
@@ -144,7 +121,7 @@
 
                     <h3>E-mail</h3>
 
-                    <p>A legjobb módja annak, hogy kapcsolatba lépjen velünk, e-mailben:</p>
+                    <p>Legkönnyebben e-mailben érhetsz el minket:</p>
 
                     <p style="font-size: 1.2rem; margin-top: var(--spacing-md);">
 
@@ -167,19 +144,19 @@
 
                     </div>
 
-                    <h3>Tippek</h3>
+                    <h3>Javaslatok</h3>
 
-                    <p>Szeretettel várjuk:</p>
+                    <p>Örömmel fogadjuk:</p>
 
                     <ul>
 
-                        <li>Új funkciókra vonatkozó kérések</li>
+                        <li>Új funkciókra vonatkozó kéréseidet</li>
 
-                        <li>Hibák vagy műszaki problémák jelentései</li>
+                        <li>Hibák és technikai problémák bejelentését</li>
 
-                        <li>Ötletek a fejlesztésekhez</li>
+                        <li>Fejlesztési ötleteidet</li>
 
-                        <li>Általános visszajelzés a felhasználói élményről</li>
+                        <li>Általános visszajelzésedet a használatról</li>
 
                     </ul>
 
@@ -191,13 +168,13 @@
 
         <!-- Thank You -->
 
-        <div class="content text-center" style="background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%); border-radius: var(--radius-lg); padding: var(--spacing-2xl);">
+        <div class="content text-center">
 
-            <h2>Köszönöm!</h2>
+            <h2>Köszönjük!</h2>
 
             <p>
 
-                Támogatása és visszajelzése segít abban, hogy a JW Time jobb legyen a gyülekezetek számára szerte a világon. Nagyra értékelünk minden üzenetet, amit kapunk.
+                Támogatásod és visszajelzéseid segítenek, hogy a JW Time még hasznosabb legyen a gyülekezeteknek világszerte. Minden beérkező üzenetet nagyra értékelünk.
 
             </p>
 
@@ -214,18 +191,18 @@
 
                 <h3>JW Time</h3>
 
-                <p>Független, ingyenes és nem kereskedelmi projekt az összejövetelek időkezeléséhez.</p>
+                <p>Független, ingyenes és nem kereskedelmi célú projekt az összejövetelek időkezeléséhez.</p>
 
             </div>
             <div class="footer-section">
 
-                <h3>Erőforrások</h3>
+                <h3>Hasznos oldalak</h3>
 
                 <ul>
 
                     <li><a href="index.html">Kezdőlap</a></li>
 
-                    <li><a href="manual.html">Felhasználói kézikönyv</a></li>
+                    <li><a href="manual.html">Használati útmutató</a></li>
 
                     <li><a href="news.html">Újdonságok</a></li>
 
@@ -238,11 +215,11 @@
             </div>
             <div class="footer-section">
 
-                <h3>Információ</h3>
+                <h3>Információk</h3>
 
                 <ul>
 
-                    <li><a href="privacy-policy.html">Adatvédelmi szabályzat</a></li>
+                    <li><a href="privacy-policy.html">Adatvédelmi tájékoztató</a></li>
 
                 </ul>
 
@@ -250,7 +227,7 @@
         </div>
         <div class="footer-bottom">
 
-            <p>© 2025-2026 JW Time - Önkéntesek által létrehozott független, ingyenes és nem kereskedelmi projekt</p>
+            <p>© 2025-2026 JW Time - Önkéntesek által készített, független, ingyenes és nem kereskedelmi célú projekt</p>
 
         </div>
 
@@ -258,6 +235,7 @@
     <!-- JavaScript -->
 
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 
 </body>
 

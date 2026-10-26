@@ -3,85 +3,79 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="GYIK, JW Time - Adatvédelem, tartalom, média, gyorsítótár és kapcsolatok">
+    <meta name="description" content="Gyakori kérdések a JW Time-ról: adatvédelem, tartalmak, gyorsítótár és kapcsolatok">
     <title>GYIK - JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
-    <header class="header">
+<body class="site-it">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Time logó" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="A webhely oldalai">
                 <a href="index.html">Kezdőlap</a>
                 <a href="manual.html">Kézikönyv</a>
                 <a href="news.html">Újdonságok</a>
-                <a href="faq.html" class="active">GYIK</a>
+                <a href="faq.html" aria-current="page">GYIK</a>
                 <a href="contacts.html">Kapcsolat</a>
-
-                                                                                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Magyar</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/faq.html" data-lang="it">Italiano</a>
+                <details class="site-language"><summary>Magyar</summary>
+                    <div class="site-language-list">
                         <a href="../en/faq.html" data-lang="en">English</a>
                         <a href="../es/faq.html" data-lang="es">Español</a>
                         <a href="../de/faq.html" data-lang="de">Deutsch</a>
                         <a href="../nl/faq.html" data-lang="nl">Nederlands</a>
                         <a href="../fr/faq.html" data-lang="fr">Français</a>
                         <a href="../pt_BR/faq.html" data-lang="pt_BR">Português (Brasil)</a>
+                        <a href="../it/faq.html" data-lang="it">Italiano</a>
                         <a href="../pl/faq.html" data-lang="pl">Polski</a>
                         <a href="../tl/faq.html" data-lang="tl">Filipino</a>
                         <a href="../ja/faq.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-
-<button id="theme-toggle" class="theme-toggle" aria-label="Téma váltása">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menü</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Téma váltása"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">A webhely oldalai</h2><button class="site-button" type="button" data-close-drawer aria-label="Menü bezárása">Bezárás ×</button></div>
+    </dialog>
 
     <section class="hero">
         <div class="hero-content">
             <h1>GYIK</h1>
-            <p>Gyors válaszok az adatvédelemre, a tartalomra, a gyorsítótárra és a kapcsolatokra vonatkozóan</p>
+            <p>Rövid válaszok az adatvédelemről, tartalmakról, gyorsítótárról és kapcsolatokról</p>
         </div>
     </section>
 
     <div class="container">
         <section>
-            <h2 class="text-center">Projekt állapota</h2>
+            <h2 class="text-center">A projektről</h2>
             <div class="features">
                 <div class="feature-card">
                     <h3>A JW Time hivatalos alkalmazás?</h3>
-                    <p>Nem. JW Time egy független, ingyenes, nem kereskedelmi projekt, amelyet önkéntesek hoztak létre. Nem áll kapcsolatban semmilyen szervezettel, és semmilyen szervezet nem szponzorálja vagy hagyta jóvá hivatalosan.</p>
+                    <p>Nem. A JW Time önkéntesek által készített, független, ingyenes és nem kereskedelmi célú projekt. Egyetlen szervezethez sem tartozik, és egyetlen szervezet sem szponzorálja vagy hagyta jóvá hivatalosan.</p>
                 </div>
                 <div class="feature-card">
-                    <h3>JW Time kereskedelmi jellegű?</h3>
-                    <p>A JW Time szám ingyenes, és nem tartalmaz hirdetéseket, alkalmazáson belüli vásárlásokat vagy fizetős funkciókat.</p>
+                    <h3>A JW Time kereskedelmi célú?</h3>
+                    <p>Nem. A JW Time ingyenesen terjeszthető, és nem tartalmaz hirdetéseket, alkalmazáson belüli vásárlásokat vagy fizetős funkciókat.</p>
                 </div>
             </div>
         </section>
 
         <section>
-            <h2 class="text-center">Tartalom és média</h2>
+            <h2 class="text-center">Tartalmak és média</h2>
             <div class="features">
                 <div class="feature-card">
-                    <h3>JW Time megfelel a hivatalos jelzéseknek?</h3>
-                    <p>A JW Time helyi, személyes, ingyenes és nem kereskedelmi használatra készült, tiszteletben tartva a tartalomhasználatra vonatkozó hivatalos előírásokat. Az alkalmazás nem tartalmaz hivatalos tartalmat a telepítőben, és nem terjeszti tovább a saját szerverein keresztül.</p>
+                    <h3>A JW Time betartja a hivatalos útmutatást?</h3>
+                    <p>A JW Time helyi, személyes, ingyenes és nem kereskedelmi célú használatra készült, a tartalmak felhasználására vonatkozó hivatalos útmutatás tiszteletben tartásával. A telepítő nem tartalmaz hivatalos tartalmakat, és az alkalmazás saját szervereken keresztül sem terjeszti azokat.</p>
                 </div>
                 <div class="feature-card">
-                    <h3>Hogyan történik a média helyreállítása?</h3>
-                    <p>A Médiaablak használatakor a JW Time nyilvánosan elérhető hivatalos csatornákon keresztül kérhet fájlokat, és mentheti azokat a helyi gyorsítótárba. Alternatív megoldásként hozzáadhat a számítógépén már meglévő helyi fájlokat.</p>
+                    <h3>Hogyan szerzi be az alkalmazás a médiát?</h3>
+                    <p>A Média ablak használatakor a JW Time a nyilvánosan elérhető hivatalos csatornákon kérheti le a fájlokat, és helyi gyorsítótárba mentheti őket. A számítógépen már meglévő helyi fájlokat is hozzáadhatod.</p>
                 </div>
             </div>
         </section>
@@ -91,15 +85,15 @@
             <div class="features">
                 <div class="feature-card">
                     <h3>Gyűjt a JW Time személyes adatokat vagy telemetriát?</h3>
-                    <p>A JW Time szám nem gyűjt és nem küld automatikusan személyes adatokat, telemetriai adatokat, használati jelentéseket, hibajelentéseket vagy naplókat a fejlesztőnek. A beállítások, profilok, programok, felvételek, naplók és gyorsítótár a felhasználó számítógépén maradnak.</p>
+                    <p>Nem. A JW Time nem gyűjt és nem küld automatikusan a fejlesztőnek személyes adatokat, telemetriát, használati jelentéseket, összeomlási jelentéseket vagy naplókat. A beállítások, profilok, programok, felvételek, naplók és gyorsítótárak a felhasználó számítógépén maradnak.</p>
                 </div>
                 <div class="feature-card">
-                    <h3>A kapcsolatteszt küld adatokat a fejlesztőnek?</h3>
-                    <p>Nem. A kapcsolati teszt az alkalmazásban mutatja az eredményt. Csak akkor másolhatja a vágólapra, és manuálisan oszthatja meg, ha segítségre van szüksége.</p>
+                    <h3>A kapcsolatteszt adatokat küld a fejlesztőnek?</h3>
+                    <p>Nem. A kapcsolatteszt az alkalmazásban mutatja meg az eredményt. A vágólapra másolhatod, és kézzel megoszthatod, ha segítséget szeretnél kérni.</p>
                 </div>
                 <div class="feature-card">
-                    <h3>Milyen internetkapcsolatokat tud létrehozni a JW Time?</h3>
-                    <p>A JW Time csatlakozhat a programok és a média hivatalos forrásaihoz, a JW Time webhelyhez segítségért, kommunikációs és támogatási fájlokért, valamint külső szolgáltatásokhoz csak olyan explicit funkciókhoz, mint a hálózati diagnosztika vagy az ideiglenes távoli hozzáférés, ha a felhasználó engedélyezi.</p>
+                    <h3>Milyen internetkapcsolatokat kezdeményezhet a JW Time?</h3>
+                    <p>A JW Time kapcsolódhat a programok és a média hivatalos forrásaihoz, a JW Time webhelyéhez útmutatásért, közleményekért és támogató fájlokért. Külső szolgáltatásokat csak olyan kifejezett funkciókhoz használ, mint a hálózati diagnosztika vagy az ideiglenes távoli hozzáférés, ha a felhasználó engedélyezi ezeket.</p>
                 </div>
             </div>
         </section>
@@ -109,29 +103,36 @@
             <div class="features">
                 <div class="feature-card">
                     <h3>A letöltött fájlok örökre megmaradnak?</h3>
-                    <p>Nem. A letöltött fájlok helyi gyorsítótárként vagy offline csomagként szolgálnak. Egyes ideiglenes vagy régi fájlok automatikusan törlődnek a várt helyen; Az alkalmazás beállításaiból törölheti a gyorsítótárat, a csomagokat és az offline médiát is. A manuálisan hozzáadott helyi fájlok a felhasználó által kiválasztott helyen maradnak.</p>
+                    <p>Nem. A letöltött fájlok helyi gyorsítótárként vagy offline csomagként szolgálnak. Bizonyos ideiglenes vagy régi fájlokat az alkalmazás automatikusan töröl, ahol ezt a működése előírja. A gyorsítótárat, a csomagokat és az offline médiát az alkalmazás beállításaiból is kiürítheted. A kézzel hozzáadott helyi fájlok a felhasználó által kiválasztott helyen maradnak.</p>
                 </div>
                 <div class="feature-card">
-                    <h3>Használhatom a JW Time offline módot?</h3>
-                    <p>Igen, a már letöltött, importált vagy manuálisan hozzáadott tartalom esetén. Az első letöltéshez és a tartalomfrissítésekhez internetkapcsolat szükséges.</p>
+                    <h3>Használhatom a JW Time-ot offline?</h3>
+                    <p>Igen, a már letöltött, importált vagy kézzel hozzáadott tartalmakkal. Az első letöltéshez és a tartalmak frissítéséhez internetkapcsolat szükséges.</p>
                 </div>
             </div>
         </section>
 
+        <section id="faq-4-5"><h2 class="text-center">A 4.5.0 új funkciói</h2><p>Válaszok a JW Time 4.5.0 funkcióival kapcsolatos kérdésekre.</p><div class="features"><div class="feature-card"><h3>Használhatok szinkronizált mappát a felvételekhez?</h3><p>Igen. A 4.5.0-ban a JW Time a számítógépen készíti el a hangfájlt, majd a kész fájlt átviszi a kiválasztott célhelyre, akkor is, ha azt például a Google Drive szinkronizálja. Az ezt követő online szinkronizálást az adott szolgáltatás kezeli.</p><p><a href="manual.html#registrazioni-in-attesa">Útmutatás a kézikönyvben →</a></p></div>
+<div class="feature-card"><h3>Mit jelent a „Függőben lévő felvételek” jelzés?</h3><p>A célhelyre történő átvitel nem sikerült, de a fájl helyben megmaradt. A JW Time automatikusan újrapróbálkozik, a következő indításkor is. Használhatod az Újrapróbálás vagy a Függőben lévő felvételek megjelenítése gombot. A már függőben lévő fájlok eredeti célhelye akkor sem változik, ha mappát vagy gyülekezetet váltasz.</p><p><a href="manual.html#registrazioni-in-attesa">Útmutatás a kézikönyvben →</a></p></div>
+<div class="feature-card"><h3>Mi a különbség a Vezérlés és az Előadó között?</h3><p>A Vezérlés szerepkör (a Beállításokban Vezérlő) a programot, az időzítőt és a médiát kezeli. Az Előadó vezérlési engedélyt kér, és csak a terem számítógépén a JW Time-ot kezelő személy által hozzárendelt képeket, videókat és PDF-eket használhatja. A kezelő módosíthatja a hozzárendelést, vagy visszavonhatja a vezérlést.</p><p><a href="manual.html#monitor-web-presentatore">Útmutatás a kézikönyvben →</a></p></div>
+<div class="feature-card"><h3>Szükség van OBS-re a JW Time használatához?</h3><p>Nem. Az integráció választható. Ha engedélyezed, jeleneteket rendelhetsz a médiatípusokhoz, és automatikusan, félautomatikusan vagy kézzel válthatsz köztük. A hangot, a felvételt és a virtuális kamerát továbbra is az OBS és a Zoom kezeli.</p><p><a href="manual.html#impostazioni-obs">Útmutatás a kézikönyvben →</a></p></div>
+<div class="feature-card"><h3>A több mint 400 nyelv azt jelenti, hogy az alkalmazás nyelve is megváltozik?</h3><p>A felület és a tartalmak nyelve külön választható. A tartalomkatalógus több mint 400 nyelvet tartalmaz, kereséssel és kedvencekkel. Az egyes programok, videók és énekek elérhetősége nyelvenként eltér.</p><p><a href="manual.html#lingue-contenuti">Útmutatás a kézikönyvben →</a></p></div>
+<div class="feature-card"><h3>A beépített böngésző megjegyzi a JW Stream-bejelentkezésemet?</h3><p>Nem: a JW Time újraindítása után ismét be kell jelentkezned a hitelesítést igénylő tartalmakhoz. A munkamenet privát, a böngészési adatok nem maradnak meg két alkalmazásindítás között. Ugyanazon futás során átmeneti beviteli javaslatok jelenhetnek meg. A JW.org témapreferenciáját az alkalmazás megjegyzi.</p><p><a href="manual.html#browser-session-privacy">Útmutatás a kézikönyvben →</a></p></div>
+</div></section>
     </div>
 
     <footer class="footer">
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>Független, ingyenes és nem kereskedelmi projekt az összejövetelek időkezeléséhez.</p>
+                <p>Független, ingyenes és nem kereskedelmi célú projekt az összejövetelek időkezeléséhez.</p>
             </div>
 
             <div class="footer-section">
-                <h3>Erőforrások</h3>
+                <h3>Hasznos oldalak</h3>
                 <ul>
                     <li><a href="index.html">Kezdőlap</a></li>
-                    <li><a href="manual.html">Felhasználói kézikönyv</a></li>
+                    <li><a href="manual.html">Használati útmutató</a></li>
                     <li><a href="news.html">Újdonságok</a></li>
                     <li><a href="faq.html">GYIK</a></li>
                     <li><a href="contacts.html">Kapcsolat</a></li>
@@ -139,18 +140,19 @@
             </div>
 
             <div class="footer-section">
-                <h3>Információ</h3>
+                <h3>Információk</h3>
                 <ul>
-                    <li><a href="privacy-policy.html">Adatvédelmi szabályzat</a></li>
+                    <li><a href="privacy-policy.html">Adatvédelmi tájékoztató</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>© 2025-2026 JW Time - Önkéntesek által létrehozott független, ingyenes és nem kereskedelmi projekt</p>
+            <p>© 2025-2026 JW Time - Önkéntesek által készített, független, ingyenes és nem kereskedelmi célú projekt</p>
         </div>
     </footer>
 
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

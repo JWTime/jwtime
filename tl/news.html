@@ -3,34 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Mga bago at update sa JW Time - Alamin ang pinakabagong mga kakayahang idinagdag sa app">
-    <title>Mga Bago - JW Time</title>
+    <meta name="description" content="Mga bago at update ng JW Time - Alamin ang pinakabagong mga kakayahang idinagdag sa app">
+    <title>Mga bago - JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
+<body class="site-it">
     <!-- Header / Navigation -->
-    <header class="header">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="Logo ng JW Time" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
-                <a href="index.html">Home</a>
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Mga pahina ng website">
+                <a href="index.html">Pangunahing pahina</a>
                 <a href="manual.html">Manwal</a>
-                <a href="news.html" class="active">Mga Bago</a>
-                <a href="faq.html">FAQ</a>
-                <a href="contacts.html">Mga Contact</a>
-
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Filipino</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/news.html" data-lang="it">Italiano</a>
+                <a href="news.html" aria-current="page">Mga bago</a>
+                <a href="faq.html">Mga karaniwang tanong</a>
+                <a href="contacts.html">Makipag-ugnayan</a>
+                <details class="site-language"><summary>Filipino</summary>
+                    <div class="site-language-list">
                         <a href="../en/news.html" data-lang="en">English</a>
                         <a href="../es/news.html" data-lang="es">Español</a>
                         <a href="../de/news.html" data-lang="de">Deutsch</a>
@@ -39,212 +29,248 @@
                         <a href="../pt_BR/news.html" data-lang="pt_BR">Português (Brasil)</a>
                         <a href="../hu/news.html" data-lang="hu">Magyar</a>
                         <a href="../pl/news.html" data-lang="pl">Polski</a>
+                        <a href="../it/news.html" data-lang="it">Italiano</a>
                         <a href="../ja/news.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-<!-- Theme Toggle -->
-                <button id="theme-toggle" class="theme-toggle" aria-label="Palitan ang tema">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menu</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Palitan ang tema"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Mga pahina ng website</h2><button class="site-button" type="button" data-close-drawer aria-label="Isara ang menu">Isara ×</button></div>
+    </dialog>
 
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
-            <h1>Mga Bago</h1>
-            <p>Tingnan ang pinakabagong mga function at pagpapahusay ng JW Time</p>
+            <h1>Mga bago</h1>
+            <p>Alamin ang pinakabagong mga kakayahan at pagpapahusay ng JW Time</p>
         </div>
     </section>
 
     <!-- Main Content -->
     <div class="container">
 
-        <!-- Serye 4.2 -->
-        <article class="news-item">
-            <div class="news-header"><h2 class="news-version">Pinakabagong bersyon sa Microsoft Store: 4.2.2</h2></div>
+        <!-- Presentazione italiana delle novità 4.5.0. -->
+        <article class="news-item" id="versione-4-5-0">
+            <div class="news-header"><h2 class="news-version">JW Time 4.5.0</h2></div>
             <div class="news-content">
-                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">Idinagdag ng seryeng JW Time 4.2 ang media preview sa Timer Display, mga mensahe sa Pampublikong Screen, at proteksiyon ng Mga Setting.</p>
-                <h3 style="margin-bottom: var(--spacing-lg);">Sa bersyong ito 4.2.2</h3>
+                <p>Pinagsama sa iisang update ang mga pagbabagong ginawa pagkatapos ng 4.2.2: timer na puwedeng iangkop, media mula sa Web Monitor, Tagapagpresenta, OBS at mga bagong kasangkapan sa paghahanda at pagsubaybay sa pulong.</p>
+
+                <div class="news-cards-grid">
+                    <div class="news-card"><h3>Interface at pag-aangkop ng timer <span class="feature-badge improved">PINAHUSAY</span></h3><p>Pinahusay ang pagpapakita ng programa, may mga bagong pagpipilian sa pag-aangkop at pagpili kung bibilang pataas o pababa.</p><p><a href="manual.html#manipolazione-timer">Basahin pa sa manwal →</a></p></div>
+                    <div class="news-card"><h3>Mga bagong kakayahan ng Web Monitor <span class="feature-badge new">BAGO</span></h3><p>Pinahusay ang pagkontrol mula sa telepono at tablet, at maaari nang pamahalaan ang media direkta sa browser. Mayroon na ring mode na Tagapagpresenta: puwedeng kontrolin ng nagbibigay ng bahagi ang mga nilalamang itinalaga sa kaniya ng tagapangasiwa ng media, samakatuwid, ng gumagamit ng JW Time sa PC ng bulwagan.</p><p><a href="manual.html#monitor-web-media">Basahin pa sa manwal →</a></p></div>
+                    <div class="news-card"><h3>Ugnayan sa OBS <span class="feature-badge new">BAGO</span></h3><p>Puwede mong pamahalaan ang mga scene ng OBS nang awtomatiko o manu-mano, at iugnay ang mga ito sa ipinapakitang media.</p><p><a href="manual.html#impostazioni-obs">Basahin pa sa manwal →</a></p></div>
+                    <div class="news-card"><h3>Mahigit 400 wika para sa mga nilalamang JW <span class="feature-badge new">BAGO</span></h3><p>Puwede kang pumili sa mahigit 400 wika para sa mga programa, media, awit at taunang teksto. May paghahanap, mga huling ginamit na wika at mga paborito.</p><p><a href="manual.html#lingue-contenuti">Basahin pa sa manwal →</a></p></div>
+                    <div class="news-card"><h3>Built-in na browser at JW Stream <span class="feature-badge improved">PINAHUSAY</span></h3><p>Binago ang built-in na browser para mas mahusay na gumana sa mga video ng mga website at sa JW Stream. Pinahusay din ang pagpapakita sa Pampublikong Screen.</p><p><a href="manual.html#browser-integrato">Basahin pa sa manwal →</a></p></div>
+                    <div class="news-card"><h3>Pag-save ng mga audio recording <span class="feature-badge improved">PINAHUSAY</span></h3><p>Naayos ang mga problema sa pag-save sa mga folder na sini-synchronize online, gaya ng Google Drive. Inihahanda ang mga recording sa PC, saka inililipat sa napiling folder kapag natapos na. Kung hindi mailipat ang mga ito, pinananatili ang mga file at awtomatikong inuulit ang pagsubok.</p><p><a href="manual.html#registrazioni-in-attesa">Basahin pa sa manwal →</a></p></div>
+                    <div class="news-card"><h3>Ulat ng pulong <span class="feature-badge new">BAGO</span></h3><p>Pagkatapos ng pulong, puwede mong tingnan ang mga oras, buksan sa PDF ang buod ng mga ito, o kopyahin ang mga oras. Mula sa Web Monitor, puwede mo ring kopyahin o i-print ang buod ng programa.</p><p><a href="manual.html#resoconto-adunanza">Basahin pa sa manwal →</a></p></div>
+                    <div class="news-card"><h3>Media at paglipat ng nilalaman <span class="feature-badge improved">PINAHUSAY</span></h3><p>Mas maayos ang paglipat sa pagitan ng mga nilalaman. May mga pagwawasto rin sa pamamahala, pag-import, pagpapatugtog o pagpapalabas, at pag-download ng media.</p><p><a href="manual.html#media-importazione">Basahin pa sa manwal →</a></p></div>
+                    <div class="news-card"><h3>Pagiging maaasahan at pag-aayos ng mga bug <span class="feature-badge improved">PINAHUSAY</span></h3><p>Mas maaasahan ang app sa kabuuan. Naayos ang ilang problema sa interface, pag-save at pagpapanumbalik ng pulong.</p><p><a href="manual.html#ripristino-adunanza">Basahin pa sa manwal →</a></p></div>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:var(--spacing-lg); align-items:flex-start; margin-top:var(--spacing-xl);">
+                    <figure style="flex:1 1 300px; margin:0;"><img src="../images/manual/tl/timer-panoramica-v4-5.png" alt="Bagong interface ng timer sa 4.5.0" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                    <figure style="flex:1 1 420px; margin:0;"><img src="../images/manual/tl/monitor-web-controllo-v4-5.png" alt="Magkatabing programa at pamamahala ng media sa Web Monitor 4.5.0" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                </div>
+            </div>
+        </article>
+
+        <!-- Serie 4.2 -->
+        <article class="news-item">
+            <div class="news-header">
+                <h2 class="news-version">JW Time 4.2.2</h2>
+            </div>
+
+            <div class="news-content">
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
+                    Idinagdag ng serye ng JW Time 4.2 ang preview ng media sa Screen ng Contatempo, mga mensahe sa Pampublikong Screen, at proteksiyon ng Mga Setting.
+                </p>
+
+                <h3 style="margin-bottom: var(--spacing-lg);">Sa bersiyong 4.2.2 na ito</h3>
                 <div class="news-cards-grid" style="margin-bottom: var(--spacing-xl);">
                     <div class="news-card">
                         <h3>Katatagan ng media <span class="feature-badge improved">PINAHUSAY</span></h3>
-                        <p>Inayos ang isang bihirang problema na maaaring magsara nang biglaan sa JW Time sa pagtatapos ng isang video habang bumabalik sa Pampublikong Screen. Mas ligtas na rin ang pagsasara at paglipat sa pagitan ng mga video, larawan, PDF, website, at audio.</p>
+                        <p>Naayos ang isang bihirang problema na maaaring biglang magsara sa JW Time sa pagtatapos ng video, habang bumabalik sa Pampublikong Screen. Mas ligtas na rin ang pagsara at paglipat sa pagitan ng mga video, larawan, PDF, website at audio.</p>
                     </div>
                     <div class="news-card">
-                        <h3>Diagnostics <span class="feature-badge improved">PINAHUSAY</span></h3>
-                        <p>Pinananatili nang pitong araw ang mga kamakailang technical log, kaya mas madaling suriin ang anumang problema nang hindi naiipon ang mga file sa paglipas ng panahon.</p>
+                        <h3>Pag-diagnose <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <p>Itinatabi ang kamakailang mga teknikal na tala sa loob ng pitong araw, para mas madaling masuri ang anumang kakaibang pangyayari nang hindi naiipon ang mga file sa paglipas ng panahon.</p>
                     </div>
                 </div>
 
-                <h3 style="margin-bottom: var(--spacing-lg);">Sa bersyong ito 4.2.1</h3>
+                <h3 style="margin-bottom: var(--spacing-lg);">Sa bersiyong 4.2.1 na ito</h3>
                 <div class="news-cards-grid" style="margin-bottom: var(--spacing-xl);">
                     <div class="news-card">
-                        <h3>Mas tumpak na editor ng Timer Display <span class="feature-badge improved">PINAHUSAY</span></h3>
-                        <p>Ipinapakita na ngayon ng editor ang aktuwal na kilos ng preview ng Pampublikong Screen: pinananatili itong palaging nasa ibabaw at nilalagyan ng orange na border ang mga elementong matatakpan.</p>
-                        <p>Maaari pa ring malayang ilipat at baguhin ang laki ng preview.</p>
+                        <h3>Mas tumpak na editor ng Contatempo <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <p>Tugma na ngayon ang editor sa aktuwal na pagkilos ng preview ng Pampublikong Screen: laging nasa harap ang preview at minamarkahan ng kulay-kahel ang mga elementong matatabunan.</p>
+                        <p>Malaya pa ring maililipat at mababago ang laki ng preview.</p>
                     </div>
                 </div>
-                <h3 style="margin-bottom: var(--spacing-lg);">Sa bersyong ito 4.2.0</h3>
+
+                <h3 style="margin-bottom: var(--spacing-lg);">Sa bersiyong 4.2.0 na ito</h3>
                 <div class="news-cards-grid">
                     <div class="news-card">
-                        <h3>Media preview sa Timer Display <span class="feature-badge new">Mga bago</span></h3>
-                        <p>Maaari ring lumabas sa Timer Display ang mga larawan, video, PDF, at website na ipinapakita sa Pampublikong Screen.</p>
-                        <p>Opsiyonal ang feature: piliin ang layout na <strong>Digital na may media preview</strong> o i-configure ang bagong scene na <strong>Media</strong> sa editor ng Timer Display.</p>
+                        <h3>Preview ng media sa Contatempo <span class="feature-badge new">BAGO</span></h3>
+                        <p>Ang mga larawan, video, PDF at website na ipinapakita sa Pampublikong Screen ay maaari ring makita sa Screen ng Contatempo.</p>
+                        <p>Opsyonal ang kakayahang ito: piliin ang layout na <strong>Digital na may preview ng media</strong> o isaayos ang bagong scene na <strong>Media</strong> sa editor ng Contatempo.</p>
                     </div>
                     <div class="news-card">
-                        <h3>Mga mensahe sa Pampublikong Screen <span class="feature-badge new">Mga bago</span></h3>
-                        <p>Sa panel na Mensahe, maaari mong piliing destinasyon ang <strong>Timer Display</strong> o ang <strong>Pampublikong Screen</strong>.</p>
-                        <p>Ang mga pampublikong mensahe ay para sa bago at pagkatapos ng pulong at maaaring ipakita sa partial o full-screen mode.</p>
+                        <h3>Mga mensahe sa Pampublikong Screen <span class="feature-badge new">BAGO</span></h3>
+                        <p>Mula sa panel ng Mensahe, puwede mong piliing padalhan ang <strong>Screen ng Contatempo</strong> o ang <strong>Pampublikong Screen</strong>.</p>
+                        <p>Para sa mga panahon bago at pagkatapos ng pulong ang pampublikong mga mensahe, at puwedeng ipakita sa bahagi ng screen o sa buong screen.</p>
                     </div>
                     <div class="news-card">
-                        <h3>Proteksiyon ng Mga Setting <span class="feature-badge new">Mga bago</span></h3>
-                        <p>Maaari mong protektahan ng password ang access sa Mga Setting. Ang recovery code, na isang beses lang ipinapakita at available din bilang QR code, ay magagamit para gumawa ng bagong password kung makalimutan mo ito.</p>
-                        <p>Kung wala ka na ng password at code, pinapayagan ka ng JW Time na gumawa ng emergency backup bago i-reset ang app.</p>
+                        <h3>Proteksiyon ng Mga Setting <span class="feature-badge new">BAGO</span></h3>
+                        <p>Puwede mong protektahan ng password ang pagpasok sa Mga Setting. Sa recovery code, na ipinapakita nang isang beses lamang pati bilang QR, makakapagtakda ka ng bago kung nakalimutan mo ang password.</p>
+                        <p>Kung wala ka nang password at wala ka na ring recovery code, pinapahintulutan ng JW Time na gumawa ng pang-emergency na backup bago i-reset ang app.</p>
                     </div>
                     <div class="news-card">
-                        <h3>Pagiging maaasahan at performance <span class="feature-badge improved">Mga pagpapahusay</span></h3>
+                        <h3>Pagiging maaasahan at pagganap <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <ul>
-                            <li>Mas tumpak na pag-restore ng pulong pagkatapos ng restart.</li>
-                            <li>Mas responsive at maaasahang pamamahala ng media at pag-share sa Zoom.</li>
-                            <li>Mas mahusay na performance, mas maayos na pagtakbo, at mas matibay na seguridad dahil sa maraming panloob na pagpapahusay.</li>
+                            <li>Mas eksaktong pagpapanumbalik ng pulong pagkatapos muling magsimula ang app.</li>
+                            <li>Mas mabilis tumugon at mas maaasahan ang pamamahala sa media at pagbabahagi sa Zoom.</li>
+                            <li>Pinahusay ang pagganap, pagiging maayos ng takbo at kaligtasan sa pamamagitan ng maraming panloob na pagbabago.</li>
                         </ul>
                     </div>
                 </div>
             </div>
         </article>
 
-        <!-- Ultima versione disponibile -->
+        <!-- Versioni precedenti della serie 4.1 -->
         <article class="news-item">
             <div class="news-header">
-                <h2 class="news-version">Mga naunang bersyon ng seryeng 4.1</h2>
+                <h2 class="news-version">Naunang mga bersiyon sa serye 4.1</h2>
             </div>
 
             <div class="news-content">
-                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">Buod ng mga update na inilabas sa seryeng 4.1.</p>
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
+                    Buod ng mga update na inilabas sa serye 4.1.
+                </p>
 
-                <h3 style="margin-bottom: var(--spacing-lg);">Mga update hanggang bersyon 4.1.3</h3>
+                <h3 style="margin-bottom: var(--spacing-lg);">Mga update hanggang bersiyon 4.1.3</h3>
 
                 <div class="news-cards-grid">
                     <!-- Version 4.1.3 -->
                     <div class="news-card">
-                        <h3>Sa bersyong ito 4.1.3 <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Sa bersiyong 4.1.3 na ito <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <ul>
-                            <li><strong>Pag-restore ng pulong:</strong> kung mag-restart ang computer o JW Time habang may pulong, maaari kang magpatuloy kung saan ka huminto, pati sa mga espesyal na event.</li>
-                            <li><strong>Mga manual na event:</strong> maaari mong piliin kung papalitan ng event ang pulong o idaragdag ito sa mga programa ng linggo at mananatiling available sa button na <strong>Kaganapan</strong>.</li>
-                            <li><strong>Pag-share sa Zoom:</strong> mas simple at maaasahan na ngayon ang pag-share ng media. Mas mabilis nawawala ang mapusyaw na asul na border at numero ng monitor.</li>
-                            <li><strong>Mga oras at manual na programa:</strong> mas madali na ngayong maglagay ng oras at mag-save ng programa. Naaalala ang mga binagong pamagat at mas malinaw ang pagpiling isama ang media.</li>
+                            <li><strong>Pagpapanumbalik ng pulong:</strong> kung muling magsimula ang computer o JW Time habang nagpupulong, puwede kang magpatuloy kung saan ka huminto, kahit sa espesyal na mga kaganapan.</li>
+                            <li><strong>Manu-manong mga kaganapan:</strong> puwede mong piliin kung papalitan ng kaganapan ang pulong o idadagdag ito sa mga programa ng linggo at magagamit sa button na <strong>Kaganapan</strong>.</li>
+                            <li><strong>Pagbabahagi sa Zoom:</strong> mas madali at maaasahan na ang pagbabahagi ng media. Mas mabilis nawawala ang mapusyaw na asul na gilid at numero ng monitor.</li>
+                            <li><strong>Mga oras at manu-manong programa:</strong> mas madali na ang paglalagay ng mga oras at pag-save ng iskedyul. Natatandaan ang binagong mga pamagat, at mas malinaw ang pagpiling isama ang media.</li>
                         </ul>
                     </div>
 
 
                     <!-- Version 4.1.2 -->
                     <div class="news-card">
-                        <h3>Sa bersyong ito 4.1.2 <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Sa bersiyong 4.1.2 na ito <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <ul>
-                                <li><strong>Mga larawan para sa Pag-aaral ng Kongregasyon sa Bibliya:</strong> inayos ang pagkuha ng mga larawan. Lumalabas na rin ngayon ang mga larawang nasa format na angkop sa screen.</li>
-                                <li><strong>Mga espesyal na event:</strong> puwede kang maghanda ng mga Asembleya at Kombensiyon na may maraming sesyon, gaya ng umaga at hapon. Ang bawat sesyon ay maaaring magkaroon ng sarili nitong petsa, oras, programa, at media.</li>
-                                <li><strong>Proteksiyon ng pointer:</strong> idinagdag ang feature na Proteksiyon ng pointer, na pumipigil sa pointer na pumasok sa Pampublikong Screen at Screen ng Contatempo kapag naka-full screen ang mga ito. Puwede mo itong i-on sa Mga Setting &gt; Screen at pansamantalang i-pause gamit ang Ctrl+Alt+Shift+M.</li>
-                                <li><strong>Mga Setting:</strong> mas mabilis na at mas responsive ang window ng Mga Setting.</li>
+                                <li><strong>Mga larawan para sa pag-aaral ng aklat:</strong> naayos ang pagkuha ng mga larawan. Lumilitaw na rin ang mga nasa format na angkop sa screen.</li>
+                                <li><strong>Espesyal na mga kaganapan:</strong> puwede kang maghanda ng mga asamblea at kombensiyon na may maraming sesyon, halimbawa, umaga at hapon. Bawat sesyon ay maaaring may sariling petsa, oras, programa at media.</li>
+                                <li><strong>Proteksiyon ng pointer:</strong> idinagdag ang Proteksiyon ng pointer, na humahadlang sa mouse na pumasok sa Pampublikong Screen at Screen ng Contatempo kapag nasa buong screen ang mga ito. Puwede itong paganahin sa Mga Setting &gt; Screen at pansamantalang patayin gamit ang Ctrl+Alt+Shift+M.</li>
+                                <li><strong>Mga Setting:</strong> mas mabilis at mas maagap tumugon ang window ng Mga Setting.</li>
                         </ul>
                     </div>
 
                     <!-- Version 4.1.1 -->
                     <div class="news-card">
-                        <h3>Sa bersyong ito 4.1.1 <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Sa bersiyong 4.1.1 na ito <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <ul>
-                            <li><strong>Pag-share sa Zoom:</strong> kapag sinimulan ng JW Time ang pag-share, hindi na nananatiling nakikita sa Pampublikong Screen o Screen ng Contatempo ang mapusyaw na asul na border ng pagpili at ang numero ng monitor. Para maitago rin ang berdeng border ng pag-share, i-off sa Zoom ang opsyon na ang pangalan sa Ingles ay “Show green border around my shared content”; kapag naka-on ang video optimization, maaari pa rin itong ipakita ng Zoom.</li>
-                            <li><strong>Media:</strong> inayos ang mga preview at kontrol sa pagpoposisyon ng mga larawan at PDF, at pinahusay ang panel ng musika, mga download, at pag-sync ng mga website; naiiba na ngayon ang mga awit na hindi available sa mga error sa koneksyon.</li>
-                            <li><strong>Mga kongregasyon:</strong> mas maaasahan na ngayon ang pag-save at pag-restore ng posisyon, laki, at scale ng mga window para sa bawat kongregasyon, kahit magkaiba ang mga monitor at DPI value.</li>
-                            <li><strong>Salin sa Ingles:</strong> ginawang pare-pareho ang terminolohiya para sa mga pulong, payo, status ng programa, at pagdalaw ng tagapangasiwa ng sirkito.</li>
-                            <li><strong>Playback:</strong> mas stable na ang direktang paglipat sa pagitan ng audio, video, mga larawan, PDF, at mga website; hindi na naaapektuhan ang kasalukuyang media ng mga nahuling event mula sa naunang media.</li>
-                            <li><strong>Pagdalaw ng tagapangasiwa ng sirkito:</strong> kapag inilapat ito mula sa isang naka-iskedyul na kaganapan, patuloy na ipinapakitang aktibo ang pindutan, pero sa espesyal na kaganapan lang ito maaaring baguhin, kaya naiiwasan ang di-sinasadyang pagbabago.</li>
-                            <li><strong>Seguridad ng access:</strong> protektado na ngayon ng Windows account ang mga PIN na naka-save sa PC. Kapag nag-restore ng backup sa ibang PC o account, ang mga access lang na hindi mare-recover ang PIN ang dini-disable ng JW Time, at ginagabayan ka nitong i-configure ulit ang kaukulang mga PIN.</li>
+                            <li><strong>Pagbabahagi sa Zoom:</strong> kapag sinimulan ng JW Time ang pagbabahagi, hindi nananatili sa Pampublikong Screen o Screen ng Contatempo ang mapusyaw na asul na gilid ng pagpili at numero ng monitor. Para itago rin ang berdeng gilid ng pagbabahagi, patayin sa Zoom ang “Show green border around my shared content” (Ipakita ang berdeng gilid sa paligid ng ibinabahaging nilalaman); maaari pa rin itong ipakita ng Zoom kapag nakabukas ang pag-optimize ng video.</li>
+                            <li><strong>Media:</strong> naayos ang mga preview at kontrol sa pagpuwesto ng mga larawan at PDF; pinahusay ang panel ng musika, mga pag-download at pag-synchronize ng mga website. Hiwalay na ring ipinapakita ang hindi makukuhang mga awit at mga error sa koneksiyon.</li>
+                            <li><strong>Mga kongregasyon:</strong> mas maaasahang nai-save at naibabalik ang posisyon, laki at sukat ng mga window para sa bawat kongregasyon, kahit magkaiba ang mga monitor at halaga ng DPI.</li>
+                            <li><strong>Salin sa Ingles:</strong> pinag-isa ang mga terminong ginagamit para sa mga pulong, payo, kalagayan ng programa at pagdalaw ng tagapangasiwa ng sirkito.</li>
+                            <li><strong>Pagpapatugtog o pagpapalabas:</strong> mas matatag ang direktang paglipat sa pagitan ng audio, video, larawan, PDF at website. Hindi na naaapektuhan ang kasalukuyang media ng huling dumating na mga pangyayari mula sa naunang media.</li>
+                            <li><strong>Pagdalaw ng SC:</strong> kapag inilapat mula sa nakaiskedyul na kaganapan, nananatiling nakikitang aktibo ang button pero sa espesyal na kaganapan ito binabago, para maiwasan ang di-sinasadyang mga pagbabago.</li>
+                            <li><strong>Seguridad ng access:</strong> protektado na ng Windows account ang mga PIN na naka-save sa PC. Kapag ibinalik ang backup sa ibang PC o account, pinapatay lang ng JW Time ang mga access na hindi mabawi at ginagabayan ka sa muling pagsasaayos ng kaukulang mga PIN.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Bersyon 4.1.0 <span class="feature-badge new">BAGO</span></h3>
+                        <h3>Bersiyon 4.1.0 <span class="feature-badge new">BAGO</span></h3>
                         <ul>
-                            <li>Idinagdag ang pagsasalin sa <strong>Dutch</strong>.</li>
-                            <li>Idinagdag ang pagsasalin sa <strong>Hungarian</strong>.</li>
-                            <li>Idinagdag ang pagsasalin sa <strong>Polish</strong>.</li>
-                            <li>Idinagdag ang pagsasalin sa <strong>Filipino/Tagalog</strong>.</li>
-                            <li>Idinagdag ang pagsasalin sa <strong>Japanese</strong>, na may mas mahusay na pagpapakita ng teksto sa Pampublikong Screen.</li>
-                            <li>Pinahusay ang pamamahala ng mga manual na programa at awtomatikong pag-download ng opisyal na media: nananatiling nakaangkla ang mga download sa kasalukuyang linggo at mas malinaw na ipinapakita ang progreso para sa mga susunod na linggo.</li>
-                            <li>Mas mahusay nang nagagamit ng Window ng Media ang opisyal na media na na-download na: nananatiling available ang mga detalye, thumbnail, at lokal na file kahit walang koneksyon.</li>
-                            <li>Idinagdag sa Monitor Web ang kakayahang baguhin ang mga numero ng Awit at ang pangalan ng mga bahagi, sa mode na Editor at sa mode na Controller.</li>
-                            <li>Sa mga pangkalahatang setting, idinagdag ang opsyong Simulan kasama ng Windows, para awtomatikong buksan ang JW Time kapag nag-sign in sa Windows.</li>
-                            <li>Pinahusay ang katatagan ng pagsisimula ng mga video gamit ang awtomatikong pagbabahagi sa Zoom.</li>
+                            <li>Idinagdag ang salin sa <strong>Olandes</strong>.</li>
+                            <li>Idinagdag ang salin sa <strong>Hungaryano</strong>.</li>
+                            <li>Idinagdag ang salin sa <strong>Polako</strong>.</li>
+                            <li>Idinagdag ang salin sa <strong>Filipino/Tagalog</strong>.</li>
+                            <li>Idinagdag ang salin sa <strong>Hapones</strong>, na may mas maayos na pagpapakita ng teksto sa Pampublikong Screen.</li>
+                            <li>Mas malinaw ang awtomatikong pag-download ng opisyal na media, na nagsisimula sa kasalukuyang linggo at mas madaling basahin para sa susunod na mga linggo.</li>
+                            <li>Mas mahusay na ginagamit ng Window ng Media ang na-download nang opisyal na media: magagamit pa rin ang impormasyon, maliliit na preview at lokal na mga file kahit walang koneksiyon.</li>
+                            <li>Mas maayos at natural ang pag-zoom at paglipat ng mga larawan at PDF.</li>
+                            <li>Sa Web Monitor, puwedeng baguhin ng Editor at Controller ang numero ng mga awit at pangalan ng mga bahagi.</li>
+                            <li>Idinagdag ang opsyong <strong>Simulan kasabay ng Windows</strong> at pinahusay ang katatagan sa mga video at awtomatikong Zoom.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Bersyon 4.0.7 <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Bersiyon 4.0.7 <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <ul>
-                            <li>Ang bagong column na <strong>Pagtatapos</strong> ay maaaring magpakita ng inaasahang oras ng pagtatapos ng bawat bahagi ng programa.</li>
-                            <li>Lumalabas lang ang banner ng mga bago kapag ang online na komunikasyon ay tungkol sa mas bagong bersyon.</li>
-                            <li>Mas maaasahang naibabalik ang mga profile, backup, window at recording device.</li>
-                            <li>Mas predictable ang mga grupo ng media kapag naglilipat ka ng mga elemento papasok, palabas o sa loob ng mga grupo.</li>
+                            <li>Maaaring ipakita ng bagong column na <strong>Pagtatapos</strong> ang inaasahang oras ng pagtatapos ng bawat bahagi ng programa.</li>
+                            <li>Lilitaw lang ang banner ng mga bago kapag ang online na anunsiyo ay tungkol sa mas bagong bersiyon.</li>
+                            <li>Mas maaasahan ang pagpapanumbalik ng mga profile, backup, window at device para sa recording.</li>
+                            <li>Mas pare-pareho ang pagkilos ng mga grupo ng media kapag naglilipat ng mga item papasok, palabas o sa loob ng mga grupo.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Bersyon 4.0.6 <span class="feature-badge new">BAGO</span></h3>
+                        <h3>Bersiyon 4.0.6 <span class="feature-badge new">BAGO</span></h3>
                         <ul>
-                            <li>Sa Window ng Media, maaari mong payagan ang mga HTTPS URL sa labas ng jw.org at wol.jw.org, kung pinahintulutan sa mga setting.</li>
-                            <li>Kasama sa Test koneksyon ang mas kumpletong mga pagsusuri sa lokal na server, built-in na browser, mga panlabas na URL at mga folder na ginagamit ng media.</li>
-                            <li>Mas mahusay na pinamamahalaan ng pagbabahagi sa Zoom ang mga video na naghihintay kapag nananatiling bukas ang window ng pagpili.</li>
-                            <li>Maaari mong manual na markahan ang isang media bilang nagamit o hindi nagamit mula sa menu ng konteksto.</li>
+                            <li>Sa Window ng Media, puwede mong payagan ang mga HTTPS URL na nasa labas ng jw.org at wol.jw.org kung pinahintulutan sa mga setting.</li>
+                            <li>Mas kumpleto na ang pagsusuri ng koneksiyon sa lokal na server, built-in na browser, panlabas na mga URL at mga folder na ginagamit ng media.</li>
+                            <li>Mas mahusay ang pagbabahagi sa Zoom sa paghawak ng naghihintay na mga video kapag nakabukas pa ang window ng pagpili.</li>
+                            <li>Puwede mong manu-manong markahan ang media bilang nagamit na o hindi pa nagagamit mula sa menu na lumilitaw sa pag-right-click.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Bersyon 4.0.5 <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Bersiyon 4.0.5 <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <ul>
-                            <li>Kapag nagpapalit ka ng kongregasyon, mas mahusay na sinusunod ng Window ng Media at Pampublikong Screen ang estado na naka-save sa profile.</li>
+                            <li>Kapag nagpalit ka ng kongregasyon, mas nasusunod ng Window ng Media at Pampublikong Screen ang kalagayang naka-save sa profile.</li>
                             <li>Mas mahusay na pinamamahalaan ng preview ng mga larawan at PDF ang mga pagbabagong hindi pa nai-save.</li>
-                            <li>Kapag isinara ang Window ng Media, nag-aalok ang JW Time ng mas malinaw na mga pagpipilian kung ano ang gagawin sa aktibong Pampublikong Screen.</li>
-                            <li>Sinisimulan lang ng button na Pagbabahagi sa Zoom ang pagbabahagi kung hindi pa ito aktibo.</li>
+                            <li>Sa pagsara ng Window ng Media, mas malinaw na iniaalok ng JW Time ang mga pagpipilian para sa aktibong Pampublikong Screen.</li>
+                            <li>Sinisimulan lang ng button na Pag-share sa Zoom ang pagbabahagi kung hindi pa ito aktibo.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Bersyon 4.0.4 <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Bersiyon 4.0.4 <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <ul>
-                            <li>Kapag lumampas sa itinakdang oras ang isang bahagi, ipinapakita ng timer ang overtime gamit ang sign na <strong>+</strong>, halimbawa <strong>+0:20</strong>.</li>
-                            <li>Mas malinaw na hinahighlight ng button na Susunod ang mga pagkakataong ang susunod na click ay papasok sa awtomatikong pause.</li>
-                            <li>Mas mahusay na pinananatili ng Monitor Web ang napiling mga setting at ginagawang mas malinis ang paggamit sa timer mode o full screen.</li>
-                            <li>Ibinabalik din ng pag-import ng iisang kongregasyon ang posisyon at laki ng window ng timer.</li>
+                            <li>Kapag lumampas ang bahagi sa nakatakdang oras, ipinapakita ng timer ang sobrang oras na may tandang <strong>+</strong>, halimbawa, <strong>+0:20</strong>.</li>
+                            <li>Mas malinaw na ipinapahiwatig ng button na Susunod kapag ang kasunod na pag-click ay magsisimula ng awtomatikong paghinto.</li>
+                            <li>Mas napapanatili ng Web Monitor ang piniling mga setting at mas maayos gamitin ang mode na timer o buong screen.</li>
+                            <li>Ibinabalik din ng pag-import ng isang kongregasyon ang posisyon at laki ng window ng timer.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Bersyon 4.0.3 <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Bersiyon 4.0.3 <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <ul>
-                            <li>Maaaring direktang palitan ng mga larawan at video ang aktibong nilalaman sa Window ng Media, nang hindi kailangang pindutin muna ang Stop.</li>
-                            <li>Mas mahusay na pinapanatili ng Monitor Web ang napiling setting habang may mga update, migration at pag-save ng mga profile.</li>
+                            <li>Puwedeng direktang palitan ng mga larawan at video ang aktibong nilalaman sa Window ng Media nang hindi muna pinipindot ang Stop.</li>
+                            <li>Mas napapanatili ng Web Monitor ang piniling setting habang nag-a-update, naglilipat ng data at nagse-save ng mga profile.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Bersyon 4.0.2 <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Bersiyon 4.0.2 <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <ul>
-                            <li>Pinahusay ang pag-import ng mga playlist ng JW Library, kasama ang media na naka-save nang walang extension pero may idineklarang uri ng file.</li>
-                            <li>Kapag nasa playlist, mas mahusay na nakikilala ng JW Time ang pambungad na Awit para sa pahayag pangmadla.</li>
-                            <li>Mas mahusay na sinusunod ng mga label at anyong isahan/maramihan sa mga window na konektado sa media ang wika ng app.</li>
+                            <li>Pinahusay ang pag-import ng mga playlist ng JW Library, kabilang ang media na walang extension ang file pero may nakasaad na uri ng file.</li>
+                            <li>Mas nakikilala ng JW Time ang pambungad na awit ng pahayag pangmadla kung kasama ito sa playlist.</li>
+                            <li>Mas nasusunod ng mga label at anyong pang-isahan o pangmaramihan sa mga window ng media ang wika ng app.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Bersyon 4.0.1 <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Bersiyon 4.0.1 <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <ul>
-                            <li>Pinahusay ang pagkuha ng opisyal na media ng Bantayan kapag ang linggo ng pag-aaral ay nasa hangganan ng dalawang isyu.</li>
-                            <li>Tinatanggap din ng Window ng Media ang pag-drag ng mga playlist ng JW Library at playlist ng JW Time.</li>
-                            <li>Sa paunang wizard, kapag binago ang wika, agad na naa-update ang taunang teksto sa Pampublikong Screen sa aktuwal na wika.</li>
+                            <li>Pinahusay ang pagkuha ng opisyal na media ng Bantayan kapag nasa hangganan ng dalawang isyu ang linggo ng pag-aaral.</li>
+                            <li>Tumatanggap din ang Window ng Media ng pag-drag ng mga playlist ng JW Library at JW Time.</li>
+                            <li>Sa gabay sa unang pagsasaayos, agad na ina-update ang taunang teksto ng Pampublikong Screen sa napiling wika kapag nagpalit ng wika.</li>
                         </ul>
                     </div>
                 </div>
@@ -254,22 +280,22 @@
         <!-- Versione 4.0.0 -->
         <article class="news-item version-4-card">
             <div class="news-header">
-                <h2 class="news-version version-4-title">Bersyon 4.0.0</h2>
+                <h2 class="news-version version-4-title">Bersiyon 4.0.0</h2>
             </div>
 
             <div class="news-content">
                 <p class="version-4-subtitle">
-                    Integrated na Media, Pampublikong Screen, mga profile ng kongregasyon, Monitor Web na may remote na kontrol, mas flexible na recording at mas kumpletong mga tool para ihanda ang pulong.
+                    Kasamang pamamahala ng media, Pampublikong Screen, mga profile ng kongregasyon, Web Monitor na may pagkontrol mula sa malayo, mas naiaangkop na recording at mas kumpletong mga kasangkapan sa paghahanda ng pulong.
                 </p>
 
                 <p class="version-4-intro">
-                    Nagdaragdag ang bersyon 4.0.0 ng mga support tool para ihanda at kontrolin ang available na nilalaman, ipakita ito sa Pampublikong Screen at pamahalaan ang timer, media at recording nang may mas kaunting manual na hakbang.
+                    Idinagdag ng bersiyon 4.0.0 ang mga kasangkapang tumutulong sa paghahanda at pagsusuri ng magagamit na mga nilalaman, pagpapakita sa Pampublikong Screen, at pamamahala sa timer, media at recording na may mas kaunting manu-manong hakbang.
                 </p>
                 <p class="version-4-intro">
-                    Ang mga function na nakaplano para sa 3.0 ay isinama sa 4.0.0, kasama ang bagong Media system, Pampublikong Screen at mga profile ng kongregasyon. Dahil dito, direktang lumilipat ang history mula 2.1.0 patungong 4.0.0.
+                    Isinama sa 4.0.0 ang mga kakayahang nakalaan sana sa 3.0, kasama ng bagong sistema ng Media, Pampublikong Screen at mga profile ng kongregasyon. Kaya diretsong lumilipat ang kasaysayan mula 2.1.0 patungong 4.0.0.
                 </p>
                 <p class="version-4-intro">
-                    Sa ibaba makikita ang pangunahing mga bago, na may konkretong mga halimbawa kung ano ang nagbabago sa aktuwal na paggamit ng app.
+                    Nasa ibaba ang pangunahing mga bago, na may tiyak na mga halimbawa ng pagbabago sa aktuwal na paggamit ng app.
                 </p>
 
                 <div class="image-container news-showcase-container">
@@ -290,131 +316,131 @@
 
                 <div class="news-cards-grid">
                     <div class="news-card">
-                        <h3>Sa maikli <span class="feature-badge new">BAGO</span></h3>
+                        <h3>Pangkalahatang buod <span class="feature-badge new">BAGO</span></h3>
                         <ul>
-                            <li>Maaari mong tingnan at ayusin ang mga larawan, video, PDF, URL, Awit at opisyal na nilalaman na available na, sa tulong ng Window ng Media.</li>
-                            <li>Ipakita ang media at visual na nilalaman sa Pampublikong Screen na hiwalay sa Contatempo.</li>
-                            <li>I-personalize ang Screen ng Contatempo gamit ang mga preset, editor, background, kulay, logo, orasan at mga layer.</li>
-                            <li>Gumamit ng magkakahiwalay na profile ng kongregasyon para sa mga screen, window, server, recording, media at layout.</li>
-                            <li>Buksan ang Monitor Web gamit ang QR at, kung pinahintulutan, kontrolin ang timer at iskedyul mula sa browser.</li>
-                            <li>Maghanda ng mas kumpletong mga package at backup para gumana offline o ilipat ang configuration.</li>
+                            <li>Puwede mong tingnan at ayusin ang mga larawan, video, PDF, URL, awit at opisyal na mga nilalamang magagamit na, sa tulong ng Window ng Media.</li>
+                            <li>Ipakita ang media at mga nakikitang nilalaman sa Pampublikong Screen na hiwalay sa Contatempo.</li>
+                            <li>Iangkop ang Screen ng Contatempo gamit ang mga preset, editor, background, kulay, logo, orasan at layer.</li>
+                            <li>Gumamit ng hiwalay na mga profile ng kongregasyon para sa mga screen, window, server, recording, media at layout.</li>
+                            <li>Buksan ang Web Monitor gamit ang QR at, kung pinahintulutan, kontrolin ang timer at iskedyul mula sa browser.</li>
+                            <li>Maghanda ng mas kumpletong mga pakete at backup para magtrabaho nang offline o ilipat ang pagsasaayos.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
                         <h3>Media at paghahanda ng pulong <span class="feature-badge new">BAGO</span></h3>
                         <p>
-                            Nag-aalok ang Window ng Media ng pansuportang tool para mas madaling ihanda at kontrolin ang available na nilalaman.
+                            Nagbibigay ang Window ng Media ng tulong para mas madaling ihanda at suriin ang magagamit na mga nilalaman.
                         </p>
                         <p>
-                            <strong>Paalala:</strong> ang Window ng Media ay isang function para sa teknikal na suporta. Pinapadali nitong ihanda at kontrolin ang available na nilalaman, pero ang praktikal na paggamit ay laging nakadepende sa lokal na mga pangangailangan, sa tagubilin ng kongregasyon at sa mga kaayusan.
+                            <strong>Paalala:</strong> Ang Window ng Media ay nagbibigay ng teknikal na tulong. Pinadadali nito ang paghahanda at pagsusuri ng magagamit na mga nilalaman, pero ang aktuwal na paggamit ay laging nakabatay sa lokal na mga pangangailangan, tagubilin ng kongregasyon at mga kaayusan.
                         </p>
                         <ul>
-                            <li>Magdagdag ng lokal na file, larawan, video, PDF at URL.</li>
-                            <li>Tingnan ang mga Awit, opisyal na media at nilalamang konektado sa linggo.</li>
-                            <li>Ayusin ang manual na nilalaman sa mga grupo at muling ayusin ang mga elemento ayon sa programa.</li>
-                            <li>Suriin nang maaga kung ano ang available at kung ano ang kulang.</li>
-                            <li>Buksan o ipakita ang isang nilalaman sa Pampublikong Screen nang hindi ito hinahanap sa iba't ibang folder.</li>
+                            <li>Magdagdag ng mga lokal na file, larawan, video, PDF at URL.</li>
+                            <li>Tingnan ang mga awit, opisyal na media at nilalamang kaugnay ng linggo.</li>
+                            <li>Ayusin sa mga grupo ang manu-manong mga nilalaman at ilagay sa pagkakasunod ayon sa programa.</li>
+                            <li>Suriin nang maaga kung ano ang magagamit at ano ang kulang.</li>
+                            <li>Buksan o ipakita ang nilalaman sa Pampublikong Screen nang hindi naghahanap sa iba't ibang folder.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Opisyal na media, playlist at mga package <span class="feature-badge new">BAGO</span></h3>
+                        <h3>Opisyal na media, mga playlist at pakete <span class="feature-badge new">BAGO</span></h3>
                         <p>
-                            Makakatulong ang JW Time na ayusin at muling gamitin ang opisyal na nilalamang available na at lokal na nilalaman sa mas maayos na paraan, kahit kailangan mong gumana offline.
+                            Makatutulong ang JW Time na mas maayos na ayusin at gamitin muli ang magagamit nang opisyal na nilalaman at lokal na nilalaman, kahit kailangang magtrabaho nang offline.
                         </p>
                         <ul>
-                            <li>I-download at muling gamitin ang opisyal na media na nasa lokal na storage na.</li>
-                            <li>Pamahalaan ang nakalaang cache para sa mga opisyal na Awit, na may mga pagsusuri sa availability.</li>
-                            <li>Mag-import ng mga playlist at iugnay ang materyal na naihanda na.</li>
-                            <li>Gumawa o gumamit ng mga media package na may lokal na file, URL, larawan at opisyal na nilalaman.</li>
-                            <li>Buksan ang Pagsusuri ng Media para makita ang mga kulang na file, offline na nilalaman, problema at lokal na laki.</li>
-                            <li>Kopyahin ang impormasyon ng pagsusuri kapag kailangan mong i-verify o ibahagi ang isang problema.</li>
+                            <li>I-download at gamitin muli ang opisyal na media na nasa computer na.</li>
+                            <li>Pamahalaan ang nakalaang cache para sa opisyal na mga awit, kasama ang pagsusuri kung magagamit ang mga ito.</li>
+                            <li>Mag-import ng mga playlist at iugnay ang naihanda nang materyal.</li>
+                            <li>Gumawa o gumamit ng mga media pakete na may lokal na mga file, URL, larawan at opisyal na nilalaman.</li>
+                            <li>Buksan ang Kontrol ng Media para makita ang mga nawawalang file, offline na nilalaman, problema at laki ng lokal na mga file.</li>
+                            <li>Kopyahin ang impormasyon ng pagsusuri kung kailangang suriin o ibahagi ang isang problema.</li>
                         </ul>
                         <p>
-                            <strong>Mahalagang paalala:</strong> ang alternatibong path na ipinakilala sa JW Time 2.1.0 ay para sa mga programa sa gitnang sanlinggo at weekend. Para sa opisyal na media, walang ikalawang server para sa pagkuha. Kung hinaharang ng router, firewall, DNS o content filter ang access ng JW Time sa jw.org o sa mga relihiyosong site, maaaring hindi ma-download ng Window ng Media ang opisyal na media. Magagamit pa rin ang mga file na na-download na, lokal na media at nilalamang manual na idinagdag.
+                            <strong>Mahalagang paalala:</strong> Ang alternatibong paraan na idinagdag sa JW Time 2.1.0 ay para sa mga programa ng pulong sa gitnang sanlinggo at weekend. Walang ikalawang server para kunin ang opisyal na media. Kung hinaharangan ng router, firewall, DNS o mga filter ng nilalaman ang JW Time sa pag-access sa jw.org o relihiyosong mga website, maaaring hindi ma-download ng Window ng Media ang opisyal na media. Magagamit pa rin ang na-download nang mga file, lokal na media at manu-manong idinagdag na mga nilalaman.
                         </p>
                     </div>
 
                     <div class="news-card">
                         <h3>Screen ng Contatempo at Pampublikong Screen <span class="feature-badge new">BAGO</span></h3>
                         <p>
-                            Pinaghiwalay ang mga display: ang Contatempo ay para sa nangunguna, ang Pampublikong Screen ay para sa bulwagan.
+                            Pinaghiwalay ang mga ipinapakita: para sa mga nangangasiwa ang Contatempo, at para sa bulwagan ang Pampublikong Screen.
                         </p>
                         <ul>
-                            <li>Magsimula sa mga preset na handa na para sa Screen ng Contatempo.</li>
-                            <li>Baguhin ang pagkakaayos, mga layer, kulay, background, logo, orasan at mga text gamit ang editor.</li>
-                            <li>Ipakita ang mga larawan, PDF, video at visual na nilalaman sa Pampublikong Screen.</li>
-                            <li>Panatilihing hiwalay ang timer na nakikita ng nangunguna mula sa nilalamang ipinapakita sa audience.</li>
-                            <li>Mas mahusay na nababawi ang mga window na nasa labas ng screen at ang nabagong mga configuration ng monitor.</li>
+                            <li>Magsimula sa mga nakahandang preset para sa Screen ng Contatempo.</li>
+                            <li>Baguhin ang ayos, mga layer, kulay, background, logo, orasan at teksto gamit ang editor.</li>
+                            <li>Ipakita ang mga larawan, PDF, video at nakikitang nilalaman sa Pampublikong Screen.</li>
+                            <li>Panatilihing hiwalay ang timer na nakikita ng nangangasiwa sa mga nilalamang ipinapakita sa publiko.</li>
+                            <li>Mas madaling maibabalik ang mga window na napunta sa labas ng screen at ang ayos pagkatapos magbago ng mga monitor.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
                         <h3>Mga kongregasyon, profile at backup <span class="feature-badge new">BAGO</span></h3>
                         <p>
-                            Iniiwasan ng mga profile ng kongregasyon na muling i-configure ang JW Time kapag ginagamit ang app sa iba't ibang kalagayan.
+                            Sa mga profile ng kongregasyon, hindi kailangang isaayos muli ang JW Time kapag ginagamit ang app sa iba't ibang sitwasyon.
                         </p>
                         <ul>
-                            <li>Panatilihing magkakahiwalay ang wika, tema, sukat ng interface, mga screen at window.</li>
-                            <li>Mag-save ng magkakaibang configuration para sa Server Web, recording, media at layout.</li>
-                            <li>Mag-import, mag-export at mag-duplicate ng mga profile para maghanda ng magkatulad na configuration.</li>
+                            <li>Panatilihing magkahiwalay ang wika, tema, sukat ng interface, mga screen at window.</li>
+                            <li>Mag-save ng magkakaibang pagsasaayos para sa Server Web, recording, media at layout.</li>
+                            <li>Mag-import, mag-export at gumawa ng mga kopya ng profile para maghanda ng magkakatulad na pagsasaayos.</li>
                             <li>Ilipat ang mga setting sa ibang computer gamit ang mas kumpletong mga backup.</li>
-                            <li>Ang kasalukuyang mga setting ay imi-migrate sa unang profile.</li>
+                            <li>Inililipat ang kasalukuyang mga setting sa unang profile.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Server Web at remote na kontrol <span class="feature-badge new">BAGO</span></h3>
+                        <h3>Server Web at pagkontrol mula sa malayo <span class="feature-badge new">BAGO</span></h3>
                         <p>
-                            Maaaring gamitin ang Server Web para lang ipakita ang programa o, kung pinahintulutan, para kumilos mula sa browser.
+                            Puwedeng gamitin ang Server Web para tumingin lamang sa programa o, kung pinahintulutan, para baguhin ito mula sa browser.
                         </p>
                         <ul>
-                            <li>Buksan ang Monitor Web mula sa telepono, tablet o ibang computer sa parehong network.</li>
-                            <li>Gamitin ang QR para mas mabilis na maabot ang address ng Server Web.</li>
-                            <li>Subaybayan ang timer, programa at tinatayang oras ng pagtatapos sa real time.</li>
-                            <li>Sa tungkuling Controller, maaari mong simulan, ihinto, lumipat sa susunod na bahagi at baguhin ang mga available na value sa iskedyul.</li>
-                            <li>Protektahan ang Editor, Controller at remote na access gamit ang PIN kapag kailangan.</li>
+                            <li>Buksan ang Web Monitor mula sa telepono, tablet o ibang computer sa parehong network.</li>
+                            <li>Gamitin ang QR para mas mabilis na mabuksan ang address ng Server Web.</li>
+                            <li>Subaybayan ang timer, programa at tinatayang oras ng pagtatapos habang tumatakbo ang pulong.</li>
+                            <li>Sa papel na Controller, puwede kang magsimula, huminto, lumipat sa susunod na bahagi, at magbago ng magagamit na mga halaga sa iskedyul.</li>
+                            <li>Protektahan ng PIN ang Editor, Controller at remote na access kung kailangan.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
                         <h3>Recording at audio <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <p>
-                            Mas naiangkop ang recording sa aktuwal na daloy ng pulong, kung saan maaaring kailangan ang mga pause, pagpapatuloy at mabilisang pagsusuri.
+                            Mas iniangkop ang recording sa aktuwal na takbo ng pulong, kung saan maaaring kailangan ang pansamantalang paghinto, pagpapatuloy at mabilisang mga kontrol.
                         </p>
                         <ul>
-                            <li>Pamahalaan ang pause at pagpapatuloy ng recording sa mas direktang paraan.</li>
-                            <li>Mas mahusay na kontrolin ang naka-configure na mga audio device.</li>
-                            <li>Makita ang kapaki-pakinabang na impormasyon mula sa button na REC at sa mga audio level.</li>
-                            <li>Isama ang recording, media at timer nang hindi nagbubukas ng mga panel na hindi kailangan.</li>
+                            <li>Mas diretsong pamahalaan ang pansamantalang paghinto at pagpapatuloy ng recording.</li>
+                            <li>Mas mahusay na suriin ang nakatakdang mga audio device.</li>
+                            <li>Tingnan ang kapaki-pakinabang na impormasyon mula sa button na REC at mga antas ng audio.</li>
+                            <li>Gamitin nang magkakasama ang recording, media at timer nang hindi nagbubukas ng hindi kailangang mga panel.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Mga setting, ginabayang unang pagbubukas at interface <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Mga setting, gabay sa unang pagbukas at interface <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <p>
-                            Muling inayos ang mga setting ayon sa area at tumutulong ang ginabayang unang pagbubukas na i-configure ang mahahalagang bahagi.
+                            Muling inayos ayon sa paksa ang mga setting, at tumutulong ang gabay sa unang pagbukas sa pagsasaayos ng mahahalagang bagay.
                         </p>
                         <ul>
-                            <li>I-configure ang wika, mga screen, server, backup at pangunahing mga opsyon sa unang pagbubukas.</li>
+                            <li>Isaayos ang wika, mga screen, server, backup at pangunahing mga pagpipilian sa unang pagbukas.</li>
                             <li>Mas madaling hanapin ang tema, sukat ng interface at wika ng programa.</li>
-                            <li>Gumamit ng magkakahiwalay na panel ng setting para sa Media, Zoom, Server Web, Mga Recording at Backup.</li>
-                            <li>Tingnan ang window na Mga Bago sa loob ng app kahit pagkatapos ng unang pagbubukas.</li>
+                            <li>Gamitin ang magkakahiwalay na panel ng mga setting para sa Media, Zoom, Server Web, Mga recording at Backup.</li>
+                            <li>Buksan ang window ng Mga bago sa app kahit pagkatapos ng unang pagbukas.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Katatagan at mga pag-aayos <span class="feature-badge fixed">NAAYOS</span></h3>
+                        <h3>Katatagan at mga pagwawasto <span class="feature-badge fixed">NAAYOS</span></h3>
                         <p>
-                            Maraming pag-aayos ang tungkol sa praktikal na mga sitwasyong maaaring mangyari sa lingguhang paggamit.
+                            Maraming pagwawasto ang para sa praktikal na mga sitwasyong maaaring mangyari sa lingguhang paggamit.
                         </p>
                         <ul>
-                            <li>Mas mahusay na natatandaan ang mga window at mas maaasahan ang pagbawi pagkatapos ng pagbabago ng monitor.</li>
-                            <li>Mas maayos na pagsasara ng app, kahit may bukas na server, media at mga screen.</li>
-                            <li>Mas matatag na pamamahala ng Pampublikong Screen, Server Web, media at recording.</li>
-                            <li>Pinahusay ang mga download, media cache, lokal na path at pansamantalang file.</li>
-                            <li>Mas magkakatugma ang mga estado ng app habang nagpapalit ng linggo, wika, kongregasyon o programa.</li>
+                            <li>Mas natatandaan ang mga window at mas maaasahan ang pagpapanumbalik pagkatapos magbago ng mga monitor.</li>
+                            <li>Mas maayos ang pagsara ng app, kahit may nakabukas na server, media at mga screen.</li>
+                            <li>Mas matatag ang pamamahala sa Pampublikong Screen, Server Web, media at recording.</li>
+                            <li>Pinahusay ang mga pag-download, cache ng media, lokal na mga lokasyon at pansamantalang mga file.</li>
+                            <li>Mas pare-pareho ang kalagayan ng app kapag nagpapalit ng linggo, wika, kongregasyon o programa.</li>
                         </ul>
                     </div>
                 </div>
@@ -424,93 +450,93 @@
         <!-- Versione 2.1.0 -->
         <article class="news-item">
             <div class="news-header">
-                <h2 class="news-version">Bersyon 2.1.0</h2>
+                <h2 class="news-version">Bersiyon 2.1.0</h2>
             </div>
 
             <div class="news-content">
                 <p style="font-weight: 700; margin-bottom: var(--spacing-sm);">
-                    SOLUSYON PARA SA LAHAT NG KONGREGASYONG HINDI MAKAPAG-DOWNLOAD NG MGA PROGRAMA.
+                    SOLUSYON PARA SA LAHAT NG KONGREGASYONG HINDI MAKA-DOWNLOAD NG MGA PROGRAMA.
                 </p>
                 <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
-                    Laging naaabot ang mga programa, na may mga bagong opsyon sa download.
+                    Laging maaabot ang mga programa, na may bagong mga pagpipilian sa pag-download.
                 </p>
 
                 <div class="highlight-box">
                 <details>
                 <summary style="cursor: pointer; font-weight: bold;">
-                <h3 style="display: inline; margin: 0;">⚠️ May problema sa Server Web?</h3>
+                <h3 style="display: inline; margin: 0;">⚠️ May problema ba sa Server Web?</h3>
                 </summary>
                 <div style="margin-top: 15px;">
                 <p style="font-weight: bold; margin-bottom: 15px;">
-                BABALA: Bago magpatuloy, gumawa ng backup ng app dahil kakailanganin itong i-uninstall.
+                BABALA: Bago magpatuloy, gumawa ng backup ng app dahil kakailanganing i-uninstall ito.
                 </p>
                 <p>
-                Maaaring makaranas ng problema ang ilang user na nag-a-update mula sa mga nakaraang bersyon sa function na <strong>Server Web</strong>. Kung hindi tumutugon ang Server Web, sundin ang mga hakbang na ito para linisin ang mga rule ng firewall:
+                Maaaring magkaroon ng problema ang ilang gumagamit na nag-a-update mula sa naunang mga bersiyon sa <strong>Server Web</strong>. Kung hindi tumutugon ang Server Web, sundin ang mga hakbang na ito para alisin ang mga tuntunin ng firewall:
                 </p>
-                <p><strong>Solusyon (gagawin nang isang beses lang):</strong></p>
+                <p><strong>Solusyon (isang beses lang gagawin):</strong></p>
                 <ol style="margin-left: 20px; margin-bottom: 10px;">
-                <li>Pindutin ang <strong>Start</strong> at hanapin: "Windows Defender Firewall with Advanced Security". Buksan ito.</li>
-                <li>Sa kaliwa, i-click ang <strong>Mga panuntunan para sa papasok na koneksyon</strong>.</li>
+                <li>Pindutin ang <strong>Start</strong> at hanapin ang “Windows Defender Firewall with Advanced Security”. Buksan ito.</li>
+                <li>Sa kaliwa, i-click ang <strong>Inbound Rules (Mga tuntunin sa papasok na koneksiyon)</strong>.</li>
                 <li>Sa listahan, hanapin ang mga entry na naglalaman ng <strong>JWTime</strong>.</li>
-                <li>Tanggalin ang lahat ng ito (i-click gamit ang kanang button sa panuntunan → Tanggalin).</li>
+                <li>Tanggalin ang lahat ng ito (i-right-click ang tuntunin → Delete/Tanggalin).</li>
                 </ol>
                 <p>
-                Pagkatapos tanggalin ang mga panuntunan, i-install muli ang JWTime at i-reload ang mga setting. Pagkatapos, subukang gamitin ang Monitor WEB.
-                <br><em>Kapag nagawa na ang operasyong ito, hindi na kailangang ulitin pa ito.</em>
+                Pagkatapos tanggalin ang mga tuntunin, muling i-install ang JW Time at ibalik ang mga setting. Pagkatapos, subukang gamitin ang Web Monitor.
+                <br><em>Kapag nagawa na ito, hindi na kailangang ulitin.</em>
                 </p>
                 </div>
                 </details>
                 </div>
                 <div class="news-cards-grid">
                     <div class="news-card">
-                        <h3>Awtomatikong alternatibong download <span class="feature-badge new">BAGO</span></h3>
+                        <h3>Awtomatikong alternatibong pag-download <span class="feature-badge new">BAGO</span></h3>
                         <p>
-                            Karagdagang paraan para mag-download ng mga lingguhang programa o mga programa sa pulong sa weekend kapag mahigpit ang router o firewall.
+                            Karagdagang paraan para i-download ang mga programa ng pulong sa gitnang sanlinggo o weekend kapag mahigpit ang router o firewall.
                         </p>
                         <p>
-                            <strong>Sa tab na Mga Koneksyon, maaari mo ring piliting i-download ang mga programa mula sa isang partikular na server.</strong>
+                            <strong>Sa tab ng Mga koneksyon, puwede mo ring itakdang mag-download ng mga programa mula sa isang tiyak na server.</strong>
                         </p>
                         <p>
-                            <strong>Tandaan:</strong> 12 linggo lang ang nasa memorya ng pangalawang server.
+                            <strong>Paalala:</strong> 12 linggo lamang ang nakaimbak sa ikalawang server.
                         </p>
                         <p>
-                            <em>Salamat kay Mauro sa mahalagang suporta sa pagsusuri ng mga problema sa connectivity sa WOL na sanhi ng mga partikular na configuration ng router.</em>
+                            <em>Salamat kay Mauro sa mahalagang tulong sa pagsusuri ng mga problema sa koneksiyon sa WOL na dulot ng ilang partikular na setting ng mga router.</em>
                         </p>
                     </div>
 
                     <div class="news-card">
-                        <h3>Pinahusay na Monitor Web <span class="feature-badge new">BAGO</span></h3>
+                        <h3>Pinahusay na Web Monitor <span class="feature-badge new">BAGO</span></h3>
                         <ul>
-                            <li>Pagpapakita ng mga Awit at pagpapadala ng mga mensahe sa screen sa bahagyang mode o buong screen.</li>
-                            <li>Awtomatikong muling pagkonekta kapag nadiskonekta at screen saver para protektahan ang nakakonektang display.</li>
+                            <li>Pagpapakita ng mga awit at pagpapadala ng mga mensahe sa bahagi ng screen o buong screen.</li>
+                            <li>Awtomatikong muling pagkonekta kapag naputol ang koneksiyon, at screen saver para protektahan ang nakakonektang display.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
-                        <h3>Button na Pause/Resume sa recording <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Button na Pause/Ipagpatuloy sa recording <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <p>
-                           Maaari mo na ngayong i-pause ang recording at ipagpatuloy ito sa ibang pagkakataon habang pinapanatili ang isang file lang. Mainam ito para hindi isama ang partikular na mga sandali, gaya ng mga panalangin, o para pamahalaan ang hindi inaasahang mga pagkaantala.
+                           Puwede mo nang pansamantalang ihinto ang recording at ipagpatuloy sa ibang sandali habang nananatiling iisang file. Makakatulong ito para hindi isama ang ilang sandali, gaya ng mga panalangin, o para pangasiwaan ang di-inaasahang mga pagkaantala.
                         </p>
                     </div>
 
                     <div class="news-card">
-                        <h3>Pamamahala ng Mga Screen at Window <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Pamamahala sa mga screen at window <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <p>
-                            Pinahusay ang pamamahala ng mga window na buong screen (Contatempo at Simula ng Pulong). Pinipigilan na ngayon ng system ang hindi sinasadyang overlap sa pangunahing interface, kahit biglang madiskonekta ang external monitor, para laging manatili ang buong kontrol sa app.
+                            Pinahusay ang pamamahala sa mga window na nasa buong screen (Contatempo at Pagsisimula ng pulong). Hinahadlangan na ng sistema ang di-sinasadyang pagtakip sa pangunahing interface, kahit biglang madiskonekta ang panlabas na monitor, para laging mapanatili ang buong kontrol ng app.
                         </p>
                     </div>
 
                     <div class="news-card">
-                        <h3>Pinahusay na diagnostics <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Pag-diagnose <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <p>
-                            Pagsubok ng koneksyon na may mas maraming kapaki-pakinabang na data at mas malinaw na mga mensahe ng error kapag nabigo ang pagkuha ng mga online na programa.
+                            Mas maraming kapaki-pakinabang na data at mas malinaw na mga mensahe ng error ang ibinibigay ng pagsusuri ng koneksiyon kapag hindi makuha ang online na mga programa.
                         </p>
                     </div>
 
                     <div class="news-card">
                         <h3>Iba pang mga pagpapahusay at pag-aayos ng bug</h3>
                         <p>
-                            Pangkalahatang optimization, pagpapahusay sa itsura at maliliit na pag-aayos para sa stability at kalinawan.
+                            Pangkalahatang pag-optimize, pagpapahusay sa hitsura at maliliit na pagwawasto para sa katatagan at kalinawan.
                         </p>
                     </div>
                 </div>
@@ -520,17 +546,18 @@
         <!-- Versione 2.0.0 -->
         <article class="news-item">
             <div class="news-header">
-                <h2 class="news-version">Bersyon 2.0.0</h2>
+                <h2 class="news-version">Bersiyon 2.0.0</h2>
             </div>
 
             <div class="news-content">
                 <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">
-                    Isang ganap na binagong bersyon na may advanced na mga kakayahan para sa pamamahala ng mga pulong.
+                    Isang lubusang binagong bersiyon na may mas malawak na mga kakayahan sa pamamahala ng mga pulong.
                 </p>
+
                 <div class="highlight-box">
-                    <h3>⚠️ Payo sa Backup</h3>
+                    <h3>⚠️ Mungkahi tungkol sa backup</h3>
                     <p>
-                        Sa bersyong ito, maraming bagong opsyon ang idinadagdag na wala sa lumang mga backup: ang bagong format ng pag-save ay <strong>.jwtimesettings</strong>, pero maaari mo pa ring i-load ang lumang mga backup file sa format na .json. Pagkatapos i-configure ang mga bagong setting ng bersyon 2.0, inirerekomenda ring gumawa ng bagong backup sa format na .jwtimesettings, para mai-save din ang lahat ng bagong opsyon.
+                        Maraming bagong opsyon ang idinagdag sa bersiyong ito na wala sa lumang mga backup. Ang bagong format ng pag-save ay <strong>.jwtimesettings</strong>, pero puwede mo pa ring ilagay ang lumang mga backup na .json. Pagkatapos isaayos ang bagong mga setting ng bersiyon 2.0, makabubuting gumawa rin ng bagong backup na .jwtimesettings para maisama ang lahat ng bagong opsyon.
                     </p>
                 </div>
 
@@ -538,114 +565,114 @@
                 <div class="news-cards-grid">
                     <!-- Card 1: Lingua Portoghese -->
                     <div class="news-card">
-                        <h3>Idinagdag ang Wikang Portuguese (Brazil) <span class="feature-badge new">BAGO</span></h3>
+                        <h3>Idinagdag ang wikang Portuges (Brazil) <span class="feature-badge new">BAGO</span></h3>
                         <p>
-                            Idinagdag ang wikang Portuguese (Brazil), na mapipili mula sa menu ng Mga Setting.
+                            Idinagdag ang Portuges (Brazil), na mapipili sa menu ng Mga Setting.
                         </p>
                     </div>
 
                     <!-- Card 2: Registrazione -->
                     <div class="news-card">
-                        <h3>Pagre-record ng mga Pulong <span class="feature-badge new">BAGO</span></h3>
+                        <h3>Pagre-record ng mga pulong <span class="feature-badge new">BAGO</span></h3>
                         <p>
-                            Ipinapakilala ng bersyon 2.0 ang bagong function para sa pagre-record ng audio ng mga pulong.
+                            May bagong kakayahan ang bersiyon 2.0 para sa audio recording ng mga pulong.
                         </p>
-                        <p><strong>Saan ito makikita:</strong></p>
+                        <p><strong>Saan makikita:</strong></p>
                         <ul>
-                            <li>Window ng Mga Setting: bagong tab <strong>"Recording"</strong></li>
-                            <li>Pangunahing window: bagong button <strong>REC</strong></li>
+                            <li>Sa window ng Mga Setting: bagong tab na <strong>“Recording”</strong></li>
+                            <li>Sa pangunahing window: bagong button na <strong>REC</strong></li>
                         </ul>
                         <p><strong>Pangunahing mga kakayahan:</strong></p>
                         <ul>
-                            <li>Pagpili ng destination folder</li>
+                            <li>Pagpili ng folder na destinasyon</li>
                             <li>Pagsubok ng recording</li>
-                            <li>Pag-adjust ng volume ng mikropono at audio PC</li>
-                            <li>Awtomatikong "ducking" function</li>
-                            <li>Statistics ng espasyo at file</li>
-                            <li>Manual na kontrol gamit ang REC button</li>
+                            <li>Pag-aayos ng volume ng mikropono at audio ng PC</li>
+                            <li>Awtomatikong paghina (“ducking”)</li>
+                            <li>Mga estadistika ng espasyo at mga file</li>
+                            <li>Manu-manong kontrol gamit ang button na REC</li>
                         </ul>
                     </div>
 
                     <!-- Card 3: Backup OFFLINE -->
                     <div class="news-card">
-                        <h3>Backup para sa OFFLINE Mode <span class="feature-badge new">BAGO</span></h3>
-                        <p><strong>Awtomatikong backup ng mga lingguhang programa:</strong></p>
+                        <h3>Backup para sa OFFLINE na paggamit <span class="feature-badge new">BAGO</span></h3>
+                        <p><strong>Awtomatikong backup ng lingguhang mga programa:</strong></p>
                         <ul>
-                            <li>Hanggang 12 linggo ang awtomatikong nai-store</li>
-                            <li>Pagkuha ng programa kahit walang koneksyon</li>
+                            <li>Awtomatikong pagtatabi ng hanggang 12 linggo</li>
+                            <li>Pagkuha ng programa kahit walang koneksiyon</li>
                             <li>Gumagana sa background</li>
                         </ul>
-                        <p><strong>Mga backup na na-export para sa OFFLINE na paggamit:</strong></p>
+                        <p><strong>Mga na-export na backup para sa OFFLINE na paggamit:</strong></p>
                         <ul>
-                            <li>Manual na pag-export ng mga package ng programa</li>
-                            <li>Maililipat sa ibang PC na walang internet</li>
-                            <li>Mainam para sa mga PC sa hall na hindi konektado sa network</li>
+                            <li>Manu-manong pag-export ng mga pakete ng programa</li>
+                            <li>Maililipat sa ibang PC na walang Internet</li>
+                            <li>Angkop sa mga PC ng bulwagan na hindi nakakonekta sa network</li>
                         </ul>
-                        <p><strong>Pamamahala ng maraming wika:</strong></p>
+                        <p><strong>Pamamahala sa maraming wika:</strong></p>
                         <ul>
                             <li>Magkakahiwalay na backup para sa bawat wika (IT, EN, ES, DE, pt_BR)</li>
-                            <li>Walang overlap sa pagitan ng magkakaibang wika</li>
+                            <li>Hindi naghahalo ang iba't ibang wika</li>
                         </ul>
                     </div>
 
                     <!-- Card 4: Connessione e Log -->
                     <div class="news-card">
-                        <h3>Koneksyon, Web Server at Log <span class="feature-badge improved">PINAHUSAY</span></h3>
-                        <p><strong>Advanced na pagsubok ng koneksyon:</strong></p>
+                        <h3>Koneksiyon, Server Web at mga log <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <p><strong>Masusing pagsusuri ng koneksiyon:</strong></p>
                         <ul>
-                            <li>Sinusuri ang koneksyon sa internet at mga kinakailangang site</li>
-                            <li>Sinusuri ang HTTPS at mga certificate</li>
-                            <li>Sinusuri ang system proxy</li>
-                            <li>Sinusuri ang pag-sync ng oras</li>
-                            <li>Test sa pagsusulat sa mga folder (log, cache, backup)</li>
+                            <li>Pagsuri sa koneksiyon sa Internet at kinakailangang mga website</li>
+                            <li>Pagsuri sa HTTPS at mga certificate</li>
+                            <li>Pagsuri sa proxy ng sistema</li>
+                            <li>Pagsuri sa pag-synchronize ng oras</li>
+                            <li>Pagsubok sa pagsusulat sa mga folder (log, cache, backup)</li>
                         </ul>
                         <p><strong>Pinahusay na mga log:</strong></p>
                         <ul>
-                            <li>Direktang pagbukas ng log folder mula sa mga setting</li>
-                            <li>Mas malinaw at mas kapaki-pakinabang na mga mensahe</li>
+                            <li>Direktang pagbukas ng folder ng mga log mula sa mga setting</li>
+                            <li>Mas malinaw at kapaki-pakinabang na mga mensahe</li>
                         </ul>
-                        <p><strong>Pahina ng Web server:</strong></p>
+                        <p><strong>Pahina ng Server Web:</strong></p>
                         <ul>
-                            <li>Suporta para sa maliwanag/madilim na tema</li>
+                            <li>Pagsuporta sa maliwanag at madilim na tema</li>
                         </ul>
                     </div>
 
                     <!-- Card 5: Elenchi Manuali -->
                     <div class="news-card">
-                        <h3>Pag-save ng mga Manual na Listahan <span class="feature-badge new">BAGO</span></h3>
+                        <h3>Pag-save ng manu-manong mga listahan <span class="feature-badge new">BAGO</span></h3>
                         <p>
-                            Kapag pinindot mo ang pindutang "Manual" sa tab na Mga Programa, mayroon ka na ngayong dalawang bagong pindutan:
+                            Kapag pinindot mo ang “Manwal” sa tab ng Programa, may dalawa nang bagong button:
                         </p>
                         <ul>
-                            <li><strong>"I-save ang manual na listahan"</strong> - Sine-save ang iyong custom na listahan</li>
-                            <li><strong>"I-load ang manual na listahan"</strong> - Binubuksan muli ang isang naka-save na listahan</li>
+                            <li><strong>“I-save ang manu-manong listahan”</strong> – Sine-save ang sarili mong listahan</li>
+                            <li><strong>“I-load ang manu-manong listahan”</strong> – Ibinabalik ang naka-save na listahan</li>
                         </ul>
-                        <p><strong>Mga benepisyo:</strong></p>
+                        <p><strong>Mga pakinabang:</strong></p>
                         <ul>
-                            <li>Gumawa ng ganap na custom na mga listahan</li>
-                            <li>I-save gamit ang isang pangalang madaling makilala</li>
-                            <li>Buksan muli nang hindi kailangang isulat ulit</li>
+                            <li>Gumawa ng ganap na sariling mga listahan</li>
+                            <li>I-save gamit ang pangalang madaling makilala</li>
+                            <li>Balikan nang hindi kailangang isulat muli</li>
                             <li>Nawawala ang mga button kapag bumalik ka sa Pulong sa gitnang sanlinggo/Pulong sa weekend</li>
                         </ul>
                     </div>
 
                     <!-- Card 6: Tema Chiaro -->
                     <div class="news-card">
-                        <h3>Bagong Maliwanag na Tema <span class="feature-badge improved">PINAHUSAY</span></h3>
+                        <h3>Bagong maliwanag na tema <span class="feature-badge improved">PINAHUSAY</span></h3>
                         <p>
-                            Ipinakilala ang bagong maliwanag na tema, na ganap na idinagdag sa bersyon 2.0.
+                            Idinagdag nang buo sa bersiyon 2.0 ang bagong maliwanag na tema.
                         </p>
                         <p><strong>Mga pagpapahusay sa maliwanag na tema:</strong></p>
                         <ul>
-                            <li>Mas madaling basahing mga kulay para sa PAMUMUHAY BILANG KRISTIYANO at mga Pagsasanay</li>
-                            <li>Mas kitang-kita ang pagpili ng mga cell</li>
-                            <li>Inayos ang mga kulay ng text sa table at active display</li>
-                            <li>Inayos ang problema sa popup ng Awit ng tagapagsalita</li>
+                            <li>Mas madaling basahing mga kulay para sa Pamumuhay Bilang Kristiyano at Maging Mahusay sa Ministeryo</li>
+                            <li>Mas malinaw na pagpili ng mga cell</li>
+                            <li>Naayos ang mga kulay ng teksto sa talahanayan at display ng aktibong bahagi</li>
+                            <li>Naayos ang problema sa popup ng awit ng tagapagsalita</li>
                         </ul>
                         <p><strong>Pangkalahatang interface:</strong></p>
                         <ul>
                             <li>Mga pagpapahusay para sa higit na kalinawan</li>
-                            <li>Mas pare-pareho at magkakatugmang disenyo</li>
+                            <li>Mas pantay at magkakatugmang disenyo</li>
                         </ul>
                     </div>
                 </div>
@@ -655,33 +682,33 @@
         <!-- Versione 1.8.4 -->
         <article class="news-item">
             <div class="news-header">
-                <h2 class="news-version">Bersyon 1.8.4</h2>
-                <span class="news-date">Mahalagang Pag-update</span>
+                <h2 class="news-version">Bersiyon 1.8.4</h2>
+                <span class="news-date">Mahalagang update</span>
             </div>
             <div class="news-content">
-                <h3>Adaptive na Pag-aaral sa Bantayan</h3>
+                <h3>Naiaangkop na Pag-aaral sa Bantayan</h3>
                 <p>
-                    Awtomatikong ina-adjust ng app ang tagal ng Pag-aaral sa Bantayan para makatulong na matapos sa nakatakdang oras ng pulong. Ina-activate ang function na ito mula sa <strong>Mga Pangkalahatang Setting</strong>.
+                    Awtomatikong inaangkop ng app ang tagal ng Pag-aaral sa Bantayan para makatulong na matapos sa nakatakdang oras ng pulong. Pinapagana ito sa <strong>Pangkalahatang mga setting</strong>.
                 </p>
 
-                <h3>Indicator ng Paglihis sa Oras</h3>
+                <h3>Palatandaan ng diperensiya sa oras</h3>
                 <p>
-                    Real-time na signaling system na nagpapakita kung ang pulong ay:
+                    Isang palatandaang patuloy na nagpapakita kung ang pulong ay:
                 </p>
                 <ul>
-                    <li><strong style="color: #ef4444;">Late (Pula):</strong> Mahigit 1 minuto nang late</li>
-                    <li><strong style="color: #fbbf24;">Late (Dilaw):</strong> Hanggang 1 minuto na late</li>
-                    <li><strong class="accent-text">Maaga (Berde):</strong> Mas mabilis kaysa sa inaasahan ang takbo ng pulong</li>
-                    <li><strong>Eksaktong nasa oras:</strong> Walang ipinapakitang kulay</li>
+                    <li><strong style="color: #ef4444;">Nahuhuli (pula):</strong> Higit sa 1 minutong huli</li>
+                    <li><strong style="color: #fbbf24;">Nahuhuli (dilaw):</strong> Hanggang 1 minutong huli</li>
+                    <li><strong class="accent-text">Nauuna (berde):</strong> Mas mabilis ang takbo ng pulong kaysa sa nakatakda</li>
+                    <li><strong>Eksakto sa oras:</strong> Walang kulay na ipinapakita</li>
                 </ul>
-                <p>Awtomatikong nag-a-update ang indicator sa real time habang nagpapatuloy ang pulong.</p>
+                <p>Awtomatikong ina-update ang palatandaan habang tumatakbo ang pulong.</p>
 
-                <h3>Mga Teknikal na Pagpapahusay</h3>
+                <h3>Teknikal na mga pagpapahusay</h3>
                 <ul>
-                    <li>Na-optimize ang synchronization ng mga timer para sa mas mataas na katumpakan</li>
-                    <li>Pinahusay ang stability ng Screen ng Contatempo sa mga external monitor</li>
-                    <li>Maliliit na graphical correction sa interface</li>
-                    <li>Na-optimize ang pangkalahatang performance</li>
+                    <li>Na-optimize ang pag-synchronize ng mga timer para sa higit na katumpakan</li>
+                    <li>Mas matatag ang Screen ng Contatempo sa mga panlabas na monitor</li>
+                    <li>Maliliit na pagwawasto sa hitsura ng interface</li>
+                    <li>Na-optimize ang pangkalahatang pagganap</li>
                 </ul>
             </div>
         </article>
@@ -689,31 +716,31 @@
         <!-- Versione 1.8.0 -->
         <article class="news-item">
             <div class="news-header">
-                <h2 class="news-version">Bersyon 1.8.0</h2>
-                <span class="news-date">Function na Pause</span>
+                <h2 class="news-version">Bersiyon 1.8.0</h2>
+                <span class="news-date">Kakayahang pansamantalang huminto</span>
             </div>
             <div class="news-content">
-                <h3>Function na Pause</h3>
+                <h3>Pansamantalang paghinto</h3>
                 <p>
-                    Ipinakilala ang function na <strong>Pause (ZZ)</strong> na nagpa-pause sa kasalukuyang timer habang ipinapakita ang indicator na ⏸. Sinusubaybayan ng app ang "Kabuuang oras ng pause/pagpapalit ng tagapagsalita".
+                    Idinagdag ang <strong>Pause (ZZ)</strong> na pansamantalang humihinto sa kasalukuyang timer at nagpapakita ng palatandaang ⏸. Sinusubaybayan ng app ang kabuuang oras ng paghinto/pagpalit ng tagapagsalita.
                 </p>
                 <p>
-                    Maaaring:
+                    Puwedeng:
                 </p>
                 <ul>
-                    <li><strong>Ipagpatuloy:</strong> Nagpapatuloy mula sa puntong nahinto</li>
-                    <li><strong>I-reset:</strong> Nire-reset ang naipong teknikal na oras</li>
+                    <li><strong>Magpatuloy:</strong> Magpatuloy mula sa pinaghintuan</li>
+                    <li><strong>Ibalik sa sero:</strong> Alisin ang naipong teknikal na oras</li>
                 </ul>
 
-                <h3>Adaptive na Pag-aaral ng Kongregasyon sa Bibliya</h3>
+                <h3>Naiaangkop na Pag-aaral sa Bibliya</h3>
                 <p>
-                    Unang bersyon ng adaptive function, inilapat sa Pag-aaral ng Kongregasyon sa Bibliya. Awtomatikong ina-adjust ng app ang tagal para mapanatili ang inaasahang oras ng pagtatapos.
+                    Unang bersiyon ng kakayahang mag-angkop ng oras, na inilapat sa Pag-aaral ng Kongregasyon sa Bibliya. Awtomatikong inaayos ng app ang tagal para mapanatili ang nakatakdang oras ng pagtatapos.
                 </p>
 
-                <h3>Mga Bug Fix</h3>
+                <h3>Mga pag-aayos ng bug</h3>
                 <ul>
-                    <li>Inayos ang mga problema sa synchronization sa pagitan ng pangunahing screen at external monitor</li>
-                    <li>Pinahusay ang pangkalahatang stability ng application</li>
+                    <li>Naayos ang mga problema sa pag-synchronize ng pangunahing screen at panlabas na monitor</li>
+                    <li>Pinahusay ang pangkalahatang katatagan ng app</li>
                 </ul>
             </div>
         </article>
@@ -721,18 +748,18 @@
         <!-- Versione 1.1.6 -->
         <article class="news-item">
             <div class="news-header">
-                <h2 class="news-version">Bersyon 1.1.6</h2>
-                <span class="news-date">Update sa Pagkakatugma</span>
+                <h2 class="news-version">Bersiyon 1.1.6</h2>
+                <span class="news-date">Update sa pagiging tugma</span>
             </div>
             <div class="news-content">
-                <h3>Update sa Mga Iskedyul</h3>
+                <h3>Update ng mga iskedyul</h3>
                 <p>
-                    Inayos ang mga problemang may kaugnayan sa table ng contatempo, ayon sa mga pagbabagong ginawa sa opisyal na site na jw.org.
+                    Naayos ang mga problema sa talahanayan ng Contatempo ayon sa mga pagbabagong ginawa sa opisyal na website na jw.org.
                 </p>
                 <ul>
-                    <li>Na-update ang synchronization sa bagong format ng mga iskedyul</li>
-                    <li>Compatibility sa pinakabagong mga pagbabago sa mga programa ng mga pulong</li>
-                    <li>Maliliit na pag-aayos sa display</li>
+                    <li>Na-update ang pag-synchronize para sa bagong format ng mga iskedyul</li>
+                    <li>Pagiging tugma sa pinakabagong mga pagbabago sa mga programa ng pulong</li>
+                    <li>Maliliit na pagwawasto sa pagpapakita</li>
                 </ul>
             </div>
         </article>
@@ -743,34 +770,35 @@
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>Independiyente, libre at hindi komersiyal na proyekto para sa pamamahala ng oras ng mga pulong.</p>
+                <p>Isang malaya, libre at di-komersiyal na proyekto para sa pagsubaybay sa oras ng mga pulong.</p>
             </div>
 
             <div class="footer-section">
-                <h3>Mga Resource</h3>
+                <h3>Mga sanggunian</h3>
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="manual.html">Manwal sa Paggamit</a></li>
-                    <li><a href="news.html">Mga Bago</a></li>
-                    <li><a href="faq.html">FAQ</a></li>
-                    <li><a href="contacts.html">Mga Contact</a></li>
+                    <li><a href="index.html">Pangunahing pahina</a></li>
+                    <li><a href="manual.html">Manwal ng paggamit</a></li>
+                    <li><a href="news.html">Mga bago</a></li>
+                    <li><a href="faq.html">Mga karaniwang tanong</a></li>
+                    <li><a href="contacts.html">Makipag-ugnayan</a></li>
                 </ul>
             </div>
 
             <div class="footer-section">
                 <h3>Impormasyon</h3>
                 <ul>
-                    <li><a href="privacy-policy.html">Patakaran sa Privacy</a></li>
+                    <li><a href="privacy-policy.html">Patakaran sa privacy</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>© 2025-2026 JW Time - Independiyente, libre at hindi komersiyal na proyektong nilikha ng mga boluntaryo</p>
+            <p>© 2025-2026 JW Time - Isang malaya, libre at di-komersiyal na proyektong ginawa ng mga boluntaryo</p>
         </div>
     </footer>
 
     <!-- JavaScript -->
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>
