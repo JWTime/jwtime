@@ -233,7 +233,7 @@
           ],
           [
             "parte_numerata",
-            "1. Ein Töpfer, der liebevoll und mitfühlend handelt",
+            "1. Der liebevolle und einfühlsame Töpfer",
             "10:00"
           ],
           [
@@ -268,7 +268,7 @@
           ],
           [
             "parte_numerata",
-            "7. Bereite dich auf eine Katastrophe vor: Lass dich nicht überraschen",
+            "7. Katastrophenvorsorge – stell dich auf alles ein",
             "15:00"
           ],
           [
@@ -830,7 +830,7 @@
           },
           "de": {
             "44": {
-              "title": "Gebet eines Bedrückten",
+              "title": "Gebet eines Niedergedrückten",
               "scripture": "Psalm 4:1",
               "duration": 156
             },
@@ -840,7 +840,7 @@
               "duration": 140
             },
             "151": {
-              "title": "Er wird rufen",
+              "title": "Er wird sie rufen",
               "scripture": "Hiob 14:13-15",
               "duration": 233
             }
@@ -993,7 +993,7 @@
           "de": {
             "mwbv:1:20260500:32": {
               "pub_symbol": "mwbv",
-              "title": "Bereite dich auf eine Katastrophe vor: Lass dich nicht überraschen",
+              "title": "Katastrophenvorsorge – stell dich auf alles ein",
               "duration": 291.583,
               "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
             }
@@ -1235,7 +1235,7 @@
             {
               "docid": 1102016143,
               "cache_hash": "a72ee062f656a3038ee00380087b167e",
-              "caption": "Einführung zu Lektionsteil 13",
+              "caption": "Einführung zu Teil 13",
               "color": "#c95b5b",
               "text": "1"
             },
@@ -1652,7 +1652,7 @@
             "it": "4. Consigli",
             "en": "4. Counsel",
             "es": "4. Consejos",
-            "de": "4. Tipps",
+            "de": "4. Ratschläge",
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
@@ -1670,7 +1670,7 @@
             "it": "5. Consigli",
             "en": "5. Counsel",
             "es": "5. Consejos",
-            "de": "5. Tipps",
+            "de": "5. Ratschläge",
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
@@ -1688,7 +1688,7 @@
             "it": "6. Consigli",
             "en": "6. Counsel",
             "es": "6. Consejos",
-            "de": "6. Tipps",
+            "de": "6. Ratschläge",
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
@@ -1753,7 +1753,7 @@
             "it": "4. Consigli",
             "en": "4. Counsel",
             "es": "4. Consejos",
-            "de": "4. Tipps",
+            "de": "4. Ratschläge",
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
@@ -1771,7 +1771,7 @@
             "it": "5. Consigli",
             "en": "5. Counsel",
             "es": "5. Consejos",
-            "de": "5. Tipps",
+            "de": "5. Ratschläge",
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
@@ -1789,7 +1789,7 @@
             "it": "6. Consigli",
             "en": "6. Counsel",
             "es": "6. Consejos",
-            "de": "6. Tipps",
+            "de": "6. Ratschläge",
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
@@ -2378,7 +2378,7 @@
             "it": "4. Consigli",
             "en": "4. Counsel",
             "es": "4. Consejos",
-            "de": "4. Tipps",
+            "de": "4. Ratschläge",
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
@@ -2396,7 +2396,7 @@
             "it": "5. Consigli",
             "en": "5. Counsel",
             "es": "5. Consejos",
-            "de": "5. Tipps",
+            "de": "5. Ratschläge",
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
@@ -2414,7 +2414,7 @@
             "it": "6. Consigli",
             "en": "6. Counsel",
             "es": "6. Consejos",
-            "de": "6. Tipps",
+            "de": "6. Ratschläge",
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
@@ -2485,7 +2485,7 @@
             "it": "4. Consigli",
             "en": "4. Counsel",
             "es": "4. Consejos",
-            "de": "4. Tipps",
+            "de": "4. Ratschläge",
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
@@ -2503,7 +2503,7 @@
             "it": "5. Consigli",
             "en": "5. Counsel",
             "es": "5. Consejos",
-            "de": "5. Tipps",
+            "de": "5. Ratschläge",
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
@@ -2521,7 +2521,7 @@
             "it": "6. Consigli",
             "en": "6. Counsel",
             "es": "6. Consejos",
-            "de": "6. Tipps",
+            "de": "6. Ratschläge",
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
@@ -2586,7 +2586,7 @@
             "it": "4. Consigli",
             "en": "4. Counsel",
             "es": "4. Consejos",
-            "de": "4. Tipps",
+            "de": "4. Ratschläge",
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
@@ -2604,7 +2604,7 @@
             "it": "5. Consigli",
             "en": "5. Counsel",
             "es": "5. Consejos",
-            "de": "5. Tipps",
+            "de": "5. Ratschläge",
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
@@ -2622,7 +2622,7 @@
             "it": "6. Consigli",
             "en": "6. Counsel",
             "es": "6. Consejos",
-            "de": "6. Tipps",
+            "de": "6. Ratschläge",
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
@@ -2693,7 +2693,7 @@
             "it": "4. Consigli",
             "en": "4. Counsel",
             "es": "4. Consejos",
-            "de": "4. Tipps",
+            "de": "4. Ratschläge",
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
@@ -2711,7 +2711,7 @@
             "it": "5. Consigli",
             "en": "5. Counsel",
             "es": "5. Consejos",
-            "de": "5. Tipps",
+            "de": "5. Ratschläge",
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
@@ -2729,7 +2729,7 @@
             "it": "6. Consigli",
             "en": "6. Counsel",
             "es": "6. Consejos",
-            "de": "6. Tipps",
+            "de": "6. Ratschläge",
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
@@ -2803,7 +2803,7 @@
             "it": "4. Consigli",
             "en": "4. Counsel",
             "es": "4. Consejos",
-            "de": "4. Tipps",
+            "de": "4. Ratschläge",
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
@@ -2821,7 +2821,7 @@
             "it": "5. Consigli",
             "en": "5. Counsel",
             "es": "5. Consejos",
-            "de": "5. Tipps",
+            "de": "5. Ratschläge",
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
@@ -2839,7 +2839,7 @@
             "it": "6. Consigli",
             "en": "6. Counsel",
             "es": "6. Consejos",
-            "de": "6. Tipps",
+            "de": "6. Ratschläge",
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
@@ -2909,7 +2909,7 @@
             "it": "4. Consigli",
             "en": "4. Counsel",
             "es": "4. Consejos",
-            "de": "4. Tipps",
+            "de": "4. Ratschläge",
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
@@ -2927,7 +2927,7 @@
             "it": "5. Consigli",
             "en": "5. Counsel",
             "es": "5. Consejos",
-            "de": "5. Tipps",
+            "de": "5. Ratschläge",
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
@@ -2945,7 +2945,7 @@
             "it": "6. Consigli",
             "en": "6. Counsel",
             "es": "6. Consejos",
-            "de": "6. Tipps",
+            "de": "6. Ratschläge",
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
@@ -2997,7 +2997,7 @@
             "it": "4. Consigli",
             "en": "4. Counsel",
             "es": "4. Consejos",
-            "de": "4. Tipps",
+            "de": "4. Ratschläge",
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
@@ -3015,7 +3015,7 @@
             "it": "5. Consigli",
             "en": "5. Counsel",
             "es": "5. Consejos",
-            "de": "5. Tipps",
+            "de": "5. Ratschläge",
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
@@ -3033,7 +3033,7 @@
             "it": "6. Consigli",
             "en": "6. Counsel",
             "es": "6. Consejos",
-            "de": "6. Tipps",
+            "de": "6. Ratschläge",
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
@@ -3424,6 +3424,7 @@
     },
     {
       "id": "main_manual_program_panel",
+      "compact_program_detail": true,
       "widget": "documentation_feature",
       "size": [
         1020,
@@ -3498,6 +3499,7 @@
     },
     {
       "id": "main_message_panel",
+      "compact_message_detail": true,
       "widget": "documentation_feature",
       "size": [
         1020,
@@ -3509,7 +3511,7 @@
         "it": "Commento da casa - par. 7",
         "en": "Home comment 7",
         "es": "Coment. casa 7",
-        "de": "Kommentar daheim 7",
+        "de": "Kommentar von zu Hause – Abs. 7",
         "nl": "Commentaar thuis 7",
         "fr": "Comment. dist. 7",
         "pt_BR": "Coment. casa 7",
@@ -3525,6 +3527,7 @@
     },
     {
       "id": "main_public_message_panel",
+      "compact_message_detail": true,
       "widget": "documentation_feature",
       "size": [
         1020,
@@ -3648,7 +3651,7 @@
         "de": {
           "mode": "post",
           "title": "Musik nach der Zusammenkunft",
-          "current": "Lied 44 - Gebet eines Bedrückten",
+          "current": "Lied 44 - Gebet eines Niedergedrückten",
           "next": "Nächstes: Lied 115",
           "position_ms": 74000,
           "duration_ms": 156000,
@@ -3786,7 +3789,7 @@
         "de": {
           "mode": "post",
           "title": "Musik nach der Zusammenkunft",
-          "current": "Lied 44 - Gebet eines Bedrückten",
+          "current": "Lied 44 - Gebet eines Niedergedrückten",
           "next": "Nächstes: Lied 115",
           "position_ms": 74000,
           "duration_ms": 156000,
@@ -4183,7 +4186,7 @@
         "de": {
           "mode": "post",
           "title": "Musik nach der Zusammenkunft",
-          "current": "Lied 44 - Gebet eines Bedrückten",
+          "current": "Lied 44 - Gebet eines Niedergedrückten",
           "next": "Nächstes: Lied 115",
           "position_ms": 74000,
           "duration_ms": 156000,
@@ -4264,6 +4267,195 @@
       "save": true,
       "output": "media-window-store-v4-5.png",
       "media_documentation": "overview"
+    }
+  ],
+  "manual_capture_recipes": [
+    {
+      "id": "contatempo_display",
+      "widget": "contatempo",
+      "display_state": "timer",
+      "display_title": "Tesori dalla Parola di Dio",
+      "display_title_by_lang": {
+        "it": "Tesori dalla Parola di Dio",
+        "en": "Treasures From God’s Word",
+        "es": "Tesoros de la Biblia",
+        "de": "Schätze aus Gottes Wort",
+        "nl": "Schatten uit Gods Woord",
+        "fr": "Joyaux de la Parole de Dieu",
+        "pt_BR": "Tesouros da Palavra de Deus",
+        "hu": "Kincsek Isten Igéjéből",
+        "pl": "Skarby ze Słowa Bożego",
+        "tl": "KAYAMANAN MULA SA SALITA NG DIYOS",
+        "ja": "神の言葉の宝"
+      },
+      "display_timer": "04:55",
+      "display_timer_color": "#00ff00",
+      "output": "schermo-contattempo-v4.png"
+    },
+    {
+      "id": "public_message_fullscreen_v42",
+      "widget": "public_screen",
+      "size": [
+        1004,
+        565
+      ],
+      "public_scene": "pre_meeting",
+      "public_countdown": "04:55",
+      "public_message_fullscreen": true,
+      "public_message": "Benvenuti all'adunanza",
+      "public_message_by_lang": {
+        "it": "Benvenuti all'adunanza",
+        "en": "Welcome to the meeting",
+        "es": "Bienvenidos a la reunión",
+        "de": "Willkommen zur Zusammenkunft",
+        "nl": "Welkom op de vergadering",
+        "fr": "Bienvenue à la réunion",
+        "pt_BR": "Bem-vindos à reunião",
+        "hu": "Üdvözöljük az összejövetelen",
+        "pl": "Witamy na zebraniu",
+        "tl": "Maligayang pagdating sa pulong",
+        "ja": "集会へようこそ"
+      },
+      "output": "messaggio-pubblico-tutto-schermo-v4-2.png"
+    },
+    {
+      "id": "message_fullscreen_display",
+      "widget": "contatempo",
+      "display_state": "message_fullscreen",
+      "display_title": "Tesori dalla Parola di Dio",
+      "display_title_by_lang": {
+        "it": "Tesori dalla Parola di Dio",
+        "en": "Treasures From God’s Word",
+        "es": "Tesoros de la Biblia",
+        "de": "Schätze aus Gottes Wort",
+        "nl": "Schatten uit Gods Woord",
+        "fr": "Joyaux de la Parole de Dieu",
+        "pt_BR": "Tesouros da Palavra de Deus",
+        "hu": "Kincsek Isten Igéjéből",
+        "pl": "Skarby ze Słowa Bożego",
+        "tl": "KAYAMANAN MULA SA SALITA NG DIYOS",
+        "ja": "神の言葉の宝"
+      },
+      "display_timer": "04:55",
+      "message_text": "Commento da casa - par. 7",
+      "message_text_by_lang": {
+        "it": "Commento da casa - par. 7",
+        "en": "Home comment 7",
+        "es": "Coment. casa 7",
+        "de": "Kommentar von zu Hause – Abs. 7",
+        "nl": "Commentaar thuis 7",
+        "fr": "Comment. dist. 7",
+        "pt_BR": "Coment. casa 7",
+        "hu": "Hozzászólás otthonról - par. 7",
+        "pl": "Komentarz z domu - ak. 7",
+        "tl": "Komento mula sa bahay - par. 7",
+        "ja": "自宅からのコメント - 7節"
+      },
+      "output": "messaggio-tutto-schermo-v4.png"
+    },
+    {
+      "id": "message_partial_display",
+      "widget": "contatempo",
+      "display_state": "message_partial",
+      "display_title": "Tesori dalla Parola di Dio",
+      "display_title_by_lang": {
+        "it": "Tesori dalla Parola di Dio",
+        "en": "Treasures From God’s Word",
+        "es": "Tesoros de la Biblia",
+        "de": "Schätze aus Gottes Wort",
+        "nl": "Schatten uit Gods Woord",
+        "fr": "Joyaux de la Parole de Dieu",
+        "pt_BR": "Tesouros da Palavra de Deus",
+        "hu": "Kincsek Isten Igéjéből",
+        "pl": "Skarby ze Słowa Bożego",
+        "tl": "KAYAMANAN MULA SA SALITA NG DIYOS",
+        "ja": "神の言葉の宝"
+      },
+      "display_timer": "04:55",
+      "message_text": "Commento da casa - par. 7",
+      "message_text_by_lang": {
+        "it": "Commento da casa - par. 7",
+        "en": "Home comment 7",
+        "es": "Coment. casa 7",
+        "de": "Kommentar von zu Hause – Abs. 7",
+        "nl": "Commentaar thuis 7",
+        "fr": "Comment. dist. 7",
+        "pt_BR": "Coment. casa 7",
+        "hu": "Hozzászólás otthonról - par. 7",
+        "pl": "Komentarz z domu - ak. 7",
+        "tl": "Komento mula sa bahay - par. 7",
+        "ja": "自宅からのコメント - 7節"
+      },
+      "output": "messaggio-parziale-v4.png"
+    },
+    {
+      "id": "layout_editor_full",
+      "widget": "layout_editor",
+      "layout_scene_row": 0,
+      "layout_layer_row": 1,
+      "output": "personalizzazione_schermo_contatempo_base-v4.png"
+    },
+    {
+      "id": "layout_editor_add_level_dialog",
+      "widget": "layout_add_level_dialog",
+      "size": [
+        900,
+        760
+      ],
+      "background_size": [
+        1447,
+        1173
+      ],
+      "layout_scene_row": 0,
+      "layout_layer_row": 1,
+      "background_blur_radius": 4,
+      "background_dim_alpha": 82,
+      "dialog_width": 560,
+      "dialog_max_height": 710,
+      "show_all_roles": true,
+      "output": "personalizzazione_schermo_contatempo_livelli-v4.png"
+    },
+    {
+      "id": "layout_editor_layout_crop",
+      "source": "layout_editor_full",
+      "include_widgets": [
+        "btn_layer_add",
+        "btn_layer_remove",
+        "btn_layer_up",
+        "btn_layer_down"
+      ],
+      "output": "personalizzazione_schermo_contatempo_base_layout-v4.png",
+      "crop": [
+        14,
+        624,
+        358,
+        645
+      ]
+    },
+    {
+      "id": "layout_editor_transform_crop",
+      "source": "layout_editor_full",
+      "include_widgets": [
+        "spin_pos_x",
+        "spin_pos_y",
+        "spin_size_w",
+        "spin_size_h"
+      ],
+      "output": "personalizzazione_schermo_contatempo_base_trasformazioni-v4.png",
+      "crop": [
+        377,
+        65,
+        1056,
+        740
+      ]
+    },
+    {
+      "id": "layout_editor_media_scene",
+      "widget": "layout_editor",
+      "layout_preset_id": "factory-digitale-media",
+      "layout_scene_id": "media",
+      "layout_layer_row": 0,
+      "output": "personalizzazione_schermo_contatempo_media-v4-2.png"
     }
   ]
 }
