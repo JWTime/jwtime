@@ -70,7 +70,7 @@
                                 <li><a href="#programma-automatico">2.1 · Automatikus programválasztás</a></li>
                                 <li><a href="#programma-calendario">2.2 · Hetek és naptár</a></li>
                                 <li><a href="#programma-visita-sc">2.3 · KF-látogatás</a></li>
-                                <li><a href="#programma-backup">2.4 · Betöltés biztonsági mentésből</a></li>
+                                <li><a href="#programma-backup">2.4 · Offline programok</a></li>
                                 <li><a href="#programma-manuale">2.5 · Kézi lista</a></li>
                                 <li><a href="#ripristino-adunanza">2.6 · Az összejövetel helyreállítása</a></li>
                             </ul>
@@ -128,7 +128,7 @@
                             </ul>
                         </li>
                         <li class="index-chapter">
-                            <div class="index-chapter-row"><a href="#monitor-web">8. Webmonitor</a><button type="button" class="index-toggle" aria-label="Altémák: 8. Webmonitor" aria-expanded="true" aria-controls="indice-monitor-web" hidden><span aria-hidden="true"></span></button></div>
+                            <div class="index-chapter-row"><a href="#monitor-web">8. Monitor Web</a><button type="button" class="index-toggle" aria-label="Altémák: 8. Monitor Web" aria-expanded="true" aria-controls="indice-monitor-web" hidden><span aria-hidden="true"></span></button></div>
                             <ul class="index-subtopics" id="indice-monitor-web">
                                 <li><a href="#monitor-web-locale">8.1 · Megfigyelés a helyi hálózaton</a></li>
                                 <li><a href="#monitor-web-controllo-remoto">8.2 · Az időzítő és a program vezérlése</a></li>
@@ -163,7 +163,7 @@
                             </ul>
                         </li>
                         <li><a href="#impostazioni-registrazioni">17. Felvételek</a></li>
-                        <li><a href="#impostazioni-backup">18. Csomagok</a></li>
+                        <li><a href="#impostazioni-backup">18. Offline programok</a></li>
                     </ul>
                 </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">Magyar útmutató · JW Time 4.5.0</p><h1>Használati útmutató</h1><p class="trial-lead">Válassz egy fejezetet, kövesd a fő lépéseket, és szükség esetén nyisd meg a részletes magyarázatokat.</p><p class="guide-image-help">A képernyőképek számai és színei segítenek megtalálni a hozzájuk tartozó magyarázatot. Kattints vagy koppints egy képre a teljes méretű megjelenítéshez.</p></div><section class="guide-chapter" id="novita">
             <div>
@@ -175,7 +175,7 @@
                 <p>A kézikönyvben ismertetett funkciók a JW Time 4.5.0-ra vonatkoznak.</p>
                 <ul class="trial-list">
                     <li><a href="#manipolazione-timer">Testreszabható időzítő</a>, előre- vagy visszaszámlálással.</li>
-                    <li><a href="#monitor-web-media">Média a Webmonitorból</a> és <a href="#monitor-web-presentatore">Előadó mód</a>.</li>
+                    <li><a href="#monitor-web-media">Média a Monitor Web felületéről</a> és <a href="#monitor-web-presentatore">Előadó mód</a>.</li>
                     <li><a href="#impostazioni-obs">OBS-jelenetek</a> automatikus, félautomatikus vagy kézi váltással.</li>
                     <li><a href="#lingue-contenuti">Több mint 400 nyelv a tartalmakhoz</a>, kereséssel és kedvencekkel.</li>
                     <li><a href="#browser-integrato">Beépített böngésző és JW Stream</a>, <a href="#registrazioni-in-attesa">megbízhatóbb hangmentés</a> és <a href="#resoconto-adunanza">összejöveteli kimutatás</a>.</li>
@@ -209,14 +209,14 @@
                 <li>
                     <h3>Nyelv, profil és program</h3>
                     <p>
-                        Nyisd meg a következő részt: <a href="#impostazioni-generale">9. szakasz · Általános</a> a nyelv és időformátum beállításához, majd ezt:
-                        <a href="#impostazioni-congregazioni">10. szakasz · Gyülekezetek</a>, ha profilt szeretnél létrehozni vagy kiválasztani. Ellenőrizd, hogy a betöltött ütemterv a kívánt héthez és nyelvhez tartozik-e.
+                        A nyelv és az időformátum beállításához nyisd meg ezt: <a href="#impostazioni-generale">9. szakasz · Általános</a>, profil létrehozásához vagy kiválasztásához pedig ezt:
+                        <a href="#impostazioni-congregazioni">10. szakasz · Gyülekezetek</a>. Ellenőrizd, hogy a betöltött ütemterv a kívánt héthez és nyelvhez tartozik-e.
                     </p>
                 </li>
                 <li>
                     <h3>Időzítő képernyő és Nyilvános képernyő</h3>
                     <p>
-                        A következő helyen: <a href="#impostazioni-schermo">12. szakasz · Képernyő</a> válaszd ki a megfelelő monitorokat, és engedélyezd a használni kívánt ablakokat. Az Időzítő képernyő megjelenésének módosításához lásd: <a href="#personalizzare-schermo">5.3 szakasz · Az Időzítő képernyő testreszabása</a>.
+                        Nyisd meg ezt: <a href="#impostazioni-schermo">12. szakasz · Képernyő</a>, és válaszd ki a megfelelő monitorokat, és engedélyezd a használni kívánt ablakokat. Az Időzítő képernyő megjelenésének módosításához lásd: <a href="#personalizzare-schermo">5.3 szakasz · Az Időzítő képernyő testreszabása</a>.
                     </p>
                 </li>
                 <li>
@@ -228,20 +228,20 @@
                 <li>
                     <h3>Időzítők, üzenetek és felvétel</h3>
                     <p>
-                        A főablakból indíthatod az időzítőket, küldhetsz üzeneteket az Időzítő képernyőre, és nyithatod meg a REC panelt. Ha rögzíted az összejöveteleket, előbb ellenőrizd a beállításokat itt: <a href="#impostazioni-registrazioni">17. szakasz · Felvételek</a>.
+                        A főablakból indíthatod az időzítőket, küldhetsz üzeneteket az Időzítő képernyőre, és megnyithatod a REC panelt. Ha rögzíted az összejöveteleket, előbb ellenőrizd a beállításokat itt: <a href="#impostazioni-registrazioni">17. szakasz · Felvételek</a>.
                     </p>
                 </li>
                 <li>
-                    <h3>Webmonitor, offline programok és biztonsági mentés</h3>
+                    <h3>Monitor Web, offline programok és biztonsági mentés</h3>
                     <p>
-                        Ha távoli vezérlést, QR-kódot vagy böngészős megtekintést használsz, állítsd be a következőt: <a href="#impostazioni-connessioni">16. szakasz · Kapcsolatok</a>. A programok hálózat nélküli használatra való előkészítéséhez lásd: <a href="#impostazioni-backup">18. szakasz · Csomagok</a>. A beállítások másolásához vagy átviteléhez használd ezt: <a href="#impostazioni-congregazioni">Gyülekezetek → Exportálás</a>.
+                        Ha távoli vezérlést, QR-kódot vagy böngészős megtekintést használsz, állítsd be a következőt: <a href="#impostazioni-connessioni">16. szakasz · Kapcsolatok</a>. A programok hálózat nélküli használatra való előkészítéséhez lásd: <a href="#impostazioni-backup">18. szakasz · Offline programok</a>. A beállítások másolásához vagy átviteléhez használd ezt: <a href="#impostazioni-congregazioni">Gyülekezetek → Exportálás</a>.
                     </p>
                 </li>
             </ol>
         </section><section class="guide-chapter" id="schermata-principale">
             <h2 class="guide-chapter-title">1 · Főképernyő </h2>
 
-            <div class="guide-start"><p class="guide-where"><strong>Hol találod:</strong> A JW Time megnyitásakor megjelenő ablak.</p><h3>Első lépések</h3><ol class="trial-steps"><li><strong>Ellenőrizd a programot és a hetet az 1. területen.</strong><p>Győződj meg róla, hogy a kezelni kívánt összejövetelé jelenik meg.</p></li><li><strong>Kövesd az ütemtervet a 2. területen.</strong><p>Az aktuális rész kibővül, és megjeleníti az időzítőt, az állapotot és az előrehaladást.</p></li><li><strong>Az 5. területen kezelheted az időket.</strong><p>A lépésenkénti útmutatáshoz nyisd meg ezt: <a href="#manipolazione-timer">3. fejezet · Az összejövetel idejének kezelése</a>. A képen látható számok az alább megnyitható magyarázatoknak felelnek meg.</p></li></ol></div><div>
+            <div class="guide-start"><p class="guide-where"><strong>Hol találod:</strong> A JW Time megnyitásakor megjelenő ablak.</p><h3>Első lépések</h3><ol class="trial-steps"><li><strong>Ellenőrizd a programot és a hetet az 1. területen.</strong><p>Ellenőrizd, hogy a megjelenített program és hét a kezelni kívánt összejövetelhez tartozik-e.</p></li><li><strong>Kövesd az ütemtervet a 2. területen.</strong><p>Az aktuális rész kibővül, és megjeleníti az időzítőt, az állapotot és az előrehaladást.</p></li><li><strong>Az 5. területen kezelheted az időket.</strong><p>A lépésenkénti útmutatáshoz nyisd meg ezt: <a href="#manipolazione-timer">3. fejezet · Az összejövetel idejének kezelése</a>. A képen látható számok az alább megnyitható magyarázatoknak felelnek meg.</p></li></ol></div><div>
 
                 <div>
                     <p>A főképernyő az alkalmazás központja. Innen indíthatod, kezelheted és figyelheted az összejövetel időzítőit, leolvashatod az aktuális időt, és követheted a folyamatban lévő részt. Az aktív rész kiemelve jelenik meg a táblázatban, jól olvasható idővel és folyamatjelző sávval.</p>
@@ -368,7 +368,7 @@
             <details class="trial-detail" id="programma-visita-sc"><summary>2.3 · KF-látogatás</summary><div class="trial-detail-body">
 
                 <p>
-                    A <strong>KF-látogatás</strong> gomb a Hét választó és a Betöltés biztonsági mentésből között található. A körzetfelvigyázó látogatásakor átalakítja az ütemtervet. Megnyomva bekapcsol (ON), és az alkalmazás automatikusan előkészíti a látogatásra előírt különleges részeket.
+                    A <strong>KF-látogatás</strong> gomb a Hét választó és az Offline programok között található. A körzetfelvigyázó látogatásakor átalakítja az ütemtervet. Megnyomva bekapcsol (ON), és az alkalmazás automatikusan előkészíti a látogatásra előírt különleges részeket.
                 </p>
                 <ul class="trial-list">
                     <li><strong>Hétközi összejövetel</strong>: a Gyülekezeti bibliatanulmányozás helyére egy rögzített 30 perces rész kerül, „KF-látogatás” címmel.</li>
@@ -379,12 +379,12 @@
             </div></details>
 
 
-            <details class="trial-detail" id="programma-backup"><summary>2.4 · Betöltés biztonsági mentésből</summary><div class="trial-detail-body">
+            <details class="trial-detail" id="programma-backup"><summary>2.4 · Offline programok</summary><div class="trial-detail-body">
 
                 <p>
-                    A <strong>Betöltés biztonsági mentésből</strong> gomb megnyitja a helyben mentett csomagok listáját, dátum, összejöveteltípus és nyelv szerint rendezve. Az ütemtervbe betöltés előtt ellenőrizd a csomag hetét, összejöveteltípusát és nyelvét. Ezeket a programokat internetkapcsolat nélkül is használhatod.
+                    Az <strong>Offline programok</strong> gomb megnyitja a számítógépen mentett programok listáját, dátum, összejöveteltípus és nyelv szerint rendezve. Az ütemtervbe betöltés előtt ellenőrizd a program hetét, összejöveteltípusát és nyelvét. Ezeket a programokat internetkapcsolat nélkül is használhatod.
                 </p>
-                <p>Ha a lista üres, készítsd elő vagy importáld a programokat itt: <a href="#impostazioni-backup">Beállítások → Csomagok</a>. Itt a biztonsági mentés a program másolatát jelenti. A gyülekezetek beállításainak másolásához ezt használd: <a href="#impostazioni-congregazioni">Beállítások → Gyülekezetek</a>.</p>
+                <p>Ha a lista üres, készítsd elő vagy importáld a programokat itt: <a href="#impostazioni-backup">Beállítások → Offline programok</a>. Ezek a fájlok az összejövetelek programjait tartalmazzák. A gyülekezetek beállításainak másolásához ezt használd: <a href="#impostazioni-congregazioni">Beállítások → Gyülekezetek</a>.</p>
             </div></details>
 
 
@@ -565,15 +565,15 @@
                         <summary>3.4 · Helytakarékosság a kicsinyített nézettel</summary>
                         <div class="trial-detail-body">
                             <ol class="trial-list">
-                                <li>A bal alsó sávban nyomd meg a <strong>Kicsinyítés</strong> gombot.</li>
+                                <li>A bal alsó sávban nyomd meg a fogaskerék melletti gombot. Ha fölé viszed az egeret, a <strong>Váltás kompakt nézetre</strong> felirat jelenik meg.</li>
                                 <li>Az ablak tömörebb lesz. Az aktív rész, a következő rész előnézete, az összejövetel befejezési adatai és a fő vezérlők megmaradnak.</li>
-                                <li>A teljes ütemtervhez ugyanitt a <strong>Nagyítás</strong> gombbal térhetsz vissza.</li>
+                                <li>A teljes ütemtervhez ugyanazt a gombot nyomd meg újra: ha fölé viszed az egeret, a <strong>Váltás teljes nézetre</strong> felirat jelenik meg.</li>
                             </ol>
                             <figure class="trial-figure">
                                 <a href="../images/manual/hu/timer-vista-ridotta-v4-5.png" target="_blank" rel="noopener" aria-label="A kicsinyített nézet nagyítása"><img src="../images/manual/hu/timer-vista-ridotta-v4-5.png" width="680" height="283" loading="lazy" alt="Kicsinyített nézet: a Szellemi kincsek folyamatban, a következő rész a Bibliaolvasás"></a>
                                 <figcaption>Az aktuális és a következő rész egy tömör ablakban.</figcaption>
                             </figure>
-                            <p class="trial-note"><strong>Nem találod a Kicsinyítés gombot?</strong> Ha az ablak teljes méretű, vagyis a képernyő teljes rendelkezésre álló területét elfoglalja, a táblázat kibontva marad, és ez a parancs nem érhető el.</p>
+                            <p class="trial-note"><strong>Nem találod a kompakt nézet parancsát?</strong> Ha az ablak teljes méretű, vagyis a képernyő teljes rendelkezésre álló területét elfoglalja, a táblázat kibontva marad, és ez a parancs nem érhető el.</p>
                         </div>
                     </details>
                     <details class="trial-detail" id="timer-parte-fissa">
@@ -601,7 +601,7 @@
                             </figure>
                             <dl class="trial-definitions">
                                 <dt>Sor indítása / Ugrás a következőre</dt><dd>A parancs a rész állapotától függően változik.</dd>
-                                <dt>Sor hozzáadása fölé / Sor hozzáadása alá</dt><dd>Bejegyzést szúr be a kiválasztott helyre. Ének, Rész/Előadás vagy Tanács közül választhatsz.</dd>
+                                <dt>Sor hozzáadása fölé / Sor hozzáadása alább</dt><dd>Bejegyzést szúr be a kiválasztott helyre. Ének, Rész/Beszéd vagy Tanács közül választhatsz.</dd>
                                 <dt>Sor megkettőzése</dt><dd>Másolatot készít a kiválasztott bejegyzésről.</dd>
                                 <dt>Sor visszaállítása</dt><dd>Visszaállítja a sor időzítőjét, amikor a művelet elérhető.</dd>
                                 <dt>Sor törlése</dt><dd>Eltávolítja a bejegyzést az ütemtervből.</dd>
@@ -641,7 +641,7 @@
                     <details class="trial-detail">
                         <summary>A tanulmányozások idejének automatikus igazítása</summary>
                         <div class="trial-detail-body">
-                            <p>A <a href="#impostazioni-adunanze">Beállítások → Összejövetelek</a> panelen engedélyezheted a tanulmányozások időtartamának automatikus igazítását az <strong>Adaptív Gyülekezeti bibliatanulmányozás</strong> és <strong>Adaptív Őrtorony-tanulmányozás</strong> beállításokkal.</p>
+                            <p>A <a href="#impostazioni-adunanze">Beállítások → Összejövetelek</a> panelen az alábbi beállításokkal engedélyezheted a tanulmányozások időtartamának automatikus igazítását: <strong>A gyülekezeti bibliatanulmányozás időtartamának igazítása</strong> és <strong>Az Őrtorony-tanulmányozás időtartamának igazítása</strong>.</p>
                             <p>A JW Time az összejövetel haladása alapján módosítja az érintett rész rendelkezésre álló idejét, hogy segítsen tartani a befejezési időt.</p>
                             <p>Az igazítás csak azokra a részekre vonatkozik, amelyeknél engedélyezted. Az időtartamokat továbbra is módosíthatod; a becslések ilyenkor újraszámolódnak.</p>
                         </div>
@@ -662,7 +662,7 @@
                     </figure>
                     <details class="trial-detail">
                         <summary>Inkább a program egy példányára van szükségem</summary>
-                        <div class="trial-detail-body"><p>Az ütemterv nyomtatása a program előkészítésére szolgál. A <a href="#monitor-web-locale">Webmonitorból</a> másolhatod vagy nyomtathatod a program összesítőjét az adott pillanatban elérhető értékekkel.</p></div>
+                        <div class="trial-detail-body"><p>Az ütemterv nyomtatása a program előkészítésére szolgál. A <a href="#monitor-web-locale">Monitor Web felületéről</a> másolhatod vagy nyomtathatod a program összesítőjét az adott pillanatban elérhető értékekkel.</p></div>
                     </details>
                 </section>
 
@@ -680,7 +680,7 @@
                     <a href="../images/manual/hu/media-window-annotata-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: A 2026. május 18–24-i hét Média ablaka négy számozott területtel"><img src="../images/manual/hu/media-window-annotata-v4-5.png" alt="A 2026. május 18–24-i hét Média ablaka négy számozott területtel" width="812" height="2248" loading="lazy"></a>
                 <figcaption>A 2026. május 18–24-i hét Média ablaka négy számozott területtel</figcaption></figure>
 <div class="guide-media-instructions">
-<div class="guide-start"><h3>Első lépések</h3><ol class="trial-steps"><li><strong>Nyisd meg a Média ablakot, és ellenőrizd a hetet.</strong><p>A színes szakaszok a programhoz kapcsolódó tartalmakat gyűjtik össze.</p></li><li><strong>Készítsd elő a bemutatandó tartalmat.</strong><p>Ellenőrizd a címét és elérhetőségét. Ha letöltendő médiára figyelmeztető üzenet jelenik meg, használat előtt fejezd be a letöltést.</p></li><li><strong>Indítsd el a tartalmat a saját kártyájáról.</strong><p>A képeket, videókat és más tartalmakat a Média ablakból kezelheted. Webhely esetén előbb készítsd elő az előnézetet, majd használd a Megjelenítés a nyilvános képernyőn gombot; lásd: <a href="#browser-integrato">4.7 · Beépített böngésző</a>.</p></li></ol></div><details class="trial-detail"><summary>Tudnivalók a média használatáról</summary><div class="trial-detail-body"><p>
+<div class="guide-start"><h3>Első lépések</h3><ol class="trial-steps"><li><strong>Nyisd meg a Média ablakot, és ellenőrizd a hetet.</strong><p>A színes szakaszok a programhoz kapcsolódó tartalmakat gyűjtik össze.</p></li><li><strong>Készítsd elő a bemutatandó tartalmat.</strong><p>Ellenőrizd a címét és elérhetőségét. Ha letöltendő médiára figyelmeztető üzenet jelenik meg, használat előtt fejezd be a letöltést.</p></li><li><strong>Indítsd el a tartalmat a saját kártyájáról.</strong><p>A képeket, videókat és más tartalmakat a Média ablakból kezelheted. Webhely esetén előbb készítsd elő az előnézetet, majd használd a Megjelenítés nyilvános képernyőn gombot; lásd: <a href="#browser-integrato">4.7 · Beépített böngésző</a>.</p></li></ol></div><details class="trial-detail"><summary>Tudnivalók a média használatáról</summary><div class="trial-detail-body"><p>
                 <strong>Megjegyzés a használathoz:</strong> a Média ablakban a gyülekezet szükségleteinek és útmutatásának megfelelően készítsd elő, ellenőrizd és kezeld a tartalmakat. Technikai nehézség esetén tartalék megoldásként is használható.
             </p></div></details><div>
 
@@ -741,7 +741,7 @@
                             A <strong>Háttér</strong> panel az összejövetel előtti, és ha be van állítva, az utáni zenét is kezeli, elkülönítve az ütemterv médiájától. Lejátszás közben mutatja az aktuális és a következő zeneszámot, az előrehaladást és a hosszát.
                         </p>
                         <p>
-                            Indíthatsz, szüneteltethetsz, az előző vagy következő számra léphetsz, bekapcsolhatod a véletlenszerű lejátszást, és megnyithatod a lejátszási listát. A zene beállításai, köztük az automatikus működés és az elhalkítás, itt adhatók meg:
+                            Indíthatsz, szüneteltethetsz, az előző vagy következő számra léphetsz, bekapcsolhatod a véletlenszerű lejátszást, és megnyithatod a lejátszási listát. A zene beállításai, köztük az automatikus működés, valamint a fokozatos felhangosítás és elhalkítás, itt adhatók meg:
                             <a href="#impostazioni-media">13. szakasz · Média</a>.
                         </p>
                     </div>
@@ -767,7 +767,7 @@
                     <li>A Média ablak kívánt szakaszában nyomd meg a <strong>+</strong> gombot, és válaszd az <strong>URL hozzáadása...</strong> parancsot. Írd be a webhely címét, majd nyisd meg a létrejött kártyáról.</li>
                     <li>A böngészőablakban készítsd elő az oldalt vagy a JW Stream tartalmát. A Vissza, Előre, Frissítés és Kezdőlap gombokkal navigálhatsz, a nagyítási vezérlőkkel pedig igazíthatod a megjelenítést.</li>
                     <li>Amikor a tartalom készen áll, nyomd meg a <strong>Megjelenítés nyilvános képernyőn</strong> gombot. E lépés előtt az oldal csak a kezelőnek szóló előnézetben látható.</li>
-                    <li>Használd az <strong>Állj</strong> gombot a nyilvános bemutatás befejezéséhez. A böngésző és vezérlői segítségével előkészítheted a következő tartalmat.</li>
+                    <li>Használd a <strong>Leállítás</strong> gombot a nyilvános bemutatás befejezéséhez. A böngésző és vezérlői segítségével előkészítheted a következő tartalmat.</li>
                 </ol>
                 <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/hu/browser-comandi-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: A beépített böngésző vezérlői JW Stream-előnézettel"><img src="../images/manual/hu/browser-comandi-v4-5.png" alt="A beépített böngésző vezérlői JW Stream-előnézettel" loading="lazy" width="1200" height="144"></a><figcaption>A beépített böngésző vezérlői JW Stream-előnézettel</figcaption></figure>
                 <p>A böngészőhöz WebView2, az online oldalakhoz pedig internetkapcsolat szükséges. Az engedélyezett domaineken kívüli HTTPS-címekhez előbb engedélyezd a <strong>Külső URL-ek engedélyezése</strong> beállítást itt: <a href="#impostazioni-media">Beállítások → Média</a>.</p>
@@ -788,7 +788,7 @@
             </p>
 
 
-            <div class="guide-start"><p class="guide-where"><strong>Hol találod:</strong> Beállítások → Képernyő.</p><h3>Első lépések</h3><ol class="trial-steps"><li><strong>Döntsd el, mit mutasson az egyes monitor.</strong><p>A Nyilvános képernyő a teremnek szól. Az Időzítő képernyő az időket és üzeneteket követőknek.</p></li><li><strong>Válaszd ki és azonosítsd a monitorokat.</strong><p>A <a href="#impostazioni-schermo">Képernyő panelen</a> az Azonosítás gombbal ismerheted fel a kiválasztott monitort, majd engedélyezd a szükséges ablakokat.</p></li><li><strong>Ellenőrizd az eredményt a monitorokon.</strong><p>Az összejövetel kezdete előtt ellenőrizd, hogy a közönség és az előadó a megfelelő információkat látja-e.</p></li></ol></div><details class="trial-detail" id="schermo-pubblico"><summary>5.1 · Nyilvános képernyő</summary><div class="trial-detail-body">
+            <div class="guide-start"><p class="guide-where"><strong>Hol találod:</strong> Beállítások → Képernyő.</p><h3>Első lépések</h3><ol class="trial-steps"><li><strong>Döntsd el, mit mutassanak az egyes monitorok.</strong><p>A Nyilvános képernyő a teremnek szól. Az Időzítő képernyő az időket és üzeneteket követőknek.</p></li><li><strong>Válaszd ki és azonosítsd a monitorokat.</strong><p>A <a href="#impostazioni-schermo">Képernyő panelen</a> az Azonosítás gombbal ismerheted fel a kiválasztott monitort, majd engedélyezd a szükséges ablakokat.</p></li><li><strong>Ellenőrizd az eredményt a monitorokon.</strong><p>Az összejövetel kezdete előtt ellenőrizd, hogy a közönség és az előadó a megfelelő információkat látja-e.</p></li></ol></div><details class="trial-detail" id="schermo-pubblico"><summary>5.1 · Nyilvános képernyő</summary><div class="trial-detail-body">
 
                 <p>
                     A Nyilvános képernyő külön ablakban mutatja a visszaszámlálást, az üdvözlő üzenetet, az éviszöveget, a logót és a vizuális tartalmakat.
@@ -901,7 +901,7 @@
                         <p>
                             Amikor a Rétegek panelen megnyomod a <strong>+</strong> gombot, a JW Time megmutatja a jelenethez adható elemtípusokat. Egyes rétegek az összejövetel valós adatait olvassák és automatikusan változnak, mások az elrendezés megrajzolására szolgálnak.
                         </p>
-                        <p>Az elérhető tulajdonságok a kiválasztott rétegtípustól függnek. Itt megtalálod, mit csinál az egyes réteg, és mikor érdemes használni.</p>
+                        <p>Az elérhető tulajdonságok a kiválasztott rétegtípustól függnek. Itt megtudhatod, mire szolgálnak az egyes rétegek, és mikor érdemes használni őket.</p>
                     </div>
                     <figure class="trial-figure" style="--figure-width:680px">
                         <a href="../images/manual/hu/personalizzazione_schermo_contatempo_livelli-v4.png" target="_blank" rel="noopener" aria-label="Nagyítás: Réteg hozzáadása ablak az Időzítő képernyő elérhető elemtípusaival"><img src="../images/manual/hu/personalizzazione_schermo_contatempo_livelli-v4.png" alt="Réteg hozzáadása ablak az Időzítő képernyő elérhető elemtípusaival" width="900" height="760" loading="lazy"></a>
@@ -924,7 +924,7 @@
                     <li><strong>Előző rész</strong>: a most befejezett rész adatait mutatja, ha az elrendezés ezt tartalmazza.</li>
                     <li><strong>Becsült befejezés</strong>: az alkalmazás által kiszámított befejezési időt mutatja.</li>
                     <li><strong>Késés/előny</strong>: a tervezett időponthoz viszonyított eltérést mutatja.</li>
-                    <li><strong>Szünet információ</strong>: a szünetekhez vagy a technikai időhöz kapcsolódó információkat mutatja.</li>
+                    <li><strong>Szünet adatai</strong>: a szünetekhez vagy a technikai időhöz kapcsolódó információkat mutatja.</li>
                     <li><strong>Folyamatjelző sáv</strong>: grafikusan ábrázolja az idő előrehaladását.</li>
                 </ul>
 
@@ -1022,7 +1022,7 @@
                 <figcaption>Üzenet panel kiválasztott Nyilvános képernyővel</figcaption></figure>
 
                 <p>A Nyilvános képernyőnek engedélyezve és megnyitva kell lennie. A részleges üzenet az elrendezés Üzenet területét használja; a teljes képernyős mód a korábbi sablonokkal is működik. Az üzenetek ideiglenesek: nem mentődnek és nem exportálódnak, és gyülekezetváltáskor, a JW Time újraindításakor vagy az összejövetel kezdetekor törlődnek.</p>
-                <p>Kép, videó, PDF vagy webhely indításakor a média ideiglenesen eltakarja a nyilvános üzenetet. A Stop után az üzenet újra megjelenhet, ha az összejövetel szakasza nem változott meg.</p>
+                <p>Kép, videó, PDF vagy webhely indításakor a média ideiglenesen eltakarja a nyilvános üzenetet. A Leállítás megnyomása után az üzenet újra megjelenhet, ha az összejövetel szakasza nem változott meg.</p>
                 <div>
                     <figure class="trial-figure" style="--figure-width:680px">
                         <a href="../images/manual/hu/messaggio-pubblico-parziale-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: Részleges üzenet a Nyilvános képernyőn"><img src="../images/manual/hu/messaggio-pubblico-parziale-v4-5.png" alt="Részleges üzenet a Nyilvános képernyőn" width="1004" height="565" loading="lazy"></a>
@@ -1059,7 +1059,7 @@
             <details class="trial-detail" id="rec-indicatori"><summary>7.1 · A gomb jelzései és állapotai</summary><div class="trial-detail-body">
 
                 <ul class="trial-list">
-                    <li><strong>Várakozás</strong>: a pont fekete marad; a panel szövege jelzi, hogy a kézi felvétel áll, vagy az automatikus felvétel várakozik.</li>
+                    <li><strong>Nincs folyamatban felvétel</strong>: a pont fekete marad. A panelen a „Kézi felvétel kikapcsolva”, „Kézi felvétel várakozik” vagy „Automatikus felvétel aktív” szöveg jelzi a pontos állapotot.</li>
                     <li><strong>Felvétel folyamatban</strong>: a pont pirosan villog, a panelen pedig megjelenik a Felvétel folyamatban jelzés a rész címével és időzítőjével.</li>
                     <li><strong>Szünet</strong>: a pont narancssárgára vált; a felvétel szünetel, és folytatható.</li>
                     <li><strong>MP3-konvertálás</strong>: a pont kékre vált, és a REC panel felvételi vezérlője a konvertálás végéig le van tiltva.</li>
@@ -1072,7 +1072,7 @@
                 <p>A REC panel összegyűjti a gyorsvezérlőket. Aktív automatikus felvételnél a <strong>Kezelés a beállításokból</strong> parancs le van tiltva. A módváltáshoz nyisd meg ezt: <a href="#impostazioni-registrazioni">Beállítások → Felvételek</a>.</p>
                 <ul class="trial-list">
                     <li><strong>Mappa megnyitása</strong>: közvetlenül megnyitja a felvételeket tartalmazó JWTimeREC mappát.</li>
-                    <li><strong>Kézi felvétel indítása / Kézi felvétel leállítása</strong>: elindítja vagy leállítja a felvételt, ha az automatikus mód ki van kapcsolva.</li>
+                    <li><strong>Kézi felvétel bekapcsolása / Kézi felvétel leállítása</strong>: elindítja vagy leállítja a felvételt, ha az automatikus mód ki van kapcsolva.</li>
                     <li><strong>Szünet/Folytatás</strong>: felvétel közben megjelenő gomb, amellyel ideiglenesen szüneteltetheted a hang rögzítését, például imák alatt, majd ugyanabba a fájlba folytathatod.</li>
                     <li>A panel a felvétel állapotát, a rész címét és az időtartamot mutatja.</li>
                 </ul>
@@ -1080,13 +1080,13 @@
 
 
             <details class="trial-detail" id="rec-livelli"><summary>7.3 · Hangszintek ellenőrzése</summary><div class="trial-detail-body">
-                <p>A <strong>PC</strong> és <strong>Mic</strong> jelzők a felvétel és annak szüneteltetése alatt jelennek meg, és a két forrás szintjét mutatják. Az összejövetel előtti próbához használd a <strong>Felvétel tesztelése</strong> funkciót itt: <a href="#impostazioni-registrazioni">Beállítások → Felvételek</a>.</p>
-                <p>Ha forrást váltanál vagy a felvételi szintet állítanád, használd a <strong>PC-hang</strong>, <strong>Mikrofon</strong>, <strong>PC hangerő</strong> és <strong>Mikrofon hangerő</strong> vezérlőket itt: <a href="#impostazioni-registrazioni">Beállítások → Felvételek</a>.</p>
+                <p>A <strong>PC</strong> és <strong>Mikrofon</strong> jelzők a felvétel és annak szüneteltetése alatt jelennek meg, és a két forrás szintjét mutatják. Az összejövetel előtti próbához használd a <strong>Felvétel tesztelése</strong> funkciót itt: <a href="#impostazioni-registrazioni">Beállítások → Felvételek</a>.</p>
+                <p>Ha forrást váltanál vagy a felvételi szintet állítanád, használd a <strong>PC-hang</strong>, <strong>Mikrofon</strong>, <strong>PC hangereje</strong> és <strong>Mikrofon hangereje</strong> vezérlőket itt: <a href="#impostazioni-registrazioni">Beállítások → Felvételek</a>.</p>
             </div></details>
             <details class="trial-detail" id="registrazioni-in-attesa"><summary>7.4 · Mentés és függőben lévő felvételek</summary><div class="trial-detail-body">
 
                 <p>A JW Time a számítógépen rögzíti és készíti el a hangot, majd a kész fájlt átviszi a kiválasztott mappába. Így online szinkronizált célhelyet, például Google Drive-mappát is használhatsz anélkül, hogy a fájl elkészítését a szinkronizáló szolgáltatásra bíznád.</p>
-                <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/hu/registrazioni-in-attesa-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: Függőben lévő felvételek értesítés az Újrapróbálás és a Függőben lévő felvételek megjelenítése gombbal"><img src="../images/manual/hu/registrazioni-in-attesa-v4-5.png" alt="Függőben lévő felvételek értesítés az Újrapróbálás és a Függőben lévő felvételek megjelenítése gombbal" loading="lazy" width="1020" height="192"></a><figcaption>Függőben lévő felvételek értesítés az Újrapróbálás és a Függőben lévő felvételek megjelenítése gombbal</figcaption></figure>
+                <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/hu/registrazioni-in-attesa-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: Függőben lévő felvételek értesítés az Újrapróbálás és a Függőben lévő felvételek megjelenítése gombbal"><img src="../images/manual/hu/registrazioni-in-attesa-v4-5.png" alt="Függőben lévő felvételek értesítés az Újrapróbálás és a Függőben lévő felvételek megjelenítése gombbal" loading="lazy" width="680" height="128"></a><figcaption>Függőben lévő felvételek értesítés az Újrapróbálás és a Függőben lévő felvételek megjelenítése gombbal</figcaption></figure>
                 <p>Ha a célhely nem elérhető, vagy az átvitel sikertelen, megjelenik a <strong>Függőben lévő felvételek</strong> jelzés. A fájlok a JW Time ideiglenes mappájában maradnak, és az alkalmazás automatikusan újrapróbálkozik, a következő megnyitáskor is.</p>
                 <ul class="trial-list">
                     <li><strong>Újrapróbálás</strong>: új kísérletet indít, miután ismét elérhetővé tetted a célhelyet.</li>
@@ -1097,27 +1097,27 @@
                 <p>A kiválasztott mappába való átvitel és az ezt követő online szinkronizálás külön lépések. A szinkronizálás állapotát a mappát kezelő szolgáltatás határozza meg.</p>
             </div></details>
         </section><section class="guide-chapter" id="monitor-web">
-            <h2 class="guide-chapter-title">8 · Webmonitor </h2>
+            <h2 class="guide-chapter-title">8 · Monitor Web </h2>
 
             <p>
-                A <strong>Webmonitor</strong> az az oldal, amelyet telefon, táblagép vagy másik számítógép böngészőjében nyitsz meg az idők követéséhez, illetve engedély birtokában a program és média kezeléséhez. A <strong>Webkiszolgáló</strong> a JW Time-ot futtató számítógép szolgáltatása, amely elérhetővé teszi ezt az oldalt. Helyi kapcsolathoz az eszközöknek ugyanazon a hálózaton kell lenniük.
+                A <strong>Monitor Web</strong> az az oldal, amelyet telefon, táblagép vagy másik számítógép böngészőjében nyitsz meg az idők követéséhez, illetve engedély birtokában a program és média kezeléséhez. A <strong>Webkiszolgáló</strong> a JW Time-ot futtató számítógép szolgáltatása, amely elérhetővé teszi ezt az oldalt. Helyi kapcsolathoz az eszközöknek ugyanazon a hálózaton kell lenniük.
             </p>
 
             <p>A webszerver, távoli vezérlés, távoli hivatkozás és QR-kód teljes beállításához lásd: <a href="#impostazioni-connessioni">16. szakasz · Kapcsolatok</a>.</p>
 
             <div class="guide-start"><p class="guide-where"><strong>Hol találod:</strong> Telefonon, táblagépen vagy másik számítógépen, az internetböngészőben.</p>
 <figure class="trial-figure guide-overview" style="--figure-width:680px">
-                        <a href="../images/manual/hu/monitor-web-controllo-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: Webmonitor bal oldali programmal és időzítővel, jobb oldali médiával"><img src="../images/manual/hu/monitor-web-controllo-v4-5.png" alt="Webmonitor bal oldali programmal és időzítővel, jobb oldali médiával és tartalomelőnézettel" width="1100" height="860" loading="lazy"></a>
-                    <figcaption>Webmonitor Vezérlés módban: balra a program és időzítő, jobbra a média</figcaption></figure>
+                        <a href="../images/manual/hu/monitor-web-controllo-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: Monitor Web bal oldali programmal és időzítővel, jobb oldali médiával"><img src="../images/manual/hu/monitor-web-controllo-v4-5.png" alt="Monitor Web bal oldali programmal és időzítővel, jobb oldali médiával és tartalomelőnézettel" width="1100" height="860" loading="lazy"></a>
+                    <figcaption>Monitor Web Vezérlés módban: balra a program és időzítő, jobbra a média</figcaption></figure>
 <h3>Válassz szerepkört</h3>
 <ul class="trial-list">
     <li><strong>Megfigyelő:</strong> megtekinti a programot és időzítőt, módosítás nélkül.</li>
-    <li><strong>Módosítás</strong> módosítja a program adatait, például a címeket és időtartamokat. A Beállításokban e szerepkör neve <strong>Szerkesztő</strong>.</li>
+    <li><strong>Módosítás:</strong> módosítja a program adatait, például a címeket és időtartamokat. A Beállításokban e szerepkör neve <strong>Szerkesztő</strong>.</li>
     <li><strong>Vezérlés:</strong> kezeli a programot, időzítőt, médiát és az Előadók kéréseit. A Beállításokban a neve <strong>Vezérlő</strong>.</li>
     <li><strong>Előadó:</strong> engedélyt kér, és csak a hozzárendelt médiát vezérli.</li>
 </ul>
 <p>A <strong>kezelő</strong> az, aki a terem számítógépén használja a JW Time-ot. Beavatkozhat a tartalmakba, és engedélyezheti az Előadót. A kéréseket a Vezérlés szerepkör is kezelheti.</p>
-<h3>Első lépések</h3><ol class="trial-steps"><li><strong>Engedélyezd a Webmonitort a JW Time számítógépén.</strong><p>Nyisd meg ezt: <a href="#impostazioni-connessioni">Beállítások → Kapcsolatok</a>. Helyi kapcsolathoz a két eszköznek ugyanazon a hálózaton kell lennie.</p></li><li><strong>Nyisd meg az alkalmazásban látható címet.</strong><p>Kimásolhatod, vagy beolvashatod a QR-kódot telefonnal, táblagéppel. A saját alkalmazásod címét használd, ne a képeken szereplő példát.</p></li><li><strong>Válaszd ki, hogyan használod a Webmonitort.</strong><p>Az idők követéséhez válaszd a Megfigyelő szerepet. Az időzítő és média kezeléséhez az engedélyezett Vezérlés szerepkör kell; az előadónak kiosztott médiához használd az <a href="#monitor-web-presentatore">Előadó</a> módot.</p></li></ol></div><details class="trial-detail" id="monitor-web-locale"><summary>8.1 · A Webmonitor megtekintése a helyi hálózaton</summary><div class="trial-detail-body">
+<h3>Első lépések</h3><ol class="trial-steps"><li><strong>Engedélyezd a Monitor Web felületét a JW Time számítógépén.</strong><p>Nyisd meg ezt: <a href="#impostazioni-connessioni">Beállítások → Kapcsolatok</a>. Helyi kapcsolathoz a két eszköznek ugyanazon a hálózaton kell lennie.</p></li><li><strong>Nyisd meg az alkalmazásban látható címet.</strong><p>Kimásolhatod, vagy beolvashatod a QR-kódot telefonnal, táblagéppel. A saját alkalmazásod címét használd, ne a képeken szereplő példát.</p></li><li><strong>Válaszd ki, hogyan használod a Monitor Web felületét.</strong><p>Az idők követéséhez válaszd a Megfigyelő szerepet. Az időzítő és média kezeléséhez az engedélyezett Vezérlés szerepkör kell; az előadónak kiosztott médiához használd az <a href="#monitor-web-presentatore">Előadó</a> módot.</p></li></ol></div><details class="trial-detail" id="monitor-web-locale"><summary>8.1 · A Monitor Web megtekintése a helyi hálózaton</summary><div class="trial-detail-body">
 
 
                 <div>
@@ -1154,7 +1154,7 @@
                         <p>A hozzáférésről és engedélyekről lásd: <a href="#controllo-remoto-timer-media">16.3 · Az időzítő és a média távoli vezérlése</a>. A tartalmak vezérlését külön itt ismertetjük: <a href="#monitor-web-media">8.3 · Média vezérlése böngészőből</a>.</p>
                     </div>
                     <figure class="trial-figure" style="--figure-width:680px">
-                        <a href="../images/manual/hu/monitor-web-timer-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: A Webmonitor Program lapja az Időzítő leállítása, Szünet és Következő rész vezérlőkkel"><img src="../images/manual/hu/monitor-web-timer-v4-5.png" alt="A Webmonitor Program lapja az Időzítő leállítása, Szünet és Következő rész vezérlőkkel" width="1100" height="860" loading="lazy"></a>
+                        <a href="../images/manual/hu/monitor-web-timer-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: A Monitor Web Program lapja az Időzítő leállítása, Szünet és Következő rész vezérlőkkel"><img src="../images/manual/hu/monitor-web-timer-v4-5.png" alt="A Monitor Web Program lapja az Időzítő leállítása, Szünet és Következő rész vezérlőkkel" width="1100" height="860" loading="lazy"></a>
                     <figcaption>Program lap: ütemterv és a rész időzítőjének vezérlői</figcaption></figure>
                 </div>
             </div></details>
@@ -1176,7 +1176,7 @@
 
                 <p>Az Előadó csak a kezelő által hozzárendelt képeket, videókat és PDF-eket vezérelheti. Nem kap parancsokat az egész program kezeléséhez.</p>
                 <ol class="trial-list">
-                    <li><strong>Előadó:</strong> nyisd meg a Webmonitort, a szerepkör menüjében válaszd az Előadót, írd be a neved, és nyomd meg a <strong>Vezérlés kérése</strong> gombot.</li>
+                    <li><strong>Előadó:</strong> nyisd meg a Monitor Web felületét, a szerepkör menüjében válaszd az Előadót, írd be a neved, és nyomd meg a <strong>Vezérlés kérése</strong> gombot.</li>
                     <li><strong>Kezelő:</strong> a számítógép Média ablakában vagy a Vezérlő Kérések lapján válaszd ki a kérést, és nyomd meg a <strong>Média kiválasztása</strong> gombot.</li>
                     <li>Válaszd ki a tartalmakat. A számítógépen a <strong>Sorrend</strong> ablakban a nyilakkal rendezheted őket; ezután nyomd meg a <strong>Jóváhagyás és hozzárendelés</strong> gombot. A hozzárendelés nem indítja el a médiát.</li>
                     <li><strong>Előadó:</strong> az engedélyezés után a Távirányítóval válthatsz a hozzárendelt tartalmak és PDF-oldalak között, szüneteltetheted vagy folytathatod a videót, és leállíthatod a médiát.</li>
@@ -1186,7 +1186,7 @@
                     <figure class="trial-figure" style="--figure-width:440px"><a href="../images/manual/hu/monitor-web-presentatore-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: Az Előadó telefonos távirányítója engedélyezett vezérléssel"><img src="../images/manual/hu/monitor-web-presentatore-v4-5.png" alt="Az Előadó telefonos távirányítója engedélyezett vezérléssel" loading="lazy" width="390" height="844"></a><figcaption>Az Előadó telefonos távirányítója engedélyezett vezérléssel</figcaption></figure>
                 </div>
                 <figure class="trial-figure" style="--figure-width:660px"><a href="../images/manual/hu/presentatore-ordine-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: Sorrend ablak a számítógépen: a hozzárendelt média sorrendje"><img src="../images/manual/hu/presentatore-ordine-v4-5.png" alt="Sorrend ablak a számítógépen: a hozzárendelt média sorrendje" loading="lazy" width="660" height="426"></a><figcaption>Sorrend ablak a számítógépen: a hozzárendelt média sorrendje</figcaption></figure>
-                <p>Egyszerre csak egy Előadó aktív; a Vezérlő csatlakozva maradhat. A kezelő módosíthatja a hozzárendelést, elutasíthat egy kérést, vagy megnyomhatja a <strong>Vezérlés visszavonása</strong> gombot. Az eszköz jelzi, ha a vezérlés már nem érhető el; a média Stop parancsa megerősítést kér.</p>
+                <p>Egyszerre csak egy Előadó aktív; a Vezérlő csatlakozva maradhat. A kezelő módosíthatja a hozzárendelést, elutasíthat egy kérést, vagy megnyomhatja a <strong>Vezérlés visszavonása</strong> gombot. Az eszköz jelzi, ha a vezérlés már nem érhető el; a média Leállítás parancsa megerősítést kér.</p>
             </div></details>
             <details class="trial-detail" id="monitor-web-preferenze"><summary>8.5 · Megjelenés, nézet és megosztás</summary><div class="trial-detail-body">
 
@@ -1210,13 +1210,13 @@
                     <a href="../images/manual/hu/impostazioni-connessioni-accesso-remoto-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: Kapcsolatok panel kiemelt távoli hozzáféréssel"><img src="../images/manual/hu/impostazioni-connessioni-accesso-remoto-v4-5.png" alt="Kapcsolatok panel kiemelt távoli hozzáféréssel" width="1116" height="1088" loading="lazy"></a>
                 <figcaption>Kapcsolatok panel kiemelt távoli hozzáféréssel</figcaption></figure>
                 <ul class="trial-list">
-                    <li><strong>Ugyanaz a webes felület</strong>: a távoli hivatkozás a böngészőben nyitja meg a Webmonitort, ugyanúgy, mint a helyi hálózaton.</li>
+                    <li><strong>Ugyanaz a webes felület</strong>: a távoli hivatkozás a böngészőben nyitja meg a Monitor Web felületét, ugyanúgy, mint a helyi hálózaton.</li>
                     <li><strong>Ideiglenes hivatkozás</strong>: a távoli kapcsolat minden bekapcsoláskor változik, ezért nem tekinthető állandónak.</li>
-                    <li><strong>Távoli PIN</strong>: kötelező a hivatkozás létrehozásához és a Webmonitor külső megnyitásához. Nem helyettesíti a szerepkörök PIN-kódjait vagy az Előadó engedélyezését.</li>
+                    <li><strong>Távoli PIN</strong>: kötelező a hivatkozás létrehozásához és a Monitor Web külső megnyitásához. Nem helyettesíti a szerepkörök PIN-kódjait vagy az Előadó engedélyezését.</li>
                     <li><strong>Használat videokonferenciával</strong>: a hálózaton kívülről részt vevők a beállított engedélyek szerint megtekinthetik vagy vezérelhetik a programot.</li>
                 </ul>
                 <p>
-                    A működést itt állíthatod be: <a href="#server-web-remoto">16.2 szakasz · Távoli webszerver</a>. A Zoom beállításai külön maradnak: a Zoom a megosztást és billentyűparancsokat kezeli, a távoli hivatkozás pedig a Webmonitorhoz tartozik.
+                    A működést itt állíthatod be: <a href="#server-web-remoto">16.2 szakasz · Távoli webszerver</a>. A Zoom beállításai külön maradnak: a Zoom a megosztást és billentyűparancsokat kezeli, a távoli hivatkozás pedig a Monitor Web felületéhez tartozik.
                 </p>
             </div></details>
         </section><div class="guide-context"><h2>II. rész · A Beállítások paneljei</h2><p>Nyisd meg a <strong>Beállításokat</strong> a főablak fogaskerekével, és válassz panelt a bal oldali listából. A <strong>MENTÉS</strong> gomb alkalmazza a módosításokat.</p></div><section class="guide-chapter" id="protezione-impostazioni">
@@ -1247,7 +1247,7 @@
                 <ul class="trial-list">
                     <li><strong>Megvan a helyreállítási kód:</strong> válaszd az <strong>Elfelejtetted a jelszót?</strong> lehetőséget, írd be a kódot, és állíts be új jelszót. A JW Time új kódot is készít, amelyet meg kell őrizned.</li>
                     <li><strong>Sem a jelszó, sem a kód nincs meg:</strong> készítsd el az eljárásban felajánlott <code>.jwtimebackup</code> vészhelyzeti mentést, és mentsd az alkalmazás privát mappáján kívülre.</li>
-                    <li>Ezután nyisd meg ezt: <strong>Windows Beállítások &gt; Alkalmazások &gt; Telepített alkalmazások &gt; JW Time &gt; Speciális beállítások &gt; Alaphelyzetbe állítás</strong> — ne a <strong>Javítás</strong> lehetőséget —, majd nyisd meg újra a JW Time-ot, importáld a mentést, és hozz létre új jelszót.</li>
+                    <li>Ezután nyisd meg ezt: <strong>Gépház &gt; Alkalmazások &gt; Telepített alkalmazások &gt; JW Time &gt; Speciális beállítások &gt; Alaphelyzetbe állítás</strong> — ne a <strong>Javítás</strong> lehetőséget —, majd nyisd meg újra a JW Time-ot, importáld a mentést, és hozz létre új jelszót.</li>
                 </ul>
                 <p>A vészhelyzeti mentés a Beállítások feloldása nélkül készül, így az alaphelyzetbe állítás előtt biztonságba helyezheted a konfigurációt.</p>
             </div></details>
@@ -1266,7 +1266,7 @@
                     <li><strong>Időformátum</strong> 24 órás és AM/PM jelzéssel ellátott 12 órás forma közül enged választani.</li>
                 </ul>
                 <p>A nyelv gyors kereséséhez vagy kedvencek közé mentéséhez lásd <a href="#lingue-contenuti">a tartalomnyelvek útmutatóját</a>.</p>
-            </div></details><details class="trial-detail"><summary>Időzítő kezelés</summary><div class="trial-detail-body">
+            </div></details><details class="trial-detail"><summary>Időzítő kezelése</summary><div class="trial-detail-body">
                     <ul class="trial-list">
                         <li><strong>Automatikus szünet</strong>: automatikusan szünetet iktat két rész közé, amikor megnyomod a <strong>Következő (▶▶)</strong> gombot.</li>
                         <li><strong>Befejezés oszlop megjelenítése</strong>: megmutatja a táblázatban az aktuális és következő részek várható befejezési idejét, az aktuális idő, a hátralévő időzítők és az összegyűlt eltérések alapján valós időben számítva.</li>
@@ -1274,7 +1274,7 @@
                     <p>Az előre- és visszaszámlálást, valamint a táblázat megjelenését a főablak vezérlőivel állíthatod: lásd <a href="#timer-conteggio">a számlálási módokat</a> és <a href="#timer-aspetto">a testreszabást</a>.</p>
                     </div></details><details class="trial-detail"><summary>Indítás</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Indítás Windows-zal</strong>: a Windowsba bejelentkezéskor automatikusan megnyitja a JW Time-ot.</li>
+                        <li><strong>Indítás a Windows rendszerrel</strong>: a Windowsba bejelentkezéskor automatikusan megnyitja a JW Time-ot.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Újdonságok</summary><div class="trial-detail-body">
@@ -1329,10 +1329,10 @@
 <figure class="trial-figure guide-overview" style="--figure-width:680px">
                     <a href="../images/manual/hu/impostazioni-adunanze-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: Összejövetelek panel a kezdési időzítővel a JW Time-ban"><img src="../images/manual/hu/impostazioni-adunanze-v4-5.png" alt="Összejövetelek panel a kezdési időzítővel a JW Time-ban" width="1116" height="1088" loading="lazy"></a>
                 <figcaption>Összejövetelek panel a kezdési időzítővel a JW Time-ban</figcaption></figure>
-<h3>Első lépések</h3><ol class="trial-steps"><li><strong>Nyomd meg az Összejövetel hozzáadása gombot.</strong><p>Add meg a hét napját és a kezdési időt.</p></li><li><strong>Állítsd be az Előzetes idő (perc) értékét.</strong><p>Add meg, hány perccel korábban jelenjen meg a visszaszámlálás a Nyilvános képernyőn.</p></li><li><strong>Ments, és ellenőrizd a Nyilvános képernyőt.</strong><p>A nyilvános visszaszámlálást engedélyezni kell a <a href="#impostazioni-schermo">Képernyő panelen</a>. A különleges események és az időtartamok igazítása külön, alább állítható be.</p></li></ol></div><div>
+<h3>Első lépések</h3><ol class="trial-steps"><li><strong>Nyomd meg az Összejövetel hozzáadása gombot.</strong><p>Add meg a hét napját és a kezdési időt.</p></li><li><strong>Állítsd be a Kezdés előtt (perc) értékét.</strong><p>Add meg, hány perccel korábban jelenjen meg a visszaszámlálás a Nyilvános képernyőn.</p></li><li><strong>Ments, és ellenőrizd a Nyilvános képernyőt.</strong><p>A nyilvános visszaszámlálást engedélyezni kell a <a href="#impostazioni-schermo">Képernyő panelen</a>. A különleges események és az időtartamok igazítása külön, alább állítható be.</p></li></ol></div><div>
 
                 <div><details class="trial-detail"><summary>11.1 · Mentett időpontok kezelése</summary><div class="trial-detail-body">
-                <p>A táblázat a heti alkalmakat tárolja: minden sorban a nap, a kezdési idő és a visszaszámlálás előzetes ideje szerepel.</p>
+                <p>A táblázat a heti alkalmakat tárolja: minden sorban a nap, a kezdési idő és az szerepel, hogy hány perccel az összejövetel előtt induljon a visszaszámlálás.</p>
                 <p>A <strong>−</strong> gomb törli a már nem szükséges időpont sorát.</p>
             </div></details><details class="trial-detail"><summary>11.2 · Különleges események</summary><div class="trial-detail-body">
                     <ul class="trial-list">
@@ -1346,8 +1346,8 @@
 
                     </div></details><details class="trial-detail"><summary>11.3 · Időtartamok igazítása</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Adaptív Gyülekezeti bibliatanulmányozás</strong>: automatikusan igazítja a Gyülekezeti bibliatanulmányozás idejét a befejezési idő betartásához.</li>
-                        <li><strong>Adaptív Őrtorony-tanulmányozás</strong>: ugyanezt az elvet alkalmazza az Őrtorony-tanulmányra.</li>
+                        <li><strong>A gyülekezeti bibliatanulmányozás időtartamának igazítása</strong>: automatikusan igazítja a Gyülekezeti bibliatanulmányozás idejét a befejezési idő betartásához.</li>
+                        <li><strong>Az Őrtorony-tanulmányozás időtartamának igazítása</strong>: ugyanezt az elvet alkalmazza az Őrtorony-tanulmányra.</li>
                     </ul>
 
                     <p>
@@ -1380,7 +1380,7 @@
                         <li><strong>Elrendezés</strong>: kiválasztja a Nyilvános képernyő grafikai sablonját.</li>
                         <li><strong>Éviszöveg megjelenítése</strong>: megjeleníti vagy elrejti az éviszöveget.</li>
                         <li><strong>JW logó megjelenítése</strong>: megjeleníti vagy elrejti a logót a nyilvános jelenetben.</li>
-                        <li><strong>Éviszöveg szövege</strong>: egyéni szöveget írhatsz be; ha üres marad, a program nyelvén megadott éviszöveget használja.</li>
+                        <li><strong>Egyéni éviszöveg</strong>: egyéni szöveget írhatsz be; ha üres marad, a program nyelvén megadott éviszöveget használja.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Mutatóvédelem</summary><div class="trial-detail-body">
@@ -1410,9 +1410,9 @@
                         <li><strong>Külső URL-ek engedélyezése</strong>: megerősítés után lehetővé teszi a jw.org és wol.jw.org oldalakon kívüli HTTPS URL-ek hozzáadását és megjelenítését a beépített böngészőben.</li>
                     </ul>
 
-                    </div></details><details class="trial-detail"><summary>Összejövetel média</summary><div class="trial-detail-body">
+                    </div></details><details class="trial-detail"><summary>Összejöveteli média</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Hivatalos médiák automatikus letöltése</strong>: segít előre elérhetővé tenni a hét hivatalos médiáját, amikor a hálózat ezt lehetővé teszi.</li>
+                        <li><strong>Hivatalos médiatartalmak automatikus letöltése</strong>: segít előre elérhetővé tenni a hét hivatalos médiáját, amikor a hálózat ezt lehetővé teszi.</li>
                         <li>A hivatalos média automatikus letöltése az aktuális héttől indul, akkor is, ha kézi programot használsz. Követheted a letöltés előrehaladását az érintett hetekre.</li>
                         <li><strong>Offline énekek automatikus frissítése</strong>: naprakészen tartja a letöltött énekek katalógusát.</li>
                         <li><strong>Videóminőség</strong>: kiválasztja a hivatalos videók felbontását.</li>
@@ -1450,7 +1450,7 @@
                     <ul class="trial-list">
                         <li><strong>Zoom-vezérlők</strong>: megjeleníti a Zoom külön gombjait a Média ablakban.</li>
                         <li><strong>Zoom-megosztás</strong>: engedélyezi a gombot, amely elküldi a Zoomnak a megosztási billentyűparancsot.</li>
-                        <li><strong>Zoom megjelenítése a közönségnek</strong>: engedélyezi a gombot, amely ideiglenesen elrejti a JW Time Nyilvános képernyőjét, így látszanak az alá előre elhelyezett előadók vagy a Zoom ablaka a terem monitorán.</li>
+                        <li><strong>Zoom megjelenítése a közönségnek</strong>: engedélyezi a gombot, amely ideiglenesen elrejti a JW Time Nyilvános képernyőjét, így a terem monitorán láthatóvá válik az előadók ablaka vagy a Zoom ablaka, amelyet már előre a Nyilvános képernyő mögé helyeztél.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Ha a megosztás nem reagál</summary><div class="trial-detail-body">
@@ -1478,7 +1478,7 @@
 <h3>Első lépések</h3><ol class="trial-steps"><li><strong>Készítsd elő az OBS-kapcsolatot.</strong><p>Engedélyezd az OBS WebSocket-szerverét, vagyis a kapcsolatot, amelyen a JW Time jeleneteket hívhat elő. Add meg a portot és jelszót a JW Time OBS paneljén.</p></li><li><strong>Nyomd meg a Kapcsolat ellenőrzése és jelenetek lekérése gombot.</strong><p>Az ellenőrzés után jeleneteket rendelhetsz a különböző tartalomtípusokhoz.</p></li><li><strong>Válaszd ki a működést, engedélyezd az integrációt, és ments.</strong><p>Használhatsz automatikus váltást, vagy félautomatikus módban megerősítheted a képek és PDF-ek váltását. Az összejövetel alatti használathoz lásd <a href="#media-obs">a Média ablak OBS-vezérlőit</a>.</p></li></ol></div><div>
 
                 <div><details class="trial-detail"><summary>Kapcsolat és jelenetek</summary><div class="trial-detail-body">
-                <p>A kapcsolat a <code>127.0.0.1</code>helyi címet használja; a felajánlott port: <code>4455</code>.</p>
+                <p>A kapcsolat a <code>127.0.0.1</code> helyi címet használja; a felajánlott port: <code>4455</code>.</p>
                 <ul class="trial-list">
                     <li><strong>Jelenetek hozzárendelése:</strong> jeleneteket választhatsz képekhez, PDF-ekhez, videókhoz és énekvideókhoz, webhelyekhez, valamint egy alapértelmezett jelenetet.</li>
                     <li><strong>Nincs automatikus váltás:</strong> hagyd ezt a lehetőséget azoknál a tartalomtípusoknál, amelyeket kézzel szeretnél kezelni.</li>
@@ -1494,24 +1494,24 @@
             <h2 class="guide-chapter-title">16 · Kapcsolatok </h2>
 
             <p>
-                Ez a panel az alkalmazás kapcsolatait kezeli: a böngészős megtekintéshez és vezérléshez szükséges Webmonitort és webszervert, a gyors elérés QR-kódját, a távoli vezérlést, a részletes kapcsolatteszteket és a naplókat.
+                Ez a panel az alkalmazás kapcsolatait kezeli: a böngészős megtekintéshez és vezérléshez szükséges Monitor Web felületét és webszervert, a gyors elérés QR-kódját, a távoli vezérlést, a részletes kapcsolatteszteket és a naplókat.
             </p>
 
             <div class="guide-start"><p class="guide-where"><strong>Hol találod:</strong> A főablak fogaskereke → Kapcsolatok.</p>
 <figure class="trial-figure guide-overview" style="--figure-width:680px">
                     <a href="../images/manual/hu/impostazioni-connessioni-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: A JW Time Kapcsolatok panelje"><img src="../images/manual/hu/impostazioni-connessioni-v4-5.png" alt="A JW Time Kapcsolatok panelje" width="1116" height="1088" loading="lazy"></a>
                 <figcaption>A JW Time Kapcsolatok panelje</figcaption></figure>
-<h3>Első lépések</h3><ol class="trial-steps"><li><strong>Kapcsold be a JW Time – Webmonitor szolgáltatást.</strong><p>Ez teszi elérhetővé az időzítőt és a programot más eszközöknek.</p></li><li><strong>Nyisd meg a Szerver címét a másik eszközön.</strong><p>Helyi hozzáféréshez a számítógéppel azonos hálózatot használd. A Cím másolása és a QR-kód segítségével nem kell kézzel átírnod a címet.</p></li><li><strong>Ellenőrizd a hozzáférést és az engedélyeket.</strong><p>Ha vezérlést vagy módosításokat engednél, állítsd be a szükséges szerepkört és védelmet. Másik hálózatról való kapcsolódáshoz használd a <a href="#server-web-remoto">Távoli webszerver</a> szakaszt.</p></li></ol></div><div>
+<h3>Első lépések</h3><ol class="trial-steps"><li><strong>Kapcsold be a JW Time – Monitor Web szolgáltatást.</strong><p>Ez teszi elérhetővé az időzítőt és a programot más eszközöknek.</p></li><li><strong>Nyisd meg a Szerver címét a másik eszközön.</strong><p>Helyi hozzáféréshez a számítógéppel azonos hálózatot használd. A Cím másolása és a QR-kód segítségével nem kell kézzel átírnod a címet.</p></li><li><strong>Ellenőrizd a hozzáférést és az engedélyeket.</strong><p>Ha vezérlést vagy módosításokat engednél, állítsd be a szükséges szerepkört és védelmet. Másik hálózatról való kapcsolódáshoz használd a <a href="#server-web-remoto">Távoli webszerver</a> szakaszt.</p></li></ol></div><div>
 
-                <div><details class="trial-detail"><summary>16.1 · Webmonitor és webszerver</summary><div class="trial-detail-body">
+                <div><details class="trial-detail"><summary>16.1 · Monitor Web és webszerver</summary><div class="trial-detail-body">
                 <ul class="trial-list">
-                    <li><strong>Szerverport:</strong> a helyi kapcsolat HTTP-portja, általában <code>8000</code>.</li>
-                    <li><strong>Szerkesztő / Vezérlő:</strong> állítsd be és mentsd a hozzájuk tartozó PIN-kódokat, hogy a Webmonitorban engedélyezd a <strong>Módosítás</strong> és <strong>Vezérlés</strong> szerepkört. Mindkettő módosíthatja a programot; a Vezérlés emellett az időzítő és a média parancsait is használhatja. Minden PIN legalább 4 karakterből álljon.</li>
+                    <li><strong>Szerver portja:</strong> a helyi kapcsolat HTTP-portja, általában <code>8000</code>.</li>
+                    <li><strong>Szerkesztő / Vezérlő:</strong> állítsd be és mentsd a hozzájuk tartozó PIN-kódokat, hogy a Monitor Web felületén engedélyezd a <strong>Módosítás</strong> és <strong>Vezérlés</strong> szerepkört. Mindkettő módosíthatja a programot; a Vezérlés emellett az időzítő és a média parancsait is használhatja. Minden PIN legalább 4 karakterből álljon.</li>
                 </ul>
                 <p>A <code>http://192.168.1.100:8000</code> cím csak példa. Kapcsolódáshoz a saját alkalmazásodban látható címet használd.</p>
             </div></details><details class="trial-detail" id="server-web-remoto"><summary>16.2 · Távoli webszerver</summary><div class="trial-detail-body">
                     <p>
-                        Ez a szakasz a helyi hálózaton kívül is elérhetővé teszi a Webmonitort, például videokonferenciás összejövetelhez. A felhasználási helyzetekről lásd: <a href="#monitor-web-accesso-remoto">8.6 szakasz · Távoli hozzáférés a hálózaton kívülről</a>; itt a gyakorlati vezérlőket találod.
+                        Ez a szakasz a helyi hálózaton kívül is elérhetővé teszi a Monitor Web felületét, például videokonferenciás összejövetelhez. A felhasználási helyzetekről lásd: <a href="#monitor-web-accesso-remoto">8.6 szakasz · Távoli hozzáférés a hálózaton kívülről</a>; itt a gyakorlati vezérlőket találod.
                     </p>
                     <ul class="trial-list">
                         <li><strong>Távoli PIN</strong>: adj meg legalább 8 karakteres, betűket és számokat tartalmazó PIN-kódot, és mentsd a Beállításokat a hivatkozás létrehozása előtt. A PIN a hivatkozás megnyitásához is kötelező.</li>
@@ -1522,7 +1522,7 @@
                     </ul>
                     <p>A <strong>Távoli PIN</strong> az oldal hálózaton kívüli megnyitását engedi. A vezérlőkhöz a <strong>Szerkesztő</strong> vagy <strong>Vezérlő</strong> szerepkör PIN-kódja, illetve az <strong>Előadó</strong> számára előírt engedély is szükséges.</p>
                     </div></details><details class="trial-detail" id="controllo-remoto-timer-media"><summary>16.3 · Az időzítő és a média távoli vezérlése</summary><div class="trial-detail-body">
-                    <p>A Webmonitor <strong>Vezérlés</strong> hozzáférése a Beállítások <strong>Vezérlő</strong> szerepkörének felel meg. Másik eszközről kezelheted vele a programot és a számítógép Média ablakának tartalmait.</p>
+                    <p>A Monitor Web felületén választható <strong>Vezérlés</strong> szerepkör megfelel a Beállítások <strong>Vezérlő</strong> szerepkörének. Másik eszközről kezelheted vele a programot és a számítógép Média ablakának tartalmait.</p>
                     <p><strong>Időzítő és program.</strong> Indíthatod, szüneteltetheted, folytathatod vagy leállíthatod az időzítőt, és a beállított jogosultságok szerint módosíthatod az ütemtervet. A parancsokat itt ismertetjük: <a href="#monitor-web-controllo-remoto">8.2 · Az időzítő és a program vezérlése böngészőből</a>.</p>
                     <p><strong>Média.</strong> Kiválaszthatod, elindíthatod és leállíthatod a tartalmakat, és használhatod a médiatípushoz elérhető vezérlőket: szünet, folytatás, hangerő, lejátszási pozíció vagy PDF-lapozás. A csoportokról, előnézetekről és lejátszásról lásd: <a href="#monitor-web-media">8.3 · Média vezérlése böngészőből</a>.</p>
                     <p>A csak megtekintésre szolgáló hozzáférés nem engedélyezi ezeket a parancsokat. Ha az előadóra csak néhány tartalmat bíznál, használd az <a href="#monitor-web-presentatore">Előadó módot</a>, a kezelő hozzárendelésével és engedélyével.</p>
@@ -1547,19 +1547,19 @@
 <figure class="trial-figure guide-overview" style="--figure-width:680px">
                     <a href="../images/manual/hu/impostazioni-registrazioni-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: A JW Time Felvételek panelje"><img src="../images/manual/hu/impostazioni-registrazioni-v4-5.png" alt="A JW Time Felvételek panelje" width="1116" height="1088" loading="lazy"></a>
                 <figcaption>A JW Time Felvételek panelje</figcaption></figure>
-<h3>Első lépések</h3><ol class="trial-steps"><li><strong>Válaszd ki a mentés helyét és a rögzítendő forrásokat.</strong><p>A mappát az Útvonal kiválasztása gombbal add meg, majd az alkalmazott hangrendszer szerint válaszd ki a PC-hang és Mikrofon forrást.</p></li><li><strong>Döntsd el, hogyan rögzíted a munkamenetet.</strong><p>Válassz részenként egy fájlt vagy egyetlen közös fájlt. Ha az időzítőkhöz szeretnéd igazítani a felvételt, engedélyezd az Automatikus felvétel aktív lehetőséget.</p></li><li><strong>Futtasd a Felvétel tesztelése funkciót, és ments.</strong><p>Az összejövetel előtt ellenőrizd az eszközöket és szinteket. Használat közben az állapotot és gyorsvezérlőket a <a href="#rec-button">REC panelen</a> találod.</p></li></ol></div><div>
+<h3>Első lépések</h3><ol class="trial-steps"><li><strong>Válaszd ki a mentés helyét és a rögzítendő forrásokat.</strong><p>A mappát az Elérési út kiválasztása gombbal add meg, majd az alkalmazott hangrendszer szerint válaszd ki a PC-hang és Mikrofon forrást.</p></li><li><strong>Döntsd el, hogyan rögzíted a munkamenetet.</strong><p>Válassz részenként egy fájlt vagy egyetlen közös fájlt. Ha az időzítőkhöz szeretnéd igazítani a felvételt, engedélyezd az Automatikus felvétel aktív lehetőséget.</p></li><li><strong>Futtasd a Felvétel tesztelése funkciót, és ments.</strong><p>Az összejövetel előtt ellenőrizd az eszközöket és szinteket. Használat közben az állapotot és gyorsvezérlőket a <a href="#rec-button">REC panelen</a> találod.</p></li></ol></div><div>
 
                 <div><details class="trial-detail"><summary>Automatikus felvétel</summary><div class="trial-detail-body">
                     <ul class="trial-list">
                         <li><strong>Automatikus felvétel aktív</strong>: az időzítő indulásakor elindítja a felvételt, ha a funkció engedélyezett.</li>
-                        <li><strong>Felvétel szüneteltetése az időzítő szünetében</strong>: az időzítő szünetei alatt a felvételt is szünetelteti.</li>
+                        <li><strong>A felvétel szüneteltetése az időzítővel együtt</strong>: az időzítő szünetei alatt a felvételt is szünetelteti.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Elérési út és eszközök</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Útvonal</strong>: a befejezett fájlok végső célhelyét jelöli. A fájlok először a számítógépen készülnek el; lásd: <a href="#registrazioni-in-attesa">mentés és függőben lévő felvételek</a>. A kézikönyvben egy általános például szolgáló útvonal látható.</li>
+                        <li><strong>Elérési út</strong>: a befejezett fájlok végső célhelyét jelöli. A fájlok először a számítógépen készülnek el; lásd: <a href="#registrazioni-in-attesa">mentés és függőben lévő felvételek</a>. A kézikönyvben egy általános például szolgáló útvonal látható.</li>
                         <li><strong>Elérési út megnyitása</strong>: megnyitja a felvételek mappáját.</li>
-                        <li><strong>PC hangerő / Mikrofon hangerő</strong>: a két forrás rögzített hangszintjét állítja.</li>
+                        <li><strong>PC hangereje / Mikrofon hangereje</strong>: a két forrás rögzített hangszintjét állítja.</li>
                         <li><strong>PC-küszöb</strong>: meghatározza, mikortól számít aktívnak a számítógép hangja.</li>
                         <li><strong>Mikrofon halkítása</strong>: automatikusan csökkenti a mikrofon hangerejét, amikor a PC-hang meghaladja a küszöböt.</li>
                         <li><strong>Statisztikák</strong>: a készített felvételek adatait mutatja.</li>
@@ -1567,34 +1567,34 @@
                 </div></details></div>
             </div>
         </section><section class="guide-chapter" id="impostazioni-backup">
-            <h2 class="guide-chapter-title">18 · Csomagok </h2>
+            <h2 class="guide-chapter-title">18 · Offline programok </h2>
 
             <p>
-                Ez a panel a heti programokat offline használatra készíti elő, és lehetővé teszi a mentett csomagok exportálását vagy importálását.
+                Ez a panel a heti programokat offline használatra készíti elő, és lehetővé teszi a mentett programok exportálását vagy importálását.
             </p>
 
-            <div class="guide-start"><p class="guide-where"><strong>Hol találod:</strong> A főablak fogaskereke → Csomagok.</p>
+            <div class="guide-start"><p class="guide-where"><strong>Hol találod:</strong> A főablak fogaskereke → Offline programok.</p>
 <figure class="trial-figure guide-overview" style="--figure-width:680px">
-                    <a href="../images/manual/hu/impostazioni-backup-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: A JW Time Csomagok panelje"><img src="../images/manual/hu/impostazioni-backup-v4-5.png" alt="A JW Time Csomagok panelje" width="1116" height="1088" loading="lazy"></a>
-                <figcaption>A JW Time Csomagok panelje</figcaption></figure>
-<h3>Első lépések</h3><ol class="trial-steps"><li><strong>Válaszd ki az előkészítendő programokat.</strong><p>Jelöld meg a Hétközi és Hétvége lehetőségeket, és add meg a letöltendő hetek számát.</p></li><li><strong>Nyomd meg a Letöltés gombot, és ellenőrizd a listát.</strong><p>A Letöltött hetek azokat a csomagokat mutatja, amelyek a számítógépen hálózat nélkül is elérhetők.</p></li><li><strong>A csomagok átviteléhez használd az Összes exportálása vagy az Importálás gombot.</strong><p>E fájlok a heti programokat tartalmazzák. A gyülekezetek beállításainak mentéséhez inkább ezt használd: <a href="#impostazioni-congregazioni">Importálás / Exportálás a Gyülekezetek panelen</a>.</p></li></ol></div><div>
+                    <a href="../images/manual/hu/impostazioni-backup-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: A JW Time Offline programok panelje"><img src="../images/manual/hu/impostazioni-backup-v4-5.png" alt="A JW Time Offline programok panelje" width="1116" height="1088" loading="lazy"></a>
+                <figcaption>A JW Time Offline programok panelje</figcaption></figure>
+<h3>Első lépések</h3><ol class="trial-steps"><li><strong>Válaszd ki az előkészítendő programokat.</strong><p>Jelöld meg a Hétközi és Hétvége lehetőségeket, és add meg a letöltendő hetek számát.</p></li><li><strong>Nyomd meg a Letöltés gombot, és ellenőrizd a listát.</strong><p>A Letöltött hetek azokat a programokat mutatja, amelyek a számítógépen hálózat nélkül is elérhetők.</p></li><li><strong>A programok átviteléhez használd az Összes exportálása vagy az Importálás gombot.</strong><p>E fájlok a heti programokat tartalmazzák. A gyülekezetek beállításainak mentéséhez inkább ezt használd: <a href="#impostazioni-congregazioni">Importálás / Exportálás a Gyülekezetek panelen</a>.</p></li></ol></div><div>
 
                 <div><details class="trial-detail"><summary>18.1 · A programok letöltési forrásai</summary><div class="trial-detail-body">
                     <ul class="trial-list">
                         <li><strong>Letöltés WOL-ból (elsődleges)</strong>: az elsődleges forrást használja, ha elérhető.</li>
-                        <li><strong>Letöltés a 2. szerverről (tartalék)</strong>: második letöltési forrást használ, ha az elsődleges nem érhető el. Itt a backup tartalék forrást jelent, nem a beállítások másolatát.</li>
+                        <li><strong>Letöltés a 2. (alternatív) szerverről</strong>: második letöltési forrást használ, ha az elsődleges nem érhető el.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>18.2 · Automatikus letöltések és megszakítás</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Letöltés háttérben</strong>: kézi beavatkozás nélkül frissíti a csomagokat.</li>
+                        <li><strong>Letöltés háttérben</strong>: kézi beavatkozás nélkül frissíti a programokat.</li>
                         <li><strong>Leállítás</strong>: megszakítja a folyamatban lévő letöltést.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>18.3 · Letöltött hetek</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Hetek listája</strong>: a helyben elérhető csomagokat mutatja.</li>
-                        <li><strong>Ürítés</strong>: törli a számítógépre letöltött programok <strong>összes</strong> csomagját. Az újbóli offline használathoz először le kell töltened vagy importálnod kell őket.</li>
+                        <li><strong>Hetek listája</strong>: a helyben elérhető programokat mutatja.</li>
+                        <li><strong>Ürítés</strong>: törli a számítógépre letöltött <strong>összes</strong> programot. Az újbóli offline használathoz először le kell töltened vagy importálnod kell őket.</li>
                     </ul>
                 </div></details></div>
             </div>

@@ -501,7 +501,7 @@
           ],
           [
             "parte_numerata",
-            "1. Egy fazekas, aki szeretettel és könyörülettel bánik másokkal",
+            "1. Jehova irgalmasan és szeretettel formál minket",
             "10:00"
           ],
           [
@@ -516,17 +516,17 @@
           ],
           [
             "parte_numerata",
-            "4. Beszélgetés elkezdése",
+            "4. Kezdj el beszélgetni!",
             "3:00"
           ],
           [
             "parte_numerata",
-            "5. Az érdeklődés ápolása",
+            "5. Ápold az érdeklődést!",
             "4:00"
           ],
           [
             "parte_numerata",
-            "6. Tanítványképzés",
+            "6. Képezz tanítványokat!",
             "5:00"
           ],
           [
@@ -536,7 +536,7 @@
           ],
           [
             "parte_numerata",
-            "7. Készülj fel egy katasztrófára: ne érjen váratlanul",
+            "7. Készülj fel minden veszélyhelyzetre!",
             "15:00"
           ],
           [
@@ -898,7 +898,7 @@
           },
           "hu": {
             "44": {
-              "title": "Az alázatos ember imája",
+              "title": "A kétségbeesett szív imája",
               "scripture": "Zsoltárok 4:1",
               "duration": 156
             },
@@ -908,7 +908,7 @@
               "duration": 140
             },
             "151": {
-              "title": "Ő hívni fog",
+              "title": "„Szólítani fogsz”",
               "scripture": "Jób 14:13-15",
               "duration": 233
             }
@@ -1025,7 +1025,7 @@
           "hu": {
             "mwbv:1:20260500:32": {
               "pub_symbol": "mwbv",
-              "title": "Készülj fel egy katasztrófára: ne érjen váratlanul",
+              "title": "Készülj fel minden veszélyhelyzetre!",
               "duration": 291.583,
               "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
             }
@@ -1656,10 +1656,10 @@
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
-            "hu": "4. Javaslatok",
+            "hu": "4. Tanács",
             "pl": "4. Rada",
             "tl": "4. Mga tip",
-            "ja": "4. ヒント"
+            "ja": "4. アドバイス"
           }
         },
         {
@@ -1674,10 +1674,10 @@
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
-            "hu": "5. Javaslatok",
+            "hu": "5. Tanács",
             "pl": "5. Rada",
             "tl": "5. Mga tip",
-            "ja": "5. ヒント"
+            "ja": "5. アドバイス"
           }
         },
         {
@@ -1692,10 +1692,10 @@
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
-            "hu": "6. Javaslatok",
+            "hu": "6. Tanács",
             "pl": "6. Rada",
             "tl": "6. Mga tip",
-            "ja": "6. ヒント"
+            "ja": "6. アドバイス"
           }
         }
       ],
@@ -1757,10 +1757,10 @@
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
-            "hu": "4. Javaslatok",
+            "hu": "4. Tanács",
             "pl": "4. Rada",
             "tl": "4. Mga tip",
-            "ja": "4. ヒント"
+            "ja": "4. アドバイス"
           }
         },
         {
@@ -1775,10 +1775,10 @@
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
-            "hu": "5. Javaslatok",
+            "hu": "5. Tanács",
             "pl": "5. Rada",
             "tl": "5. Mga tip",
-            "ja": "5. ヒント"
+            "ja": "5. アドバイス"
           }
         },
         {
@@ -1793,10 +1793,10 @@
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
-            "hu": "6. Javaslatok",
+            "hu": "6. Tanács",
             "pl": "6. Rada",
             "tl": "6. Mga tip",
-            "ja": "6. ヒント"
+            "ja": "6. アドバイス"
           }
         }
       ],
@@ -2382,10 +2382,10 @@
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
-            "hu": "4. Javaslatok",
+            "hu": "4. Tanács",
             "pl": "4. Rada",
             "tl": "4. Mga tip",
-            "ja": "4. ヒント"
+            "ja": "4. アドバイス"
           }
         },
         {
@@ -2400,10 +2400,10 @@
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
-            "hu": "5. Javaslatok",
+            "hu": "5. Tanács",
             "pl": "5. Rada",
             "tl": "5. Mga tip",
-            "ja": "5. ヒント"
+            "ja": "5. アドバイス"
           }
         },
         {
@@ -2418,10 +2418,10 @@
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
-            "hu": "6. Javaslatok",
+            "hu": "6. Tanács",
             "pl": "6. Rada",
             "tl": "6. Mga tip",
-            "ja": "6. ヒント"
+            "ja": "6. アドバイス"
           }
         }
       ],
@@ -2489,10 +2489,10 @@
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
-            "hu": "4. Javaslatok",
+            "hu": "4. Tanács",
             "pl": "4. Rada",
             "tl": "4. Mga tip",
-            "ja": "4. ヒント"
+            "ja": "4. アドバイス"
           }
         },
         {
@@ -2507,10 +2507,10 @@
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
-            "hu": "5. Javaslatok",
+            "hu": "5. Tanács",
             "pl": "5. Rada",
             "tl": "5. Mga tip",
-            "ja": "5. ヒント"
+            "ja": "5. アドバイス"
           }
         },
         {
@@ -2525,10 +2525,10 @@
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
-            "hu": "6. Javaslatok",
+            "hu": "6. Tanács",
             "pl": "6. Rada",
             "tl": "6. Mga tip",
-            "ja": "6. ヒント"
+            "ja": "6. アドバイス"
           }
         }
       ],
@@ -2590,10 +2590,10 @@
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
-            "hu": "4. Javaslatok",
+            "hu": "4. Tanács",
             "pl": "4. Rada",
             "tl": "4. Mga tip",
-            "ja": "4. ヒント"
+            "ja": "4. アドバイス"
           }
         },
         {
@@ -2608,10 +2608,10 @@
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
-            "hu": "5. Javaslatok",
+            "hu": "5. Tanács",
             "pl": "5. Rada",
             "tl": "5. Mga tip",
-            "ja": "5. ヒント"
+            "ja": "5. アドバイス"
           }
         },
         {
@@ -2626,10 +2626,10 @@
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
-            "hu": "6. Javaslatok",
+            "hu": "6. Tanács",
             "pl": "6. Rada",
             "tl": "6. Mga tip",
-            "ja": "6. ヒント"
+            "ja": "6. アドバイス"
           }
         }
       ],
@@ -2697,10 +2697,10 @@
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
-            "hu": "4. Javaslatok",
+            "hu": "4. Tanács",
             "pl": "4. Rada",
             "tl": "4. Mga tip",
-            "ja": "4. ヒント"
+            "ja": "4. アドバイス"
           }
         },
         {
@@ -2715,10 +2715,10 @@
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
-            "hu": "5. Javaslatok",
+            "hu": "5. Tanács",
             "pl": "5. Rada",
             "tl": "5. Mga tip",
-            "ja": "5. ヒント"
+            "ja": "5. アドバイス"
           }
         },
         {
@@ -2733,10 +2733,10 @@
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
-            "hu": "6. Javaslatok",
+            "hu": "6. Tanács",
             "pl": "6. Rada",
             "tl": "6. Mga tip",
-            "ja": "6. ヒント"
+            "ja": "6. アドバイス"
           }
         }
       ],
@@ -2807,10 +2807,10 @@
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
-            "hu": "4. Javaslatok",
+            "hu": "4. Tanács",
             "pl": "4. Rada",
             "tl": "4. Mga tip",
-            "ja": "4. ヒント"
+            "ja": "4. アドバイス"
           }
         },
         {
@@ -2825,10 +2825,10 @@
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
-            "hu": "5. Javaslatok",
+            "hu": "5. Tanács",
             "pl": "5. Rada",
             "tl": "5. Mga tip",
-            "ja": "5. ヒント"
+            "ja": "5. アドバイス"
           }
         },
         {
@@ -2843,10 +2843,10 @@
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
-            "hu": "6. Javaslatok",
+            "hu": "6. Tanács",
             "pl": "6. Rada",
             "tl": "6. Mga tip",
-            "ja": "6. ヒント"
+            "ja": "6. アドバイス"
           }
         }
       ],
@@ -2913,10 +2913,10 @@
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
-            "hu": "4. Javaslatok",
+            "hu": "4. Tanács",
             "pl": "4. Rada",
             "tl": "4. Mga tip",
-            "ja": "4. ヒント"
+            "ja": "4. アドバイス"
           }
         },
         {
@@ -2931,10 +2931,10 @@
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
-            "hu": "5. Javaslatok",
+            "hu": "5. Tanács",
             "pl": "5. Rada",
             "tl": "5. Mga tip",
-            "ja": "5. ヒント"
+            "ja": "5. アドバイス"
           }
         },
         {
@@ -2949,10 +2949,10 @@
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
-            "hu": "6. Javaslatok",
+            "hu": "6. Tanács",
             "pl": "6. Rada",
             "tl": "6. Mga tip",
-            "ja": "6. ヒント"
+            "ja": "6. アドバイス"
           }
         }
       ],
@@ -3001,10 +3001,10 @@
             "nl": "4. Tips",
             "fr": "4. Conseils",
             "pt_BR": "4. Dicas",
-            "hu": "4. Javaslatok",
+            "hu": "4. Tanács",
             "pl": "4. Rada",
             "tl": "4. Mga tip",
-            "ja": "4. ヒント"
+            "ja": "4. アドバイス"
           }
         },
         {
@@ -3019,10 +3019,10 @@
             "nl": "5. Tips",
             "fr": "5. Conseils",
             "pt_BR": "5. Dicas",
-            "hu": "5. Javaslatok",
+            "hu": "5. Tanács",
             "pl": "5. Rada",
             "tl": "5. Mga tip",
-            "ja": "5. ヒント"
+            "ja": "5. アドバイス"
           }
         },
         {
@@ -3037,10 +3037,10 @@
             "nl": "6. Tips",
             "fr": "6. Conseils",
             "pt_BR": "6. Dicas",
-            "hu": "6. Javaslatok",
+            "hu": "6. Tanács",
             "pl": "6. Rada",
             "tl": "6. Mga tip",
-            "ja": "6. ヒント"
+            "ja": "6. アドバイス"
           }
         }
       ],
@@ -3397,6 +3397,7 @@
     },
     {
       "id": "main_program_panel",
+      "compact_program_detail": true,
       "widget": "documentation_feature",
       "size": [
         1020,
@@ -3512,7 +3513,7 @@
         "nl": "Commentaar thuis 7",
         "fr": "Comment. dist. 7",
         "pt_BR": "Coment. casa 7",
-        "hu": "Hozzászólás otthonról - par. 7",
+        "hu": "Hozzászólás otthonról – 7. bek.",
         "pl": "Komentarz z domu - ak. 7",
         "tl": "Komento mula sa bahay - par. 7",
         "ja": "自宅からのコメント - 7節"
@@ -3588,7 +3589,8 @@
       "save": true,
       "feature": "panel",
       "output": "REC-v4-5.png",
-      "include_controls": true
+      "include_controls": true,
+      "compact_recording_detail": true
     },
     {
       "id": "media_overview_450",
@@ -3686,7 +3688,7 @@
         "hu": {
           "mode": "post",
           "title": "Összejövetel utáni zene",
-          "current": "44. ének – Az alázatos ember imája",
+          "current": "44. ének – A kétségbeesett szív imája",
           "next": "Következő: 115. ének",
           "position_ms": 74000,
           "duration_ms": 156000,
@@ -3824,7 +3826,7 @@
         "hu": {
           "mode": "post",
           "title": "Összejövetel utáni zene",
-          "current": "44. ének – Az alázatos ember imája",
+          "current": "44. ének – A kétségbeesett szív imája",
           "next": "Következő: 115. ének",
           "position_ms": 74000,
           "duration_ms": 156000,
@@ -4079,7 +4081,7 @@
       "part_image": "A programponthoz tartozó kép",
       "part_outline": "A programpont vázlata · 3 oldal",
       "part_video": "A programponthoz tartozó videó",
-      "report_title": "A hét közbeni összejövetel időpontjai",
+      "report_title": "Hétközi összejövetel időpontjai",
       "example_image": "Mintakép",
       "treasures": "GYÖNGYSZEMEK ISTEN SZAVÁBÓL",
       "living": "KERESZTÉNYI ÉLETÜNK"
@@ -4123,5 +4125,145 @@
       "treasures": "KAYAMANAN MULA SA SALITA NG DIYOS",
       "living": "PAMUMUHAY BILANG KRISTIYANO"
     }
-  }
+  },
+  "store_capture_recipes": [
+    {
+      "id": "media_store_450",
+      "widget": "media",
+      "size": [
+        1120,
+        1600
+      ],
+      "official_media_state": "complete",
+      "hide_official_offline_prompt": true,
+      "media_footer_zoom_controls": true,
+      "media_footer_mode": "music",
+      "show_music_panel": true,
+      "music_demo": {
+        "mode": "pre",
+        "title": "Musica pre-adunanza",
+        "current": "Cantico 44 - La preghiera di chi è afflitto",
+        "next": "Prossimo: Cantico 115",
+        "position_ms": 74000,
+        "duration_ms": 156000,
+        "time": "1:14 / 2:36",
+        "shuffle": true
+      },
+      "music_demo_by_lang": {
+        "it": {
+          "mode": "pre",
+          "title": "Musica pre-adunanza",
+          "current": "Cantico 44 - La preghiera di chi è afflitto",
+          "next": "Prossimo: Cantico 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "en": {
+          "mode": "post",
+          "title": "Post-meeting music",
+          "current": "Song 44 - A Prayer of the Lowly One",
+          "next": "Next: Song 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "es": {
+          "mode": "post",
+          "title": "Música después de la reunión",
+          "current": "Canción 44 - La oración del humilde",
+          "next": "Siguiente: Canción 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "de": {
+          "mode": "post",
+          "title": "Musik nach der Zusammenkunft",
+          "current": "Lied 44 - Gebet eines Bedrückten",
+          "next": "Nächstes: Lied 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "nl": {
+          "mode": "post",
+          "title": "Muziek na de vergadering",
+          "current": "Lied 44 - Een gebed van de moedeloze",
+          "next": "Volgende: Lied 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "fr": {
+          "mode": "post",
+          "title": "Musique après la réunion",
+          "current": "Cantique 44 - La prière du petit",
+          "next": "Suivant : Cantique 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "pt_BR": {
+          "mode": "post",
+          "title": "Música pós-reunião",
+          "current": "Cântico 44 - A oração do humilde",
+          "next": "Próximo: Cântico 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "hu": {
+          "mode": "post",
+          "title": "Összejövetel utáni zene",
+          "current": "44. ének – A kétségbeesett szív imája",
+          "next": "Következő: 115. ének",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "pl": {
+          "mode": "post",
+          "title": "Muzyka po zebraniu",
+          "current": "Pieśń 44 - Modlitwa uciśnionego",
+          "next": "Następna: Pieśń 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "tl": {
+          "mode": "post",
+          "title": "Musika pagkatapos ng pulong",
+          "current": "Awit 44 - Panalangin ng Napipighati",
+          "next": "Susunod: Awit 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "ja": {
+          "mode": "post",
+          "title": "集会後の音楽",
+          "current": "44番の歌 - 苦しむ人の祈り",
+          "next": "次: 115番の歌",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        }
+      },
+      "save": true,
+      "output": "media-window-store-v4-5.png",
+      "media_documentation": "overview"
+    }
+  ]
 }

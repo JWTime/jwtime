@@ -1,0 +1,248 @@
+{
+  "purpose": "Current manual captures retained from the legacy recipe; regenerated with the current app and the v4.5 scenario, never historical news images.",
+  "default_display_size": [
+    1004,
+    565
+  ],
+  "default_editor_size": [
+    1448,
+    1298
+  ],
+  "default_editor_size_by_lang": {
+    "it": [
+      1448,
+      1283
+    ],
+    "en": [
+      1448,
+      1298
+    ],
+    "es": [
+      1448,
+      1241
+    ],
+    "de": [
+      1448,
+      1274
+    ],
+    "nl": [
+      1448,
+      1274
+    ],
+    "fr": [
+      1448,
+      1265
+    ],
+    "pt_BR": [
+      1448,
+      1298
+    ],
+    "hu": [
+      1448,
+      1298
+    ],
+    "pl": [
+      1448,
+      1277
+    ],
+    "tl": [
+      1668,
+      1422
+    ],
+    "ja": [
+      1500,
+      1320
+    ]
+  },
+  "captures": [
+    {
+      "id": "contatempo_display",
+      "widget": "contatempo",
+      "display_state": "timer",
+      "display_title": "Tesori dalla Parola di Dio",
+      "display_title_by_lang": {
+        "it": "Tesori dalla Parola di Dio",
+        "en": "Treasures From God’s Word",
+        "es": "Tesoros de la Biblia",
+        "de": "Schätze aus Gottes Wort",
+        "nl": "Schatten uit Gods Woord",
+        "fr": "Joyaux de la Parole de Dieu",
+        "pt_BR": "Tesouros da Palavra de Deus",
+        "hu": "Gyöngyszemek Isten Szavából",
+        "pl": "Skarby ze Słowa Bożego",
+        "tl": "KAYAMANAN MULA SA SALITA NG DIYOS",
+        "ja": "神の言葉の宝"
+      },
+      "display_timer": "04:55",
+      "display_timer_color": "#00ff00",
+      "output": "schermo-contattempo-v4.png"
+    },
+    {
+      "id": "public_message_fullscreen_v42",
+      "widget": "public_screen",
+      "size": [
+        1004,
+        565
+      ],
+      "public_scene": "pre_meeting",
+      "public_countdown": "04:55",
+      "public_message_fullscreen": true,
+      "public_message": "Benvenuti all'adunanza",
+      "public_message_by_lang": {
+        "it": "Benvenuti all'adunanza",
+        "en": "Welcome to the meeting",
+        "es": "Bienvenidos a la reunión",
+        "de": "Willkommen zur Zusammenkunft",
+        "nl": "Welkom op de vergadering",
+        "fr": "Bienvenue à la réunion",
+        "pt_BR": "Bem-vindos à reunião",
+        "hu": "Üdvözöljük az összejövetelen",
+        "pl": "Witamy na zebraniu",
+        "tl": "Maligayang pagdating sa pulong",
+        "ja": "集会へようこそ"
+      },
+      "output": "messaggio-pubblico-tutto-schermo-v4-2.png"
+    },
+    {
+      "id": "message_fullscreen_display",
+      "widget": "contatempo",
+      "display_state": "message_fullscreen",
+      "display_title": "Tesori dalla Parola di Dio",
+      "display_title_by_lang": {
+        "it": "Tesori dalla Parola di Dio",
+        "en": "Treasures From God’s Word",
+        "es": "Tesoros de la Biblia",
+        "de": "Schätze aus Gottes Wort",
+        "nl": "Schatten uit Gods Woord",
+        "fr": "Joyaux de la Parole de Dieu",
+        "pt_BR": "Tesouros da Palavra de Deus",
+        "hu": "Gyöngyszemek Isten Szavából",
+        "pl": "Skarby ze Słowa Bożego",
+        "tl": "KAYAMANAN MULA SA SALITA NG DIYOS",
+        "ja": "神の言葉の宝"
+      },
+      "display_timer": "04:55",
+      "message_text": "Commento da casa - par. 7",
+      "message_text_by_lang": {
+        "it": "Commento da casa - par. 7",
+        "en": "Home comment 7",
+        "es": "Coment. casa 7",
+        "de": "Kommentar daheim 7",
+        "nl": "Commentaar thuis 7",
+        "fr": "Comment. dist. 7",
+        "pt_BR": "Coment. casa 7",
+        "hu": "Hozzászólás otthonról – 7. bek.",
+        "pl": "Komentarz z domu - ak. 7",
+        "tl": "Komento mula sa bahay - par. 7",
+        "ja": "自宅からのコメント - 7節"
+      },
+      "output": "messaggio-tutto-schermo-v4.png"
+    },
+    {
+      "id": "message_partial_display",
+      "widget": "contatempo",
+      "display_state": "message_partial",
+      "display_title": "Tesori dalla Parola di Dio",
+      "display_title_by_lang": {
+        "it": "Tesori dalla Parola di Dio",
+        "en": "Treasures From God’s Word",
+        "es": "Tesoros de la Biblia",
+        "de": "Schätze aus Gottes Wort",
+        "nl": "Schatten uit Gods Woord",
+        "fr": "Joyaux de la Parole de Dieu",
+        "pt_BR": "Tesouros da Palavra de Deus",
+        "hu": "Gyöngyszemek Isten Szavából",
+        "pl": "Skarby ze Słowa Bożego",
+        "tl": "KAYAMANAN MULA SA SALITA NG DIYOS",
+        "ja": "神の言葉の宝"
+      },
+      "display_timer": "04:55",
+      "message_text": "Commento da casa - par. 7",
+      "message_text_by_lang": {
+        "it": "Commento da casa - par. 7",
+        "en": "Home comment 7",
+        "es": "Coment. casa 7",
+        "de": "Kommentar daheim 7",
+        "nl": "Commentaar thuis 7",
+        "fr": "Comment. dist. 7",
+        "pt_BR": "Coment. casa 7",
+        "hu": "Hozzászólás otthonról – 7. bek.",
+        "pl": "Komentarz z domu - ak. 7",
+        "tl": "Komento mula sa bahay - par. 7",
+        "ja": "自宅からのコメント - 7節"
+      },
+      "output": "messaggio-parziale-v4.png"
+    },
+    {
+      "id": "layout_editor_full",
+      "widget": "layout_editor",
+      "layout_scene_row": 0,
+      "layout_layer_row": 1,
+      "output": "personalizzazione_schermo_contatempo_base-v4.png"
+    },
+    {
+      "id": "layout_editor_add_level_dialog",
+      "widget": "layout_add_level_dialog",
+      "size": [
+        900,
+        760
+      ],
+      "background_size": [
+        1447,
+        1173
+      ],
+      "layout_scene_row": 0,
+      "layout_layer_row": 1,
+      "background_blur_radius": 4,
+      "background_dim_alpha": 82,
+      "dialog_width": 560,
+      "dialog_max_height": 710,
+      "show_all_roles": true,
+      "output": "personalizzazione_schermo_contatempo_livelli-v4.png"
+    },
+    {
+      "id": "layout_editor_layout_crop",
+      "source": "layout_editor_full",
+      "include_widgets": [
+        "layers_frame",
+        "btn_layer_add",
+        "btn_layer_remove",
+        "btn_layer_up",
+        "btn_layer_down"
+      ],
+      "output": "personalizzazione_schermo_contatempo_base_layout-v4.png",
+      "crop": [
+        14,
+        624,
+        358,
+        645
+      ],
+      "crop_to_widgets": true
+    },
+    {
+      "id": "layout_editor_transform_crop",
+      "source": "layout_editor_full",
+      "include_widgets": [
+        "spin_pos_x",
+        "spin_pos_y",
+        "spin_size_w",
+        "spin_size_h"
+      ],
+      "output": "personalizzazione_schermo_contatempo_base_trasformazioni-v4.png",
+      "crop": [
+        377,
+        65,
+        1056,
+        740
+      ]
+    },
+    {
+      "id": "layout_editor_media_scene",
+      "widget": "layout_editor",
+      "layout_preset_id": "factory-digitale-media",
+      "layout_scene_id": "media",
+      "layout_layer_row": 0,
+      "output": "personalizzazione_schermo_contatempo_media-v4-2.png"
+    }
+  ]
+}

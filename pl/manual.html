@@ -70,7 +70,7 @@
                                 <li><a href="#programma-automatico">2.1 · Automatyczne ładowanie programu</a></li>
                                 <li><a href="#programma-calendario">2.2 · Tygodnie i kalendarz</a></li>
                                 <li><a href="#programma-visita-sc">2.3 · Wizyta nadzorcy obwodu</a></li>
-                                <li><a href="#programma-backup">2.4 · Ładowanie z kopii zapasowej</a></li>
+                                <li><a href="#programma-backup">2.4 · Programy offline</a></li>
                                 <li><a href="#programma-manuale">2.5 · Lista ręczna</a></li>
                                 <li><a href="#ripristino-adunanza">2.6 · Wznawianie zebrania</a></li>
                             </ul>
@@ -79,7 +79,7 @@
                             <div class="index-chapter-row"><a href="#manipolazione-timer">3. Zarządzanie czasem zebrania</a><button type="button" class="index-toggle" aria-label="Podtematy: 3. Zarządzanie czasem zebrania" aria-expanded="true" aria-controls="indice-manipolazione-timer" hidden><span aria-hidden="true"></span></button></div>
                             <ul class="index-subtopics" id="indice-manipolazione-timer">
                                 <li><a href="#timer-comandi">3.1 · Przyciski i przerwa</a></li>
-                                <li><a href="#timer-conteggio">3.2 · Odliczanie lub zliczanie czasu</a></li>
+                                <li><a href="#timer-conteggio">3.2 · Odliczanie lub liczenie czasu w górę</a></li>
                                 <li><a href="#timer-aspetto">3.3 · Wygląd tabeli</a></li>
                                 <li><a href="#timer-ridotto">3.4 · Widok pomniejszony</a></li>
                                 <li><a href="#timer-parte-fissa">3.5 · Bieżący punkt zawsze widoczny</a></li>
@@ -163,7 +163,7 @@
                             </ul>
                         </li>
                         <li><a href="#impostazioni-registrazioni">17. Nagrania</a></li>
-                        <li><a href="#impostazioni-backup">18. Pakiety</a></li>
+                        <li><a href="#impostazioni-backup">18. Programy offline</a></li>
                     </ul>
                 </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">Instrukcja po polsku · JW Time 4.5.0</p><h1>Instrukcja obsługi</h1><p class="trial-lead">Wybierz rozdział, wykonaj podstawowe kroki i otwórz szczegółowe objaśnienia, gdy będą potrzebne.</p><p class="guide-image-help">Numery i kolory na zrzutach ekranu pomogą Ci znaleźć odpowiednie objaśnienie. Kliknij lub dotknij obraz, aby otworzyć go w pełnym rozmiarze.</p></div><section class="guide-chapter" id="novita">
             <div>
@@ -174,7 +174,7 @@
                 <h3>Przewodnik po wersji 4.5.0</h3>
                 <p>Funkcje opisane w tej instrukcji dotyczą JW Time 4.5.0.</p>
                 <ul class="trial-list">
-                    <li><a href="#manipolazione-timer">Timer z możliwością dostosowania</a>, z odliczaniem lub zliczaniem czasu.</li>
+                    <li><a href="#manipolazione-timer">Timer z możliwością dostosowania</a>, z odliczaniem lub liczeniem czasu w górę.</li>
                     <li><a href="#monitor-web-media">Multimedia w Monitorze Web</a> i <a href="#monitor-web-presentatore">tryb Prezentera</a>.</li>
                     <li><a href="#impostazioni-obs">Sceny OBS</a> automatyczne, półautomatyczne lub ręczne.</li>
                     <li><a href="#lingue-contenuti">Ponad 400 języków treści</a>, z wyszukiwaniem i ulubionymi.</li>
@@ -191,8 +191,8 @@
             <div class="guide-start"><p class="guide-where"><strong>Gdzie znaleźć:</strong> Przy pierwszym uruchomieniu JW Time.</p><h3>Na początek</h3><ol class="trial-steps"><li><strong>Wybierz języki i format godziny.</strong><p>Możesz używać aplikacji po polsku i wybrać inny język programów.</p></li><li><strong>Ustaw zbór, dni i godziny.</strong><p>Te dane służą do przygotowania początkowego profilu i odliczania przed zebraniem.</p></li><li><strong>Wybierz ekrany, z których będziesz korzystać.</strong><p>Rozróżnij monitor dla mówcy i monitor z treściami widocznymi na sali. Po zakończeniu możesz otworzyć JW Time.</p></li></ol></div><div>
                 <details class="trial-detail"><summary>Opcje początkowe i konfiguracja zaawansowana</summary><div class="trial-detail-body">
                 <p>Nazwa zboru identyfikuje początkowy profil i przydaje się, gdy później zarządzasz kilkoma profilami na tym samym komputerze.</p>
-                <p>W sekcji <strong>Opcje spotkania</strong> możesz włączyć dostosowywanie czasu trwania i automatyczną przerwę między punktami.</p>
-                <p>Funkcje zaawansowane, takie jak <strong>Media, serwer WWW, nagrania i kopie zapasowe</strong>, konfiguruje się po zakończeniu kreatora w odpowiednich panelach Ustawień.</p>
+                <p>W sekcji <strong>Opcje zebrań</strong> możesz włączyć dostosowywanie czasu trwania i automatyczną pauzę między punktami.</p>
+                <p>Funkcje zaawansowane, takie jak <strong>Media, serwer WWW, nagrania i programy offline</strong>, konfiguruje się po zakończeniu kreatora w odpowiednich panelach Ustawień.</p>
             </div></details>
                 <figure class="trial-figure" style="--figure-width:680px">
                     <a href="../images/manual/pl/primo-avvio-guidato-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Kreator konfiguracji początkowej JW Time"><img src="../images/manual/pl/primo-avvio-guidato-v4-5.png" alt="Kreator konfiguracji początkowej JW Time" width="1020" height="825" loading="lazy"></a>
@@ -234,7 +234,7 @@
                 <li>
                     <h3>Monitor Web, programy offline i kopie zapasowe</h3>
                     <p>
-                        Jeśli korzystasz ze zdalnego sterowania, kodów QR lub podglądu w przeglądarce, skonfiguruj <a href="#impostazioni-connessioni">sekcję 16 · Połączenia</a>. Aby przygotować programy bez dostępu do sieci, zajrzyj do <a href="#impostazioni-backup">sekcji 18 · Pakiety</a>. Aby skopiować lub przenieść ustawienia, użyj opcji <a href="#impostazioni-congregazioni">Zbory → Eksportuj</a>.
+                        Jeśli korzystasz ze zdalnego sterowania, kodów QR lub podglądu w przeglądarce, skonfiguruj <a href="#impostazioni-connessioni">sekcję 16 · Połączenia</a>. Aby przygotować programy bez dostępu do sieci, zajrzyj do <a href="#impostazioni-backup">sekcji 18 · Programy offline</a>. Aby skopiować lub przenieść ustawienia, użyj opcji <a href="#impostazioni-congregazioni">Zbory → Eksportuj</a>.
                     </p>
                 </li>
             </ol>
@@ -245,7 +245,7 @@
 
                 <div>
                     <p>Okno główne jest centrum aplikacji. Możesz tu uruchamiać, obsługiwać i obserwować timery zebrania, odczytywać bieżącą godzinę oraz śledzić aktualny punkt. Aktywny punkt jest wyróżniony w tabeli i zawiera czytelny czas oraz pasek postępu.</p>
-                    <p>Numery od 1 do 8 oznaczają obszary opisane szczegółowo poniżej. W przykładzie włączona jest automatyczna przerwa między punktami.</p>
+                    <p>Numery od 1 do 8 oznaczają obszary opisane szczegółowo poniżej. W przykładzie włączona jest automatyczna pauza między punktami.</p>
                 </div>
             <figure class="trial-figure" style="--figure-width:680px">
                     <a href="../images/manual/pl/timer-panoramica-annotata-v4-5.png?v=20261023-12" target="_blank" rel="noopener"><img width="680" height="760" src="../images/manual/pl/timer-panoramica-annotata-v4-5.png?v=20261023-12" alt="Okno główne JW Time z ponumerowanymi obszarami" loading="lazy"></a>
@@ -271,7 +271,7 @@
                         <a href="../images/manual/pl/area-2-tabella-timer-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Obszar 2 — Tabela timerów zebrania"><img width="680" height="586" src="../images/manual/pl/area-2-tabella-timer-v4-5.png" alt="Obszar 2 — Tabela timerów zebrania" loading="lazy"></a>
                     <figcaption>Obszar 2 — Tabela timerów zebrania</figcaption></figure>
                     <p>
-                        Tabela przedstawia harmonogram zebrania z tytułem i czasem trwania każdego punktu. Aktywny punkt rozwija się w kartę z czasem, stanem i paskiem postępu. Klikając nagłówek, możesz wybrać odliczanie lub zliczanie czasu: <strong>Timer ↓ / Timer ↑</strong>. Opis przycisków i dostosowywania znajdziesz w <a href="#manipolazione-timer">sekcji 3 · Zarządzanie czasem zebrania</a>.
+                        Tabela przedstawia harmonogram zebrania z tytułem i czasem trwania każdego punktu. Aktywny punkt rozwija się w kartę z czasem, stanem i paskiem postępu. Klikając nagłówek, możesz wybrać odliczanie lub liczenie czasu w górę: <strong>Timer ↓ / Timer ↑</strong>. Opis przycisków i dostosowywania znajdziesz w <a href="#manipolazione-timer">sekcji 3 · Zarządzanie czasem zebrania</a>.
                     </p>
                     <p>
                         Jeśli włączysz opcję <strong>Pokaż kolumnę „Koniec”</strong> w ustawieniach ogólnych, tabela pokaże również przewidywane godziny zakończenia bieżącego i kolejnych punktów. Nie są to stałe godziny z harmonogramu: prognoza aktualizuje się na bieżąco na podstawie aktualnej godziny, pozostałego czasu timerów i ewentualnych skumulowanych odchyleń.
@@ -282,7 +282,7 @@
                         Pokazuje godzinę zakończenia przewidzianą w harmonogramie. Obok wyświetlane jest <em>odchylenie</em>:<br>
                         +m:ss (żółte do 1 minuty, czerwone powyżej) = opóźnienie<br>
                         −m:ss (zielone) = wyprzedzenie<br>
-                        Godzina i wskaźnik aktualizują się na bieżąco. Jeśli włączysz <a href="#impostazioni-adunanze">automatyczne dostosowywanie czasu studiów</a>, JW Time dostosuje czas Zborowego studium Biblii i Studium Strażnicy, aby pomóc zakończyć zebranie o wyznaczonej porze.
+                        Godzina i wskaźnik aktualizują się na bieżąco. Jeśli włączysz <a href="#impostazioni-adunanze">automatyczne dostosowywanie czasu studiów</a>, JW Time dostosuje czas zborowego studium Biblii i studium Strażnicy, aby pomóc zakończyć zebranie o wyznaczonej porze.
                     </p></div><figure class="trial-figure" style="--figure-width:332px">
                         <a href="../images/manual/pl/area-3-orario-fine-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Obszar 3 — Przewidywany koniec i odchylenie"><img width="306" height="131" src="../images/manual/pl/area-3-orario-fine-v4-5.png" alt="Obszar 3 — Przewidywany koniec i odchylenie" loading="lazy"></a>
                     <figcaption>Obszar 3 — Przewidywany koniec i odchylenie</figcaption></figure></div></div></details>
@@ -295,7 +295,7 @@
 
                 <details class="trial-detail guide-area" id="area-comandi" style="--area-color:#48dc48"><summary><span class="guide-area-badge" aria-label="Obszar 5 zrzutu ekranu">5</span> 1.5 · Główne przyciski sterowania timerami</summary><div class="trial-detail-body"><div class="guide-detail-pair" style="--detail-image-width:236px"><div class="guide-detail-copy"><p>
                         Możesz zatrzymać timer przyciskiem <strong>Zatrzymaj</strong> (czerwonym) oraz uruchomić go lub przejść do kolejnego punktu przyciskiem <strong>Start / Następny</strong>
-                        (zielonym przed rozpoczęciem, niebieskim w trakcie punktu). Gdy automatyczna przerwa jest włączona, jak na ilustracji, osobny przycisk przerwy jest ukryty: pomarańczowa ramka przycisku Następny oznacza, że kolejne kliknięcie rozpocznie przerwę. Gdy automatyczna przerwa jest wyłączona, pojawia się też przycisk <strong>Przerwa</strong>. Zobacz przykłady w <a href="#timer-comandi">sekcji 3.1</a>.
+                        (zielonym przed rozpoczęciem, niebieskim w trakcie punktu). Gdy automatyczna pauza jest włączona, jak na ilustracji, osobny przycisk pauzy jest ukryty: pomarańczowa ramka przycisku Następny oznacza, że kolejne kliknięcie rozpocznie przerwę. Gdy automatyczna pauza jest wyłączona, pojawia się też <strong>przycisk pauzy (⏸)</strong>. Zobacz przykłady w <a href="#timer-comandi">sekcji 3.1</a>.
                     </p></div><figure class="trial-figure" style="--figure-width:236px">
                         <a href="../images/manual/pl/area-5-tasti-principali-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Obszar 5 — Główne przyciski sterowania timerami"><img width="236" height="135" src="../images/manual/pl/area-5-tasti-principali-v4-5.png" alt="Obszar 5 — Główne przyciski sterowania timerami" loading="lazy"></a>
                     <figcaption>Obszar 5 — Główne przyciski sterowania timerami</figcaption></figure></div></div></details>
@@ -335,7 +335,7 @@
             </p>
 
             <div class="guide-start"><p class="guide-where"><strong>Gdzie znaleźć:</strong> Przycisk Program na dolnym pasku okna głównego.</p><h3>Na początek</h3><ol class="trial-steps"><li><strong>Otwórz panel Program i wybierz rodzaj zebrania.</strong><p>Wybierz Zebranie w tygodniu lub zebranie weekendowe (Weekend); aby przygotować własny harmonogram, wybierz tryb Ręczny.</p></li><li><strong>Sprawdź okres na przycisku tygodnia.</strong><p>Kliknij przycisk tygodnia, aby otworzyć kalendarz i wybrać inny okres.</p></li><li><strong>Sprawdź wczytany harmonogram.</strong><p>Zanim uruchomisz timer, sprawdź tytuły, czasy trwania i pieśni. Opcje wizyt, programów ręcznych i wznawiania znajdziesz poniżej.</p></li></ol></div><figure class="trial-figure" style="--figure-width:680px">
-                <a href="../images/manual/pl/navigazione-settimanale-v4-5.png?v=20261023-12" target="_blank" rel="noopener" aria-label="Powiększ: Panel programu JW Time z nawigacją między tygodniami"><img src="../images/manual/pl/navigazione-settimanale-v4-5.png?v=20261023-12" alt="Panel programu JW Time z nawigacją między tygodniami" width="990" height="146" loading="lazy"></a>
+                <a href="../images/manual/pl/navigazione-settimanale-v4-5.png?v=20261023-12" target="_blank" rel="noopener" aria-label="Powiększ: Panel programu JW Time z nawigacją między tygodniami"><img src="../images/manual/pl/navigazione-settimanale-v4-5.png?v=20261023-12" alt="Panel programu JW Time z nawigacją między tygodniami" width="1000" height="97" loading="lazy"></a>
             <figcaption>Panel programu JW Time z nawigacją między tygodniami</figcaption></figure>
 
 
@@ -368,7 +368,7 @@
             <details class="trial-detail" id="programma-visita-sc"><summary>2.3 · Wizyta nadzorcy obwodu</summary><div class="trial-detail-body">
 
                 <p>
-                    Przycisk <strong>Wizyta nadzorcy obwodu</strong>, znajdujący się między wyborem tygodnia a przyciskiem Załaduj z kopii zapasowej, dostosowuje harmonogram do wizyty nadzorcy obwodu. Po naciśnięciu przycisk podświetla się (ON), a aplikacja automatycznie przygotowuje specjalne punkty przewidziane na wizytę.
+                    Przycisk <strong>Wizyta nadzorcy obwodu</strong>, znajdujący się między wyborem tygodnia a przyciskiem Programy offline, dostosowuje harmonogram do wizyty nadzorcy obwodu. Po naciśnięciu przycisk podświetla się (ON), a aplikacja automatycznie przygotowuje specjalne punkty przewidziane na wizytę.
                 </p>
                 <ul class="trial-list">
                     <li><strong>Zebranie w tygodniu</strong>: Zborowe studium Biblii zostaje zastąpione stałym, 30-minutowym punktem zatytułowanym „Wizyta nadzorcy obwodu”.</li>
@@ -379,12 +379,12 @@
             </div></details>
 
 
-            <details class="trial-detail" id="programma-backup"><summary>2.4 · Ładowanie z kopii zapasowej</summary><div class="trial-detail-body">
+            <details class="trial-detail" id="programma-backup"><summary>2.4 · Programy offline</summary><div class="trial-detail-body">
 
                 <p>
-                    Przycisk <strong>Załaduj z kopii zapasowej</strong> otwiera listę pakietów zapisanych lokalnie, uporządkowaną według daty, rodzaju zebrania i języka. Przed wczytaniem pakietu do harmonogramu sprawdź jego tydzień, rodzaj zebrania i język. Z tych programów możesz korzystać także bez połączenia z internetem.
+                    Przycisk <strong>Programy offline</strong> otwiera listę programów zapisanych na komputerze, uporządkowaną według daty, rodzaju zebrania i języka. Przed wczytaniem programu do harmonogramu sprawdź jego tydzień, rodzaj zebrania i język. Z tych programów możesz korzystać także bez połączenia z internetem.
                 </p>
-                <p>Jeśli lista jest pusta, przygotuj lub zaimportuj programy w <a href="#impostazioni-backup">Ustawienia → Pakiety</a>. „Kopia zapasowa” oznacza tu kopię programu. Do kopiowania ustawień zborów użyj natomiast <a href="#impostazioni-congregazioni">Ustawienia → Zbory</a>.</p>
+                <p>Jeśli lista jest pusta, przygotuj lub zaimportuj programy w sekcji <a href="#impostazioni-backup">Ustawienia → Programy offline</a>. Te pliki zawierają programy zebrań. Do kopiowania ustawień zborów użyj natomiast opcji <a href="#impostazioni-congregazioni">Ustawienia → Zbory</a>.</p>
             </div></details>
 
 
@@ -394,7 +394,7 @@
                     Lista ręczna przydaje się, gdy harmonogram nie pochodzi z programu tygodniowego lub gdy chcesz przygotować program specjalny. W przeznaczonym do tego oknie edycji możesz tworzyć i zmieniać pozycje, określając typ, tytuł i czas trwania, a następnie zapisać wynik do ponownego wykorzystania.
                 </p>
                 <figure class="trial-figure" style="--figure-width:680px">
-                    <a href="../images/manual/pl/programma-manuale-pannello-v4-5.png?v=20261023-12" target="_blank" rel="noopener" aria-label="Powiększ: Panel programu w trybie ręcznym z przyciskami zapisywania, wczytywania i czyszczenia listy"><img src="../images/manual/pl/programma-manuale-pannello-v4-5.png?v=20261023-12" alt="Panel programu w trybie ręcznym z przyciskami zapisywania, wczytywania i czyszczenia listy" width="990" height="146" loading="lazy"></a>
+                    <a href="../images/manual/pl/programma-manuale-pannello-v4-5.png?v=20261023-12" target="_blank" rel="noopener" aria-label="Powiększ: Panel programu w trybie ręcznym z przyciskami zapisywania, wczytywania i czyszczenia listy"><img src="../images/manual/pl/programma-manuale-pannello-v4-5.png?v=20261023-12" alt="Panel programu w trybie ręcznym z przyciskami zapisywania, wczytywania i czyszczenia listy" width="1000" height="97" loading="lazy"></a>
                 <figcaption>Panel programu w trybie ręcznym z przyciskami zapisywania, wczytywania i czyszczenia listy</figcaption></figure>
 
                 <div class="guide-subsection"><h4>2.5.1 · Panel trybu ręcznego</h4>
@@ -454,7 +454,7 @@
                     <li><strong>Zacznij od zera</strong>: usuwa stan tymczasowy i wczytuje początkowe czasy.</li>
                 </ul>
                 <p>Możliwość wznowienia jest dostępna przez okres obliczony na podstawie czasu pozostałego w harmonogramie, nie krócej niż 20 i nie dłużej niż 60 minut.</p>
-                <p>JW Time zachowuje aktywny wiersz i program, wydarzenie specjalne, pieśni, ewentualną automatyczną przerwę oraz stan potrzebny do ponownego zsynchronizowania multimediów.</p>
+                <p>JW Time zachowuje aktywny wiersz i program, wydarzenie specjalne, pieśni, ewentualną automatyczną pauzę oraz stan potrzebny do ponownego zsynchronizowania multimediów.</p>
             <p>Odzyskiwanie przywraca też oznaczenia już użytych multimediów. Po rozpoczęciu nowej sesji oznaczenia użycia są zerowane; ukryte materiały pozostają ukryte.</p>
             </div></details>
         </section><section id="manipolazione-timer" class="guide-chapter">
@@ -471,14 +471,14 @@
                     <p>Przyciski znajdują się <strong>w prawym dolnym rogu okna głównego</strong>, w obszarze 5 na <a href="#schermata-principale">ponumerowanym zrzucie ekranu</a>.</p>
                     <ol class="trial-steps">
                         <li><strong>Na początku naciśnij Start (▶).</strong><p>Bieżący punkt zostanie wyróżniony w harmonogramie, a jego timer zacznie odmierzać czas.</p></li>
-                        <li><strong>Przy zmianie punktu naciśnij Następny (▶▶).</strong><p>Zakończysz bieżący punkt i przejdziesz do kolejnego. Jeśli włączono automatyczną przerwę, przejście obejmuje przerwę: objaśnienie znajdziesz poniżej.</p></li>
+                        <li><strong>Przy zmianie punktu naciśnij Następny (▶▶).</strong><p>Zakończysz bieżący punkt i przejdziesz do kolejnego. Jeśli włączono automatyczną pauzę, przejście obejmuje przerwę: objaśnienie znajdziesz poniżej.</p></li>
                         <li><strong>Aby zatrzymać zebranie, naciśnij Zatrzymaj.</strong><p>Jeśli przerwiesz przed ostatnim punktem, aplikacja poprosi o potwierdzenie. Następnie możesz przejrzeć <a href="#resoconto-adunanza">raport z czasami sesji</a>.</p></li>
                     </ol>
                     <figure class="trial-figure">
                         <a href="../images/manual/pl/timer-comandi-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ przyciski timera">
-                            <img src="../images/manual/pl/timer-comandi-v4-5.png" width="660" height="91" alt="Dolny pasek w trakcie punktu: po prawej Zatrzymaj, Przerwa i Następny">
+                            <img src="../images/manual/pl/timer-comandi-v4-5.png" width="668" height="50" alt="Dolny pasek w trakcie punktu: po prawej Zatrzymaj, pauza (⏸) i Następny">
                         </a>
-                        <figcaption>W trakcie punktu, przy wyłączonej automatycznej przerwie: Zatrzymaj, Przerwa i Następny. Dotknij lub kliknij ilustracje, aby je powiększyć.</figcaption>
+                        <figcaption>W trakcie punktu, przy wyłączonej automatycznej pauzie: Zatrzymaj, pauza (⏸) i Następny. Dotknij lub kliknij ilustracje, aby je powiększyć.</figcaption>
                     </figure>
 
                     <details class="trial-detail">
@@ -489,18 +489,18 @@
                         <summary>Jak zatrzymać czas na przerwę</summary>
                         <div class="trial-detail-body">
                             <ol class="trial-list">
-                                <li>Naciśnij <strong>Przerwa</strong>, aby tymczasowo zatrzymać odmierzanie czasu punktu.</li>
+                                <li>Naciśnij <strong>przycisk pauzy (⏸)</strong>, aby tymczasowo zatrzymać odmierzanie czasu punktu.</li>
                                 <li>Sprawdź kartę punktu: pojawi się napis <strong>Przerwa</strong> z czasem trwającej przerwy.</li>
-                                <li>Naciśnij ponownie <strong>Przerwa</strong>, aby wznowić odmierzanie czasu.</li>
+                                <li>Naciśnij ponownie <strong>przycisk pauzy (⏸)</strong>, aby wznowić odmierzanie czasu.</li>
                             </ol>
                             <figure class="trial-figure">
-                                <a href="../images/manual/pl/timer-pausa-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ wstrzymany timer"><img src="../images/manual/pl/timer-pausa-v4-5.png" width="660" height="110" loading="lazy" alt="Wyszukujemy duchowe skarby — przerwa: czas punktu zatrzymany na 6:45, a przerwa trwa 1:15"></a>
+                                <a href="../images/manual/pl/timer-pausa-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ wstrzymany timer"><img src="../images/manual/pl/timer-pausa-v4-5.png" width="666" height="116" loading="lazy" alt="Wyszukujemy duchowe skarby — przerwa: czas punktu zatrzymany na 6:45, a przerwa trwa 1:15"></a>
                                 <figcaption>6:45 to czas pozostały do końca punktu, a 1:15 — czas bieżącej przerwy. To wskazanie pojawia się też w widoku pomniejszonym i na przypiętej karcie.</figcaption>
                             </figure>
                         </div>
                     </details>
                     <details class="trial-detail">
-                        <summary>Korzystam z automatycznej przerwy: dlaczego widzę tylko dwa przyciski?</summary>
+                        <summary>Korzystam z automatycznej pauzy: dlaczego widzę tylko dwa przyciski?</summary>
                         <div class="trial-detail-body">
                             <p>Gdy opcja <strong>Automatyczna pauza</strong> jest włączona, przycisk <strong>Następny</strong> obsługuje też przerwę między punktami. Osobny przycisk przerwy nie jest wyświetlany.</p>
                             <ol class="trial-list">
@@ -508,10 +508,10 @@
                                 <li>Gdy kolejny mówca będzie gotowy, naciśnij ponownie <strong>Następny</strong>, aby uruchomić następny punkt.</li>
                             </ol>
                             <figure class="trial-figure trial-controls-auto">
-                                <a href="../images/manual/pl/timer-comandi-pausa-automatica-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ przyciski przy automatycznej przerwie"><img src="../images/manual/pl/timer-comandi-pausa-automatica-v4-5.png" width="170" height="55" loading="lazy" alt="Zatrzymaj i Następny z pomarańczową ramką, bez osobnego przycisku przerwy"></a>
+                                <a href="../images/manual/pl/timer-comandi-pausa-automatica-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ przyciski przy automatycznej pauzie"><img src="../images/manual/pl/timer-comandi-pausa-automatica-v4-5.png" width="170" height="55" loading="lazy" alt="Zatrzymaj i Następny z pomarańczową ramką, bez osobnego przycisku pauzy"></a>
                                 <figcaption>Pomarańczowa ramka oznacza, że kolejne kliknięcie przycisku Następny rozpocznie przerwę.</figcaption>
                             </figure>
-                            <p>Tę funkcję możesz włączyć lub wyłączyć w <a href="#impostazioni-generale">Ustawienia → Ogólne → Automatyczna pauza</a>.</p>
+                            <p>Tę funkcję możesz włączyć lub wyłączyć w sekcji <a href="#impostazioni-generale">Ustawienia → Ogólne → Automatyczna pauza</a>.</p>
                         </div>
                     </details>
                 </section>
@@ -523,12 +523,12 @@
                     <p>Możesz to zrobić również w trakcie punktu: timer działa dalej, a przewidziany czas trwania się nie zmienia.</p>
                     <figure class="trial-figure trial-comparison">
                         <h4>Odliczanie: ile czasu pozostało</h4>
-                        <a href="../images/manual/pl/timer-decrescente-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ odliczanie"><img src="../images/manual/pl/timer-decrescente-v4-5.png" width="660" height="212" loading="lazy" alt="Timer odliczający: 6:45 pozostało z przewidzianego 10-minutowego punktu"></a>
+                        <a href="../images/manual/pl/timer-decrescente-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ odliczanie"><img src="../images/manual/pl/timer-decrescente-v4-5.png" width="666" height="116" loading="lazy" alt="Timer odliczający: 6:45 pozostało z przewidzianego 10-minutowego punktu"></a>
                         <figcaption><strong>Pozostało 6:45</strong> z punktu trwającego 10 minut.</figcaption>
                     </figure>
                     <figure class="trial-figure trial-comparison">
-                        <h4>Zliczanie: ile czasu upłynęło</h4>
-                        <a href="../images/manual/pl/timer-crescente-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ zliczanie czasu"><img src="../images/manual/pl/timer-crescente-v4-5.png" width="660" height="212" loading="lazy" alt="Timer zliczający: upłynęło 3:15 tego samego 10-minutowego punktu"></a>
+                        <h4>Liczenie w górę: ile czasu upłynęło</h4>
+                        <a href="../images/manual/pl/timer-crescente-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ liczenie czasu w górę"><img src="../images/manual/pl/timer-crescente-v4-5.png" width="666" height="116" loading="lazy" alt="Timer liczący w górę: upłynęło 3:15 tego samego 10-minutowego punktu"></a>
                         <figcaption>W tej samej chwili: <strong>upłynęło 3:15</strong>. Godzina zakończenia punktu się nie zmienia.</figcaption>
                     </figure>
                     <p class="trial-note">JW Time zapamiętuje wybór dla tabeli i widoków okna głównego. Widok na <strong>Ekranie odmierzania czasu</strong> ustawia się osobno w jego <a href="#personalizzare-schermo">edytorze układu</a>, czyli panelu pozwalającym rozmieszczać elementy na ekranie.</p>
@@ -565,15 +565,15 @@
                         <summary>3.4 · Oszczędzanie miejsca dzięki widokowi pomniejszonemu</summary>
                         <div class="trial-detail-body">
                             <ol class="trial-list">
-                                <li>Na pasku w lewym dolnym rogu naciśnij <strong>Zmniejsz</strong>.</li>
+                                <li>Na pasku w lewym dolnym rogu naciśnij przycisk obok koła zębatego. Po najechaniu na niego wskaźnikiem myszy pojawi się podpowiedź <strong>Przełącz na widok kompaktowy</strong>.</li>
                                 <li>Okno stanie się bardziej zwarte. Pozostaną aktywny punkt, podgląd następnego, informacje o końcu zebrania i główne przyciski.</li>
-                                <li>Aby wrócić do pełnego harmonogramu, naciśnij <strong>Powiększ</strong> w tym samym miejscu.</li>
+                                <li>Aby wrócić do pełnego harmonogramu, naciśnij ponownie ten sam przycisk: po najechaniu na niego wskaźnikiem myszy pojawi się podpowiedź <strong>Przełącz na pełny widok</strong>.</li>
                             </ol>
                             <figure class="trial-figure">
                                 <a href="../images/manual/pl/timer-vista-ridotta-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ widok pomniejszony"><img src="../images/manual/pl/timer-vista-ridotta-v4-5.png" width="680" height="283" loading="lazy" alt="Widok pomniejszony z trwającym punktem Wyszukujemy duchowe skarby i Czytaniem Biblii jako następnym punktem"></a>
                                 <figcaption>Bieżący i następny punkt w zwartym oknie.</figcaption>
                             </figure>
-                            <p class="trial-note"><strong>Nie widzisz przycisku Zmniejsz?</strong> Gdy okno jest zmaksymalizowane, czyli zajmuje całą dostępną przestrzeń ekranu, tabela pozostaje rozwinięta i ten przycisk nie jest dostępny.</p>
+                            <p class="trial-note"><strong>Nie możesz znaleźć przycisku przełączania na widok kompaktowy?</strong> Gdy okno jest zmaksymalizowane, czyli zajmuje całą dostępną przestrzeń ekranu, tabela pozostaje rozwinięta i ten przycisk nie jest dostępny.</p>
                         </div>
                     </details>
                     <details class="trial-detail" id="timer-parte-fissa">
@@ -596,7 +596,7 @@
                             <h4>Dodawanie lub obsługa wiersza</h4>
                             <p>Kliknij <strong>trzy kropki po prawej stronie wybranego wiersza</strong>. Menu pokaże działania dostępne dla tego punktu.</p>
                             <figure class="trial-figure">
-                                <a href="../images/manual/pl/timer-menu-riga-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ menu wiersza"><img src="../images/manual/pl/timer-menu-riga-v4-5.png" width="660" height="420" loading="lazy" alt="Menu aktywnego punktu: przejście do następnego, dodawanie, duplikowanie, resetowanie i usuwanie wiersza; otoczenie rozmyte"></a>
+                                <a href="../images/manual/pl/timer-menu-riga-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ menu wiersza"><img src="../images/manual/pl/timer-menu-riga-v4-5.png" width="666" height="298" loading="lazy" alt="Menu aktywnego punktu: przejście do następnego, dodawanie, duplikowanie, resetowanie i usuwanie wiersza; otoczenie rozmyte"></a>
                                 <figcaption>Otwórz menu w wierszu, który chcesz zmienić.</figcaption>
                             </figure>
                             <dl class="trial-definitions">
@@ -641,7 +641,7 @@
                     <details class="trial-detail">
                         <summary>Automatyczne dostosowywanie czasu studiów</summary>
                         <div class="trial-detail-body">
-                            <p>W <a href="#impostazioni-adunanze">Ustawienia → Zebrania</a> możesz włączyć automatyczne dostosowywanie czasu studiów za pomocą opcji <strong>Adaptacyjne studium Biblii</strong> i <strong>Adaptacyjne studium strażnicy</strong>.</p>
+                            <p>W sekcji <a href="#impostazioni-adunanze">Ustawienia → Zebrania</a> możesz włączyć automatyczne dostosowywanie czasu studiów za pomocą opcji <strong>Dostosowanie czasu zborowego studium Biblii</strong> i <strong>Dostosowanie czasu studium Strażnicy</strong>.</p>
                             <p>JW Time dostosowuje dostępny czas danego punktu do przebiegu zebrania, aby pomóc zakończyć je o wyznaczonej porze.</p>
                             <p>Dostosowanie dotyczy tylko punktów, dla których włączono tę opcję. Nadal możesz zmieniać czasy trwania: prognozy zostaną przeliczone.</p>
                         </div>
@@ -657,7 +657,7 @@
                         <li>Otworzy się panel godzin. Wybierz <strong>Otwórz PDF</strong>, aby przeczytać dokument, albo <strong>Kopiuj godziny</strong>, aby wkleić godziny do innego dokumentu lub wiadomości.</li>
                     </ol>
                     <figure class="trial-figure">
-                        <a href="../images/manual/pl/resoconto-pannello-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ przyciski raportu"><img src="../images/manual/pl/resoconto-pannello-v4-5.png" width="1020" height="165" loading="lazy" alt="Panel raportu z przyciskami Otwórz PDF i Kopiuj godziny"></a>
+                        <a href="../images/manual/pl/resoconto-pannello-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ przyciski raportu"><img src="../images/manual/pl/resoconto-pannello-v4-5.png" width="680" height="110" loading="lazy" alt="Panel raportu z przyciskami Otwórz PDF i Kopiuj godziny"></a>
                         <figcaption>Raport rozróżnia punkty zrealizowane, przerwane i niewykonane, podając czasy z sesji.</figcaption>
                     </figure>
                     <details class="trial-detail">
@@ -720,7 +720,7 @@
                         <ul class="trial-list">
                             <li><strong>Udostępnianie</strong>: wysyła do Zooma skonfigurowany skrót klawiaturowy rozpoczynający lub kończący udostępnianie.</li>
                             <li><strong>Pokaż/ukryj Zoom</strong>: pozwala pokazać mówców lub okno Zooma na monitorze publicznym. JW Time tymczasowo ukrywa Ekran publiczny i odsłania to, co jest pod nim. Dlatego przed naciśnięciem przycisku okno mówców Zooma albo zduplikowany ekran z Zoomem musi już znajdować się za Ekranem publicznym.</li>
-                            <li><strong>Zoom Auto</strong>: pozwala JW Time automatycznie rozpoczynać udostępnianie w Zoomie po uruchomieniu multimediów i kończyć je po zakończeniu, zgodnie z opcjami w <a href="#impostazioni-zoom">Ustawienia → Zoom</a>.</li>
+                            <li><strong>Zoom Auto</strong>: pozwala JW Time automatycznie rozpoczynać udostępnianie w Zoomie po uruchomieniu multimediów i kończyć je po zakończeniu, zgodnie z opcjami w sekcji <a href="#impostazioni-zoom">Ustawienia → Zoom</a>.</li>
                         </ul>
                         <p>
                             Przed użyciem tych przycisków skonfiguruj w Zoomie globalny skrót udostępniania ekranu i wpisz tę samą kombinację w <a href="#impostazioni-zoom">sekcji 14 · Zoom</a>. Jeśli skróty są różne, JW Time wyśle polecenie, ale Zoom nie zareaguje zgodnie z oczekiwaniem.
@@ -746,7 +746,7 @@
                         </p>
                     </div>
                     <figure class="trial-figure" style="--figure-width:680px">
-                        <a href="../images/manual/pl/media-window-musica-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Panel okna Media gotowy do uruchomienia muzyki po zebraniu"><img src="../images/manual/pl/media-window-musica-v4-5.png" alt="Panel okna Media gotowy do uruchomienia muzyki po zebraniu" width="752" height="325" loading="lazy"></a>
+                        <a href="../images/manual/pl/media-window-musica-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Panel okna Media gotowy do uruchomienia muzyki po zebraniu"><img src="../images/manual/pl/media-window-musica-v4-5.png" alt="Panel okna Media gotowy do uruchomienia muzyki po zebraniu" width="772" height="217" loading="lazy"></a>
                     <figcaption>Panel okna Media gotowy do uruchomienia muzyki po zebraniu</figcaption></figure>
                 </div>
             </div></details>
@@ -764,19 +764,19 @@
             <details class="trial-detail" id="browser-integrato"><summary>4.7 · Wbudowana przeglądarka i JW Stream</summary><div class="trial-detail-body">
 
                 <ol class="trial-list">
-                    <li>W oknie Media naciśnij <strong>+</strong> w wybranej sekcji i wybierz <strong>Dodaj URL...</strong>. Wpisz adres witryny, a następnie otwórz ją z utworzonej karty.</li>
+                    <li>W oknie Media naciśnij <strong>+</strong> w wybranej sekcji i wybierz <strong>Dodaj stronę internetową...</strong> Wpisz adres witryny, a następnie otwórz ją z utworzonej karty.</li>
                     <li>W oknie przeglądarki przygotuj stronę lub materiał JW Stream. Do nawigacji służą przyciski Wstecz, Dalej, Odśwież i Strona startowa, a do dostosowania widoku — przyciski powiększania.</li>
                     <li>Gdy materiał będzie gotowy, naciśnij <strong>Pokaż na ekranie publicznym</strong>. Wcześniej strona jest widoczna tylko w podglądzie operatora.</li>
                     <li>Użyj opcji <strong>Zatrzymaj</strong>, aby zakończyć publiczne wyświetlanie. Przeglądarka i jej przyciski umożliwiają przygotowanie następnego materiału.</li>
                 </ol>
                 <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/pl/browser-comandi-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Przyciski wbudowanej przeglądarki z podglądem JW Stream"><img src="../images/manual/pl/browser-comandi-v4-5.png" alt="Przyciski wbudowanej przeglądarki z podglądem JW Stream" loading="lazy" width="1200" height="144"></a><figcaption>Przyciski wbudowanej przeglądarki z podglądem JW Stream</figcaption></figure>
-                <p>Przeglądarka wymaga WebView2 i połączenia do otwierania stron online. Dla adresów HTTPS spoza dozwolonych domen najpierw włącz <strong>Zezwalaj na zewnętrzne URL</strong> w <a href="#impostazioni-media">Ustawienia → Media</a>.</p>
+                <p>Przeglądarka wymaga WebView2 i połączenia do otwierania stron online. Dla adresów HTTPS spoza dozwolonych domen najpierw włącz <strong>Zezwalaj na zewnętrzne URL</strong> w sekcji <a href="#impostazioni-media">Ustawienia → Media</a>.</p>
                 <p>Jeśli witryna wymaga logowania, wpisz dane w oknie operatora przed wyświetleniem jej publicznie. Sesja przeglądania jest prywatna: przeczytaj, <a href="#browser-session-privacy">jak przetwarzane są dane przeglądarki</a>.</p>
             </div></details>
             <details class="trial-detail" id="media-obs"><summary>4.8 · Zarządzanie scenami OBS w oknie Media</summary><div class="trial-detail-body">
 
                 <p>Po skonfigurowaniu <a href="#impostazioni-obs">Ustawienia → OBS</a> panel OBS w oknie Media pokazuje bieżącą scenę oraz przyciski wyboru sceny, wstrzymania lub wznowienia automatyzacji i powrotu do sceny domyślnej.</p>
-                <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/pl/obs-pannello-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Panel OBS z bieżącą sceną, wyborem ręcznym i potwierdzeniem zmiany sceny"><img src="../images/manual/pl/obs-pannello-v4-5.png" alt="Panel OBS z bieżącą sceną, wyborem ręcznym i potwierdzeniem zmiany sceny" loading="lazy" width="1020" height="276"></a><figcaption>Panel OBS z bieżącą sceną, wyborem ręcznym i potwierdzeniem zmiany sceny</figcaption></figure>
+                <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/pl/obs-pannello-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Panel OBS z bieżącą sceną, wyborem ręcznym i potwierdzeniem zmiany sceny"><img src="../images/manual/pl/obs-pannello-v4-5.png" alt="Panel OBS z bieżącą sceną, wyborem ręcznym i potwierdzeniem zmiany sceny" loading="lazy" width="680" height="184"></a><figcaption>Panel OBS z bieżącą sceną, wyborem ręcznym i potwierdzeniem zmiany sceny</figcaption></figure>
                 <p>Przy włączonej automatyzacji uruchomienie obrazu, PDF-a, filmu lub witryny wywołuje przypisaną scenę. W trybie półautomatycznym obrazy i PDF-y wymagają potwierdzenia: przygotuj materiał i potwierdź zmianę sceny, gdy będzie gotowy.</p>
                 <p>Ręczny wybór sceny wstrzymuje automatyzację. Naciśnij <strong>Wznów automatyzację</strong>, gdy chcesz wrócić do automatycznych zmian. Po utracie połączenia sprawdź bieżącą scenę przed wznowieniem.</p>
             </div></details>
@@ -853,16 +853,16 @@
 <figure class="trial-figure guide-overview" style="--figure-width:680px">
                 <a href="../images/manual/pl/personalizzazione_schermo_contatempo_base-v4.png" target="_blank" rel="noopener" aria-label="Powiększ: Edytor dostosowywania Ekranu odmierzania czasu"><img src="../images/manual/pl/personalizzazione_schermo_contatempo_base-v4.png" alt="Edytor dostosowywania Ekranu odmierzania czasu" width="1448" height="1277" loading="lazy"></a>
             <figcaption>Edytor dostosowywania Ekranu odmierzania czasu</figcaption></figure>
-<h3>Na początek</h3><ol class="trial-steps"><li><strong>Zacznij od dostępnego szablonu.</strong><p>Szablon, nazywany presetem, określa początkowe rozmieszczenie elementów. Możesz go używać także bez zmian.</p></li><li><strong>Wybierz scenę i zaznacz element.</strong><p>Scena opisuje sytuację, na przykład trwający punkt. Każdy element sceny jest nazywany warstwą.</p></li><li><strong>Ustaw położenie i rozmiar, następnie zapisz i zastosuj.</strong><p>Sprawdź wynik na Ekranie odmierzania czasu. Poniżej znajdziesz narzędzia do dokładniejszych zmian.</p></li></ol></div>
+<h3>Na początek</h3><ol class="trial-steps"><li><strong>Zacznij od dostępnego szablonu.</strong><p>Ustawienie wstępne to szablon określający początkowe rozmieszczenie elementów. Możesz go używać także bez zmian.</p></li><li><strong>Wybierz scenę i zaznacz element.</strong><p>Scena opisuje sytuację, na przykład trwający punkt. Każdy element sceny jest nazywany warstwą.</p></li><li><strong>Ustaw położenie i rozmiar, następnie zapisz i zastosuj.</strong><p>Sprawdź wynik na Ekranie odmierzania czasu. Poniżej znajdziesz narzędzia do dokładniejszych zmian.</p></li></ol></div>
 
 
             <details class="trial-detail"><summary>Wybór szablonu początkowego</summary><div class="trial-detail-body">
 
                 <p>
-                    Preset to wyjściowy układ.
+                    Ustawienie wstępne to wyjściowy układ.
                 </p>
                 <p>
-                    Możesz wybrać preset w <a href="#impostazioni-schermo">sekcji 12 · Ekran</a> i używać go bez zmian lub otworzyć edytor dostosowywania, aby go zmienić. Preset <strong>Cyfrowy z podglądem multimediów</strong> zawiera już nową, przeznaczoną do tego scenę.
+                    Możesz wybrać ustawienie wstępne w <a href="#impostazioni-schermo">sekcji 12 · Ekran</a> i używać go bez zmian lub otworzyć edytor dostosowywania, aby je zmienić. Ustawienie wstępne <strong>Cyfrowy z podglądem multimediów</strong> zawiera już nową, przeznaczoną do tego scenę.
                 </p>
             </div></details>
 
@@ -919,9 +919,9 @@
 
                 <h4>Informacje o zebraniu</h4>
                 <ul class="trial-list">
-                    <li><strong>Bieżąca część</strong>: pokazuje tytuł trwającego punktu.</li>
-                    <li><strong>Następna część</strong>: pokazuje następny punkt, co pomaga przygotować zmianę.</li>
-                    <li><strong>Poprzednia część</strong>: pokazuje informacje o zakończonym przed chwilą punkcie, jeśli przewiduje to układ.</li>
+                    <li><strong>Bieżący punkt</strong>: pokazuje tytuł trwającego punktu.</li>
+                    <li><strong>Następny punkt</strong>: pokazuje następny punkt, co pomaga przygotować zmianę.</li>
+                    <li><strong>Poprzedni punkt</strong>: pokazuje informacje o zakończonym przed chwilą punkcie, jeśli przewiduje to układ.</li>
                     <li><strong>Przewidywany koniec</strong>: pokazuje godzinę zakończenia obliczoną przez aplikację.</li>
                     <li><strong>Opóźnienie/wyprzedzenie</strong>: pokazuje odchylenie od przewidzianej godziny.</li>
                     <li><strong>Informacje o przerwie</strong>: pokazuje informacje związane z przerwami lub czasem technicznym.</li>
@@ -947,7 +947,7 @@
                 <p>Warstwa <strong>Ekran publiczny</strong> pozostaje na stałe na górze. Pozostałe warstwy można porządkować względem siebie.</p>
                 <div>
                     <figure class="trial-figure" style="--figure-width:440px">
-                        <a href="../images/manual/pl/personalizzazione_schermo_contatempo_base_layout-v4.png" target="_blank" rel="noopener" aria-label="Powiększ: Edycja układu w edytorze Ekranu odmierzania czasu"><img src="../images/manual/pl/personalizzazione_schermo_contatempo_base_layout-v4.png" alt="Edycja układu w edytorze Ekranu odmierzania czasu" width="375" height="645" loading="lazy"></a>
+                        <a href="../images/manual/pl/personalizzazione_schermo_contatempo_base_layout-v4.png" target="_blank" rel="noopener" aria-label="Powiększ: Edycja układu w edytorze Ekranu odmierzania czasu"><img src="../images/manual/pl/personalizzazione_schermo_contatempo_base_layout-v4.png" alt="Edycja układu w edytorze Ekranu odmierzania czasu" width="252" height="867" loading="lazy"></a>
                     <figcaption>Edycja układu w edytorze Ekranu odmierzania czasu</figcaption></figure>
                 </div>
             </div></details>
@@ -971,7 +971,7 @@
                         </p>
                     </div>
                     <figure class="trial-figure" style="--figure-width:680px">
-                        <a href="../images/manual/pl/personalizzazione_schermo_contatempo_base_trasformazioni-v4.png" target="_blank" rel="noopener" aria-label="Powiększ: Przesuwanie i zmiana rozmiaru warstw w edytorze Ekranu odmierzania czasu"><img src="../images/manual/pl/personalizzazione_schermo_contatempo_base_trasformazioni-v4.png" alt="Przesuwanie i zmiana rozmiaru warstw w edytorze Ekranu odmierzania czasu" width="1056" height="740" loading="lazy"></a>
+                        <a href="../images/manual/pl/personalizzazione_schermo_contatempo_base_trasformazioni-v4.png" target="_blank" rel="noopener" aria-label="Powiększ: Przesuwanie i zmiana rozmiaru warstw w edytorze Ekranu odmierzania czasu"><img src="../images/manual/pl/personalizzazione_schermo_contatempo_base_trasformazioni-v4.png" alt="Przesuwanie i zmiana rozmiaru warstw w edytorze Ekranu odmierzania czasu" width="1174" height="740" loading="lazy"></a>
                     <figcaption>Przesuwanie i zmiana rozmiaru warstw w edytorze Ekranu odmierzania czasu</figcaption></figure>
                 </div>
             </div></details>
@@ -983,7 +983,7 @@
             </p>
 
             <div class="guide-start"><p class="guide-where"><strong>Gdzie znaleźć:</strong> Przycisk wiadomości na dolnym pasku okna głównego.</p><h3>Na początek</h3><ol class="trial-steps"><li><strong>Wybierz miejsce docelowe przed napisaniem wiadomości.</strong><p>Wybierz Ekran odmierzania czasu dla mówcy albo Ekran publiczny dla sali.</p></li><li><strong>Wpisz tekst.</strong><p>Kliknij pole wpisywania wiadomości i napisz komunikat.</p></li><li><strong>Wybierz sposób wyświetlania.</strong><p>Naciśnij Częściowy ekran, aby inne informacje pozostały widoczne, lub Pełny ekran. Wiadomości dla publiczności używaj przed zebraniem lub po nim: w trakcie programu pierwszeństwo mają sceny zebrania.</p></li></ol></div><figure class="trial-figure" style="--figure-width:680px">
-                <a href="../images/manual/pl/messaggi-elenco-v4-5.png?v=20261023-12" target="_blank" rel="noopener" aria-label="Powiększ: Panel wiadomości z wybranym Ekranem odmierzania czasu"><img src="../images/manual/pl/messaggi-elenco-v4-5.png?v=20261023-12" alt="Panel wiadomości z wybranym Ekranem odmierzania czasu" width="990" height="146" loading="lazy"></a>
+                <a href="../images/manual/pl/messaggi-elenco-v4-5.png?v=20261023-12" target="_blank" rel="noopener" aria-label="Powiększ: Panel wiadomości z wybranym Ekranem odmierzania czasu"><img src="../images/manual/pl/messaggi-elenco-v4-5.png?v=20261023-12" alt="Panel wiadomości z wybranym Ekranem odmierzania czasu" width="1000" height="97" loading="lazy"></a>
             <figcaption>Panel wiadomości z wybranym Ekranem odmierzania czasu</figcaption></figure>
 
 
@@ -1018,10 +1018,10 @@
             <details class="trial-detail" id="messaggio-pubblico"><summary>6.3 · Wiadomość na Ekranie publicznym</summary><div class="trial-detail-body">
 
                 <figure class="trial-figure" style="--figure-width:680px">
-                    <a href="../images/manual/pl/messaggi-pubblico-elenco-v4-5.png?v=20261023-12" target="_blank" rel="noopener" aria-label="Powiększ: Panel wiadomości z wybranym Ekranem publicznym"><img src="../images/manual/pl/messaggi-pubblico-elenco-v4-5.png?v=20261023-12" alt="Panel wiadomości z wybranym Ekranem publicznym" width="990" height="146" loading="lazy"></a>
+                    <a href="../images/manual/pl/messaggi-pubblico-elenco-v4-5.png?v=20261023-12" target="_blank" rel="noopener" aria-label="Powiększ: Panel wiadomości z wybranym Ekranem publicznym"><img src="../images/manual/pl/messaggi-pubblico-elenco-v4-5.png?v=20261023-12" alt="Panel wiadomości z wybranym Ekranem publicznym" width="1000" height="97" loading="lazy"></a>
                 <figcaption>Panel wiadomości z wybranym Ekranem publicznym</figcaption></figure>
 
-                <p>Ekran publiczny musi być włączony i otwarty. Wiadomość częściowa korzysta z obszaru wiadomości w układzie; tryb pełnoekranowy działa także ze starszymi presetami. Wiadomości są tymczasowe: nie są zapisywane ani eksportowane i znikają po zmianie zboru, ponownym uruchomieniu JW Time lub rozpoczęciu zebrania.</p>
+                <p>Ekran publiczny musi być włączony i otwarty. Wiadomość częściowa korzysta z obszaru wiadomości w układzie; tryb pełnoekranowy działa także ze starszymi ustawieniami wstępnymi. Wiadomości są tymczasowe: nie są zapisywane ani eksportowane i znikają po zmianie zboru, ponownym uruchomieniu JW Time lub rozpoczęciu zebrania.</p>
                 <p>Uruchomienie obrazu, filmu, PDF-a lub witryny tymczasowo zasłania wiadomość publiczną. Po zatrzymaniu materiału wiadomość może pojawić się ponownie, jeśli faza zebrania się nie zmieniła.</p>
                 <div>
                     <figure class="trial-figure" style="--figure-width:680px">
@@ -1052,7 +1052,7 @@
             </p>
 
             <div class="guide-start"><p class="guide-where"><strong>Gdzie znaleźć:</strong> Przycisk REC obok programu i wiadomości.</p><h3>Na początek</h3><ol class="trial-steps"><li><strong>Otwórz REC i odczytaj stan.</strong><p>Panel wskazuje, czy nagrywanie oczekuje, trwa, jest wstrzymane lub przechodzi konwersję.</p></li><li><strong>Sprawdź poziomy komputera i mikrofonu.</strong><p>Przed zebraniem sprawdź urządzenia i folder za pomocą opcji <a href="#impostazioni-registrazioni">Próba nagrywania w Ustawieniach</a>.</p></li><li><strong>Użyj przycisków potrzebnych podczas sesji.</strong><p>W panelu możesz rozpocząć lub zatrzymać nagranie ręczne, wstrzymać je i wznowić oraz otworzyć folder. Jeśli pojawi się komunikat o oczekujących nagraniach, wykonaj <a href="#registrazioni-in-attesa">instrukcje dotyczące przenoszenia</a>.</p></li></ol></div><figure class="trial-figure" style="--figure-width:680px">
-                <a href="../images/manual/pl/REC-v4-5.png?v=20261023-12" target="_blank" rel="noopener" aria-label="Powiększ: Szczegółowy widok przycisku REC i panelu nagrań"><img src="../images/manual/pl/REC-v4-5.png?v=20261023-12" alt="Szczegółowy widok przycisku REC i panelu nagrań" width="990" height="146" loading="lazy"></a>
+                <a href="../images/manual/pl/REC-v4-5.png?v=20261023-12" target="_blank" rel="noopener" aria-label="Powiększ: Szczegółowy widok przycisku REC i panelu nagrań"><img src="../images/manual/pl/REC-v4-5.png?v=20261023-12" alt="Szczegółowy widok przycisku REC i panelu nagrań" width="1000" height="97" loading="lazy"></a>
             <figcaption>Szczegółowy widok przycisku REC i panelu nagrań</figcaption></figure>
 
 
@@ -1060,8 +1060,8 @@
 
                 <ul class="trial-list">
                     <li><strong>Oczekuje</strong>: kropka pozostaje czarna; tekst w panelu wskazuje, czy nagrywanie ręczne jest zatrzymane, czy automatyczne oczekuje.</li>
-                    <li><strong>Rejestracja w toku</strong>: kropka miga na czerwono, a panel pokazuje „Rejestracja w toku” z tytułem i timerem punktu.</li>
-                    <li><strong>Przerwa</strong>: kropka zmienia kolor na pomarańczowy; nagrywanie jest wstrzymane i można je wznowić.</li>
+                    <li><strong>Nagrywanie w toku</strong>: kropka miga na czerwono, a panel pokazuje „Nagrywanie w toku” z tytułem i timerem punktu.</li>
+                    <li><strong>Nagrywanie wstrzymane</strong>: kropka zmienia kolor na pomarańczowy; nagrywanie jest wstrzymane i można je wznowić.</li>
                     <li><strong>Konwersja MP3</strong>: kropka staje się niebieska, a przycisk nagrywania w panelu REC pozostaje nieaktywny do zakończenia konwersji.</li>
                 </ul>
             </div></details>
@@ -1072,21 +1072,21 @@
                 <p>Panel REC zawiera przyciski szybkiego dostępu. Gdy automatyczne nagrywanie jest aktywne, przycisk <strong>Zarządzaj z poziomu ustawień</strong> jest nieaktywny: aby zmienić tryb, otwórz <a href="#impostazioni-registrazioni">Ustawienia → Nagrania</a>.</p>
                 <ul class="trial-list">
                     <li><strong>Otwórz folder</strong>: otwiera bezpośrednio folder JWTimeREC z nagraniami.</li>
-                    <li><strong>Rozpocznij nagrywanie ręczne / Zatrzymaj nagrywanie ręczne</strong>: rozpoczyna lub kończy nagrywanie, gdy tryb automatyczny jest wyłączony.</li>
-                    <li><strong>Przerwa/Wznów</strong>: przycisk widoczny w trakcie nagrywania, pozwalający tymczasowo wstrzymać zapis dźwięku (np. podczas modlitwy) i wznowić go w tym samym pliku.</li>
+                    <li><strong>Włącz nagrywanie ręczne / Zatrzymaj nagrywanie ręczne</strong>: rozpoczyna lub kończy nagrywanie, gdy tryb automatyczny jest wyłączony.</li>
+                    <li><strong>Pauza/Wznów</strong>: przycisk widoczny w trakcie nagrywania, pozwalający tymczasowo wstrzymać zapis dźwięku (np. podczas modlitwy) i wznowić go w tym samym pliku.</li>
                     <li>Panel pokazuje stan nagrywania, tytuł punktu i czas trwania.</li>
                 </ul>
             </div></details>
 
 
             <details class="trial-detail" id="rec-livelli"><summary>7.3 · Sprawdzanie poziomów dźwięku</summary><div class="trial-detail-body">
-                <p>Wskaźniki <strong>PC</strong> i <strong>Mic</strong> pojawiają się podczas nagrywania lub jego wstrzymania i pokazują poziomy obu źródeł. Do próby przed zebraniem użyj opcji <strong>Próba nagrywania</strong> w <a href="#impostazioni-registrazioni">Ustawienia → Nagrania</a>.</p>
-                <p>Jeśli chcesz zmienić źródło lub poziom zapisywanego dźwięku, użyj opcji <strong>Dźwięk komputera</strong>, <strong>Mikrofon</strong>, <strong>Głośność komputera</strong> i <strong>Głośność mikrofonu</strong> w <a href="#impostazioni-registrazioni">Ustawienia → Nagrania</a>.</p>
+                <p>Wskaźniki <strong>Komputer</strong> i <strong>Mikrofon</strong> pojawiają się podczas nagrywania lub jego wstrzymania i pokazują poziomy obu źródeł. Do próby przed zebraniem użyj opcji <strong>Próba nagrywania</strong> w sekcji <a href="#impostazioni-registrazioni">Ustawienia → Nagrania</a>.</p>
+                <p>Jeśli chcesz zmienić źródło lub poziom zapisywanego dźwięku, użyj opcji <strong>Dźwięk z komputera</strong>, <strong>Mikrofon</strong>, <strong>Głośność komputera</strong> i <strong>Głośność mikrofonu</strong> w sekcji <a href="#impostazioni-registrazioni">Ustawienia → Nagrania</a>.</p>
             </div></details>
             <details class="trial-detail" id="registrazioni-in-attesa"><summary>7.4 · Zapisywanie i oczekujące nagrania</summary><div class="trial-detail-body">
 
                 <p>JW Time nagrywa i przygotowuje dźwięk na komputerze, a następnie przenosi ukończony plik do wybranego folderu. Pozwala to używać także folderu synchronizowanego online, na przykład folderu Dysku Google, bez powierzania usłudze synchronizacji przygotowania pliku.</p>
-                <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/pl/registrazioni-in-attesa-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Powiadomienie o oczekujących nagraniach z przyciskami ponowienia i pokazania oczekujących nagrań"><img src="../images/manual/pl/registrazioni-in-attesa-v4-5.png" alt="Powiadomienie o oczekujących nagraniach z przyciskami ponowienia i pokazania oczekujących nagrań" loading="lazy" width="1020" height="192"></a><figcaption>Powiadomienie o oczekujących nagraniach z przyciskami ponowienia i pokazania oczekujących nagrań</figcaption></figure>
+                <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/pl/registrazioni-in-attesa-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Powiadomienie o oczekujących nagraniach z przyciskami ponowienia i pokazania oczekujących nagrań"><img src="../images/manual/pl/registrazioni-in-attesa-v4-5.png" alt="Powiadomienie o oczekujących nagraniach z przyciskami ponowienia i pokazania oczekujących nagrań" loading="lazy" width="680" height="128"></a><figcaption>Powiadomienie o oczekujących nagraniach z przyciskami ponowienia i pokazania oczekujących nagrań</figcaption></figure>
                 <p>Jeśli miejsce docelowe jest niedostępne lub przeniesienie się nie powiedzie, pojawi się komunikat <strong>Oczekujące nagrania</strong>. Pliki pozostają w folderze tymczasowym JW Time, a aplikacja automatycznie ponawia próbę, również przy następnym uruchomieniu.</p>
                 <ul class="trial-list">
                     <li><strong>Ponów próbę</strong>: rozpoczyna kolejną próbę po przywróceniu dostępu do miejsca docelowego.</li>
@@ -1116,7 +1116,7 @@
     <li><strong>Sterowanie:</strong> zarządza programem, timerami, multimediami i prośbami Prezenterów. W Ustawieniach nazywa się <strong>Kontroler</strong>.</li>
     <li><strong>Prezenter:</strong> prosi o uprawnienia i steruje tylko przypisanymi multimediami.</li>
 </ul>
-<p>Obsługę <strong>techniczną</strong> stanowi osoba korzystająca z JW Time na komputerze w sali. Może obsługiwać materiały i zatwierdzać Prezentera; prośbami można zarządzać także z roli Sterowanie.</p>
+<p>Osoba określana jako <strong>Operator</strong> korzysta z JW Time na komputerze w sali. Może obsługiwać materiały i zatwierdzać Prezentera; prośbami można zarządzać także z roli Sterowanie.</p>
 <h3>Na początek</h3><ol class="trial-steps"><li><strong>Włącz Monitor Web na komputerze z JW Time.</strong><p>Otwórz <a href="#impostazioni-connessioni">Ustawienia → Połączenia</a>. Przy połączeniu lokalnym oba urządzenia muszą być w tej samej sieci.</p></li><li><strong>Otwórz adres wyświetlany przez aplikację.</strong><p>Możesz go skopiować albo zeskanować kod QR telefonem lub tabletem. Użyj adresu ze swojej aplikacji, a nie przykładowego adresu z ilustracji.</p></li><li><strong>Wybierz sposób korzystania z Monitora Web.</strong><p>Do śledzenia czasów wybierz Obserwatora. Do obsługi timerów i multimediów potrzebna jest autoryzowana rola Sterowanie; do samych multimediów przypisanych mówcy użyj roli <a href="#monitor-web-presentatore">Prezenter</a>.</p></li></ol></div><details class="trial-detail" id="monitor-web-locale"><summary>8.1 · Wyświetlanie Monitora Web w sieci lokalnej</summary><div class="trial-detail-body">
 
 
@@ -1185,7 +1185,7 @@
                     <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/pl/monitor-web-assegnazione-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Operator wybiera multimedia i zatwierdza prośbę Prezentera"><img src="../images/manual/pl/monitor-web-assegnazione-v4-5.png" alt="Operator wybiera multimedia i zatwierdza prośbę Prezentera" loading="lazy" width="1100" height="1040"></a><figcaption>Operator wybiera multimedia i zatwierdza prośbę Prezentera</figcaption></figure>
                     <figure class="trial-figure" style="--figure-width:440px"><a href="../images/manual/pl/monitor-web-presentatore-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Pilot Prezentera na telefonie po uzyskaniu uprawnień do sterowania"><img src="../images/manual/pl/monitor-web-presentatore-v4-5.png" alt="Pilot Prezentera na telefonie po uzyskaniu uprawnień do sterowania" loading="lazy" width="390" height="844"></a><figcaption>Pilot Prezentera na telefonie po uzyskaniu uprawnień do sterowania</figcaption></figure>
                 </div>
-                <figure class="trial-figure" style="--figure-width:660px"><a href="../images/manual/pl/presentatore-ordine-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Okno Kolejność na komputerze: sekwencja przypisanych multimediów"><img src="../images/manual/pl/presentatore-ordine-v4-5.png" alt="Okno Kolejność na komputerze: sekwencja przypisanych multimediów" loading="lazy" width="660" height="426"></a><figcaption>Okno Kolejność na komputerze: sekwencja przypisanych multimediów</figcaption></figure>
+                <figure class="trial-figure" style="--figure-width:660px"><a href="../images/manual/pl/presentatore-ordine-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Okno Kolejność na komputerze: sekwencja przypisanych multimediów"><img src="../images/manual/pl/presentatore-ordine-v4-5.png" alt="Okno Kolejność na komputerze: sekwencja przypisanych multimediów" loading="lazy" width="440" height="284"></a><figcaption>Okno Kolejność na komputerze: sekwencja przypisanych multimediów</figcaption></figure>
                 <p>Aktywny może być tylko jeden Prezenter naraz; Kontroler może pozostać połączony. Operator może zmienić przypisanie, odrzucić prośbę lub nacisnąć <strong>Odbierz sterowanie</strong>. Urządzenie sygnalizuje utratę możliwości sterowania; zatrzymanie materiału wymaga potwierdzenia.</p>
             </div></details>
             <details class="trial-detail" id="monitor-web-preferenze"><summary>8.5 · Wygląd, wyświetlanie i udostępnianie</summary><div class="trial-detail-body">
@@ -1198,7 +1198,7 @@
                         <p>Link lokalny działa na urządzeniach w tej samej sieci co komputer. Do dostępu z zewnątrz użyj <a href="#monitor-web-accesso-remoto">linku zdalnego</a>. Udostępnienie linku nie zastępuje PIN-u ani zatwierdzenia Prezentera.</p>
                         <p>Ilustracja pokazuje przykładowy adres lokalny: użyj adresu wyświetlanego w swojej aplikacji.</p>
                     </div>
-                    <figure class="trial-figure" style="--figure-width:440px"><a href="../images/manual/pl/monitor-web-condividi-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Udostępnianie dostępu przez WWW na telefonie: kod QR, kopiowanie linku, zapisywanie i kopiowanie kodu QR"><img src="../images/manual/pl/monitor-web-condividi-v4-5.png" alt="Udostępnianie dostępu przez WWW na telefonie: kod QR, kopiowanie linku, zapisywanie i kopiowanie kodu QR" loading="lazy" width="390" height="844"></a><figcaption>Udostępnianie dostępu przez WWW na telefonie: kod QR, kopiowanie linku, zapisywanie i kopiowanie kodu QR</figcaption></figure>
+                    <figure class="trial-figure" style="--figure-width:440px"><a href="../images/manual/pl/monitor-web-condividi-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Udostępnianie dostępu przez WWW na telefonie: kod QR, kopiowanie linku, zapisywanie i kopiowanie kodu QR"><img src="../images/manual/pl/monitor-web-condividi-v4-5.png" alt="Udostępnianie dostępu przez WWW na telefonie: kod QR, kopiowanie linku, zapisywanie i kopiowanie kodu QR" loading="lazy" width="380" height="822"></a><figcaption>Udostępnianie dostępu przez WWW na telefonie: kod QR, kopiowanie linku, zapisywanie i kopiowanie kodu QR</figcaption></figure>
                 </div>
             </div></details>
             <details class="trial-detail" id="monitor-web-accesso-remoto"><summary>8.6 · Dostęp zdalny spoza sieci</summary><div class="trial-detail-body">
@@ -1224,7 +1224,7 @@
             <p>Pasek <strong>Ochrona</strong> pod listą paneli pozwala ograniczyć przypadkowe lub nieuprawnione zmiany konfiguracji. Jest to lokalna ochrona obsługi, a nie szyfrowanie danych ani konto online; obowiązuje dla wszystkich zborów na tym komputerze.</p>
             <div class="guide-start"><p class="guide-where"><strong>Gdzie znaleźć:</strong> Ustawienia → Ochrona, pod listą paneli.</p>
 <figure class="trial-figure guide-overview" style="--figure-width:272px">
-                    <a href="../images/manual/pl/protezione-impostazioni-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Pasek Ochrona w oknie Ustawień"><img src="../images/manual/pl/protezione-impostazioni-v4-5.png" alt="Pasek Ochrona w oknie Ustawień" width="272" height="160" loading="lazy"></a>
+                    <a href="../images/manual/pl/protezione-impostazioni-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Pasek Ochrona w oknie Ustawień"><img src="../images/manual/pl/protezione-impostazioni-v4-5.png" alt="Pasek Ochrona w oknie Ustawień" width="199" height="100" loading="lazy"></a>
                 <figcaption>Pasek Ochrona w oknie Ustawień</figcaption></figure>
 <h3>Na początek</h3><ol class="trial-steps"><li><strong>Otwórz Ochronę i wybierz hasło.</strong><p>Musi mieć co najmniej 8 znaków. Potwierdź je w procedurze.</p></li><li><strong>Zachowaj kod odzyskiwania.</strong><p>Jest pokazywany tylko raz: skopiuj go lub zapisz kod QR w miejscu dostępnym dla osób zarządzających aplikacją, poza ogólnodostępnym komputerem w sali.</p></li><li><strong>Przy kolejnych otwarciach używaj hasła.</strong><p>Ochrona obejmuje Ustawienia wszystkich zborów na tym komputerze. Szczegóły zarządzania i odzyskiwania znajdziesz poniżej.</p></li></ol></div><div>
 
@@ -1286,7 +1286,7 @@
             </div>
             <details class="trial-detail" id="lingue-contenuti"><summary>9.1 · Wybór języka treści</summary><div class="trial-detail-body">
 
-                <p>Wybór w polu <strong>Języki programu</strong> dotyczy programów, multimediów, pieśni i myśli przewodniej na rok.</p>
+                <p>Wybór w polu <strong>Języki programów</strong> dotyczy programów, multimediów, pieśni i myśli przewodniej na rok.</p>
                 <p>Katalog obejmuje ponad 400 języków. Otwórz listę i wyszukaj nazwę lub kod JW; gwiazdką dodasz język do ulubionych. Ostatnio używane języki pozwalają szybko wrócić do wcześniejszych wyborów.</p>
                 <figure class="trial-figure" style="--figure-width:440px"><a href="../images/manual/pl/lingue-contenuti-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Wybór języków treści z wyszukiwaniem i gwiazdkami ulubionych"><img src="../images/manual/pl/lingue-contenuti-v4-5.png" alt="Wybór języków treści z wyszukiwaniem i gwiazdkami ulubionych" loading="lazy" width="474" height="753"></a><figcaption>Wybór języków treści z wyszukiwaniem i gwiazdkami ulubionych</figcaption></figure>
                 <p>Dostępność zależy od materiału i języka: obecność w katalogu nie oznacza, że przetłumaczono każdy film, pieśń czy publikację. Pełny katalog i pobieranie treści wymagają połączenia; przy pierwszym uruchomieniu offline może być dostępna krótsza lista początkowa.</p>
@@ -1346,8 +1346,8 @@
 
                     </div></details><details class="trial-detail"><summary>11.3 · Dostosowywanie czasu trwania</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Adaptacyjne studium Biblii</strong>: automatycznie dostosowuje czas Zborowego studium Biblii, aby pomóc dotrzymać godziny zakończenia.</li>
-                        <li><strong>Adaptacyjne studium strażnicy</strong>: stosuje tę samą zasadę do Studium Strażnicy.</li>
+                        <li><strong>Dostosowanie czasu zborowego studium Biblii</strong>: automatycznie dostosowuje czas zborowego studium Biblii, aby pomóc dotrzymać godziny zakończenia.</li>
+                        <li><strong>Dostosowanie czasu studium Strażnicy</strong>: stosuje tę samą zasadę do studium Strażnicy.</li>
                     </ul>
 
                     <p>
@@ -1371,16 +1371,16 @@
                 <div><details class="trial-detail"><summary>Ekran odmierzania czasu: monitor i wyświetlanie</summary><div class="trial-detail-body">
                     <ul class="trial-list">
                         <li><strong>Tryb</strong>: wybierz spośród opcji <strong>Pełny ekran</strong>, <strong>Okno swobodne</strong> i <strong>Przezroczyste okno swobodne</strong>.</li>
-                        <li><strong>Układ</strong>: wybiera preset graficzny Ekranu odmierzania czasu. Wybierz <strong>Cyfrowy z podglądem multimediów</strong>, aby na Ekranie odmierzania czasu widzieć obrazy, filmy, PDF-y i witryny pokazywane publiczności.</li>
+                        <li><strong>Układ</strong>: wybiera ustawienie wstępne układu Ekranu odmierzania czasu. Wybierz <strong>Cyfrowy z podglądem multimediów</strong>, aby na Ekranie odmierzania czasu widzieć obrazy, filmy, PDF-y i witryny pokazywane publiczności.</li>
                         <li><strong>Dostosuj</strong>: otwiera edytor wybranego układu.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Ekran publiczny</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Układ</strong>: wybiera preset graficzny Ekranu publicznego.</li>
+                        <li><strong>Układ</strong>: wybiera ustawienie wstępne układu Ekranu publicznego.</li>
                         <li><strong>Pokaż myśl przewodnią na rok</strong>: pokazuje lub ukrywa myśl przewodnią na rok.</li>
                         <li><strong>Pokaż logo JW</strong>: pokazuje lub ukrywa logo w scenie publicznej.</li>
-                        <li><strong>Myśl przewodnia na rok</strong>: pozwala wpisać własny tekst; jeśli pole pozostanie puste, wyświetlana jest myśl przewodnia na rok w języku programu.</li>
+                        <li><strong>Własna treść myśli przewodniej na dany rok</strong>: pozwala wpisać własny tekst; jeśli pole pozostanie puste, wyświetlana jest myśl przewodnia na rok w języku programu.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Ochrona wskaźnika</summary><div class="trial-detail-body">
@@ -1417,7 +1417,7 @@
                         <li><strong>Automatycznie aktualizuj pieśni offline</strong>: utrzymuje aktualny katalog pobranych pieśni.</li>
                         <li><strong>Jakość wideo</strong>: wybiera rozdzielczość oficjalnych filmów.</li>
                         <li><strong>Tygodnie</strong>: określa liczbę tygodni do zachowania lub przygotowania.</li>
-                        <li><strong>Maks. przestrzeń</strong>: ogranicza miejsce zajmowane przez pliki multimedialne przechowywane na komputerze.</li>
+                        <li><strong>Limit miejsca</strong>: ogranicza miejsce zajmowane przez pliki multimedialne przechowywane na komputerze.</li>
                         <li><strong>Folder / usuń</strong>: otwiera folder materiałów lub usuwa pobrane pliki.</li>
                     </ul>
 
@@ -1426,7 +1426,7 @@
                         <li><strong>Pieśni wideo na zebranie</strong>: zarządza pobieraniem, jakością i folderem filmów z pieśniami.</li>
                         <li><strong>Pieśni — muzyka przed zebraniem i po nim</strong>: zarządza muzyką odtwarzaną w tle.</li>
                         <li><strong>Odtwarzanie losowe</strong>: uruchamia utwory w losowej kolejności.</li>
-                        <li><strong>Automatycznie zatrzymuj na początku zebrania</strong>: zatrzymuje muzykę po rozpoczęciu programu.</li>
+                        <li><strong>Zatrzymaj automatycznie na początku zebrania</strong>: zatrzymuje muzykę po rozpoczęciu programu.</li>
                         <li><strong>Zatrzymaj muzykę przed rozpoczęciem zebrania</strong>: określa, ile sekund wcześniej zatrzymać muzykę w tle.</li>
                         <li><strong>Czas wyciszania</strong>: ustawia stopniowe wyciszanie dźwięku przy kończeniu lub zmianie utworu.</li>
                     </ul>
@@ -1459,7 +1459,7 @@
             </div></details><details class="trial-detail"><summary>Automatyzacja multimediów</summary><div class="trial-detail-body">
                     <ul class="trial-list">
                         <li><strong>Automatyczne uruchamianie</strong>: gdy przycisk <strong>Zoom Auto</strong> jest aktywny w oknie Media, rozpoczyna udostępnianie wraz z uruchomieniem materiału.</li>
-                        <li><strong>Zatrzymaj się, gdy media się zamkną</strong>: kończy udostępnianie Zoom po zamknięciu lub zakończeniu materiału, ale tylko wtedy, gdy udostępnianie rozpoczął JW Time.</li>
+                        <li><strong>Zatrzymaj udostępnianie po zamknięciu multimediów</strong>: kończy udostępnianie Zoom po zamknięciu lub zakończeniu materiału, ale tylko wtedy, gdy udostępnianie rozpoczął JW Time.</li>
                         <li><strong>Początkowa przerwa</strong>: po rozpoczęciu udostępniania przygotowuje materiał w stanie wstrzymania.</li>
                         <li><strong>Przywróć aktywne okno</strong>: ponownie uaktywnia okno Media po działaniu w Zoomie, aby można było nadal używać klawiatury w JW Time.</li>
                     </ul>
@@ -1475,7 +1475,7 @@
             <p>Integracja jest opcjonalna i łączy JW Time z OBS na tym samym komputerze. Najpierw przygotuj w OBS sceny przechwytujące Ekran publiczny JW Time.</p>
             <div class="guide-start"><p class="guide-where"><strong>Gdzie znaleźć:</strong> Koło zębate w oknie głównym → OBS.</p>
 <figure class="trial-figure guide-overview" style="--figure-width:680px"><a href="../images/manual/pl/impostazioni-obs-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Ustawienia OBS: połączenie lokalne, automatyczne sceny i polecenia szybkiego dostępu"><img src="../images/manual/pl/impostazioni-obs-v4-5.png" alt="Ustawienia OBS: połączenie lokalne, automatyczne sceny i polecenia szybkiego dostępu" loading="lazy" width="1116" height="1290"></a><figcaption>Ustawienia OBS: połączenie lokalne, automatyczne sceny i polecenia szybkiego dostępu</figcaption></figure>
-<h3>Na początek</h3><ol class="trial-steps"><li><strong>Przygotuj połączenie z OBS.</strong><p>Włącz serwer WebSocket w OBS — połączenie, które pozwala JW Time wywoływać sceny. Wpisz port i hasło w panelu OBS w JW Time.</p></li><li><strong>Naciśnij przycisk sprawdzania połączenia i odczytu scen.</strong><p>Po sprawdzeniu możesz przypisać sceny do różnych typów materiałów.</p></li><li><strong>Wybierz sposób działania, włącz integrację i zapisz.</strong><p>Możesz korzystać z automatycznych zmian lub potwierdzać obrazy i PDF-y w trybie półautomatycznym. Obsługę podczas zebrania opisano w <a href="#media-obs">przyciskach OBS w oknie Media</a>.</p></li></ol></div><div>
+<h3>Na początek</h3><ol class="trial-steps"><li><strong>Przygotuj połączenie z OBS.</strong><p>Włącz serwer WebSocket w OBS — połączenie, które pozwala JW Time wywoływać sceny. Wpisz port i hasło w panelu OBS w JW Time.</p></li><li><strong>Naciśnij przycisk sprawdzania połączenia i odczytu scen.</strong><p>Po sprawdzeniu możesz przypisać sceny do różnych typów materiałów.</p></li><li><strong>Wybierz sposób działania, włącz integrację i zapisz.</strong><p>Możesz korzystać z automatycznych zmian lub potwierdzać obrazy i PDF-y w trybie półautomatycznym. Więcej o obsłudze podczas zebrania znajdziesz w <a href="#media-obs">opisie przycisków OBS w oknie Media</a>.</p></li></ol></div><div>
 
                 <div><details class="trial-detail"><summary>Połączenie i sceny</summary><div class="trial-detail-body">
                 <p>Połączenie używa lokalnego adresu <code>127.0.0.1</code>; proponowany port to <code>4455</code>.</p>
@@ -1549,10 +1549,10 @@
                 <figcaption>Panel nagrań JW Time</figcaption></figure>
 <h3>Na początek</h3><ol class="trial-steps"><li><strong>Wybierz miejsce zapisu i źródła nagrywania.</strong><p>Wskaż folder przyciskiem wyboru ścieżki, a następnie wybierz dźwięk komputera i mikrofon zgodnie z używaną instalacją.</p></li><li><strong>Zdecyduj, jak nagrywać sesję.</strong><p>Wybierz osobny plik dla każdego punktu lub jeden wspólny plik. Jeśli chcesz automatycznie podążać za timerami, włącz opcję Automatyczne nagrywanie aktywne.</p></li><li><strong>Wykonaj próbę nagrywania i zapisz.</strong><p>Przed zebraniem sprawdź urządzenia i poziomy. Podczas użytkowania stan i przyciski szybkiego dostępu znajdziesz w <a href="#rec-button">panelu REC</a>.</p></li></ol></div><div>
 
-                <div><details class="trial-detail"><summary>Nagrywanie automatyczne</summary><div class="trial-detail-body">
+                <div><details class="trial-detail"><summary>Automatyczne nagrywanie</summary><div class="trial-detail-body">
                     <ul class="trial-list">
                         <li><strong>Automatyczne nagrywanie aktywne</strong>: rozpoczyna nagrywanie wraz z timerem, jeśli funkcja jest włączona.</li>
-                        <li><strong>Wstrzymuj nagrywanie, gdy timer jest wstrzymany</strong>: wstrzymuje również nagrywanie podczas przerw timera.</li>
+                        <li><strong>Wstrzymuj nagrywanie razem z timerem</strong>: wstrzymuje również nagrywanie podczas przerw timera.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Ścieżka i urządzenia</summary><div class="trial-detail-body">
@@ -1561,40 +1561,40 @@
                         <li><strong>Otwórz folder</strong>: otwiera folder nagrań.</li>
                         <li><strong>Głośność komputera / Głośność mikrofonu</strong>: ustawia poziom nagrywania obu źródeł.</li>
                         <li><strong>Próg komputera</strong>: określa, kiedy dźwięk komputera jest uznawany za aktywny.</li>
-                        <li><strong>Redukcja mikrofonu</strong>: automatycznie ścisza mikrofon, gdy dźwięk komputera przekroczy próg.</li>
+                        <li><strong>Ściszony mikrofon</strong>: określa poziom głośności mikrofonu po ściszeniu, gdy dźwięk z komputera przekroczy próg. 0% oznacza wyciszenie, a 100% — brak ściszania.</li>
                         <li><strong>Statystyka</strong>: pokazuje informacje o wykonanych nagraniach.</li>
                     </ul>
                 </div></details></div>
             </div>
         </section><section class="guide-chapter" id="impostazioni-backup">
-            <h2 class="guide-chapter-title">18 · Pakiety </h2>
+            <h2 class="guide-chapter-title">18 · Programy offline </h2>
 
             <p>
-                Ten panel przygotowuje programy tygodniowe do pracy offline i pozwala eksportować lub importować zapisane pakiety.
+                Ten panel przygotowuje programy tygodniowe do pracy offline i pozwala eksportować lub importować zapisane programy.
             </p>
 
-            <div class="guide-start"><p class="guide-where"><strong>Gdzie znaleźć:</strong> Koło zębate w oknie głównym → Pakiety.</p>
+            <div class="guide-start"><p class="guide-where"><strong>Gdzie znaleźć:</strong> Koło zębate w oknie głównym → Programy offline.</p>
 <figure class="trial-figure guide-overview" style="--figure-width:680px">
-                    <a href="../images/manual/pl/impostazioni-backup-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Panel Pakiety w JW Time"><img src="../images/manual/pl/impostazioni-backup-v4-5.png" alt="Panel Pakiety w JW Time" width="1116" height="1088" loading="lazy"></a>
-                <figcaption>Panel Pakiety w JW Time</figcaption></figure>
-<h3>Na początek</h3><ol class="trial-steps"><li><strong>Wybierz programy do przygotowania.</strong><p>Wskaż zebranie w tygodniu, zebranie weekendowe i liczbę tygodni do pobrania.</p></li><li><strong>Naciśnij przycisk pobierania i sprawdź listę.</strong><p>Pobrane tygodnie pokazują pakiety dostępne na komputerze również bez sieci.</p></li><li><strong>Użyj eksportu wszystkich pakietów lub przycisku Importuj, aby je przenieść.</strong><p>Te pliki zawierają programy tygodniowe. Do zapisywania ustawień zborów użyj natomiast opcji <a href="#impostazioni-congregazioni">Importuj / Eksportuj w panelu Zbory</a>.</p></li></ol></div><div>
+                    <a href="../images/manual/pl/impostazioni-backup-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Panel „Programy offline” w JW Time"><img src="../images/manual/pl/impostazioni-backup-v4-5.png" alt="Panel „Programy offline” w JW Time" width="1116" height="1088" loading="lazy"></a>
+                <figcaption>Panel „Programy offline” w JW Time</figcaption></figure>
+<h3>Na początek</h3><ol class="trial-steps"><li><strong>Wybierz programy do przygotowania.</strong><p>Wskaż zebranie w tygodniu, zebranie weekendowe i liczbę tygodni do pobrania.</p></li><li><strong>Naciśnij przycisk pobierania i sprawdź listę.</strong><p>Pobrane tygodnie pokazują programy dostępne na komputerze również bez sieci.</p></li><li><strong>Użyj przycisku „Eksportuj wszystko” lub „Importuj”, aby przenieść programy.</strong><p>Te pliki zawierają programy tygodniowe. Do zapisywania ustawień zborów użyj natomiast opcji <a href="#impostazioni-congregazioni">Importuj / Eksportuj w panelu Zbory</a>.</p></li></ol></div><div>
 
                 <div><details class="trial-detail"><summary>18.1 · Źródła pobierania programów</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Pobierz z WOL (podstawowy)</strong>: korzysta ze źródła podstawowego, gdy jest dostępne.</li>
-                        <li><strong>Pobierz z serwera 2 (kopia zapasowa)</strong>: korzysta z drugiego źródła pobierania, jeśli podstawowe jest niedostępne. „Kopia zapasowa” oznacza tu źródło zapasowe, a nie kopię ustawień.</li>
+                        <li><strong>Pobierz z WOL (źródło główne)</strong>: korzysta ze źródła głównego, gdy jest dostępne.</li>
+                        <li><strong>Pobierz z serwera 2 (alternatywnego)</strong>: korzysta z drugiego źródła pobierania, jeśli główne jest niedostępne.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>18.2 · Automatyczne pobieranie i zatrzymywanie</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Pobierz w tle</strong>: aktualizuje pakiety bez potrzeby ręcznego działania.</li>
+                        <li><strong>Pobierz w tle</strong>: aktualizuje programy bez potrzeby ręcznego działania.</li>
                         <li><strong>Zatrzymaj</strong>: zatrzymuje bieżące pobieranie.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>18.3 · Pobrane tygodnie</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Lista tygodni</strong>: pokazuje pakiety dostępne lokalnie.</li>
-                        <li><strong>Wyczyść</strong>: usuwa <strong>wszystkie</strong> pakiety programów pobrane na komputer. Aby ponownie korzystać z nich bez sieci, trzeba je najpierw pobrać lub zaimportować.</li>
+                        <li><strong>Lista tygodni</strong>: pokazuje programy dostępne lokalnie.</li>
+                        <li><strong>Wyczyść</strong>: usuwa <strong>wszystkie</strong> programy pobrane na komputer. Aby ponownie korzystać z nich bez sieci, trzeba je najpierw pobrać lub zaimportować.</li>
                     </ul>
                 </div></details></div>
             </div>
