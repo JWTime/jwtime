@@ -53,7 +53,7 @@
 
     <div class="container">
         <div class="content">
-            <p><strong>Dernière mise à jour : 23 octobre 2026</strong></p>
+            <p><strong>Dernière mise à jour : 23 octobre 2026</strong></p>
         </div>
 
         <div class="content">
@@ -65,7 +65,7 @@
         <div class="content">
             <h2>2. Données enregistrées localement</h2>
             <p>Dans la version 4.5.0, les enregistrements sont préparés dans un dossier temporaire local puis transférés vers la destination choisie. Si le transfert échoue, ils sont conservés pour les tentatives suivantes. Si vous choisissez un dossier synchronisé en ligne, le service concerné peut synchroniser ses fichiers selon vos paramètres.</p>
-            <p>JW Time peut enregistrer sur l’ordinateur les paramètres de l’application, les profils d’assemblée, les programmes, les fichiers importés, les caches de médias et de programmes, les enregistrements audio s’ils sont activés, les sauvegardes et les journaux techniques.</p>
+            <p>JW Time peut enregistrer sur l’ordinateur les paramètres de l’application, les profils d’assemblées locales, les programmes, les fichiers importés, les caches de médias et de programmes, les enregistrements audio s’ils sont activés, les sauvegardes et les journaux techniques.</p>
             <p>Ces données servent au fonctionnement de l’application, à la conservation des préférences, à l’utilisation hors ligne et au diagnostic des problèmes locaux par l’utilisateur.</p>
         </div>
 
@@ -77,28 +77,28 @@
 
         <div class="content">
             <h2>4. Connexions Internet</h2>
-            <p>Le navigateur intégré ouvre les sites demandés par l’utilisateur, y compris JW Stream. Il utilise un profil privé, supprimé à la fermeture et de nouveau au démarrage de JW Time : identifiants, historique et données saisies ne sont pas conservés entre deux exécutions. Des suggestions temporaires peuvent apparaître pendant une même session. La préférence du thème de JW.org est mémorisée.</p>
+            <p>Le navigateur intégré ouvre les sites demandés par l’utilisateur, y compris JW Stream. Il utilise un profil privé, supprimé à la fermeture et de nouveau au démarrage de JW Time : identifiants, historique et données saisies ne sont pas conservés entre deux exécutions. Des suggestions temporaires peuvent apparaître pendant une même session. La préférence du thème de JW.org est mémorisée.</p>
             <p>JW Time peut se connecter aux sources officielles pour télécharger ou actualiser des programmes et médias publics, au site JW Time pour la documentation, les communications et les fichiers d’assistance, et à des services externes uniquement pour des fonctions explicites telles que le diagnostic réseau ou l’accès distant temporaire.</p>
             <p>Ces requêtes servent à récupérer des contenus ou à vérifier la connexion. Ce ne sont pas des données de télémétrie envoyées au développeur.</p>
         </div>
 
         <div class="content">
             <h2>5. Serveur Web local et accès distant</h2>
-            <p>Dans la version 4.5.0, le Contrôleur autorisé peut consulter le catalogue et les aperçus des médias et envoyer des commandes de lecture. Le Présentateur voit les contenus attribués après l’approbation de la régie ; le nom saisi identifie sa demande. La régie peut révoquer le contrôle.</p>
-            <p>L’intégration OBS communique avec OBS sur le même PC. Le port et le mot de passe de connexion restent locaux, protégés par le compte Windows, et ne sont pas inclus dans l’exportation de l’assemblée.</p>
+            <p>Dans la version 4.5.0, le Contrôleur autorisé peut consulter le catalogue et les aperçus des médias et envoyer des commandes de lecture. Le Présentateur voit les contenus attribués après l’approbation de la régie ; le nom saisi identifie sa demande. La régie peut révoquer le contrôle.</p>
+            <p>L’intégration OBS communique avec OBS sur le même PC. Le port et le mot de passe de connexion restent locaux, protégés par le compte Windows, et ne sont pas inclus dans l’exportation de l’assemblée locale.</p>
             <p>Le Serveur Web de JW Time, s’il est activé, publie des fonctions de suivi et de contrôle sur le réseau local. Les appareils du même réseau local peuvent voir des données opérationnelles telles que le titre de la partie, le temps restant et l’état du minuteur.</p>
             <p>Si l’utilisateur active un accès distant temporaire, le trafic passe par le service externe nécessaire à la création du lien. L’utilisateur contrôle l’activation et les protections disponibles, telles que les PIN ou les rôles.</p>
         </div>
 
         <div class="content">
             <h2>6. Conservation et suppression</h2>
-            <p>Les données de l’application restent sur l’ordinateur, à l’exception des destinations et des partages choisis par l’utilisateur et décrits ci-dessus. Certains fichiers temporaires, caches ou anciens paquets sont nettoyés automatiquement lorsque l’application le prévoit ; d’autres peuvent être supprimés manuellement depuis les paramètres ou en supprimant les dossiers locaux de l’application.</p>
+            <p>Les données de l’application restent sur l’ordinateur, à l’exception des destinations et des partages choisis par l’utilisateur et décrits ci-dessus. Certains fichiers temporaires, caches ou anciens paquets sont nettoyés automatiquement lorsque l’application le prévoit ; d’autres peuvent être supprimés manuellement depuis les paramètres ou en supprimant les dossiers locaux de l’application.</p>
             <p>Les fichiers locaux ajoutés manuellement restent à l’emplacement choisi par l’utilisateur et ne sont pas retirés par JW Time sans action explicite.</p>
         </div>
 
         <div class="content">
             <h2>7. Droits de l’utilisateur</h2>
-            <p>Puisque JW Time ne conserve pas d’archive distante des données de l’utilisateur, vous pouvez gérer, corriger ou supprimer vos données directement sur votre ordinateur : dans les paramètres de l’application, dans les dossiers locaux ou en désinstallant l’application et en retirant les données locales.</p>
+            <p>Puisque JW Time ne conserve pas d’archive distante des données de l’utilisateur, vous pouvez gérer, corriger ou supprimer vos données directement sur votre ordinateur : dans les paramètres de l’application, dans les dossiers locaux ou en désinstallant l’application et en retirant les données locales.</p>
             <p>Pour les détails pratiques sur les contenus, les médias et le cache, consultez aussi la <a href="faq.html">FAQ</a>.</p>
             <p>Pour obtenir de l’aide, vous pouvez <a href="contacts.html">nous contacter</a>.</p>
         </div>
@@ -136,7 +136,7 @@
         </div>
     </footer>
 
-    <script src="../js/main.js?v=20260630-2"></script>
+    <script src="../js/main.js?v=20261029-fr-1690099980"></script>
 <script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

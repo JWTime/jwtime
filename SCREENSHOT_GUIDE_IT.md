@@ -190,3 +190,16 @@ dall'immagine completa la cattura fallisce; non si deve accettare un campo tagli
 Dopo una modifica a questi helper verificare i consumatori interessati nelle altre
 lingue, non solo la prima immagine che mostrava il difetto, e aggiornare width/height
 negli HTML alle dimensioni effettive.
+
+
+### Cattura francese del pannello Adunanze (28 ottobre 2026)
+
+Sul desktop nativo corrente il pannello `settings_popup` francese richiede
+1116 × 1112 pixel: la guardia rifiuta correttamente la precedente richiesta
+1116 × 1088. Non deformare l’immagine. Per riprodurla, creare nel run esterno
+una copia del manifest v4.5, selezionare `startup_wizard` e `settings_popup`,
+impostare solo per quest’ultimo `size: [1116, 1112]`, poi passare quella copia a
+`scripts/run_website_screenshots.py --manifest <copia> --languages fr --no-user-data`.
+Il manifest condiviso e le altre lingue restano invariati. Aggiornare le dimensioni
+HTML alla cattura effettiva. Le pagine aggiuntive del wizard si ottengono copiando
+la voce `startup_wizard` con `wizard_page` da 1 a 4, ID e output distinti.

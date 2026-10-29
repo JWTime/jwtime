@@ -753,7 +753,7 @@
                             videoconferenza e lavora con lo Schermo Pubblico sul monitor della sala.
                         </p>
                         <ul class="trial-list">
-                            <li><strong>Condivisione</strong>: invia a Zoom la scorciatoia configurata per avviare o interrompere la condivisione.</li>
+                            <li><strong>Condivisione Zoom</strong> (o <strong>Zoom</strong> nella vista compatta): avvia la condivisione su Zoom se non è già attiva.</li>
                             <li><strong>Mostra/Nascondi Zoom</strong>: serve per mostrare sul monitor pubblico gli oratori o la finestra di Zoom. JW Time nasconde temporaneamente lo Schermo Pubblico e lascia vedere ciò che si trova sotto: per questo la finestra degli oratori di Zoom, oppure una schermata duplicata con Zoom, deve essere già posizionata dietro allo Schermo Pubblico prima di premere il tasto.</li>
                             <li><strong>Zoom Auto</strong>: permette a JW Time di avviare automaticamente la condivisione su Zoom quando parte un media e di interromperla alla fine, secondo le opzioni configurate nelle <a href="#impostazioni-zoom">Impostazioni → Zoom</a>.</li>
                         </ul>
@@ -780,7 +780,7 @@
                             avanzamento e durata.
                         </p>
                         <p>
-                            Puoi avviare, mettere in pausa, passare al brano precedente o successivo, attivare la riproduzione casuale e aprire
+                            Puoi avviare o arrestare la musica, passare al brano precedente o successivo, attivare la riproduzione casuale e aprire
                             la playlist. Le impostazioni della musica, inclusi comportamento automatico e dissolvenze, si configurano dal pannello
                             <a href="#impostazioni-media">sezione 13 · Media</a>.
                         </p>
@@ -795,7 +795,7 @@
                 <p>Nella finestra Media premi <strong>+</strong> accanto al titolo della sezione in cui vuoi inserire i contenuti.</p>
                 <ul class="trial-list">
                     <li>Per un file sul PC, scegli <strong>Aggiungi file...</strong> e seleziona il contenuto.</li>
-                    <li>Per una playlist JW Library, una playlist JW Time o una pubblicazione JWPUB, scegli <strong>Importa playlist...</strong> e seleziona il file.</li>
+                    <li>Per una playlist JW Library, una playlist JW Time o un file JWPUB supportato, scegli <strong>Importa playlist...</strong> e seleziona il file. Il file JWPUB deve contenere un solo documento, senza numero di discorso e con media. Per S-34/S-34mp scegli invece <strong>Media da playlist discorsi pubblici...</strong> dal menu <strong>+</strong> della sezione del discorso pubblico.</li>
                 </ul>
                 <p>Controlla l’ordine dei contenuti prima dell’adunanza: i gruppi raccolgono più elementi e si aprono con la freccia accanto al titolo.</p>
                 <p>Le pubblicazioni con più immagini possono aprire una galleria: usa i riferimenti e l’indicatore di posizione per scegliere l’immagine da presentare. Se un video importato richiede un file locale, usa la funzione di associazione proposta dalla scheda e seleziona il file corrispondente.</p>
@@ -804,7 +804,7 @@
             <details class="trial-detail" id="browser-integrato"><summary>4.7 · Browser integrato e JW Stream</summary><div class="trial-detail-body">
 
                 <ol class="trial-list">
-                    <li>Nella finestra Media premi <strong>+</strong> nella sezione desiderata e scegli <strong>Aggiungi URL...</strong>. Inserisci l’indirizzo del sito, poi aprilo dalla scheda creata.</li>
+                    <li>Nella finestra Media premi <strong>+</strong> nella sezione desiderata e scegli <strong>Aggiungi sito web...</strong>. Inserisci l’indirizzo del sito, poi aprilo dalla scheda creata.</li>
                     <li>Nella finestra del browser prepara la pagina o il contenuto di JW Stream. Usa Indietro, Avanti, Aggiorna e Home per navigare e i comandi di zoom per adattare la visualizzazione.</li>
                     <li>Quando il contenuto è pronto, premi <strong>Mostra sullo schermo pubblico</strong>. Prima di questo passaggio la pagina è in anteprima per l’operatore.</li>
                     <li>Usa <strong>Stop</strong> per terminare la presentazione pubblica. Il browser e i suoi controlli ti permettono di preparare il contenuto successivo.</li>
@@ -1234,7 +1234,8 @@
                     <li><strong>Oratore:</strong> apri il Monitor Web, scegli Presentatore dal menu del ruolo, inserisci il nome e premi <strong>Richiedi controllo</strong>.</li>
                     <li><strong>Regia:</strong> nella finestra Media del PC oppure nella scheda Richieste del Controller, seleziona la richiesta e premi <strong>Scegli media</strong>.</li>
                     <li>Seleziona i contenuti. Sul PC puoi usare <strong>Ordine</strong> per disporre la sequenza con le frecce; poi premi <strong>Approva e assegna</strong>. L’assegnazione non avvia i media.</li>
-                    <li><strong>Oratore:</strong> dopo l’autorizzazione, usa Telecomando per passare fra i contenuti assegnati e le pagine PDF, mettere in pausa o riprendere un video e fermare il media.</li>
+                    <li><strong>Regia o Controller:</strong> se nessun media assegnato è già attivo, avviane uno.</li>
+<li><strong>Oratore:</strong> dopo l’autorizzazione, usa Telecomando per passare fra i contenuti assegnati e le pagine PDF, mettere in pausa o riprendere un video e fermare il media.</li>
                 </ol>
                 <div>
                     <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/it/monitor-web-assegnazione-v4-5.png" target="_blank" rel="noopener" aria-label="Ingrandisci: La regia seleziona i media e approva la richiesta del Presentatore"><img src="../images/manual/it/monitor-web-assegnazione-v4-5.png" alt="La regia seleziona i media e approva la richiesta del Presentatore" loading="lazy" width="1100" height="860"></a><figcaption>La regia seleziona i media e approva la richiesta del Presentatore</figcaption></figure>
@@ -1483,7 +1484,7 @@
                         <li><strong>Qualità video</strong>: sceglie la risoluzione dei video ufficiali.</li>
                         <li><strong>Settimane</strong>: indica quante settimane mantenere o preparare.</li>
                         <li><strong>Spazio max</strong>: limita lo spazio usato dai file dei media conservati sul PC.</li>
-                        <li><strong>Cartella / elimina</strong>: apre la cartella dei contenuti o pulisce i file scaricati.</li>
+                        <li><strong>Apri cartella</strong>: apre la cartella dei media ufficiali. <strong>Svuota vecchi</strong>: rimuove i media ufficiali delle settimane precedenti.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Cantici e musica</summary><div class="trial-detail-body">
