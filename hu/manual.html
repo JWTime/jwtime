@@ -720,12 +720,12 @@
                         <ul class="trial-list">
                             <li><strong>Zoom-megosztás</strong> (kompakt nézetben <strong>Zoom</strong>): elindítja a megosztást a Zoomban, ha az még nem aktív.</li>
                             <li><strong>Zoom megjelenítése/elrejtése</strong>: az előadókat vagy a Zoom ablakát jeleníti meg a terem monitorán. A JW Time ideiglenesen elrejti a Nyilvános képernyőt, így az alatta lévő tartalom látszik. Ezért a Zoom előadókat mutató ablakának vagy a Zoomot tartalmazó másolt képernyőnek már a gomb megnyomása előtt a Nyilvános képernyő mögött kell lennie.</li>
-                            <li><strong>Zoom Auto</strong>: lehetővé teszi, hogy a JW Time a média indításakor automatikusan elindítsa a Zoom-megosztást, a végén pedig leállítsa, az itt megadott beállítások szerint: <a href="#impostazioni-zoom">Beállítások → Zoom</a>.</li>
+                            <li><strong>Zoom Automatikus</strong>: lehetővé teszi, hogy a JW Time a média indításakor automatikusan elindítsa a Zoom-megosztást, a végén pedig leállítsa, az itt megadott beállítások szerint: <a href="#impostazioni-zoom">Beállítások → Zoom</a>.</li>
                         </ul>
                         <p>
                             E gombok használata előtt állíts be a Zoomban globális billentyűparancsot a képernyőmegosztáshoz, és ugyanazt a kombinációt add meg itt: <a href="#impostazioni-zoom">14. szakasz · Zoom</a>. Ha a két billentyűparancs nem egyezik, a JW Time elküldi a parancsot, de a Zoom nem a várt módon reagál.
                         </p>
-                        <p>Ha engedélyezed az <a href="#impostazioni-obs">OBS-integrációt</a>, a Zoom Auto helyét a jelenetek automatizálása veszi át. A kézi Zoom-vezérlők a beállításaidnak megfelelően elérhetők maradnak.</p>
+                        <p>Ha engedélyezed az <a href="#impostazioni-obs">OBS-integrációt</a>, a Zoom Automatikus helyét a jelenetek automatizálása veszi át. A kézi Zoom-vezérlők a beállításaidnak megfelelően elérhetők maradnak.</p>
                     </div></details>
                 </div>
             </div>
@@ -1034,7 +1034,7 @@
             <details class="trial-detail" id="messaggio-mirror"><summary>6.4 · Üzenetek előnézete az Időzítő képernyőn</summary><div class="trial-detail-body">
 
                 <p>
-                    Ha a főmonitortól eltérő monitoron megjelenő Időzítő képernyőre küldesz üzenetet, egy mozgatható és átméretezhető lebegő bélyegkép jelenik meg, amely azt mutatja, amit az előadó lát. A Nyilvános képernyőre küldött üzenetek nem nyitnak ilyen bélyegképet, mert az eredmény közvetlenül látható azon a képernyőn.
+                    Ha a főablakot megjelenítő monitortól eltérő monitoron megjelenő Időzítő képernyőre küldesz üzenetet, egy mozgatható és átméretezhető lebegő bélyegkép jelenik meg, amely azt mutatja, amit az előadó lát. A Nyilvános képernyőre küldött üzenetek nem nyitnak ilyen bélyegképet, mert az eredmény közvetlenül látható azon a képernyőn.
                 </p>
                 <p>
                     Ez az üzenetbélyegkép különbözik az Időzítő képernyő
@@ -1057,7 +1057,7 @@
 
                 <ul class="trial-list">
                     <li><strong>Nincs folyamatban felvétel</strong>: a pont fekete marad. A panelen a „Kézi felvétel kikapcsolva”, „Kézi felvétel várakozik” vagy „Automatikus felvétel aktív” szöveg jelzi a pontos állapotot.</li>
-                    <li><strong>Felvétel folyamatban</strong>: a pont pirosan villog, a panelen pedig megjelenik a Felvétel folyamatban jelzés a rész címével és időzítőjével.</li>
+                    <li><strong>Felvétel folyamatban</strong>: a pont pirosan villog, a panelen pedig megjelenik a „Kézi felvétel folyamatban” vagy az „Automatikus rögzítés folyamatban” jelzés a rész címével és időzítőjével.</li>
                     <li><strong>Szünet</strong>: a pont narancssárgára vált; a felvétel szünetel, és folytatható.</li>
                     <li><strong>MP3-konvertálás</strong>: a pont kékre vált, és a REC panel felvételi vezérlője a konvertálás végéig le van tiltva.</li>
                 </ul>
@@ -1184,7 +1184,7 @@
                     <figure class="trial-figure" style="--figure-width:440px"><a href="../images/manual/hu/monitor-web-presentatore-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: Az Előadó telefonos távirányítója engedélyezett vezérléssel"><img src="../images/manual/hu/monitor-web-presentatore-v4-5.png" alt="Az Előadó telefonos távirányítója engedélyezett vezérléssel" loading="lazy" width="390" height="844"></a><figcaption>Az Előadó telefonos távirányítója engedélyezett vezérléssel</figcaption></figure>
                 </div>
                 <figure class="trial-figure" style="--figure-width:660px"><a href="../images/manual/hu/presentatore-ordine-v4-5.png" target="_blank" rel="noopener" aria-label="Nagyítás: Sorrend ablak a számítógépen: a hozzárendelt média sorrendje"><img src="../images/manual/hu/presentatore-ordine-v4-5.png" alt="Sorrend ablak a számítógépen: a hozzárendelt média sorrendje" loading="lazy" width="660" height="426"></a><figcaption>Sorrend ablak a számítógépen: a hozzárendelt média sorrendje</figcaption></figure>
-                <p>Egyszerre csak egy Előadó aktív; a Vezérlő csatlakozva maradhat. A kezelő módosíthatja a hozzárendelést, elutasíthat egy kérést, vagy megnyomhatja a <strong>Vezérlés visszavonása</strong> gombot. Az eszköz jelzi, ha a vezérlés már nem érhető el; a média Leállítás parancsa megerősítést kér.</p>
+                <p>Egyszerre csak egy Előadó aktív; a Vezérlő csatlakozva maradhat. A kezelő módosíthatja a hozzárendelést, elutasíthat egy kérést, vagy megnyomhatja a <strong>Vezérlés visszavonása</strong> gombot. Az eszköz jelzi, ha a vezérlés már nem érhető el.</p>
             </div></details>
             <details class="trial-detail" id="monitor-web-preferenze"><summary>8.5 · Megjelenés, nézet és megosztás</summary><div class="trial-detail-body">
 
@@ -1384,7 +1384,7 @@
                     </div></details><details class="trial-detail"><summary>Mutatóvédelem</summary><div class="trial-detail-body">
                     <ul class="trial-list">
                         <li><strong>Mutatóvédelem</strong>: megakadályozza, hogy az egérmutató a Nyilvános képernyőre vagy az Időzítő képernyőre kerüljön, miközben teljes képernyőn láthatók. A védelem csak e két ablak teljes képernyős megjelenítésekor működik.</li>
-                        <li><strong>Ctrl+Alt+Shift+M</strong>: ideiglenesen felfüggeszti a védelmet; ismét megnyomva visszakapcsolja. A JW Time néhány másodpercig mutatja az állapotot a főablakban.</li>
+                        <li><strong>Ctrl+Alt+Shift+M</strong>: ideiglenesen felfüggeszti a védelmet; ismét megnyomva visszakapcsolja. A JW Time néhány másodpercig mutatja az állapotot a főablakot megjelenítő monitoron.</li>
                     </ul>
                 </div></details></div>
             </div>
@@ -1446,20 +1446,20 @@
 
                 <div><details class="trial-detail"><summary>Zoom</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Zoom-vezérlők</strong>: megjeleníti a Zoom külön gombjait a Média ablakban.</li>
-                        <li><strong>Zoom-megosztás</strong>: engedélyezi a gombot, amely elküldi a Zoomnak a megosztási billentyűparancsot.</li>
-                        <li><strong>Zoom megjelenítése a közönségnek</strong>: engedélyezi a gombot, amely ideiglenesen elrejti a JW Time Nyilvános képernyőjét, így a terem monitorán láthatóvá válik az előadók ablaka vagy a Zoom ablaka, amelyet már előre a Nyilvános képernyő mögé helyeztél.</li>
+                        <li><strong>Zoom vezérlők a Média ablakban</strong>: megjeleníti a Zoom külön gombjait a Média ablakban.</li>
+                        <li><strong>Megosztás gomb</strong>: engedélyezi a gombot, amely elküldi a Zoomnak a megosztási billentyűparancsot.</li>
+                        <li><strong>Zoom megjelenítése gomb</strong>: engedélyezi a gombot, amely ideiglenesen elrejti a JW Time Nyilvános képernyőjét, így a terem monitorán láthatóvá válik az előadók ablaka vagy a Zoom ablaka, amelyet már előre a Nyilvános képernyő mögé helyeztél.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Ha a megosztás nem reagál</summary><div class="trial-detail-body">
                 <p><strong>A megosztandó ablakot vagy képernyőt a Zoomban kell kiválasztani.</strong> A JW Time elküldi a beállított billentyűparancsot, de nem választja ki helyetted a tartalmat.</p>
-                <p>Ha a <strong>Megosztás</strong> vagy a <strong>Zoom Auto</strong> nem reagál, ellenőrizd, hogy a kombináció mindkét alkalmazásban azonos-e, és a Zoomban globális billentyűparancsként engedélyezett-e.</p>
+                <p>Ha a <strong>Megosztás</strong> vagy a <strong>Zoom Automatikus</strong> nem reagál, ellenőrizd, hogy a kombináció mindkét alkalmazásban azonos-e, és a Zoomban globális billentyűparancsként engedélyezett-e.</p>
             </div></details><details class="trial-detail"><summary>Médiaautomatizálás</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Automatikus indítás</strong>: ha a <strong>Zoom Auto</strong> gomb aktív a Média ablakban, a média indításakor elindítja a megosztást.</li>
+                        <li><strong>Automatikus megosztás</strong>: ha a <strong>Zoom Automatikus</strong> gomb aktív a Média ablakban, a megosztás akkor indul el, amikor az automatizáláshoz kiválasztott típusok valamelyikébe tartozó média elindul.</li>
                         <li><strong>Leállítás a média bezárásakor</strong>: bezárja a Zoom-megosztást a média bezárásakor vagy végén, de csak ha a megosztást a JW Time indította.</li>
-                        <li><strong>Kezdeti szünet</strong>: a megosztás indítása után szüneteltetve készíti elő a médiát.</li>
-                        <li><strong>Fókusz visszaállítása</strong>: a Zoom-művelet után ismét aktívvá teszi a Média ablakot, hogy a JW Time-ban folytathasd a billentyűzet használatát.</li>
+                        <li><strong>Indítás összehangolása</strong>: a JW Time összehangolja a médiát és a Zoomot, hogy a tartalom akkor induljon el, amikor a megosztás készen áll.</li>
+                        <li><strong>Médiatípusok</strong>: ha az automatizálás aktív, válaszd ki, mely tartalomtípusokra alkalmazza: Videó, Képek, PDF és URL / web.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Használat videokonferenciás összejöveteleknél</summary><div class="trial-detail-body">
@@ -1484,7 +1484,7 @@
                 </ul>
             </div></details><details class="trial-detail"><summary>Félautomatikus mód és gyorsvezérlők</summary><div class="trial-detail-body">
                     <p>A félautomatikus mód képeknél és PDF-eknél megerősítést kér; videóknál és webhelyeknél automatikusan vált. A Média ablak választható billentyűparancsai: <strong>Ctrl+Alt+O</strong> a panelhez, <strong>Ctrl+Alt+A</strong> az automatizáláshoz és <strong>Ctrl+Alt+N</strong> az alapértelmezett jelenethez.</p>
-                    <p>A hangot, felvételt és virtuális kamerát továbbra is az OBS és a Zoom kezeli. A JW Time nem indítja el a virtuális kamerát. Az integráció felváltja a Zoom Auto funkciót, de nem törli a beállításait.</p>
+                    <p>A hangot, felvételt és virtuális kamerát továbbra is az OBS és a Zoom kezeli. A JW Time nem indítja el a virtuális kamerát. Az integráció felváltja a Zoom Automatikus funkciót, de nem törli a beállításait.</p>
                     <p>Az OBS portja és jelszava ezen a számítógépen marad, a Windows-fiók védelme alatt; a gyülekezettel együtt nem exportálódik. A mindennapi használathoz lásd <a href="#media-obs">a Média ablak OBS paneljét</a>.</p>
                 </div></details></div>
             </div>

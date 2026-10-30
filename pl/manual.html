@@ -720,12 +720,12 @@
                         <ul class="trial-list">
                             <li><strong>Udostępnianie Zoom</strong> (lub <strong>Zoom</strong> w widoku kompaktowym): rozpoczyna udostępnianie w Zoomie, jeśli nie jest jeszcze aktywne.</li>
                             <li><strong>Pokaż/ukryj Zoom</strong>: pozwala pokazać mówców lub okno Zooma na monitorze publicznym. JW Time tymczasowo ukrywa Ekran publiczny i odsłania to, co jest pod nim. Dlatego przed naciśnięciem przycisku okno mówców Zooma albo zduplikowany ekran z Zoomem musi już znajdować się za Ekranem publicznym.</li>
-                            <li><strong>Zoom Auto</strong>: pozwala JW Time automatycznie rozpoczynać udostępnianie w Zoomie po uruchomieniu multimediów i kończyć je po zakończeniu, zgodnie z opcjami w sekcji <a href="#impostazioni-zoom">Ustawienia → Zoom</a>.</li>
+                            <li><strong>Zoom Automatycznie</strong>: pozwala JW Time automatycznie rozpoczynać udostępnianie w Zoomie po uruchomieniu multimediów i kończyć je po zakończeniu, zgodnie z opcjami w sekcji <a href="#impostazioni-zoom">Ustawienia → Zoom</a>.</li>
                         </ul>
                         <p>
                             Przed użyciem tych przycisków skonfiguruj w Zoomie globalny skrót udostępniania ekranu i wpisz tę samą kombinację w <a href="#impostazioni-zoom">sekcji 14 · Zoom</a>. Jeśli skróty są różne, JW Time wyśle polecenie, ale Zoom nie zareaguje zgodnie z oczekiwaniem.
                         </p>
-                        <p>Jeśli włączysz <a href="#impostazioni-obs">integrację z OBS</a>, Zoom Auto zostanie zastąpiony automatyzacją scen. Ręczne przyciski Zooma pozostaną dostępne zgodnie z ustawionymi preferencjami.</p>
+                        <p>Jeśli włączysz <a href="#impostazioni-obs">integrację z OBS</a>, Zoom Automatycznie zostanie zastąpiony automatyzacją scen. Ręczne przyciski Zooma pozostaną dostępne zgodnie z ustawionymi preferencjami.</p>
                     </div></details>
                 </div>
             </div>
@@ -1034,7 +1034,7 @@
             <details class="trial-detail" id="messaggio-mirror"><summary>6.4 · Podgląd wiadomości na Ekranie odmierzania czasu</summary><div class="trial-detail-body">
 
                 <p>
-                    Po wysłaniu wiadomości na Ekran odmierzania czasu wyświetlany na monitorze innym niż główny pojawia się pływająca miniatura. Można ją przesuwać i zmieniać jej rozmiar; odtwarza widok mówcy. Wiadomości przeznaczone na Ekran publiczny nie otwierają tej miniatury, ponieważ wynik jest już widoczny bezpośrednio na odpowiednim ekranie.
+                    Po wysłaniu wiadomości na Ekran odmierzania czasu wyświetlany na monitorze innym niż ten, na którym znajduje się okno główne, pojawia się pływająca miniatura. Można ją przesuwać i zmieniać jej rozmiar; odtwarza widok mówcy. Wiadomości przeznaczone na Ekran publiczny nie otwierają tej miniatury, ponieważ wynik jest już widoczny bezpośrednio na odpowiednim ekranie.
                 </p>
                 <p>
                     Ta miniatura wiadomości jest czymś odrębnym od podglądu multimediów wbudowanego w układ
@@ -1057,7 +1057,7 @@
 
                 <ul class="trial-list">
                     <li><strong>Oczekuje</strong>: kropka pozostaje czarna; tekst w panelu wskazuje, czy nagrywanie ręczne jest zatrzymane, czy automatyczne oczekuje.</li>
-                    <li><strong>Nagrywanie w toku</strong>: kropka miga na czerwono, a panel pokazuje „Nagrywanie w toku” z tytułem i timerem punktu.</li>
+                    <li><strong>Nagrywanie w toku</strong>: kropka miga na czerwono, a panel pokazuje „Trwa nagrywanie ręczne” albo „Trwa automatyczne nagrywanie” z tytułem i timerem punktu.</li>
                     <li><strong>Nagrywanie wstrzymane</strong>: kropka zmienia kolor na pomarańczowy; nagrywanie jest wstrzymane i można je wznowić.</li>
                     <li><strong>Konwersja MP3</strong>: kropka staje się niebieska, a przycisk nagrywania w panelu REC pozostaje nieaktywny do zakończenia konwersji.</li>
                 </ul>
@@ -1184,7 +1184,7 @@
                     <figure class="trial-figure" style="--figure-width:440px"><a href="../images/manual/pl/monitor-web-presentatore-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Pilot Prezentera na telefonie po uzyskaniu uprawnień do sterowania"><img src="../images/manual/pl/monitor-web-presentatore-v4-5.png" alt="Pilot Prezentera na telefonie po uzyskaniu uprawnień do sterowania" loading="lazy" width="390" height="844"></a><figcaption>Pilot Prezentera na telefonie po uzyskaniu uprawnień do sterowania</figcaption></figure>
                 </div>
                 <figure class="trial-figure" style="--figure-width:660px"><a href="../images/manual/pl/presentatore-ordine-v4-5.png" target="_blank" rel="noopener" aria-label="Powiększ: Okno Kolejność na komputerze: sekwencja przypisanych multimediów"><img src="../images/manual/pl/presentatore-ordine-v4-5.png" alt="Okno Kolejność na komputerze: sekwencja przypisanych multimediów" loading="lazy" width="440" height="284"></a><figcaption>Okno Kolejność na komputerze: sekwencja przypisanych multimediów</figcaption></figure>
-                <p>Aktywny może być tylko jeden Prezenter naraz; Kontroler może pozostać połączony. Operator może zmienić przypisanie, odrzucić prośbę lub nacisnąć <strong>Odbierz sterowanie</strong>. Urządzenie sygnalizuje utratę możliwości sterowania; zatrzymanie materiału wymaga potwierdzenia.</p>
+                <p>Aktywny może być tylko jeden Prezenter naraz; Kontroler może pozostać połączony. Operator może zmienić przypisanie, odrzucić prośbę lub nacisnąć <strong>Odbierz sterowanie</strong>. Urządzenie sygnalizuje utratę możliwości sterowania.</p>
             </div></details>
             <details class="trial-detail" id="monitor-web-preferenze"><summary>8.5 · Wygląd, wyświetlanie i udostępnianie</summary><div class="trial-detail-body">
 
@@ -1384,7 +1384,7 @@
                     </div></details><details class="trial-detail"><summary>Ochrona wskaźnika</summary><div class="trial-detail-body">
                     <ul class="trial-list">
                         <li><strong>Ochrona wskaźnika</strong>: zapobiega wejściu wskaźnika myszy na Ekran publiczny i Ekran odmierzania czasu, gdy są widoczne w trybie pełnoekranowym. Ochrona działa tylko wtedy, gdy te okna zajmują pełny ekran.</li>
-                        <li><strong>Ctrl+Alt+Shift+M</strong>: tymczasowo wstrzymuje ochronę; naciśnij skrót ponownie, aby ją włączyć. JW Time przez kilka sekund pokazuje stan w oknie głównym.</li>
+                        <li><strong>Ctrl+Alt+Shift+M</strong>: tymczasowo wstrzymuje ochronę; naciśnij skrót ponownie, aby ją włączyć. JW Time przez kilka sekund pokazuje stan na monitorze, na którym znajduje się okno główne.</li>
                     </ul>
                 </div></details></div>
             </div>
@@ -1446,20 +1446,20 @@
 
                 <div><details class="trial-detail"><summary>Zoom</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Przyciski Zooma</strong>: pokazuje w oknie Media przyciski przeznaczone do Zooma.</li>
-                        <li><strong>Udostępnianie Zoom</strong>: włącza przycisk wysyłający do Zooma skrót udostępniania.</li>
-                        <li><strong>Pokaż Zoom publiczności</strong>: włącza przycisk tymczasowo ukrywający Ekran publiczny JW Time, aby pokazać mówców lub okno Zooma umieszczone wcześniej pod nim na monitorze sali.</li>
+                        <li><strong>Elementy sterujące Zoom w oknie Media</strong>: pokazuje w oknie Media przyciski przeznaczone do Zooma.</li>
+                        <li><strong>Przycisk udostępniania</strong>: włącza przycisk wysyłający do Zooma skrót udostępniania.</li>
+                        <li><strong>Przycisk Wyświetl Zoom</strong>: włącza przycisk tymczasowo ukrywający Ekran publiczny JW Time, aby pokazać mówców lub okno Zooma umieszczone wcześniej pod nim na monitorze sali.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Jeśli udostępnianie nie reaguje</summary><div class="trial-detail-body">
                 <p><strong>Okno lub ekran do udostępnienia wybiera się w Zoomie.</strong> JW Time wysyła skonfigurowany skrót, ale nie wybiera materiału za Ciebie.</p>
-                <p>Jeśli <strong>Udostępnianie</strong> lub <strong>Zoom Auto</strong> nie reagują, sprawdź, czy kombinacja jest taka sama w obu aplikacjach i czy w Zoomie włączono ją jako skrót globalny.</p>
+                <p>Jeśli <strong>Udostępnianie</strong> lub <strong>Zoom Automatycznie</strong> nie reagują, sprawdź, czy kombinacja jest taka sama w obu aplikacjach i czy w Zoomie włączono ją jako skrót globalny.</p>
             </div></details><details class="trial-detail"><summary>Automatyzacja multimediów</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Automatyczne uruchamianie</strong>: gdy przycisk <strong>Zoom Auto</strong> jest aktywny w oknie Media, rozpoczyna udostępnianie wraz z uruchomieniem materiału.</li>
+                        <li><strong>Automatyczne udostępnianie</strong>: gdy przycisk <strong>Zoom Automatycznie</strong> jest aktywny w oknie Media, rozpoczyna udostępnianie wraz z uruchomieniem materiału jednego z typów wybranych do automatyzacji.</li>
                         <li><strong>Zatrzymaj udostępnianie po zamknięciu multimediów</strong>: kończy udostępnianie Zoom po zamknięciu lub zakończeniu materiału, ale tylko wtedy, gdy udostępnianie rozpoczął JW Time.</li>
-                        <li><strong>Początkowa przerwa</strong>: po rozpoczęciu udostępniania przygotowuje materiał w stanie wstrzymania.</li>
-                        <li><strong>Przywróć aktywne okno</strong>: ponownie uaktywnia okno Media po działaniu w Zoomie, aby można było nadal używać klawiatury w JW Time.</li>
+                        <li><strong>Koordynacja uruchamiania</strong>: JW Time koordynuje działanie multimediów i Zooma, aby uruchomić treść, gdy udostępnianie będzie gotowe.</li>
+                        <li><strong>Typy multimediów</strong>: gdy automatyzacja jest aktywna, wybierz typy treści, do których ma być stosowana: Wideo, Obrazy, PDF i URL / strony WWW.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Korzystanie podczas zebrań przez wideokonferencję</summary><div class="trial-detail-body">
@@ -1484,7 +1484,7 @@
                 </ul>
             </div></details><details class="trial-detail"><summary>Tryb półautomatyczny i skróty</summary><div class="trial-detail-body">
                     <p>Tryb półautomatyczny wymaga potwierdzenia dla obrazów i PDF-ów; filmy i witryny korzystają ze zmiany automatycznej. Opcjonalne skróty w oknie Media to <strong>Ctrl+Alt+O</strong> dla panelu, <strong>Ctrl+Alt+A</strong> dla automatyzacji i <strong>Ctrl+Alt+N</strong> dla sceny domyślnej.</p>
-                    <p>Dźwiękiem, nagrywaniem i kamerą wirtualną nadal zarządzają OBS i Zoom. JW Time nie uruchamia kamery wirtualnej. Integracja zastępuje Zoom Auto bez usuwania jego ustawień.</p>
+                    <p>Dźwiękiem, nagrywaniem i kamerą wirtualną nadal zarządzają OBS i Zoom. JW Time nie uruchamia kamery wirtualnej. Integracja zastępuje Zoom Automatycznie bez usuwania jego ustawień.</p>
                     <p>Port i hasło OBS pozostają na tym komputerze, chronione przez konto Windows; nie są eksportowane razem ze zborem. Codzienną obsługę opisano w <a href="#media-obs">panelu OBS okna Media</a>.</p>
                 </div></details></div>
             </div>

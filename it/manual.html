@@ -1087,7 +1087,7 @@
             <details class="trial-detail" id="messaggio-mirror"><summary>6.4 · Anteprima dei messaggi sul Contatempo</summary><div class="trial-detail-body">
 
                 <p>
-                    Quando invii un messaggio allo Schermo Contatempo visualizzato su un monitor diverso da quello principale, compare una
+                    Quando invii un messaggio allo Schermo Contatempo visualizzato su un monitor diverso da quello della finestra principale, compare una
                     miniatura flottante, ridimensionabile e spostabile, che riproduce ciò che vede l'oratore. I messaggi destinati allo
                     Schermo Pubblico non aprono questa miniatura, perché il risultato è già visibile direttamente sul relativo schermo.
                 </p>
@@ -1114,7 +1114,7 @@
 
                 <ul class="trial-list">
                     <li><strong>In attesa</strong>: il pallino rimane nero; il testo nel pannello indica se la registrazione manuale è ferma o quella automatica è in attesa.</li>
-                    <li><strong>Registrazione in corso</strong>: il pallino diventa rosso lampeggiante e il pannello mostra "Registrazione in corso" con titolo e timer della parte.</li>
+                    <li><strong>Registrazione in corso</strong>: il pallino diventa rosso lampeggiante e il pannello mostra "Registrazione manuale in corso" oppure "Registrazione automatica in corso" con titolo e timer della parte.</li>
                     <li><strong>Pausa</strong>: il pallino passa all’arancione; la registrazione è sospesa e può essere ripresa.</li>
                     <li><strong>Conversione MP3</strong>: il pallino diventa blu e il comando di registrazione dentro il pannello REC resta disattivato fino al termine della conversione.</li>
                 </ul>
@@ -1242,7 +1242,7 @@
                     <figure class="trial-figure" style="--figure-width:440px"><a href="../images/manual/it/monitor-web-presentatore-v4-5.png" target="_blank" rel="noopener" aria-label="Ingrandisci: Telecomando del Presentatore su telefono con controllo autorizzato"><img src="../images/manual/it/monitor-web-presentatore-v4-5.png" alt="Telecomando del Presentatore su telefono con controllo autorizzato" loading="lazy" width="380" height="822"></a><figcaption>Telecomando del Presentatore su telefono con controllo autorizzato</figcaption></figure>
                 </div>
                 <figure class="trial-figure" style="--figure-width:660px"><a href="../images/manual/it/presentatore-ordine-v4-5.png" target="_blank" rel="noopener" aria-label="Ingrandisci: Finestra Ordine sul PC: sequenza dei media assegnati"><img src="../images/manual/it/presentatore-ordine-v4-5.png" alt="Finestra Ordine sul PC: sequenza dei media assegnati" loading="lazy" width="660" height="426"></a><figcaption>Finestra Ordine sul PC: sequenza dei media assegnati</figcaption></figure>
-                <p>È attivo un solo Presentatore alla volta; il Controller può rimanere collegato. La regia può modificare l’assegnazione, rifiutare una richiesta o premere <strong>Revoca controllo</strong>. Il dispositivo segnala quando il controllo non è più disponibile; lo Stop del media richiede conferma.</p>
+                <p>È attivo un solo Presentatore alla volta; il Controller può rimanere collegato. La regia può modificare l’assegnazione, rifiutare una richiesta o premere <strong>Revoca controllo</strong>. Il dispositivo segnala quando il controllo non è più disponibile.</p>
             </div></details>
             <details class="trial-detail" id="monitor-web-preferenze"><summary>8.5 · Aspetto, visualizzazione e condivisione</summary><div class="trial-detail-body">
 
@@ -1451,7 +1451,7 @@
                     </div></details><details class="trial-detail"><summary>Protezione puntatore</summary><div class="trial-detail-body">
                     <ul class="trial-list">
                         <li><strong>Protezione puntatore</strong>: impedisce al mouse di entrare nello Schermo Pubblico e nello Schermo Contatempo mentre sono visibili a schermo intero. La protezione agisce solo quando queste finestre sono a schermo intero.</li>
-                        <li><strong>Ctrl+Alt+Shift+M</strong>: sospende temporaneamente la protezione; premi di nuovo la scorciatoia per riattivarla. JW Time mostra per alcuni secondi lo stato nella finestra principale.</li>
+                        <li><strong>Ctrl+Alt+Shift+M</strong>: sospende temporaneamente la protezione; premi di nuovo la scorciatoia per riattivarla. JW Time mostra per alcuni secondi lo stato sul monitor della finestra principale.</li>
                     </ul>
                 </div></details></div>
             </div>
@@ -1515,9 +1515,9 @@
 
                 <div><details class="trial-detail"><summary>Zoom</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Controlli Zoom</strong>: mostra nella finestra Media i tasti dedicati a Zoom.</li>
-                        <li><strong>Condivisione Zoom</strong>: abilita il tasto che invia a Zoom la scorciatoia di condivisione.</li>
-                        <li><strong>Mostra Zoom al pubblico</strong>: abilita il tasto che nasconde temporaneamente lo Schermo Pubblico di JW Time per mostrare gli oratori o la finestra di Zoom già posizionata sotto, sul monitor della sala.</li>
+                        <li><strong>Controlli Zoom nella finestra Media</strong>: mostra nella finestra Media i tasti dedicati a Zoom.</li>
+                        <li><strong>Pulsante condivisione</strong>: abilita il tasto che invia a Zoom la scorciatoia di condivisione.</li>
+                        <li><strong>Pulsante visualizza Zoom</strong>: abilita il tasto che nasconde temporaneamente lo Schermo Pubblico di JW Time per mostrare gli oratori o la finestra di Zoom già posizionata sotto, sul monitor della sala.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Se la condivisione non risponde</summary><div class="trial-detail-body">
@@ -1525,10 +1525,10 @@
                 <p>Se <strong>Condivisione</strong> o <strong>Zoom Auto</strong> non rispondono, controlla che la combinazione sia identica nelle due app e che in Zoom sia abilitata come scorciatoia globale.</p>
             </div></details><details class="trial-detail"><summary>Automazione media</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Avvio automatico</strong>: quando il tasto <strong>Zoom Auto</strong> è attivo nella finestra Media, avvia la condivisione quando parte un media.</li>
+                        <li><strong>Condivisione automatica</strong>: quando il tasto <strong>Zoom Auto</strong> è attivo nella finestra Media, avvia la condivisione quando parte un media di uno dei tipi selezionati per l’automazione.</li>
                         <li><strong>Interrompi alla chiusura del media</strong>: chiude la condivisione Zoom quando il media viene chiuso o termina, solo se la condivisione era stata avviata da JW Time.</li>
-                        <li><strong>Pausa iniziale</strong>: prepara il media in pausa dopo l'avvio della condivisione.</li>
-                        <li><strong>Ripristino focus</strong>: rende di nuovo attiva la finestra Media dopo l’azione su Zoom, così puoi continuare a usare la tastiera in JW Time.</li>
+                        <li><strong>Coordinamento dell’avvio</strong>: JW Time coordina media e Zoom per avviare il contenuto quando la condivisione è pronta.</li>
+                        <li><strong>Tipi di media</strong>: quando l’automazione è attiva, scegli a quali contenuti applicarla: Video, Immagini, PDF e URL / web.</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>Uso con adunanze in videoconferenza</summary><div class="trial-detail-body">

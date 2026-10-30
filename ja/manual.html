@@ -1028,7 +1028,7 @@
             <details class="trial-detail" id="messaggio-mirror"><summary>6.4 · タイムカウンターのメッセージのプレビュー</summary><div class="trial-detail-body">
 
                 <p>
-                    メインモニターとは別のモニターに表示されたタイムカウンター画面へメッセージを送ると、話し手が見ているものを再現する小さなフローティングプレビューが現れます。移動やサイズ変更ができます。会場表示画面へのメッセージでは、その画面で直接確認できるため、このプレビューは開きません。
+                    メインウィンドウがあるモニターとは別のモニターに表示されたタイムカウンター画面へメッセージを送ると、話し手が見ているものを再現する小さなフローティングプレビューが現れます。移動やサイズ変更ができます。会場表示画面へのメッセージでは、その画面で直接確認できるため、このプレビューは開きません。
                 </p>
                 <p>
                     このメッセージのプレビューは、タイムカウンター画面の「<strong>メディアプレビュー付きデジタル</strong>」レイアウトに組み込まれたメディアのプレビューとは別です。
@@ -1050,7 +1050,7 @@
 
                 <ul class="trial-list">
                     <li><strong>待機中</strong>：丸印は黒のままです。パネルのテキストで、手動録音が停止しているのか、自動録音が待機しているのかを確認できます。</li>
-                    <li><strong>録音中</strong>: 丸印は赤く点滅し、パネルには部分のタイトルとタイマーとともに「録音中」と表示されます。</li>
+                    <li><strong>録音中</strong>: 丸印は赤く点滅し、パネルには部分のタイトルとタイマーとともに「手動録音中」または「自動録音中」と表示されます。</li>
                     <li><strong>一時停止</strong>: 丸印はオレンジ色になります。録音は停止され、再開できます。</li>
                     <li><strong>MP3変換</strong>：丸印が青くなり、変換が終わるまで録音パネル内の録音ボタンは無効になります。</li>
                 </ul>
@@ -1177,7 +1177,7 @@
                     <figure class="trial-figure" style="--figure-width:440px"><a href="../images/manual/ja/monitor-web-presentatore-v4-5.png" target="_blank" rel="noopener" aria-label="拡大：操作が許可された、スマートフォン上の発表者のリモコン"><img src="../images/manual/ja/monitor-web-presentatore-v4-5.png" alt="操作が許可された、スマートフォン上の発表者のリモコン" loading="lazy" width="390" height="844"></a><figcaption>操作が許可された、スマートフォン上の発表者のリモコン</figcaption></figure>
                 </div>
                 <figure class="trial-figure" style="--figure-width:660px"><a href="../images/manual/ja/presentatore-ordine-v4-5.png" target="_blank" rel="noopener" aria-label="拡大：PCの「順序」ウィンドウ：割り当てたメディアの順序"><img src="../images/manual/ja/presentatore-ordine-v4-5.png" alt="PCの「順序」ウィンドウ：割り当てたメディアの順序" loading="lazy" width="660" height="429"></a><figcaption>PCの「順序」ウィンドウ：割り当てたメディアの順序</figcaption></figure>
-                <p>同時に操作できる発表者は1人です。コントローラーは接続したままで構いません。会場の操作担当者は割り当てを変更したり、リクエストを拒否したり、「<strong>操作権限を取り消す</strong>」を押したりできます。操作できなくなるとデバイスに通知されます。メディアを停止する時は確認が求められます。</p>
+                <p>同時に操作できる発表者は1人です。コントローラーは接続したままで構いません。会場の操作担当者は割り当てを変更したり、リクエストを拒否したり、「<strong>操作権限を取り消す</strong>」を押したりできます。操作できなくなるとデバイスに通知されます。</p>
             </div></details>
             <details class="trial-detail" id="monitor-web-preferenze"><summary>8.5 · 外観、表示、共有</summary><div class="trial-detail-body">
 
@@ -1377,7 +1377,7 @@
                     </div></details><details class="trial-detail"><summary>ポインター保護</summary><div class="trial-detail-body">
                     <ul class="trial-list">
                         <li><strong>ポインター保護</strong>：会場表示画面とタイムカウンター画面が全画面表示されている間、マウスがその画面に入るのを防ぎます。保護は、これらのウィンドウが全画面の時だけ働きます。</li>
-                        <li><strong>Ctrl+Alt+Shift+M</strong>：保護を一時的に停止します。もう一度同じショートカットを押すと再び有効になります。JW Timeのメインウィンドウには、数秒間その状態が表示されます。</li>
+                        <li><strong>Ctrl+Alt+Shift+M</strong>：保護を一時的に停止します。もう一度同じショートカットを押すと再び有効になります。JW Timeはメインウィンドウがあるモニターに、数秒間その状態を表示します。</li>
                     </ul>
                 </div></details></div>
             </div>
@@ -1438,9 +1438,9 @@
 
                 <div><details class="trial-detail"><summary>Zoom</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>Zoom操作</strong>：メディアウィンドウにZoom専用のボタンを表示します。</li>
-                        <li><strong>Zoom共有</strong>：Zoomに共有のショートカットを送るボタンを有効にします。</li>
-                        <li><strong>Zoomを会場に表示</strong>：JW Timeの会場表示画面を一時的に隠し、その下の会場モニターにあらかじめ配置した話し手やZoomのウィンドウを表示するボタンを有効にします。</li>
+                        <li><strong>メディアウィンドウのZoomコントロール</strong>：メディアウィンドウにZoom専用のボタンを表示します。</li>
+                        <li><strong>共有ボタン</strong>：Zoomに共有のショートカットを送るボタンを有効にします。</li>
+                        <li><strong>Zoom表示ボタン</strong>：会場のモニター上でJW Timeの会場表示画面を一時的に隠し、あらかじめその背後に配置しておいた話し手の映像やZoomのウィンドウを表示するボタンを有効にします。</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>共有が反応しない場合</summary><div class="trial-detail-body">
@@ -1448,10 +1448,10 @@
                 <p>「<strong>共有</strong>」や「<strong>Zoom自動</strong>」が反応しない場合、2つのアプリで同じキーの組み合わせになっているか、Zoomでグローバルショートカットとして有効になっているかを確認してください。</p>
             </div></details><details class="trial-detail"><summary>メディアの自動操作</summary><div class="trial-detail-body">
                     <ul class="trial-list">
-                        <li><strong>自動開始</strong>：メディアウィンドウで「<strong>Zoom自動</strong>」ボタンが有効な場合、メディアが始まると共有を開始します。</li>
+                        <li><strong>自動共有</strong>：メディアウィンドウで「<strong>Zoom自動</strong>」ボタンが有効な場合、自動化の対象に選択した種類のメディアが始まると共有を開始します。</li>
                         <li><strong>メディアを閉じた時に停止</strong>：メディアが閉じられた時や終了した時にZoomの共有を停止します。ただし、JW Timeが開始した共有だけが対象です。</li>
-                        <li><strong>開始時に一時停止</strong>：共有開始後、メディアを一時停止した状態で準備します。</li>
-                        <li><strong>フォーカスを戻す</strong>：Zoomへの操作後にメディアウィンドウを再びアクティブにし、JW Timeで引き続きキーボードを使えるようにします。</li>
+                        <li><strong>開始タイミングの調整</strong>：共有の準備が整った時にコンテンツを開始できるよう、JW TimeがメディアとZoomを連携させます。</li>
+                        <li><strong>メディアの種類</strong>：自動化が有効な場合、対象とするコンテンツの種類を選びます。動画、画像、PDF、URL / Webから選択できます。</li>
                     </ul>
 
                     </div></details><details class="trial-detail"><summary>ビデオ会議による集会での使用</summary><div class="trial-detail-body">
