@@ -5,4 +5,12 @@ screenshot-fixtures/v4.5/*
 !screenshot-fixtures/v4.5/legacy-current-captures.json
 !screenshot-fixtures/v4.5/prepare-media-assets.py
 !screenshot-fixtures/v4.5/media-source-blurred.png
+!screenshot-fixtures/v4.5/store/
+screenshot-fixtures/v4.5/store/**
+!screenshot-fixtures/v4.5/store/*/
+!screenshot-fixtures/v4.5/store/*/media-window-store-v4-5.png
+!screenshot-fixtures/v4.5/store/*/media-window-musica-store-v4-5.png
+!screenshot-fixtures/v4.5/store/*/impostazioni-obs-store-v4-5.png
+!screenshot-fixtures/v4.5/store/*/impostazioni-registrazioni-v4-5.png
+!screenshot-fixtures/v4.5/store/*/impostazioni-zoom-v4-5.png
 SITE_UPDATE_HANDOFF.md

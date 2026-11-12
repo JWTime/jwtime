@@ -1,5 +1,89 @@
 # Immagini del manuale italiano
 
+## Ricostruzione delle immagini approvate 4.5.0
+
+Il generatore Store legge le schermate correnti in `images/manual/` e le sorgenti
+specifiche in `screenshot-fixtures/v4.5/store/<lingua>/`. Per riprodurre le tavole
+partendo dai due repository Git, dalla cartella dell'app eseguire:
+
+```powershell
+.\.venv-pyside6\Scripts\python.exe -B tools/create_store_page_preview.py --language all --pages 2,4,5,7,10
+.\.venv-pyside6\Scripts\python.exe -B tools/create_store_page_preview.py --language de,hu,pl --pages 8
+.\.venv-pyside6\Scripts\python.exe -B tools/create_store_page_preview.py --language de,en,fr,hu,it,ja,pl,tl --pages 9
+```
+
+Il comando scrive in `img` e verifica prima tutte le sorgenti. La pagina 2 usa cinque righe e
+un dettaglio Musica separato. Le pagine 7 e 10 separano Impostazioni, REC e OBS.
+Le sorgenti Store sono catture dei widget reali, senza i numeri del manuale.
+
+Per rifare una cattura PySide6 a partire dalla fixture versionata, usare un run
+esterno del progetto. Ad esempio, il gruppo `media-compact` ricostruisce le
+panoramiche Store e il gruppo `music-inset` produce i relativi dettagli Musica.
+
+```powershell
+$py = '.\.venv-pyside6\Scripts\python.exe'
+$env:JW_TIME_TEST_RUN_ID = [guid]::NewGuid().ToString('N').Substring(0, 16)
+$env:QT_SCREEN_SCALE_FACTORS = '1.5'
+$env:QT_FONT_DPI = '96'
+$env:PYTHONUTF8 = '1'
+$run = & $py -B scripts/test_workspace.py run
+& $py -B -m tools.website_screenshots.approved_recipes media-compact
+& $py -B scripts/run_website_screenshots.py --version v4.5 --manifest (Join-Path $run 'media-compact.json') --languages all --offscreen --no-user-data --no-seed-cache --text-audit --output-root (Join-Path $run 'media-compact') --report-root (Join-Path $run 'reports/media-compact')
+```
+
+Sostituire `media-compact` con `music-inset`, `media-full`, `settings`,
+`settings-extra`, `settings-wide`, `editor-details` o `strips` per gli altri
+gruppi. `settings-wide` è la variante verificata in tedesco. Il gruppo
+`media-full` produce panoramica numerata e dettaglio Musica per il manuale.
+Gli altri gruppi mantengono le geometrie e il DPR verificati nel lotto. La
+sfocatura Media usa una sorgente storica verificata per hash.
+Per riprodurre il ritaglio Trasformazioni TL dalla schermata completa verificata,
+eseguire `python -m tools.website_screenshots.approved_recipes --crop-tagalog-transform`.
+
+Dopo il confronto visivo, per aggiungere o rigenerare le sorgenti Store di una
+lingua copiare in `screenshot-fixtures/v4.5/store/<lingua>/` i PNG
+`media-window-store-v4-5.png` da `media-compact`,
+`media-window-musica-store-v4-5.png` da `music-inset` e
+`impostazioni-obs-store-v4-5.png` da `settings` (`settings-wide` per DE).
+Il comando Store e il wizard lingue controllano queste sorgenti prima di
+generare le tavole. `settings_recording` e `settings_zoom` forniscono eventuali
+varianti dedicate nello stesso percorso quando il raster del manuale è diverso
+da quello approvato per lo Store.
+
+Per Monitor Web usare `python -m tools.website_screenshots.capture_approved_web
+<node.exe> <lingue>` nello stesso run, con Playwright disponibile in `NODE_PATH`
+ed Edge installato. Il programma apre il server dimostrativo su loopback,
+cattura in Edge headless e chiude il proprio server. Per il lotto aggiornato
+si usano soltanto Controllo, Presentatore e Assegnazione. Prima di sostituire
+un PNG, confrontare il risultato e aggiornare le dimensioni nei soli HTML
+correnti. Per le immagini condivise con il confronto italiano, preservare il
+file originario e aggiornare il riferimento corrente al PNG revisionato.
+
+### Dettagli del manuale rivisti dopo il lotto principale
+
+Nello stesso run esterno, con DPR 1,5, DPI logici 96 e i dati offline, generare
+le ricette e i ritagli verificati con questi comandi:
+
+```powershell
+& $py -B -m tools.website_screenshots.manual_residuals manifests
+& $py -B -m tools.website_screenshots.manual_residuals crops
+& $py -B scripts/run_website_screenshots.py --version v4.5 --manifest (Join-Path $run 'manual-residuals.json') --languages de,fr,hu,ja,pl --offscreen --no-user-data --no-seed-cache --text-audit --output-root (Join-Path $run 'manual-residuals') --report-root (Join-Path $run 'reports/manual-residuals')
+& $py -B scripts/run_website_screenshots.py --version v4.5 --manifest (Join-Path $run 'manual-editor-details.json') --languages fr,hu,ja,pl --offscreen --no-user-data --no-seed-cache --text-audit --output-root (Join-Path $run 'manual-editor-details') --report-root (Join-Path $run 'reports/manual-editor-details')
+```
+
+Usare le catture del primo avvio e della barra settimanale in DE, HU, JA e PL,
+lo sblocco in DE, FR, HU, JA e PL, e i due pannelli Messaggio in DE, HU e PL.
+Il manuale usa `primo-avvio-guidato-manuale-v4-5.png`. La tavola 9 usa il file
+`primo-avvio-guidato-v4-5.png`. Il gruppo `manual-editor-details` ricava la
+figura Layout dal riquadro Livelli e dai suoi quattro pulsanti.
+
+`manual-crops` contiene i ritagli Layout per EN, ES, PT_BR e TL, i dettagli
+Trasformazioni per JA e NL e il recupero delle impostazioni per DE, FR, HU, JA
+e PL. Per il recupero serve la cronologia Git del sito al commit indicato nella
+ricetta. Il ritaglio conserva per intero la modale e i pixel del QR dimostrativo.
+Per ogni sostituzione aggiornare le dimensioni del PNG dichiarate nel manuale
+corrente e verificare anche il collegamento di ingrandimento.
+
 ## Capitolo timer 4.5.0
 
 Ricetta corrente: `screenshot-fixtures/v4.5/manifest.json`, versionata insieme al sito. Produce diciannove immagini in `images/manual/it/`, con suffisso `-v4-5`. Il codice di acquisizione è nel repository dell’app: `scripts/run_website_screenshots.py`, `tools/website_screenshots/runner.py` e `tools/website_screenshots/timer_capture.py`.
@@ -41,7 +125,7 @@ Nella panoramica annotata disegnare prima tutte le otto cornici e poi gli otto
 marcatori numerati. In questo modo il bordo della barra Novità non attraversa
 i numeri 3 e 4. Posizioni, dimensioni e colori restano quelli della ricetta.
 
-## Revisione delle immagini Media e Schermo Pubblico
+## Ricetta storica italiana di ottobre e Schermo Pubblico
 
 Le cinque immagini `media-window-annotata-v4-5.png`, `media-window-musica-v4-5.png`,
 `schermo-pubblico-scrittura-logo-v4-5.png`, `schermo-pubblico-countdown-scrittura-v4-5.png`
@@ -52,7 +136,7 @@ si rigenerano dalla cartella dell'app con:
 .\.venv-pyside6\Scripts\python.exe -B website/screenshot-fixtures/v4.5/prepare-media-assets.py
 ```
 
-La finestra Media proviene dalla schermata reale fornita dall'utente, relativa al 19–25 ottobre 2026.
+La finestra Media di questa ricetta proviene dalla schermata reale fornita dall'utente, relativa al 19–25 ottobre 2026. Il manuale italiano corrente usa invece la panoramica di maggio descritta sopra. Il confronto italiano conserva la schermata di ottobre.
 La ricetta conserva solo il sorgente con le sei anteprime già sfocate, quindi applica i quattro riferimenti
 numerati con gli stessi colori del manuale e ritaglia il pannello musica. Per reimportare l'originale,
 passare il suo percorso come unico argomento: l'hash deve corrispondere a quello registrato nella ricetta.
@@ -154,9 +238,9 @@ Le lingue EN, ES, DE, NL, FR, PT_BR, HU, PL, TL e JA usano le stesse ricette con
 
 I 19 asset timer usano scala 1. Le cornici dei valori Fine prevista/Scostamento e Pause sono ricavate dalle metriche del pittore reale, per includere etichette lunghe e AM/PM. Cambiano soltanto cornici, marcatori e zone di sfocatura; i comandi non vengono ricostruiti. La versione italiana approvata conserva la propria ricetta.
 
-I 27 asset Impostazioni/funzioni e i cinque asset Media/Schermo Pubblico usano scala 1.5. Per le lingue estere la finestra Media viene acquisita dal widget reale con la settimana dimostrativa 18–24 maggio 2026, alla dimensione 812 × 2248, per mostrare anche l’ultimo cantico e il pannello musica. La schermata italiana resta quella del 19–25 ottobre fornita dall’utente. Il generatore individua le miniature dai widget e le sfoca; limita la sfocatura all’area effettivamente visibile per non coprire il pannello musica sovrapposto. I riferimenti 1–4 conservano i colori del manuale. Il segnaposto LOGO mantiene 84 × 84 pixel.
+Le immagini Impostazioni e Media del lotto approvato usano scala 1,5. Nelle undici lingue il gruppo `media-full` acquisisce la finestra reale per la settimana dimostrativa 18–24 maggio 2026 a 900 × 2310 px. Mostra l’ultimo cantico e il pannello Musica. Il generatore limita la sfocatura alle miniature visibili. I riferimenti 1–4 conservano i colori del manuale. Il segnaposto LOGO mantiene 84 × 84 pixel.
 
-Le didascalie, gli attributi alt e le etichette di ingrandimento devono indicare la settimana realmente illustrata: maggio nelle catture localizzate, ottobre nella schermata italiana conservata. La differenza dei dati dimostrativi è documentata nelle ricevute di revisione contestuale. Il pannello musica illustra la modalità post-adunanza, con il titolo tradotto già presente nell’app; non confonderlo con la modalità pre-adunanza.
+Le didascalie, gli attributi alt e le etichette di ingrandimento indicano la settimana illustrata. I manuali correnti mostrano maggio e il confronto italiano conserva ottobre. La figura italiana separata del pannello Musica illustra la modalità post-adunanza.
 
 I marcatori del timer seguono la geometria reale anche quando le etichette tradotte sono più lunghe: 3 si trova nello spazio tra fine prevista e scostamento, 4 accanto alla cornice delle pause. Il marcatore 2 resta nella colonna del titolo e non copre la durata. Sono modifiche alle annotazioni, non ai controlli dell’app.
 
@@ -165,7 +249,7 @@ Gli ID aggiunti sono `media_overview_450`, `media_music_450`, `public_yeartext_4
 Per il Monitor Web, avviare dal repository dell’app:
 
 ```powershell
-.\.venv-pyside6\Scripts\python.exe -X utf8 -B -m tools.website_screenshots.web_preview --language en --port 8768
+.\.venv-pyside6\Scripts\python.exe -X utf8 -B -m tools.website_screenshots.web_preview --language en --port 8768 --medium-preview
 ```
 
 In un secondo terminale, con Node e Playwright disponibili, eseguire `tools/website_screenshots/web_capture.cjs` passando URL locale, cartella immagini della lingua e percorso del rapporto esterno. Il percorso attraversa i controlli reali: accesso Controllo, vista Programma, vista affiancata, richiesta Presentatore e assegnazione, autorizzazione e condivisione QR. Produce cinque immagini; la selezione dei tre contenuti richiede 1100 × 1040 pixel, le altre viste desktop 1100 × 860 e quelle telefoniche 390 × 844. Arrestare il server dimostrativo prima di avviare un’altra lingua, così non restano richieste della precedente cattura.
