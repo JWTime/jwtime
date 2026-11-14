@@ -7,9 +7,8 @@ specifiche in `screenshot-fixtures/v4.5/store/<lingua>/`. Per riprodurre le tavo
 partendo dai due repository Git, dalla cartella dell'app eseguire:
 
 ```powershell
-.\.venv-pyside6\Scripts\python.exe -B tools/create_store_page_preview.py --language all --pages 2,4,5,7,10
+.\.venv-pyside6\Scripts\python.exe -B tools/create_store_page_preview.py --language all --pages 2,3,4,5,7,9,10
 .\.venv-pyside6\Scripts\python.exe -B tools/create_store_page_preview.py --language de,hu,pl --pages 8
-.\.venv-pyside6\Scripts\python.exe -B tools/create_store_page_preview.py --language de,en,fr,hu,it,ja,pl,tl --pages 9
 ```
 
 Il comando scrive in `img` e verifica prima tutte le sorgenti. La pagina 2 usa cinque righe e
@@ -33,10 +32,13 @@ $run = & $py -B scripts/test_workspace.py run
 
 Sostituire `media-compact` con `music-inset`, `media-full`, `settings`,
 `settings-extra`, `settings-wide`, `editor-details` o `strips` per gli altri
-gruppi. `settings-wide` è la variante verificata in tedesco. Il gruppo
+gruppi. `settings-manual-de` acquisisce le schede correnti del manuale tedesco
+con la barra laterale aggiornata, a 744 × 725 logici (OBS 744 × 920). Il gruppo
 `media-full` produce panoramica numerata e dettaglio Musica per il manuale.
 Gli altri gruppi mantengono le geometrie e il DPR verificati nel lotto. La
-sfocatura Media usa una sorgente storica verificata per hash.
+sfocatura Media usa una sorgente storica e tre miniature dei contenuti esatti,
+tutte verificate per hash. Provenienza e preparazione sono in
+[`media-previews/README.md`](screenshot-fixtures/v4.5/media-previews/README.md).
 Per riprodurre il ritaglio Trasformazioni TL dalla schermata completa verificata,
 eseguire `python -m tools.website_screenshots.approved_recipes --crop-tagalog-transform`.
 
@@ -44,7 +46,21 @@ Dopo il confronto visivo, per aggiungere o rigenerare le sorgenti Store di una
 lingua copiare in `screenshot-fixtures/v4.5/store/<lingua>/` i PNG
 `media-window-store-v4-5.png` da `media-compact`,
 `media-window-musica-store-v4-5.png` da `music-inset` e
-`impostazioni-obs-store-v4-5.png` da `settings` (`settings-wide` per DE).
+`impostazioni-obs-store-v4-5.png` da `store-settings`.
+
+Per uniformare la scala allo Store usare `store-editor` per la pagina 3,
+`store-wizard` per il primo avvio della pagina 9 e `store-settings` per le
+finestre delle pagine 5, 9 e 10. Questi gruppi fissano la geometria logica
+e verificano il DPR 1,5 durante la cattura. Per DE, FR, HU e PL installare
+l'editor completo nel percorso corrente `images/manual/<lingua>/`. Per JA e TL
+usare il nome `personalizzazione_schermo_contatempo_base-v4-5.png` e mantenere
+il raster `-v4.png` usato dalle ricette dei ritagli. Il generatore Store usa
+le stesse immagini complete del manuale. Installare il wizard dedicato
+`primo-avvio-guidato-v4-5.png` sotto `screenshot-fixtures/v4.5/store/<lingua>/`
+per DE, HU, JA e PL. Il wizard del manuale ha un asset separato.
+Le tavole DE usano anche le catture correnti delle Impostazioni del manuale.
+Confrontare sulla tavola i controlli, perché due PNG delle stesse dimensioni
+possono mostrare font e spaziature di grandezza diversa.
 Il comando Store e il wizard lingue controllano queste sorgenti prima di
 generare le tavole. `settings_recording` e `settings_zoom` forniscono eventuali
 varianti dedicate nello stesso percorso quando il raster del manuale è diverso
@@ -54,10 +70,11 @@ Per Monitor Web usare `python -m tools.website_screenshots.capture_approved_web
 <node.exe> <lingue>` nello stesso run, con Playwright disponibile in `NODE_PATH`
 ed Edge installato. Il programma apre il server dimostrativo su loopback,
 cattura in Edge headless e chiude il proprio server. Per il lotto aggiornato
-si usano soltanto Controllo, Presentatore e Assegnazione. Prima di sostituire
-un PNG, confrontare il risultato e aggiornare le dimensioni nei soli HTML
-correnti. Per le immagini condivise con il confronto italiano, preservare il
-file originario e aggiornare il riferimento corrente al PNG revisionato.
+si usano soltanto Controllo, Presentatore e Assegnazione. La ricetta genera
+anche un PDF dimostrativo di tre pagine nell'area del run e verifica che
+l'anteprima restituita dall'endpoint sia la prima. Il video usa la stessa
+miniatura e durata della finestra Media. Prima di sostituire un PNG,
+confrontare il risultato e controllare le dimensioni e i riferimenti.
 
 ### Dettagli del manuale rivisti dopo il lotto principale
 
