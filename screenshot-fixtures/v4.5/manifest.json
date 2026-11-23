@@ -3306,6 +3306,7 @@
       "id": "feature_browser",
       "widget": "documentation_feature",
       "feature": "browser",
+      "show_pointer_menu": true,
       "output": "browser-comandi-v4-5.png"
     },
     {
@@ -4303,6 +4304,71 @@
     }
   ],
   "manual_capture_recipes": [
+    {
+      "id": "event_visit", "widget": "documentation_feature", "feature": "special_event",
+      "output": "evento-visita-v4-5.png", "logical_width": 830, "capture_device_pixel_ratio": 1.5,
+      "event": {
+        "type": "circuit_overseer", "start_date": "2026-05-18",
+        "rows": [
+          {"program_type": "midweek", "day_of_week": 2, "hour": 20, "minute": 0, "offset_min": 5,
+           "final_hymn": 58, "visit_media": [
+             {"key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "asset": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.mp4", "title": "2026-05-20.mp4"}
+           ]},
+          {"program_type": "weekend", "day_of_week": 5, "hour": 18, "minute": 30, "offset_min": 5,
+           "final_hymn": 84, "visit_media": [
+             {"key": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "asset": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.pdf", "title": "2026-05-23.pdf"}
+           ]}
+        ]
+      }
+    },
+    {
+      "id": "event_memorial", "widget": "documentation_feature", "feature": "special_event",
+      "output": "evento-commemorazione-v4-5.png", "logical_width": 680, "capture_device_pixel_ratio": 1.5,
+      "event": {"type": "memorial", "date": "2026-04-02", "hour": 20, "minute": 0, "offset_min": 15}
+    },
+    {
+      "id": "event_assembly", "widget": "documentation_feature", "feature": "special_event",
+      "output": "evento-assemblea-v4-5.png", "logical_width": 860, "capture_device_pixel_ratio": 1.5,
+      "event": {
+        "type": "custom", "category": "assembly", "date": "2026-05-23",
+        "rows": [
+          {"id": "A", "date": "2026-05-23", "hour": 9, "minute": 30,
+           "custom_program": {"source_file_name": "2026-05-23-A.jwtimeplan", "rows": [{"title": "A", "duration": 600}]}},
+          {"id": "B", "date": "2026-05-23", "hour": 13, "minute": 30,
+           "custom_program": {"source_file_name": "2026-05-23-B.jwtimeplan", "rows": [{"title": "B", "duration": 600}]}}
+        ]
+      }
+    },
+    {
+      "id": "event_convention", "widget": "documentation_feature", "feature": "special_event",
+      "output": "evento-congresso-v4-5.png", "logical_width": 860, "capture_device_pixel_ratio": 1.5,
+      "event": {
+        "type": "custom", "category": "convention",
+        "rows": [
+          {"id": "A", "date": "2026-05-22", "hour": 9, "minute": 30,
+           "custom_program": {"source_file_name": "2026-05-22.jwtimeplan", "rows": [{"title": "A", "duration": 600}]}},
+          {"id": "B", "date": "2026-05-23", "hour": 9, "minute": 30,
+           "custom_program": {"source_file_name": "2026-05-23.jwtimeplan", "rows": [{"title": "B", "duration": 600}]}}
+        ]
+      }
+    },
+    {
+      "id": "event_override", "widget": "documentation_feature", "feature": "special_event",
+      "output": "evento-variazione-v4-5.png", "logical_width": 680, "capture_device_pixel_ratio": 1.5,
+      "event": {"type": "meeting_override", "rows": [
+        {"date": "2026-05-21", "program_type": "midweek", "hour": 20, "minute": 0, "offset_min": 5}
+      ]}
+    },
+    {
+      "id": "event_manual", "widget": "documentation_feature", "feature": "special_event",
+      "output": "evento-manuale-v4-5.png", "logical_width": 760, "capture_device_pixel_ratio": 1.5,
+      "event": {"type": "custom", "replaces": "none", "rows": [
+        {"date": "2026-05-24", "hour": 16, "minute": 0, "offset_min": 5,
+         "custom_program": {"source_file_name": "2026-05-24.jwtimeplan", "rows": [
+           {"title": "I", "duration": 600}, {"title": "II", "duration": 900}, {"title": "III", "duration": 300}
+         ]}}
+      ]}
+    },
     {
       "id": "contatempo_display",
       "widget": "contatempo",

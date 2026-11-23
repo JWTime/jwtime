@@ -30,6 +30,10 @@ $run = & $py -B scripts/test_workspace.py run
 & $py -B scripts/run_website_screenshots.py --version v4.5 --manifest (Join-Path $run 'media-compact.json') --languages all --offscreen --no-user-data --no-seed-cache --text-audit --output-root (Join-Path $run 'media-compact') --report-root (Join-Path $run 'reports/media-compact')
 ```
 
+Il gruppo `special-events` riproduce i sei pannelli della sezione 11.2. Usa gli stessi comandi
+con `special-events` al posto di `media-compact`. Sono finestre dell’app con esempi
+fissi e un profilo isolato. I PNG definitivi vanno in `images/manual/<lingua>/`.
+
 Sostituire `media-compact` con `music-inset`, `media-full`, `settings`,
 `settings-extra`, `settings-wide`, `editor-details` o `strips` per gli altri
 gruppi. `settings-manual-de` acquisisce le schede correnti del manuale tedesco
@@ -213,8 +217,9 @@ i due tentativi precedenti e le cause corrette restano documentati nella ricevut
 
 `feature_browser` richiede il renderer nativo Windows: **non includerlo nei gruppi offscreen**.
 Concordare la disponibilità del desktop, usare il profilo isolato senza credenziali personali,
-selezionare solo questo ID e omettere `--offscreen`. Il file documenta i comandi reali del browser;
-non contiene pagine autenticate o credenziali. La cattura autorizzata del 23 ottobre è conclusa.
+selezionare solo questo ID e omettere `--offscreen`. La ricetta del manuale apre il menu
+Puntatore sulla barra di JW Stream. Acquisisce la barra e il menu nelle loro posizioni reali,
+con entrambe le opzioni leggibili. Il profilo dimostrativo parte dalla dimensione predefinita.
 
 ## Monitor Web e indice
 

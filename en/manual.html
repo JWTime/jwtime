@@ -765,11 +765,11 @@
 
                 <ol class="trial-list">
                     <li>In the Media window, press <strong>+</strong> in the desired section and choose <strong>Add website...</strong> Enter the site address or press “JW Stream” to fill in the official address https://stream.jw.org/home. Confirm, then open the site from the new card.</li>
-                    <li>In the browser window, prepare the page or JW Stream content. Use Back and Next to move through your browsing history, Refresh to reload the page, Home to return to the start page, and the zoom controls to adjust the view. In the “Pointer” menu, “Large” is the default size. If you choose “Normal”, the browser remembers your choice the next time you open it.</li>
+                    <li>In the browser window, prepare the page or JW Stream content. Use Back and Next to move through your browsing history, Refresh to reload the page, Home to return to the start page, and the zoom controls to adjust the view. To choose how the pointer looks on the projected page, open the “Pointer” menu at the top right. “Large” (the default) shows an arrow with a blue outline, making it easy to follow. Choose “Normal” for a smaller white arrow. The browser remembers your choice the next time you open it.</li>
                     <li>When the content is ready, press <strong>Show on Public Screen</strong>. Until this step, the page is in the operator's preview.</li>
                     <li>Use <strong>Stop</strong> to end the public presentation. The browser and its controls let you prepare the next content.</li>
                 </ol>
-                <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/en/browser-comandi-v4-5.png" target="_blank" rel="noopener" aria-label="Enlarge: Built-in browser controls with JW Stream in preview"><img src="../images/manual/en/browser-comandi-v4-5.png" alt="Built-in browser controls with JW Stream in preview" loading="lazy" width="1200" height="144"></a><figcaption>Built-in browser controls with JW Stream in preview</figcaption></figure>
+                <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/en/browser-comandi-v4-5.png?v=20261123-pointer" target="_blank" rel="noopener" aria-label="Enlarge: The Pointer menu on the browser toolbar, showing the Large and Normal options"><img src="../images/manual/en/browser-comandi-v4-5.png?v=20261123-pointer" alt="The Pointer menu on the browser toolbar, showing the Large and Normal options" loading="lazy" width="1200" height="144"></a><figcaption>The Pointer menu on the browser toolbar, showing the Large and Normal options</figcaption></figure>
                 <p>The browser requires WebView2 and an internet connection for online pages. If other HTTPS sites are disabled, click “Other HTTPS sites: open Media settings” and enable <strong>Allow external URLs</strong> in <a href="#impostazioni-media">Settings → Media</a>.</p>
                 <p>If the website requires sign-in, enter the credentials in the operator window before projecting it. The browsing session is private: read <a href="#browser-session-privacy">how browser data is handled</a>.</p>
             </div></details>
@@ -1335,16 +1335,41 @@
                 <div><details class="trial-detail"><summary>11.1 · Managing saved times</summary><div class="trial-detail-body">
                 <p>The table stores weekly appointments: each row contains the day, start time and countdown advance.</p>
                 <p>The <strong>−</strong> button deletes a time row you no longer need.</p>
-            </div></details><details class="trial-detail"><summary>11.2 · Special Events</summary><div class="trial-detail-body">
-                    <ul class="trial-list">
-                        <li><strong>Add Special Event</strong>: Create events such as the circuit overseer's visit, Memorial or manual events.</li>
-                        <li><strong>CO Visit</strong>: applies the rules and times set for the visit. Below the closing songs are two “Add media…” buttons, one for the midweek meeting and one for the weekend meeting. When you open a playlist with “Open playlist…” or add local files with “Add files…”, the new items are already checked. Uncheck the items you don’t need for that meeting, and use “Select all” if you want to check the whole list again. Save the selection first, then the event, and finally the settings. The selected items appear alongside that meeting’s regular media in the Media window.</li>
-                        <li><strong>Memorial</strong>- Record a special appointment with a specific date and time.</li>
-                        <li><strong>Edit / delete</strong>: the buttons on the right allow you to update or remove the event.</li>
-                        <li><strong>Manual events:</strong> you can choose whether an event replaces the meeting or is added to the week's programs and remains available from the <strong>Event</strong> button.</li>
-
-                    </ul>
-
+            </div></details><details class="trial-detail" id="eventi-speciali"><summary>11.2 · Special Events</summary><div class="trial-detail-body">
+                    <p>In Settings → Meetings, click “Add special event” and choose the type of event. The lead time determines how many minutes before the start the countdown begins.</p>
+                    <details class="trial-detail guide-subsection" id="evento-visita"><summary>Circuit overseer&#x27;s visit</summary><div class="trial-detail-body">
+                    <p>You can prepare for the visit weeks in advance. Choose the week on the calendar, then set the day, start time and lead time for each meeting. If you already know the closing song numbers, enter them in the fields for the two meetings.</p>
+                    <p>Below the closing songs are two “Add media…” buttons, one for the midweek meeting and one for the weekend meeting. When you open a playlist with “Open playlist…” or add local files with “Add files…”, the new items are already checked. Uncheck the items you don’t need for that meeting, and use “Select all” if you want to check the whole list again. Save the selection first, then the event, and finally the settings. The selected items appear alongside that meeting’s regular media in the Media window.</p>
+                    <p><a href="#programma-visita-sc">How the visit changes the meeting schedule</a></p>
+                    <figure class="trial-figure" style="--figure-width:664px"><a href="../images/manual/en/evento-visita-v4-5.png" target="_blank" rel="noopener" aria-label="Enlarge: Circuit overseer&#x27;s visit · Closing song · Media"><img src="../images/manual/en/evento-visita-v4-5.png" alt="Circuit overseer&#x27;s visit · Closing song · Media" loading="lazy" width="1185" height="794"></a></figure>
+                    </div></details>
+                    <details class="trial-detail guide-subsection" id="evento-commemorazione"><summary>Memorial</summary><div class="trial-detail-body">
+                    <p>Choose the date on the calendar, then set the start time and lead time. The dialog shows which program the Memorial will replace. For example, if you choose a Saturday, it will replace the weekend meeting program.</p>
+                    <p>If you know the opening and closing song numbers, select “Enter songs” and enter the numbers. You can also add the songs later from the Media window.</p>
+                    <figure class="trial-figure" style="--figure-width:538px"><a href="../images/manual/en/evento-commemorazione-v4-5.png" target="_blank" rel="noopener" aria-label="Enlarge: Memorial · Date · Enter songs"><img src="../images/manual/en/evento-commemorazione-v4-5.png" alt="Memorial · Date · Enter songs" loading="lazy" width="960" height="490"></a></figure>
+                    </div></details>
+                    <details class="trial-detail guide-subsection" id="evento-assemblea"><summary>Assembly</summary><div class="trial-detail-body">
+                    <p>Choose the assembly date. All sessions take place on that date, and the assembly replaces both meetings that week.</p>
+                    <p>To set up morning and afternoon sessions, click “Add session” for each one. Give the session a name, set its start time and lead time, choose its .jwtimeplan file and save the session. The program parts and any media in the file are copied into the event.</p>
+                    <figure class="trial-figure" style="--figure-width:689px"><a href="../images/manual/en/evento-assemblea-v4-5.png" target="_blank" rel="noopener" aria-label="Enlarge: Assembly · Date · Sessions"><img src="../images/manual/en/evento-assemblea-v4-5.png" alt="Assembly · Date · Sessions" loading="lazy" width="1230" height="608"></a></figure>
+                    </div></details>
+                    <details class="trial-detail guide-subsection" id="evento-congresso"><summary>Convention</summary><div class="trial-detail-body">
+                    <p>A convention replaces both meetings that week. Click “Add session” for each session and enter its name, date, start time and lead time. Choose the .jwtimeplan file containing the session schedule, then save the session.</p>
+                    <p>For example, the Friday morning and Saturday morning sessions can start at the same time but have different dates and schedules. JW Time works out the convention dates from the sessions. In the main window, open the menu beside the event name to choose a session.</p>
+                    <figure class="trial-figure" style="--figure-width:689px"><a href="../images/manual/en/evento-congresso-v4-5.png" target="_blank" rel="noopener" aria-label="Enlarge: Convention · Period · Sessions"><img src="../images/manual/en/evento-congresso-v4-5.png" alt="Convention · Period · Sessions" loading="lazy" width="1230" height="564"></a></figure>
+                    </div></details>
+                    <details class="trial-detail guide-subsection" id="evento-variazione"><summary>Meeting change</summary><div class="trial-detail-body">
+                    <p>Use this option to reschedule a meeting for one week. Choose the week and either the midweek or the weekend meeting. Then set the day, start time and lead time.</p>
+                    <p>For example, if Wednesday’s meeting will be held on Thursday, choose the midweek program and set the day to Thursday. You’ll see the official schedule of parts for that week, and the usual meeting time will apply again the following week.</p>
+                    <figure class="trial-figure" style="--figure-width:538px"><a href="../images/manual/en/evento-variazione-v4-5.png" target="_blank" rel="noopener" aria-label="Enlarge: Meeting change · Program · Day"><img src="../images/manual/en/evento-variazione-v4-5.png" alt="Meeting change · Program · Day" loading="lazy" width="960" height="460"></a></figure>
+                    </div></details>
+                    <details class="trial-detail guide-subsection" id="evento-manuale"><summary>Manual event</summary><div class="trial-detail-body">
+                    <p>Name the event, set the date, start time and lead time, then choose a .jwtimeplan file containing at least one part. The parts and any media in the file are copied into the event.</p>
+                    <p>Leave “Replaces the scheduled meeting” checked to use this schedule for the meeting shown in the dialog. For an additional event, clear the checkbox. You can then open it with the “Event” button and still use the regular meeting programs.</p>
+                    <p><a href="#programma-manuale">How to prepare and save a manual program</a></p>
+                    <figure class="trial-figure" style="--figure-width:605px"><a href="../images/manual/en/evento-manuale-v4-5.png" target="_blank" rel="noopener" aria-label="Enlarge: Manual event · Replaces the scheduled meeting · .jwtimeplan schedule"><img src="../images/manual/en/evento-manuale-v4-5.png" alt="Manual event · Replaces the scheduled meeting · .jwtimeplan schedule" loading="lazy" width="1080" height="648"></a></figure>
+                    </div></details>
+                    <p class="trial-note">When you’re finished, save the event, then save the settings. To edit or delete a saved event, use the buttons to the right of its name.</p>
                     </div></details><details class="trial-detail"><summary>11.3 · Adapt Time</summary><div class="trial-detail-body">
                     <ul class="trial-list">
                         <li><strong>Adaptive Congregation Bible Study</strong>- Automatically adjusts the Congregation Bible Study to help meet the end time.</li>
