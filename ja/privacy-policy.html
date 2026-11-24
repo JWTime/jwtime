@@ -6,29 +6,20 @@
     <meta name="description" content="JW Timeのプライバシーポリシー - ローカルデータ、接続、ユーザーによる管理">
     <title>プライバシーポリシー - JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
-    <header class="header">
+<body class="site-it">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Timeロゴ" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="サイト内のページ">
                 <a href="index.html">ホーム</a>
                 <a href="manual.html">マニュアル</a>
                 <a href="news.html">新機能</a>
                 <a href="faq.html">FAQ</a>
                 <a href="contacts.html">お問い合わせ</a>
-
-                                                                                                                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>日本語</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/privacy-policy.html" data-lang="it">Italiano</a>
+                <details class="site-language"><summary>日本語</summary>
+                    <div class="site-language-list">
                         <a href="../en/privacy-policy.html" data-lang="en">English</a>
                         <a href="../es/privacy-policy.html" data-lang="es">Español</a>
                         <a href="../de/privacy-policy.html" data-lang="de">Deutsch</a>
@@ -38,71 +29,78 @@
                         <a href="../hu/privacy-policy.html" data-lang="hu">Magyar</a>
                         <a href="../pl/privacy-policy.html" data-lang="pl">Polski</a>
                         <a href="../tl/privacy-policy.html" data-lang="tl">Filipino</a>
+                        <a href="../it/privacy-policy.html" data-lang="it">Italiano</a>
                     </div>
-                </div>
-
-<button id="theme-toggle" class="theme-toggle" aria-label="テーマを切り替え">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>メニュー</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="テーマを切り替える"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">サイト内のページ</h2><button class="site-button" type="button" data-close-drawer aria-label="メニューを閉じる">閉じる ×</button></div>
+    </dialog>
 
     <section class="hero">
         <div class="hero-content">
             <h1>プライバシーポリシー</h1>
-            <p>JW Timeがローカルデータ、接続、診断をどのように扱うか</p>
+            <p>JW Timeにおけるローカルデータ、接続、診断の取り扱い</p>
         </div>
     </section>
 
     <div class="container">
         <div class="content">
-            <p><strong>最終更新日: 2026年6月20日</strong></p>
+            <p><strong>最終更新日：2026年10月23日</strong></p>
         </div>
 
         <div class="content">
             <h2>1. はじめに</h2>
-            <p>JW Timeは独立した無料の非営利プロジェクトです。このポリシーでは、どのデータがローカルに保存されるか、どのインターネット接続が行われることがあるか、ユーザーがどのように管理できるかを説明します。</p>
-            <p>JW Timeは、個人データ、テレメトリ、使用状況レポート、クラッシュレポート、ログを開発者へ自動的に収集または送信しません。</p>
+            <p>JW Timeは、独立した無料の非営利プロジェクトです。このポリシーでは、PC内に保存するデータ、行う可能性のあるインターネット接続、利用者が管理できる項目を説明します。</p>
+            <p>JW Timeは、個人情報、テレメトリー、使用状況レポート、クラッシュレポート、ログを収集したり、自動で開発者に送信したりしません。</p>
         </div>
 
         <div class="content">
-            <h2>2. ローカルに保存されるデータ</h2>
-            <p>JW Timeは、アプリの設定、会衆プロフィール、プログラム、インポートしたファイル、メディアキャッシュ、プログラムキャッシュ、有効にした場合の録音、バックアップ、技術ログをコンピューターに保存することがあります。</p>
-            <p>これらのデータは、アプリを動作させ、設定を保持し、オフラインで作業し、ユーザーがローカルの問題を診断するのを助けるために使われます。</p>
+            <h2>2. PC内に保存するデータ</h2>
+            <p>バージョン4.5.0では、録音はPC内の一時フォルダーで作成され、選択した保存先に転送されます。転送に失敗した場合は、次の試行のために保持されます。オンライン同期されるフォルダーを選んだ場合、対応するサービスが利用者の設定に従ってファイルを同期することがあります。</p>
+            <p>JW Timeは、アプリの設定、会衆のプロファイル、プログラム、インポートしたファイル、メディアキャッシュ、プログラムキャッシュ、有効にした場合の録音、バックアップ、技術ログをPCに保存することがあります。</p>
+            <p>これらのデータは、アプリの動作、設定の保持、オフラインでの作業、PC内の問題の診断を支援するために使われます。</p>
         </div>
 
         <div class="content">
-            <h2>3. ユーザーが選んだ場合にのみデータを共有</h2>
-            <p>JW Timeは、個人データ、使用統計、テレメトリ、クラッシュレポート、ログ、接続テストの結果を開発者へ自動的に送信しません。</p>
-            <p>サポートを依頼する場合、ログ、スクリーンショット、診断結果を手動でコピーして送信するかどうかはユーザーが決められます。その場合、共有されたデータはサポートを提供する目的でのみ使われます。</p>
+            <h2>3. 利用者が選んだ場合のみデータを共有</h2>
+            <p>JW Timeは、個人情報、使用統計、テレメトリー、クラッシュレポート、ログ、接続テストの結果を、自動で開発者に送信しません。</p>
+            <p>サポートを依頼する場合、ログ、スクリーンショット、診断結果を手動でコピーして送信するかどうかは、ご自身で決められます。その場合、共有されたデータはサポートを提供するためだけに使われます。</p>
         </div>
 
         <div class="content">
             <h2>4. インターネット接続</h2>
-            <p>JW Timeは、プログラムや公開メディアをダウンロードまたは更新するための公式ソース、ドキュメント・お知らせ・サポートファイルのためのJW Timeサイトに接続することがあります。また、ネットワーク診断や一時的なリモートアクセスなど明示的な機能のためにのみ外部サービスへ接続することがあります。</p>
-            <p>これらの要求はコンテンツの取得や接続状態の確認のためのものです。開発者へ送信されるテレメトリではありません。</p>
+            <p>内蔵ブラウザーは、JW Streamを含む利用者が指定したサイトを開きます。プライベートプロファイルを使い、JW Timeの終了時と次回起動時に削除します。認証情報、履歴、入力データは次の起動に引き継がれません。同じセッション内では、一時的な入力候補が表示されることがあります。JW.orgのテーマの設定は記憶されます。</p>
+            <p>JW Timeは、公開されているプログラムやメディアのダウンロード・更新のために公式の取得元に、文書・お知らせ・サポートファイルのためにJW Timeのサイトに接続することがあります。外部サービスへの接続は、ネットワーク診断や一時的なリモートアクセスなど、明示的な機能のために限られます。</p>
+            <p>これらのリクエストは、コンテンツの取得や接続の確認を目的とします。開発者に送るテレメトリーではありません。</p>
         </div>
 
         <div class="content">
             <h2>5. ローカルWebサーバーとリモートアクセス</h2>
-            <p>JW TimeのWebサーバーを有効にすると、ローカルネットワーク上で監視と操作の機能を公開します。同じLAN上のデバイスは、部分のタイトル、残り時間、タイマーの状態などの運用データを見ることができます。</p>
-            <p>ユーザーが一時的なリモートアクセスを有効にした場合、接続を作成するために必要な外部サービスを通して通信が行われます。ユーザーは有効化と、PINや役割など利用可能な保護機能を管理できます。</p>
+            <p>4.5.0では、許可されたコントローラーがメディアのカタログやプレビューを見たり、再生の操作を送ったりできます。発表者は、会場の操作担当者が承認した後に割り当てられたコンテンツを見られます。入力した名前はリクエストの識別に使われます。会場の操作担当者は操作権限を取り消せます。</p>
+            <p>OBS連携は、同じPC上のOBSと通信します。接続用のポートとパスワードはPC内に保持され、Windowsアカウントで保護されます。会衆のエクスポートには含まれません。</p>
+            <p>JW TimeのWebサーバーを有効にすると、ローカルネットワーク上で表示・操作機能を提供します。同じLAN内のデバイスは、部分のタイトル、残り時間、タイマーの状態など、運用上の情報を見ることができます。</p>
+            <p>利用者が一時的なリモートアクセスを有効にすると、通信はリンクの作成に必要な外部サービスを経由します。有効・無効の切り替えと、PINや役割など利用可能な保護機能は、利用者が管理します。</p>
         </div>
 
         <div class="content">
             <h2>6. 保存と削除</h2>
-            <p>データはユーザーのコンピューター上に残ります。一部の一時ファイル、キャッシュ、古いパッケージは、アプリで想定されている場合に自動的に削除されます。その他のデータは、設定から、またはアプリのローカルフォルダーを削除することで手動で削除できます。</p>
-            <p>手動で追加したローカルファイルは、ユーザーが選んだ場所に残り、ユーザーの明示的な操作なしにJW Timeによって削除されることはありません。</p>
+            <p>上記の利用者が選んだ保存先や共有を除き、アプリのデータはPC内に保持されます。一部の一時ファイル、キャッシュ、古いパッケージは、アプリの仕様に従って自動で削除されます。それ以外は、設定から、またはアプリのローカルフォルダーを削除して、手動で消去できます。</p>
+            <p>手動で追加したローカルファイルは、利用者が選んだ場所に残ります。明示的な操作なしにJW Timeが削除することはありません。</p>
         </div>
 
         <div class="content">
-            <h2>7. ユーザーの権利</h2>
-            <p>JW Timeはユーザーのデータをリモートのアーカイブに保持しないため、アプリの設定、ローカルフォルダー、またはアプリをアンインストールしてローカルデータを削除する方法で、自分のデータをコンピューター上で直接管理、修正、削除できます。</p>
-            <p>コンテンツ、メディア、キャッシュについての実用的な詳細は、こちらの <a href="faq.html">FAQ</a>。</p>
-            <p>サポートが必要な場合は <a href="contacts.html">お問い合わせ</a>ください。</p>
+            <h2>7. 利用者の権利</h2>
+            <p>JW Timeは利用者データの遠隔保管庫を持たないため、データはご自身のPCで直接管理、修正、削除できます。アプリの設定、ローカルフォルダーから行うか、アプリをアンインストールしてローカルデータを削除してください。</p>
+            <p>コンテンツ、メディア、キャッシュの具体的な説明は、<a href="faq.html">よくある質問</a>もご覧ください。</p>
+            <p>サポートが必要な場合は、<a href="contacts.html">お問い合わせ</a>をご利用ください。</p>
         </div>
 
     </div>
@@ -111,14 +109,14 @@
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>集会の時間管理のための、独立した無料の非営利プロジェクトです。</p>
+                <p>集会の時間管理を支援する、独立した無料の非営利プロジェクトです。</p>
             </div>
 
             <div class="footer-section">
-                <h3>リソース</h3>
+                <h3>関連情報</h3>
                 <ul>
                     <li><a href="index.html">ホーム</a></li>
-                    <li><a href="manual.html">ユーザーマニュアル</a></li>
+                    <li><a href="manual.html">使用マニュアル</a></li>
                     <li><a href="news.html">新機能</a></li>
                     <li><a href="faq.html">FAQ</a></li>
                     <li><a href="contacts.html">お問い合わせ</a></li>
@@ -126,7 +124,7 @@
             </div>
 
             <div class="footer-section">
-                <h3>情報</h3>
+                <h3>このサイトについて</h3>
                 <ul>
                     <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
                 </ul>
@@ -134,10 +132,11 @@
         </div>
 
         <div class="footer-bottom">
-            <p>© 2025-2026 JW Time - ボランティアによって作成された、独立した無料の非営利プロジェクト</p>
+            <p>© 2025-2026 JW Time - ボランティアによる、独立した無料の非営利プロジェクト</p>
         </div>
     </footer>
 
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

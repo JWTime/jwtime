@@ -3,34 +3,24 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="JW Timeの新機能と更新 - アプリに追加された最新機能をご覧ください">
+    <meta name="description" content="JW Timeの新機能と更新情報 - アプリに加わった最新の機能をご紹介します">
     <title>新機能 - JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
+<body class="site-it">
     <!-- Header / Navigation -->
-    <header class="header">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Timeロゴ" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="サイト内のページ">
                 <a href="index.html">ホーム</a>
                 <a href="manual.html">マニュアル</a>
-                <a href="news.html" class="active">新機能</a>
+                <a href="news.html" aria-current="page">新機能</a>
                 <a href="faq.html">FAQ</a>
                 <a href="contacts.html">お問い合わせ</a>
-
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>日本語</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/news.html" data-lang="it">Italiano</a>
+                <details class="site-language"><summary>日本語</summary>
+                    <div class="site-language-list">
                         <a href="../en/news.html" data-lang="en">English</a>
                         <a href="../es/news.html" data-lang="es">Español</a>
                         <a href="../de/news.html" data-lang="de">Deutsch</a>
@@ -40,32 +30,59 @@
                         <a href="../hu/news.html" data-lang="hu">Magyar</a>
                         <a href="../pl/news.html" data-lang="pl">Polski</a>
                         <a href="../tl/news.html" data-lang="tl">Filipino</a>
+                        <a href="../it/news.html" data-lang="it">Italiano</a>
                     </div>
-                </div>
-<!-- Theme Toggle -->
-                <button id="theme-toggle" class="theme-toggle" aria-label="テーマを切り替え">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>メニュー</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="テーマを切り替える"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">サイト内のページ</h2><button class="site-button" type="button" data-close-drawer aria-label="メニューを閉じる">閉じる ×</button></div>
+    </dialog>
 
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
             <h1>新機能</h1>
-            <p>JW Timeの最新機能と改善点をご覧ください</p>
+            <p>JW Timeの最新機能と改善点をご紹介します</p>
         </div>
     </section>
 
     <!-- Main Content -->
     <div class="container">
 
-        <!-- 4.2シリーズ -->
+        <!-- Presentazione italiana delle novità 4.5.0. -->
+        <article class="news-item" id="versione-4-5-0">
+            <div class="news-header"><h2 class="news-version">JW Time 4.5.0</h2></div>
+            <div class="news-content">
+                <p>4.2.2以降に開発された新機能を、1つの更新にまとめました。カスタマイズ可能なタイマー、ウェブモニターからのメディア操作、発表者モード、OBS連携など、集会の準備と進行の確認に役立つ新しい機能が加わりました。</p>
+
+                <div class="news-cards-grid">
+                    <div class="news-card"><h3>タイマーのインターフェースとカスタマイズ <span class="feature-badge improved">改善</span></h3><p>プログラムの表示を改善しました。カスタマイズの選択肢が増え、カウントアップとカウントダウンを選べるようになりました。</p><p><a href="manual.html#manipolazione-timer">詳しくはマニュアルへ →</a></p></div>
+                    <div class="news-card"><h3>ウェブモニターの新機能 <span class="feature-badge new">新規</span></h3><p>スマートフォンやタブレットからの操作を改善し、ブラウザーから直接メディアを管理できるようにしました。発表者モードも導入しました。話し手は、会場のPCでJW Timeを操作する担当者から割り当てられたコンテンツを操作できます。</p><p><a href="manual.html#monitor-web-media">詳しくはマニュアルへ →</a></p></div>
+                    <div class="news-card"><h3>OBSとの連携 <span class="feature-badge new">新規</span></h3><p>表示するメディアに合わせて、OBSのシーンを自動または手動で切り替えられます。</p><p><a href="manual.html#impostazioni-obs">詳しくはマニュアルへ →</a></p></div>
+                    <div class="news-card"><h3>JWのコンテンツ用に400を超える言語 <span class="feature-badge new">新規</span></h3><p>プログラム、メディア、歌、年句の言語を400を超える言語から選べます。検索、最近使った言語、お気に入りも利用できます。</p><p><a href="manual.html#lingue-contenuti">詳しくはマニュアルへ →</a></p></div>
+                    <div class="news-card"><h3>内蔵ブラウザーとJW Stream <span class="feature-badge improved">改善</span></h3><p>内蔵ブラウザーを刷新し、ウェブサイトの動画やJW Streamとの互換性を改善しました。会場表示画面での表示も改善しました。</p><p><a href="manual.html#browser-integrato">詳しくはマニュアルへ →</a></p></div>
+                    <div class="news-card"><h3>録音の保存 <span class="feature-badge improved">改善</span></h3><p>Google Driveなど、オンラインで同期するフォルダーへの保存に関する問題を修正しました。録音はPC上で作成され、終了後に選択したフォルダーへ転送されます。転送に失敗した場合は録音を保持し、自動的に転送を再試行します。</p><p><a href="manual.html#registrazioni-in-attesa">詳しくはマニュアルへ →</a></p></div>
+                    <div class="news-card"><h3>集会の記録 <span class="feature-badge new">新規</span></h3><p>集会が終わったら、各時刻を確認し、時刻の一覧をPDFで開いたり、時刻をコピーしたりできます。ウェブモニターからは、プログラムの時間の一覧をコピーまたは印刷することもできます。</p><p><a href="manual.html#resoconto-adunanza">詳しくはマニュアルへ →</a></p></div>
+                    <div class="news-card"><h3>メディアと切り替え <span class="feature-badge improved">改善</span></h3><p>コンテンツ間の切り替えをより滑らかにし、メディアの管理、取り込み、再生、ダウンロードに関する問題を修正しました。</p><p><a href="manual.html#media-importazione">詳しくはマニュアルへ →</a></p></div>
+                    <div class="news-card"><h3>信頼性の向上と不具合の修正 <span class="feature-badge improved">改善</span></h3><p>アプリ全体の信頼性を高め、インターフェース、保存、集会の復元に関するさまざまな問題を修正しました。アプリの翻訳も改善しました。</p><p><a href="manual.html#ripristino-adunanza">詳しくはマニュアルへ →</a></p></div>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:var(--spacing-lg); align-items:flex-start; margin-top:var(--spacing-xl);">
+                    <figure style="flex:1 1 300px; margin:0;"><img src="../images/manual/ja/timer-panoramica-v4-5.png" alt="4.5.0の新しいタイマーインターフェース" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                    <figure style="flex:1 1 420px; margin:0;"><img src="../images/manual/ja/monitor-web-controllo-v4-5.png" alt="4.5.0のウェブモニターで横に並んだプログラムとメディア管理" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                </div>
+            </div>
+        </article>
+
+        <!-- Serie 4.2 -->
         <article class="news-item">
-            <div class="news-header"><h2 class="news-version">Microsoft Storeで公開中の最新バージョン：4.2.2</h2></div>
+            <div class="news-header"><h2 class="news-version">JW Time 4.2.2</h2></div>
             <div class="news-content">
                 <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">JW Time 4.2シリーズでは、タイムカウンター画面のメディアプレビュー、会場表示画面のメッセージ、設定の保護が追加されました。</p>
                 <h3 style="margin-bottom: var(--spacing-lg);">バージョン 4.2.2 の変更点</h3>
@@ -93,7 +110,7 @@
                     <div class="news-card">
                         <h3>タイムカウンター画面のメディアプレビュー <span class="feature-badge new">新機能：</span></h3>
                         <p>会場表示画面に表示される画像、動画、PDF、ウェブサイトをタイムカウンター画面にも表示できます。</p>
-                        <p>この機能は任意です。<strong>メディアプレビュー付きデジタル</strong>レイアウトを選ぶか、タイムカウンター画面エディターで新しい<strong>メディア</strong>シーンを設定します。</p>
+                        <p>この機能は任意です。<strong>デジタル＋素材プレビュー</strong>レイアウトを選ぶか、タイムカウンター画面エディターで新しい<strong>メディア</strong>シーンを設定します。</p>
                     </div>
                     <div class="news-card">
                         <h3>会場表示画面のメッセージ <span class="feature-badge new">新機能：</span></h3>
@@ -133,10 +150,10 @@
                     <div class="news-card">
                         <h3>バージョン 4.1.3 の変更点 <span class="feature-badge improved">改善</span></h3>
                         <ul>
-                            <li><strong>集会の復元:</strong> 集会中にコンピューターまたはJW Timeが再起動しても、中断したところから再開できます。特別イベントにも対応しています。</li>
-                            <li><strong>手動イベント:</strong> イベントを集会と置き換えるか、週のプログラムに追加するかを選べます。追加したイベントは「<strong>イベント</strong>」ボタンから選べます。</li>
-                            <li><strong>Zoom共有:</strong> メディアの共有がより簡単で安定しました。水色の枠とモニター番号も、より速く消えるようになりました。</li>
-                            <li><strong>時刻と手動プログラム:</strong> 時刻の入力と進行表の保存が簡単になりました。変更したタイトルが保存され、メディアを含めるかどうかも分かりやすくなりました。</li>
+                            <li><strong>集会の復元:</strong>集会中にコンピューターまたはJW Timeが再起動しても、中断したところから再開できます。特別イベントにも対応しています。</li>
+                            <li><strong>手動イベント:</strong>イベントを集会と置き換えるか、週のプログラムに追加するかを選べます。追加したイベントは「<strong>イベント</strong>」ボタンから選べます。</li>
+                            <li><strong>Zoom共有:</strong>メディアの共有がより簡単で安定しました。水色の枠とモニター番号も、より速く消えるようになりました。</li>
+                            <li><strong>時刻と手動プログラム:</strong>時刻の入力と進行表の保存が簡単になりました。変更したタイトルが保存され、メディアを含めるかどうかも分かりやすくなりました。</li>
                         </ul>
                     </div>
 
@@ -145,10 +162,10 @@
                     <div class="news-card">
                         <h3>バージョン 4.1.2 の変更点 <span class="feature-badge improved">改善</span></h3>
                         <ul>
-                                <li><strong>会衆の聖書研究の画像:</strong> 画像の取得を修正しました。画面表示に適した形式の画像も表示されるようになりました。</li>
-                                <li><strong>特別なイベント:</strong> 巡回大会や地区大会を、午前・午後など複数のセッションに分けて準備できます。各セッションに日付、時刻、プログラム、メディアを設定できます。</li>
-                                <li><strong>ポインター保護:</strong> ポインター保護機能を追加しました。会場表示画面とタイムカウンター画面を全画面表示しているとき、マウスポインターがそれらの画面に入らないようにします。設定 &gt; 画面で有効にでき、Ctrl+Alt+Shift+Mで一時停止できます。</li>
-                                <li><strong>設定:</strong> 設定画面の動作がより速く、スムーズになりました。</li>
+                                <li><strong>会衆の聖書研究の画像:</strong>画像の取得を修正しました。画面表示に適した形式の画像も表示されるようになりました。</li>
+                                <li><strong>特別イベント:</strong>巡回大会や地区大会を、午前・午後など複数のセッションに分けて準備できます。各セッションに日付、時刻、プログラム、メディアを設定できます。</li>
+                                <li><strong>ポインター保護:</strong>ポインター保護機能を追加しました。会場表示画面とタイムカウンター画面を全画面表示しているとき、マウスポインターがそれらの画面に入らないようにします。設定 &gt; 画面で有効にでき、Ctrl+Alt+Shift+Mで一時停止できます。</li>
+                                <li><strong>設定:</strong>設定画面の動作がより速く、スムーズになりました。</li>
                         </ul>
                     </div>
 
@@ -157,11 +174,11 @@
                         <h3>バージョン 4.1.1 の変更点 <span class="feature-badge improved">改善</span></h3>
                         <ul>
                             <li><strong>Zoom共有:</strong> JW Timeが共有を開始したとき、水色の選択枠とモニター番号が会場表示画面やタイムカウンター画面に表示されたままにならないようにしました。共有中の緑色の枠も非表示にするには、Zoomの「自分の共有コンテンツの周囲に緑色のボーダーを表示する」をオフにしてください。ただし、ビデオの最適化が有効になっていると、Zoomが緑色の枠を引き続き表示する場合があります。</li>
-                            <li><strong>メディア:</strong> 画像とPDFのプレビューおよび配置コントロールを修正し、音楽パネル、ダウンロード、ウェブサイトの同期を改善しました。利用できない歌が接続エラーと区別されるようになりました。</li>
-                            <li><strong>会衆:</strong> モニターやDPI値が異なる環境でも、ウィンドウの位置、サイズ、表示倍率が会衆ごとに、より確実に保存・復元されるようになりました。</li>
-                            <li><strong>英語訳:</strong> 集会、助言、プログラムの状態、巡回監督の訪問に関する用語を統一しました。</li>
-                            <li><strong>再生:</strong> 音声、動画、画像、PDF、ウェブサイトを直接切り替える際の安定性を高めました。前のメディアから遅れて届いたイベントが、現在のメディアに干渉することもなくなりました。</li>
-                            <li><strong>巡回監督の訪問:</strong> 予定されたイベントから適用されている場合、ボタンは有効な状態で表示されたままですが、変更は特別イベントから行うようになり、意図しない変更を防げます。</li>
+                            <li><strong>メディア:</strong>画像とPDFのプレビューおよび配置コントロールを修正し、音楽パネル、ダウンロード、ウェブサイトの同期を改善しました。利用できない歌が接続エラーと区別されるようになりました。</li>
+                            <li><strong>会衆:</strong>モニターやDPI値が異なる環境でも、ウィンドウの位置、サイズ、表示倍率が会衆ごとに、より確実に保存・復元されるようになりました。</li>
+                            <li><strong>英語訳:</strong>集会、アドバイス、プログラムの状態、巡回監督の訪問に関する用語を統一しました。</li>
+                            <li><strong>再生:</strong>音声、動画、画像、PDF、ウェブサイトを直接切り替える際の安定性を高めました。前のメディアから遅れて届いたイベントが、現在のメディアに干渉することもなくなりました。</li>
+                            <li><strong>巡回監督の訪問:</strong>予定されたイベントから適用されている場合、ボタンは有効な状態で表示されたままですが、変更は特別イベントから行うようになり、意図しない変更を防げます。</li>
                             <li><strong>アクセスのセキュリティ:</strong> PCに保存されたPINは、Windowsアカウントによって保護されるようになりました。別のPCまたはアカウントでバックアップを復元すると、JW Timeは復元できないPINに関連するアクセスだけを無効にし、該当するPINの再設定を案内します。</li>
                         </ul>
                     </div>
@@ -178,16 +195,16 @@
                             <li>メディアウィンドウは、すでにダウンロード済みの公式メディアをより活用できるようになりました。詳細、サムネイル、ローカルファイルは、接続がない場合でも利用できます。</li>
                             <li>画像とPDFのズームや移動が、より滑らかで自然になりました。</li>
                             <li>Webモニターで、EditorモードとControllerモードの両方で、歌の番号と部分名を変更できるようになりました。</li>
-                            <li>新しいオプション <strong>Windowsと同時に起動</strong> を追加し、動画とZoom自動共有の安定性も改善しました。</li>
+                            <li>新しいオプション<strong>Windowsと同時に起動</strong>を追加し、動画とZoom自動共有の安定性も改善しました。</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
                         <h3>バージョン 4.0.7 <span class="feature-badge improved">改善</span></h3>
                         <ul>
-                            <li>新しい列 <strong>終了</strong> には、プログラムの各部分の終了予定時刻を表示できます。</li>
+                            <li>新しい列<strong>終了</strong>には、プログラムの各部分の終了予定時刻を表示できます。</li>
                             <li>新機能バナーは、オンラインのお知らせがより新しいバージョンに関する場合にだけ表示されます。</li>
-                            <li>プロフィール、バックアップ、ウィンドウ、録音デバイスがより確実に復元されます。</li>
+                            <li>プロファイル、バックアップ、ウィンドウ、録音デバイスがより確実に復元されます。</li>
                             <li>メディアグループでは、項目をグループ内外やグループ内で移動したときの動作がより予測しやすくなりました。</li>
                         </ul>
                     </div>
@@ -205,7 +222,7 @@
                     <div class="news-card">
                         <h3>バージョン 4.0.5 <span class="feature-badge improved">改善</span></h3>
                         <ul>
-                            <li>会衆を変更したとき、メディアウィンドウと会場表示画面が、プロフィールに保存された状態をよりよく反映します。</li>
+                            <li>会衆を変更したとき、メディアウィンドウと会場表示画面が、プロファイルに保存された状態をよりよく反映します。</li>
                             <li>画像とPDFのプレビューで、未保存の変更がより適切に処理されます。</li>
                             <li>メディアウィンドウを閉じるとき、JW Timeは有効な会場表示画面をどう扱うかについて、より分かりやすい選択肢を表示します。</li>
                             <li>Zoom共有ボタンは、共有がまだ有効でない場合にだけ共有を開始します。</li>
@@ -215,7 +232,7 @@
                     <div class="news-card">
                         <h3>バージョン 4.0.4 <span class="feature-badge improved">改善</span></h3>
                         <ul>
-                            <li>ある部分が予定時間を超えると、タイマーは超過分を記号 <strong>+</strong>付きで表示します。例えば <strong>+0:20</strong>。</li>
+                            <li>ある部分が予定時間を超えると、タイマーは超過分を記号<strong>+</strong>付きで表示します。例えば<strong>+0:20</strong>。</li>
                             <li>「次へ」ボタンは、次のクリックで自動休憩に入る場合をより分かりやすく示します。</li>
                             <li>Webモニターは、選択した設定をよりよく保持し、タイマーモードや全画面モードでよりすっきり使えるようになりました。</li>
                             <li>単一の会衆をインポートすると、タイマーウィンドウの位置とサイズも復元されます。</li>
@@ -226,7 +243,7 @@
                         <h3>バージョン 4.0.3 <span class="feature-badge improved">改善</span></h3>
                         <ul>
                             <li>画像と動画は、先に停止を押さなくても、メディアウィンドウ内の有効なコンテンツを直接置き換えられます。</li>
-                            <li>Webモニターは、更新、移行、プロフィール保存の間に選択した設定をよりよく保持します。</li>
+                            <li>Webモニターは、更新、移行、プロファイル保存の間に選択した設定をよりよく保持します。</li>
                         </ul>
                     </div>
 
@@ -244,7 +261,7 @@
                         <ul>
                             <li>研究週が2つの号の境目に当たる場合の、「ものみの塔」公式メディアの取得が改善されました。</li>
                             <li>メディアウィンドウは、JW LibraryプレイリストとJW Timeプレイリストのドラッグにも対応しました。</li>
-                            <li>初期ウィザードで言語を変更すると、会場表示画面の年の表記が実際の言語ですぐに更新されます。</li>
+                            <li>初期ウィザードで言語を変更すると、会場表示画面の年句が実際に選択されている言語ですぐに更新されます。</li>
                         </ul>
                     </div>
                 </div>
@@ -259,14 +276,14 @@
 
             <div class="news-content">
                 <p class="version-4-subtitle">
-                    統合メディア、会場表示画面、会衆プロフィール、リモートコントロール付きWebモニター、より柔軟な録音、集会を準備するためのより充実したツール。
+                    統合メディア、会場表示画面、会衆プロファイル、リモートコントロール付きWebモニター、より柔軟な録音、集会を準備するためのより充実したツール。
                 </p>
 
                 <p class="version-4-intro">
                     バージョン4.0.0では、利用可能なコンテンツを準備して確認し、会場表示画面に表示し、タイマー、メディア、録音をより少ない手順で管理するためのサポートツールが追加されました。
                 </p>
                 <p class="version-4-intro">
-                    3.0向けに予定されていた機能は、新しいメディアシステム、会場表示画面、会衆プロフィールと共に4.0.0へ統合されました。そのため履歴は2.1.0から4.0.0へ直接進みます。
+                    3.0向けに予定されていた機能は、新しいメディアシステム、会場表示画面、会衆プロファイルと共に4.0.0へ統合されました。そのため履歴は2.1.0から4.0.0へ直接進みます。
                 </p>
                 <p class="version-4-intro">
                     以下に、アプリの実際の使用で何が変わるかを示す具体例と共に主な新機能を紹介します。
@@ -295,7 +312,7 @@
                             <li>メディアウィンドウのサポートを使って、画像、動画、PDF、URL、歌、すでに利用可能な公式コンテンツを表示し、整理できます。</li>
                             <li>メディアと視覚コンテンツを、タイムカウンターとは別の会場表示画面に表示します。</li>
                             <li>プリセット、エディター、背景、色、ロゴ、時計、レイヤーを使ってタイムカウンター画面をカスタマイズします。</li>
-                            <li>画面、ウィンドウ、サーバー、録音、メディア、レイアウトに別々の会衆プロフィールを使います。</li>
+                            <li>画面、ウィンドウ、サーバー、録音、メディア、レイアウトに別々の会衆プロファイルを使います。</li>
                             <li>QRからWebモニターを開き、許可されていればブラウザーからタイマーと進行表を操作できます。</li>
                             <li>オフライン作業や設定の移動のために、より完全なパッケージとバックアップを準備できます。</li>
                         </ul>
@@ -307,7 +324,7 @@
                             メディアウィンドウは、利用可能なコンテンツをより簡単に準備し確認するためのサポートツールを提供します。
                         </p>
                         <p>
-                            <strong>注記:</strong> メディアウィンドウは技術的なサポート機能です。利用可能なコンテンツをより簡単に準備し確認できますが、実際の使い方は常に地域の必要、会衆の指示、取り決めに従います。
+                            <strong>注記:</strong>メディアウィンドウは技術的なサポート機能です。利用可能なコンテンツをより簡単に準備し確認できますが、実際の使い方は常に地域の必要、会衆の指示、取り決めに従います。
                         </p>
                         <ul>
                             <li>ローカルファイル、画像、動画、PDF、URLを追加します。</li>
@@ -351,16 +368,16 @@
                     </div>
 
                     <div class="news-card">
-                        <h3>会衆、プロフィール、バックアップ <span class="feature-badge new">新規</span></h3>
+                        <h3>会衆、プロファイル、バックアップ <span class="feature-badge new">新規</span></h3>
                         <p>
-                            会衆プロフィールにより、アプリを異なる状況で使うときにJW Timeを再設定し直す必要がありません。
+                            会衆プロファイルにより、アプリを異なる状況で使うときにJW Timeを再設定し直す必要がありません。
                         </p>
                         <ul>
                             <li>言語、テーマ、インターフェースの拡大率、画面、ウィンドウを分けて保持します。</li>
                             <li>Webサーバー、録音、メディア、レイアウトについて異なる設定を保存します。</li>
-                            <li>似た設定を準備するために、プロフィールをインポート、エクスポート、複製します。</li>
+                            <li>似た設定を準備するために、プロファイルをインポート、エクスポート、複製します。</li>
                             <li>より完全なバックアップで、設定を別のコンピューターへ移します。</li>
-                            <li>既存の設定は最初のプロフィールへ移行されます。</li>
+                            <li>既存の設定は最初のプロファイルへ移行されます。</li>
                         </ul>
                     </div>
 
@@ -445,17 +462,17 @@
                 注意: 続行する前に、アプリをバックアップしてください。アンインストールが必要になります。
                 </p>
                 <p>
-                以前のバージョンから更新する一部のユーザーは、機能 <strong>Webサーバー</strong>で問題が発生することがあります。Webサーバーが応答しない場合は、次の手順に従ってファイアウォール規則を整理してください:
+                以前のバージョンから更新する一部のユーザーは、<strong>Webサーバー</strong>機能で問題が発生することがあります。Webサーバーが応答しない場合は、次の手順に従ってファイアウォール規則を整理してください:
                 </p>
                 <p><strong>解決策（一度だけ実行）:</strong></p>
                 <ol style="margin-left: 20px; margin-bottom: 10px;">
-                <li>押す <strong>Start</strong> を押して、「セキュリティが強化された Windows Defender ファイアウォール」を検索します。開きます。</li>
-                <li>左側でクリック <strong>受信の規則</strong>。</li>
-                <li>一覧で、次を含む項目を探します <strong>JWTime</strong>。</li>
+                <li>Windowsの<strong>スタート</strong>を開き、「セキュリティが強化された Windows Defender ファイアウォール」を検索して開きます。</li>
+                <li>左側の<strong>受信の規則</strong>をクリックします。</li>
+                <li>一覧で、<strong>JWTime</strong>を含む項目を探します。</li>
                 <li>すべて削除します（規則を右クリック → 削除）。</li>
                 </ol>
                 <p>
-                規則を削除した後、JWTimeを再インストールし、設定を再読み込みします。その後、Webモニターを使ってみてください。
+                規則を削除した後、JW Timeを再インストールし、設定を再読み込みします。その後、Webモニターを使ってみてください。
                 <br><em>この操作を一度行えば、再度繰り返す必要はありません。</em>
                 </p>
                 </div>
@@ -531,7 +548,7 @@
                 <div class="highlight-box">
                     <h3>⚠️ バックアップの推奨</h3>
                     <p>
-                        このバージョンでは、古いバックアップには含まれていない多くの新しいオプションが追加されています。新しい保存形式は <strong>.jwtimesettings</strong>ですが、古い.json形式のバックアップファイルも引き続き読み込めます。バージョン2.0の新しい設定を構成した後は、.jwtimesettings形式で新しいバックアップも作成することをお勧めします。そうすれば新しいオプションもすべて保存されます。
+                        このバージョンでは、古いバックアップには含まれていない多くの新しいオプションが追加されています。新しい保存形式は<strong>.jwtimesettings</strong>ですが、古い.json形式のバックアップファイルも引き続き読み込めます。バージョン2.0の新しい設定を構成した後は、.jwtimesettings形式で新しいバックアップも作成することをお勧めします。そうすれば新しいオプションもすべて保存されます。
                     </p>
                 </div>
 
@@ -553,8 +570,8 @@
                         </p>
                         <p><strong>場所:</strong></p>
                         <ul>
-                            <li>設定ウィンドウ: 新しいタブ <strong>「録音」</strong></li>
-                            <li>メインウィンドウ: 新しいボタン <strong>REC</strong></li>
+                            <li>設定ウィンドウ: 新しいタブ<strong>「録音」</strong></li>
+                            <li>メインウィンドウ: 新しいボタン<strong>REC</strong></li>
                         </ul>
                         <p><strong>主な機能:</strong></p>
                         <ul>
@@ -660,9 +677,9 @@
                 <span class="news-date">重要な更新</span>
             </div>
             <div class="news-content">
-                <h3>適応型「ものみの塔」研究</h3>
+                <h3>「ものみの塔」研究の時間を自動調整</h3>
                 <p>
-                    このアプリは、集会を予定時刻に終えやすくするために、「ものみの塔」研究の時間を自動的に調整します。この機能は <strong>全般設定</strong>から有効にします。
+                    このアプリは、集会を予定時刻に終えやすくするために、「ものみの塔」研究の時間を自動的に調整します。この機能は<strong>全般設定</strong>から有効にします。
                 </p>
 
                 <h3>時間差インジケーター</h3>
@@ -671,9 +688,9 @@
                 </p>
                 <ul>
                     <li><strong style="color: #ef4444;">遅れ（赤）:</strong> 1分を超える遅れ</li>
-                    <li><strong style="color: #fbbf24;">遅れ（黄）:</strong> 最大1分の遅れ</li>
-                    <li><strong class="accent-text">早め（緑）:</strong> 集会が予定より速く進行しています</li>
-                    <li><strong>完全に時間どおり:</strong> 色は表示されません</li>
+                    <li><strong style="color: #fbbf24;">遅れ（黄）:</strong>最大1分の遅れ</li>
+                    <li><strong class="accent-text">早め（緑）:</strong>集会が予定より速く進行しています</li>
+                    <li><strong>完全に時間どおり:</strong>色は表示されません</li>
                 </ul>
                 <p>インジケーターは集会中にリアルタイムで自動更新されます。</p>
 
@@ -696,19 +713,19 @@
             <div class="news-content">
                 <h3>一時停止機能</h3>
                 <p>
-                    機能 <strong>一時停止（ZZ）</strong> が導入されました。現在のタイマーを一時停止し、⏸インジケーターを表示します。アプリは「一時停止/話し手交代の合計時間」を記録します。
+                    機能<strong>一時停止（ZZ）</strong>が導入されました。現在のタイマーを一時停止し、⏸インジケーターを表示します。アプリは「一時停止/話し手交代の合計時間」を記録します。
                 </p>
                 <p>
                     可能な操作:
                 </p>
                 <ul>
-                    <li><strong>再開:</strong> 中断したところから続けます</li>
-                    <li><strong>リセット:</strong> 蓄積された技術的な時間をリセットします</li>
+                    <li><strong>再開:</strong>中断したところから続けます</li>
+                    <li><strong>リセット:</strong>一時停止や話し手の交代にかかった時間の合計をリセットします。</li>
                 </ul>
 
-                <h3>適応型聖書研究</h3>
+                <h3>会衆の聖書研究の時間を自動調整</h3>
                 <p>
-                    会衆の聖書研究に適用された適応機能の最初のバージョンです。アプリは予定終了時刻を保つために時間を自動的に調整します。
+                    時間を自動調整する機能の最初のバージョンで、会衆の聖書研究に適用されます。アプリは予定の終了時刻を守れるように所要時間を自動で調整します。
                 </p>
 
                 <h3>バグ修正</h3>
@@ -744,14 +761,14 @@
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>集会の時間管理のための、独立した無料の非営利プロジェクトです。</p>
+                <p>集会の時間管理を支援する、独立した無料の非営利プロジェクトです。</p>
             </div>
 
             <div class="footer-section">
-                <h3>リソース</h3>
+                <h3>関連情報</h3>
                 <ul>
                     <li><a href="index.html">ホーム</a></li>
-                    <li><a href="manual.html">ユーザーマニュアル</a></li>
+                    <li><a href="manual.html">使用マニュアル</a></li>
                     <li><a href="news.html">新機能</a></li>
                     <li><a href="faq.html">FAQ</a></li>
                     <li><a href="contacts.html">お問い合わせ</a></li>
@@ -759,7 +776,7 @@
             </div>
 
             <div class="footer-section">
-                <h3>情報</h3>
+                <h3>このサイトについて</h3>
                 <ul>
                     <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
                 </ul>
@@ -767,11 +784,12 @@
         </div>
 
         <div class="footer-bottom">
-            <p>© 2025-2026 JW Time - ボランティアによって作成された、独立した無料の非営利プロジェクト</p>
+            <p>© 2025-2026 JW Time - ボランティアによる、独立した無料の非営利プロジェクト</p>
         </div>
     </footer>
 
     <!-- JavaScript -->
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

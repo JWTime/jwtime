@@ -3,66 +3,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="JW Time - Kumpletong pamamahala ng oras ng pulong nang may katumpakan at kakayahang umangkop">
+    <meta name="description" content="JW Time - Kumpletong pamamahala sa oras ng pulong, nang tumpak at madaling iangkop">
     <title>JW Time - Filipino</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
+<body class="site-it">
     <!-- Header / Navigation -->
-    <header class="header">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="Logo ng JW Time" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
-                <a href="index.html" class="active">Home</a>
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Mga pahina ng website">
+                <a href="index.html" aria-current="page">Pangunahing pahina</a>
                 <a href="manual.html">Manwal</a>
-                <a href="news.html">Mga Bago</a>
-                <a href="faq.html">FAQ</a>
-                <a href="contacts.html">Mga Contact</a>
-
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Filipino</span>
-                        <span>&#9662;</span>
+                <a href="news.html">Mga bago</a>
+                <a href="faq.html">Mga karaniwang tanong</a>
+                <a href="contacts.html">Makipag-ugnayan</a>
+                <details class="site-language"><summary>Filipino</summary>
+                    <div class="site-language-list">
+                        <a href="../en/index.html" data-lang="en">English</a>
+                        <a href="../es/index.html" data-lang="es">Español</a>
+                        <a href="../de/index.html" data-lang="de">Deutsch</a>
+                        <a href="../nl/index.html" data-lang="nl">Nederlands</a>
+                        <a href="../fr/index.html" data-lang="fr">Français</a>
+                        <a href="../pt_BR/index.html" data-lang="pt_BR">Português (Brasil)</a>
+                        <a href="../hu/index.html" data-lang="hu">Magyar</a>
+                        <a href="../pl/index.html" data-lang="pl">Polski</a>
+                        <a href="../it/index.html" data-lang="it">Italiano</a>
+                        <a href="../ja/index.html" data-lang="ja">日本語</a>
                     </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/" data-lang="it">Italiano</a>
-                        <a href="../en/" data-lang="en">English</a>
-                        <a href="../es/" data-lang="es">Español</a>
-                        <a href="../de/" data-lang="de">Deutsch</a>
-                        <a href="../nl/" data-lang="nl">Nederlands</a>
-                        <a href="../fr/" data-lang="fr">Français</a>
-                        <a href="../pt_BR/" data-lang="pt_BR">Português (Brasil)</a>
-                        <a href="../hu/" data-lang="hu">Magyar</a>
-                        <a href="../pl/" data-lang="pl">Polski</a>
-                        <a href="../ja/" data-lang="ja">日本語</a>
-                    </div>
-                </div>
-<!-- Theme Toggle -->
-                <button id="theme-toggle" class="theme-toggle" aria-label="Palitan ang tema">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menu</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Palitan ang tema"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Mga pahina ng website</h2><button class="site-button" type="button" data-close-drawer aria-label="Isara ang menu">Isara ×</button></div>
+    </dialog>
 
     <!-- Hero Section -->
     <section class="hero hero-with-bg">
         <div class="hero-content">
             <h1>JW Time</h1>
-            <p>Pamahalaan nang tumpak ang oras, media at mga screen ng pulong, kasama ang mga profile ng kongregasyon, Pampublikong Screen at remote na kontrol mula sa Web Server.</p>
+            <p>Pamahalaan nang tumpak ang oras, media at mga screen ng pulong: may mga profile ng kongregasyon, Pampublikong Screen at pagkontrol mula sa Web Monitor.</p>
             <div class="hero-buttons">
                 <a href="https://apps.microsoft.com/detail/9ns057zl8jsn?hl=fil-PH&gl=PH" class="btn btn-primary" target="_blank" rel="noopener">
-                    I-download ang App
+                    I-download ang app
                 </a>
                 <a href="manual.html" class="btn btn-secondary">
-                    Basahin ang Manwal
+                    Basahin ang manwal
                 </a>
             </div>
         </div>
@@ -70,9 +63,15 @@
 
     <!-- Main Content -->
     <div class="container">
+        <section class="content" id="anteprima-4-5">
+            <h2>Mga bago sa JW Time 4.5.0</h2>
+            <p>Mas maraming paraan para iangkop ang timer, na puwedeng bumilang pataas o pababa; may mga bagong kontrol ng media mula sa Web Monitor at mode na Tagapagpresenta para sa nagbibigay ng bahagi.</p>
+            <p>Mayroon ding ugnayan sa OBS, mahigit 400 wika para sa mga nilalaman, pinahusay na built-in na browser, at mas maaasahang pag-save ng audio kahit sa mga folder na sini-synchronize.</p>
+            <p><a href="news.html#versione-4-5-0">Alamin ang siyam na bahagi ng update →</a> · <a href="manual.html">Basahin ang manwal sa Filipino →</a></p>
+        </section>
         <!-- Features Section -->
         <section>
-            <h2 class="text-center">Pangunahing Kakayahan</h2>
+            <h2 class="text-center">Pangunahing mga kakayahan</h2>
             <div class="features">
                 <!-- For Time Manager -->
                 <div class="feature-card">
@@ -81,9 +80,9 @@
                             <path fill-rule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zM12.75 6a.75.75 0 00-1.5 0v6c0 .414.336.75.75.75h4.5a.75.75 0 000-1.5h-3.75V6z" clip-rule="evenodd"/>
                         </svg>
                     </div>
-                    <h3>Para sa Tagapangasiwa ng Contatempo</h3>
+                    <h3>Para sa tagapag-oras</h3>
                     <p>
-                        Iskedyul na inihanda mula sa opisyal na mga source, Media window para maghanda ng nilalaman, nako-customize na Screen ng Contatempo at remote na kontrol mula sa Web Server.
+                        Iskedyul na inihanda mula sa mga opisyal na sanggunian, Window ng Media para ihanda ang mga nilalaman, Screen ng Contatempo na puwedeng iangkop, at pagkontrol mula sa malayo gamit ang Web Monitor.
                     </p>
                 </div>
 
@@ -95,9 +94,9 @@
                             <path d="M6 10.5a.75.75 0 01.75.75v1.5a5.25 5.25 0 1010.5 0v-1.5a.75.75 0 011.5 0v1.5a6.751 6.751 0 01-6 6.709v2.291h3a.75.75 0 010 1.5h-7.5a.75.75 0 010-1.5h3v-2.291a6.751 6.751 0 01-6-6.709v-1.5A.75.75 0 016 10.5z"/>
                         </svg>
                     </div>
-                    <h3>Para sa mga Tagapagsalita</h3>
+                    <h3>Para sa mga tagapagsalita</h3>
                     <p>
-                        Timer na laging nakikita kasama ang lumipas at natitirang oras, malinaw na visual signal at mga mensaheng ayon sa konteksto mula sa control desk nang direkta sa naka-customize na monitor.
+                        Laging nakikita ang timer, kasama ang lumipas at natitirang oras, malinaw na mga palatandaan, at mga mensaheng angkop sa sitwasyon na ipinapadala ng gumagamit ng JW Time sa PC ng bulwagan, direkta sa iniangkop na monitor.
                     </p>
                 </div>
 
@@ -109,9 +108,9 @@
                             <path fill-rule="evenodd" d="M8.625.75A3.375 3.375 0 005.25 4.125v15.75a3.375 3.375 0 003.375 3.375h6.75a3.375 3.375 0 003.375-3.375V4.125A3.375 3.375 0 0015.375.75h-6.75zM7.5 4.125C7.5 3.504 8.004 3 8.625 3H9.75v.375c0 .621.504 1.125 1.125 1.125h2.25c.621 0 1.125-.504 1.125-1.125V3h1.125c.621 0 1.125.504 1.125 1.125v15.75c0 .621-.504 1.125-1.125 1.125h-6.75A1.125 1.125 0 017.5 19.875V4.125z" clip-rule="evenodd"/>
                         </svg>
                     </div>
-                    <h3>Para sa Chairman ng Pulong</h3>
+                    <h3>Para sa chairman ng pulong</h3>
                     <p>
-                        Web monitor na maa-access mula sa smartphone o tablet sa lokal na network, remote na kontrol sa timer at programa, mabilis na access gamit ang QR, proteksyon gamit ang PIN kung naka-configure, at real-time na monitoring.
+                        Web Monitor na mabubuksan sa smartphone o tablet sa lokal na network, pagkontrol sa timer at programa mula sa malayo, mabilis na pagbukas gamit ang QR, proteksiyon sa pamamagitan ng PIN kung nakatakda ito, at pagsubaybay sa mismong takbo ng pulong.
                     </p>
                 </div>
             </div>
@@ -119,57 +118,57 @@
 
         <!-- Key Features -->
         <section class="content">
-            <h2>Bakit Piliin ang JW Time</h2>
+            <h2>Bakit pipiliin ang JW Time?</h2>
 
             <div class="features">
                 <div class="feature-card">
-                    <h3>⚡ Tumpak pero Hindi Mahigpit</h3>
+                    <h3>⚡ Tumpak at madaling iangkop</h3>
                     <p>
-                        Pamahalaan nang tumpak ang oras ng pulong, kasama ang kakayahang umangkop sa mga hindi inaasahan nang hindi nawawala ang kontrol.
+                        Pamahalaan nang tumpak ang oras ng pulong, at umangkop sa mga di-inaasahang pangyayari nang hindi nawawala ang kontrol.
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>📷 Nakasamang Media</h3>
+                    <h3>📷 Kasamang pamamahala ng media</h3>
                     <p>
-                        Maghanda ng mga larawan, mga Awit, video, PDF, URL at playlist sa nakatalagang window, na may mga kontrol para sa nawawalang nilalaman, opisyal na media at offline package.
+                        Ihanda ang mga larawan, awit, video, PDF, URL at playlist sa isang nakalaang window, kasama ang mga kontrol para sa nawawalang nilalaman, opisyal na media at mga offline na pakete.
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>🖥️ Mga Screen na Maaaring I-customize</h3>
+                    <h3>🖥️ Mga screen na puwedeng iangkop</h3>
                     <p>
-                        I-customize ang Screen ng Contatempo at gamitin ang Pampublikong Screen para ipakita ang media at visual na nilalaman sa hiwalay na output.
+                        Iangkop ang Screen ng Contatempo at gamitin ang Pampublikong Screen para magpakita ng media at iba pang nakikitang nilalaman sa hiwalay na output.
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>🔒 Lokal na Server</h3>
+                    <h3>🔒 Lokal na server</h3>
                     <p>
-                        Gumagana ang lahat sa iyong lokal na network. Maaaring buksan ang Web Server gamit ang QR at, kung pinagana, gamitin para kontrolin ang timer at programa nang remote.
+                        Gumagana ang Web Monitor sa iyong lokal na network at mabubuksan gamit ang QR. Kapag pinagana, magagamit din ito para kontrolin ang timer at programa mula sa malayo.
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>🌍 Maraming Wika</h3>
-                    <p>Available sa: Italiano, English, Espa&ntilde;ol, Deutsch, Nederlands, Fran&ccedil;ais, Portugu&ecirc;s (BR), Magyar, Polski, Filipino/Tagalog, &#26085;&#26412;&#35486;. Awtomatikong umaangkop ang interface sa iyong wika.</p>
+                    <h3>🌍 Maraming wika</h3>
+                    <p>Makukuha sa: Italiano, English, Español, Deutsch, Nederlands, Français, Português (BR), Magyar, Polski, Filipino/Tagalog, 日本語. Kusang umaangkop sa iyong wika ang interface.</p>
                 </div>
             </div>
         </section>
 
         <!-- Call to Action -->
         <section class="content text-center">
-            <h2>Magsimula Agad</h2>
-            <p>Available na ang JW Time 4.2.2</p>
+            <h2>Magsimula na</h2>
+            <p>Ihanda ang programa, pamahalaan ang media, at subaybayan ang oras ng pulong gamit ang JW Time.</p>
             <div class="hero-buttons">
                 <a href="https://apps.microsoft.com/detail/9ns057zl8jsn?hl=fil-PH&gl=PH" class="btn btn-primary" target="_blank" rel="noopener">
-                    I-download Ngayon
+                    I-download ngayon
                 </a>
                 <a href="manual.html" class="btn btn-secondary">
-                    Tingnan ang Manwal
+                    Basahin ang manwal
                 </a>
                 <a href="news.html" class="btn btn-secondary">
-                    Tingnan ang Mga Bago
+                    Tingnan ang mga bago
                 </a>
             </div>
         </section>
@@ -180,35 +179,36 @@
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>Independiyente, libre at hindi komersiyal na proyekto para sa pamamahala ng oras ng mga pulong.</p>
+                <p>Isang malaya, libre at di-komersiyal na proyekto para sa pagsubaybay sa oras ng mga pulong.</p>
             </div>
 
             <div class="footer-section">
-                <h3>Mga Resource</h3>
+                <h3>Mga sanggunian</h3>
                 <ul>
-                    <li><a href="index.html">Home</a></li>
-                    <li><a href="manual.html">Manwal sa Paggamit</a></li>
-                    <li><a href="news.html">Mga Bago</a></li>
-                    <li><a href="faq.html">FAQ</a></li>
-                    <li><a href="contacts.html">Mga Contact</a></li>
+                    <li><a href="index.html">Pangunahing pahina</a></li>
+                    <li><a href="manual.html">Manwal ng paggamit</a></li>
+                    <li><a href="news.html">Mga bago</a></li>
+                    <li><a href="faq.html">Mga karaniwang tanong</a></li>
+                    <li><a href="contacts.html">Makipag-ugnayan</a></li>
                 </ul>
             </div>
 
             <div class="footer-section">
                 <h3>Impormasyon</h3>
                 <ul>
-                    <li><a href="privacy-policy.html">Patakaran sa Privacy</a></li>
+                    <li><a href="privacy-policy.html">Patakaran sa privacy</a></li>
                 </ul>
             </div>
 
         </div>
 
         <div class="footer-bottom">
-            <p>© 2025-2026 JW Time - Independiyente, libre at hindi komersiyal na proyektong nilikha ng mga boluntaryo</p>
+            <p>© 2025-2026 JW Time - Isang malaya, libre at di-komersiyal na proyektong ginawa ng mga boluntaryo</p>
         </div>
     </footer>
 
     <!-- JavaScript -->
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

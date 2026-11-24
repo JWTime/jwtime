@@ -10,49 +10,32 @@
 
     <meta name="description" content="Neem contact op voor feedback, suggesties en ondersteuning voor JW Time">
 
-    <title>Contact - JW Time</title>
+    <title>Contact – JW Time</title>
 
     <link rel="stylesheet" href="../css/style.css">
 
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
 
-<body>
+<body class="site-it">
 
     <!-- Header / Navigation -->
 
-    <header class="header">
-
+    <header class="header site-header">
         <div class="header-content">
-
-            <a href="index.html" class="logo">
-
-                <img src="../images/jwtime-logo.png" alt="JW Time Logo" style="height: 32px; margin-right: 8px;">
-
-                JW Time
-
-            </a>
-            <nav class="nav">
-
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Pagina’s van de website">
                 <a href="index.html">Home</a>
-
                 <a href="manual.html">Handleiding</a>
-
                 <a href="news.html">Nieuws</a>
-
                 <a href="faq.html">FAQ</a>
-
-                <a href="contacts.html" class="active">Contact</a>
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Nederlands</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/contacts.html" data-lang="it">Italiano</a>
+                <a href="contacts.html" aria-current="page">Contact</a>
+                <details class="site-language"><summary>Nederlands</summary>
+                    <div class="site-language-list">
                         <a href="../en/contacts.html" data-lang="en">English</a>
                         <a href="../es/contacts.html" data-lang="es">Español</a>
                         <a href="../de/contacts.html" data-lang="de">Deutsch</a>
+                        <a href="../it/contacts.html" data-lang="it">Italiano</a>
                         <a href="../fr/contacts.html" data-lang="fr">Français</a>
                         <a href="../pt_BR/contacts.html" data-lang="pt_BR">Português (Brasil)</a>
                         <a href="../hu/contacts.html" data-lang="hu">Magyar</a>
@@ -60,24 +43,18 @@
                         <a href="../tl/contacts.html" data-lang="tl">Filipino</a>
                         <a href="../ja/contacts.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-<!-- Theme Toggle -->
-
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-
-                    </svg>
-
-                </button>
-
+                </details>
             </nav>
+            <div class="site-actions">
 
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menu</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Thema wijzigen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
-
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Pagina’s van de website</h2><button class="site-button" type="button" data-close-drawer aria-label="Menu sluiten">Sluiten ×</button></div>
+    </dialog>
     <!-- Hero Section -->
 
     <section class="hero">
@@ -86,7 +63,7 @@
 
             <h1>Neem contact op</h1>
 
-            <p>Je feedback helpt ons JW Time voor iedereen te verbeteren</p>
+            <p>Je feedback helpt JW Time voor iedereen te verbeteren</p>
 
         </div>
 
@@ -103,21 +80,19 @@
 
             <p>
 
-                Ik blijf werken aan dit project voor gemeenten en ben echt blij
-
-                te zien dat velen het gebruiken.
+                Ik blijf werken aan dit project voor gemeenten en ben heel blij dat zoveel mensen het gebruiken.
 
             </p>
 
             <p>
 
-                Als je <strong>suggesties, feedback of ideeën</strong> hebt om het te verbeteren, neem dan gerust contact op!
+                Heb je <strong>suggesties, feedback of ideeën</strong> om het te verbeteren? Neem gerust contact met me op!
 
             </p>
 
             <p style="color: var(--text-tertiary); font-size: 0.9rem; margin-top: var(--spacing-lg);">
 
-                <em>JW Time is een onafhankelijk, gratis en niet-commercieel project, gemaakt door vrijwilligers.</em>
+                <em>JW Time is een onafhankelijk, gratis en niet-commercieel project van vrijwilligers.</em>
 
             </p>
 
@@ -126,7 +101,7 @@
 
         <section>
 
-            <h2 class="text-center">Hoe je ons kunt bereiken</h2>
+            <h2 class="text-center">Zo bereik je ons</h2>
 
             <div class="features contact-grid">
 
@@ -144,9 +119,9 @@
 
                     </div>
 
-                    <h3>Email</h3>
+                    <h3>E-mail</h3>
 
-                    <p>De beste manier om contact op te nemen is via e-mail:</p>
+                    <p>Je kunt ons het beste per e-mail bereiken:</p>
 
                     <p style="font-size: 1.2rem; margin-top: var(--spacing-md);">
 
@@ -171,13 +146,13 @@
 
                     <h3>Suggesties</h3>
 
-                    <p>We horen graag:</p>
+                    <p>We ontvangen graag:</p>
 
                     <ul>
 
-                        <li>Verzoeken voor nieuwe functies</li>
+                        <li>Verzoeken om nieuwe functies</li>
 
-                        <li>Meldingen van bugs of technische problemen</li>
+                        <li>Meldingen van fouten of technische problemen</li>
 
                         <li>Ideeën voor verbeteringen</li>
 
@@ -193,15 +168,13 @@
 
         <!-- Thank You -->
 
-        <div class="content text-center" style="background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%); border-radius: var(--radius-lg); padding: var(--spacing-2xl);">
+        <div class="content text-center">
 
             <h2>Bedankt!</h2>
 
             <p>
 
-                Je steun en feedback helpen JW Time beter te maken voor gemeenten
-
-                over de hele wereld. We waarderen elk bericht dat we ontvangen.
+                Je steun en feedback helpen JW Time beter te maken voor gemeenten wereldwijd. We waarderen elk bericht dat we ontvangen.
 
             </p>
 
@@ -218,7 +191,7 @@
 
                 <h3>JW Time</h3>
 
-                <p>Onafhankelijk, gratis en niet-commercieel project voor het beheren van vergadertijden.</p>
+                <p>Onafhankelijk, gratis en niet-commercieel project voor het tijdbeheer van vergaderingen.</p>
 
             </div>
             <div class="footer-section">
@@ -254,7 +227,7 @@
         </div>
         <div class="footer-bottom">
 
-            <p>&copy; 2025-2026 JW Time - Onafhankelijk, gratis en niet-commercieel project gemaakt door vrijwilligers</p>
+            <p>© 2025–2026 JW Time – Onafhankelijk, gratis en niet-commercieel project gemaakt door vrijwilligers</p>
 
         </div>
 
@@ -262,6 +235,7 @@
     <!-- JavaScript -->
 
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 
 </body>
 

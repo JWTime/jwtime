@@ -3,60 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="JW Time - Gesti&#243;n completa de los tiempos de reuni&#243;n con precisi&#243;n y flexibilidad">
-    <title>JW Time - Espa&#241;ol</title>
+    <meta name="description" content="JW Time - Gestión completa de los tiempos de reunión con precisión y flexibilidad">
+    <title>JW Time - Español</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
+<body class="site-it">
     <!-- Header / Navigation -->
-    <header class="header">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Time Logo" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
-                <a href="index.html" class="active">Inicio</a>
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Páginas del sitio">
+                <a href="index.html" aria-current="page">Inicio</a>
                 <a href="manual.html">Manual</a>
                 <a href="news.html">Novedades</a>
                 <a href="faq.html">FAQ</a>
                 <a href="contacts.html">Contactos</a>
-
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Español</span>
-                        <span>&#9662;</span>
+                <details class="site-language"><summary>Español</summary>
+                    <div class="site-language-list">
+                        <a href="../it/index.html" data-lang="it">Italiano</a>
+                        <a href="../en/index.html" data-lang="en">English</a>
+                        <a href="../de/index.html" data-lang="de">Deutsch</a>
+                        <a href="../nl/index.html" data-lang="nl">Nederlands</a>
+                        <a href="../fr/index.html" data-lang="fr">Français</a>
+                        <a href="../pt_BR/index.html" data-lang="pt_BR">Português (Brasil)</a>
+                        <a href="../hu/index.html" data-lang="hu">Magyar</a>
+                        <a href="../pl/index.html" data-lang="pl">Polski</a>
+                        <a href="../tl/index.html" data-lang="tl">Filipino</a>
+                        <a href="../ja/index.html" data-lang="ja">日本語</a>
                     </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/" data-lang="it">Italiano</a>
-                        <a href="../en/" data-lang="en">English</a>
-                        <a href="../de/" data-lang="de">Deutsch</a>
-                        <a href="../nl/" data-lang="nl">Nederlands</a>
-                        <a href="../fr/" data-lang="fr">Français</a>
-                        <a href="../pt_BR/" data-lang="pt_BR">Português (Brasil)</a>
-                        <a href="../hu/" data-lang="hu">Magyar</a>
-                        <a href="../pl/" data-lang="pl">Polski</a>
-                        <a href="../tl/" data-lang="tl">Filipino</a>
-                        <a href="../ja/" data-lang="ja">日本語</a>
-                    </div>
-                </div>
-<!-- Theme Toggle -->
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menú</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambiar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Páginas del sitio</h2><button class="site-button" type="button" data-close-drawer aria-label="Cerrar menú">Cerrar ×</button></div>
+    </dialog>
 
     <!-- Hero Section -->
     <section class="hero hero-with-bg">
         <div class="hero-content">
             <h1>JW Time</h1>
-            <p>Gestiona tiempos, medios y pantallas de la reuni&oacute;n con precisi&oacute;n, perfiles de congregaci&oacute;n, Pantalla P&uacute;blica y control remoto desde el Servidor Web.</p>
+            <p>Gestiona con precisión los tiempos, los medios y las pantallas de la reunión: perfiles de congregación, Pantalla pública y control desde el Monitor Web.</p>
             <div class="hero-buttons">
                 <a href="https://apps.microsoft.com/detail/9ns057zl8jsn?hl=es-ES&gl=ES" class="btn btn-primary" target="_blank" rel="noopener">
                     Descargar la App
@@ -70,9 +63,15 @@
 
     <!-- Main Content -->
     <div class="container">
+        <section class="content" id="anteprima-4-5">
+            <h2>Las novedades de JW Time 4.5.0</h2>
+            <p>Un temporizador más personalizable, con cuenta progresiva o regresiva; nuevos controles multimedia desde el Monitor Web y modo Presentador para el orador.</p>
+            <p>También se incorporan la integración con OBS, más de 400 idiomas para los contenidos, un navegador integrado renovado y un guardado de audio más fiable, incluso en carpetas sincronizadas.</p>
+            <p><a href="news.html#versione-4-5-0">Descubre los nueve puntos de la actualización →</a> · <a href="manual.html">Consulta el manual en español →</a></p>
+        </section>
         <!-- Features Section -->
         <section>
-            <h2 class="text-center">Caracter&#237;sticas Principales</h2>
+            <h2 class="text-center">Características Principales</h2>
             <div class="features">
                 <!-- For Time Manager -->
                 <div class="feature-card">
@@ -83,7 +82,7 @@
                     </div>
                     <h3>Para el Encargado del Tiempo</h3>
                     <p>
-                        Programa preparado desde fuentes oficiales, ventana Medios para preparar contenidos, Pantalla Cron&oacute;metro personalizable y control remoto desde el Servidor Web.
+                        Programa preparado a partir de fuentes oficiales, ventana Multimedia para preparar los contenidos, Pantalla del cronómetro personalizable y control remoto desde el Monitor Web.
                     </p>
                 </div>
 
@@ -97,7 +96,7 @@
                     </div>
                     <h3>Para los Oradores</h3>
                     <p>
-                        Temporizador siempre visible con tiempo transcurrido y restante, se&ntilde;ales visuales claras y mensajes contextuales desde el control directamente en el monitor personalizado.
+                        Temporizador siempre visible con el tiempo transcurrido y restante, señales visuales claras y mensajes contextuales de quien usa JW Time en el PC del salón, directamente en el monitor personalizado.
                     </p>
                 </div>
 
@@ -109,9 +108,9 @@
                             <path fill-rule="evenodd" d="M8.625.75A3.375 3.375 0 005.25 4.125v15.75a3.375 3.375 0 003.375 3.375h6.75a3.375 3.375 0 003.375-3.375V4.125A3.375 3.375 0 0015.375.75h-6.75zM7.5 4.125C7.5 3.504 8.004 3 8.625 3H9.75v.375c0 .621.504 1.125 1.125 1.125h2.25c.621 0 1.125-.504 1.125-1.125V3h1.125c.621 0 1.125.504 1.125 1.125v15.75c0 .621-.504 1.125-1.125 1.125h-6.75A1.125 1.125 0 017.5 19.875V4.125z" clip-rule="evenodd"/>
                         </svg>
                     </div>
-                    <h3>Para el Presidente de la Reuni&#243;n</h3>
+                    <h3>Para el Presidente de la Reunión</h3>
                     <p>
-                        Monitor Web accesible desde smartphone o tablet en la red local, control remoto del temporizador y del programa, acceso r&aacute;pido mediante QR, protecciones con PIN donde est&eacute;n configuradas y monitoreo en tiempo real.
+                        Monitor Web accesible desde smartphone o tablet en la red local, control remoto del temporizador y del programa, acceso rápido mediante QR, protecciones con PIN donde estén configuradas y monitoreo en tiempo real.
                     </p>
                 </div>
             </div>
@@ -119,49 +118,48 @@
 
         <!-- Key Features -->
         <section class="content">
-            <h2>Por Qu&eacute; Elegir JW Time</h2>
+            <h2>Por Qué Elegir JW Time</h2>
 
             <div class="features">
                 <div class="feature-card">
-                    <h3>&#9889; Precisi&oacute;n sin Rigidez</h3>
+                    <h3>⚡ Precisión sin Rigidez</h3>
                     <p>
-                        Gestiona con precisi&oacute;n los tiempos de la reuni&oacute;n, con la flexibilidad necesaria para adaptarte a imprevistos sin perder el control.
+                        Gestiona con precisión los tiempos de la reunión, con la flexibilidad necesaria para adaptarte a imprevistos sin perder el control.
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>&#128247; Medios Integrados</h3>
+                    <h3>📷 Medios Integrados</h3>
                     <p>
-                        Prepara im&aacute;genes, c&aacute;nticos, videos, PDF, URL y listas de reproducci&oacute;n en una ventana dedicada, con controles para contenidos faltantes, medios oficiales y paquetes sin conexi&oacute;n.
+                        Prepara imágenes, canciones, videos, PDF, URL y listas de reproducción en una ventana específica, con comprobaciones de contenidos que faltan, medios oficiales y paquetes sin conexión.
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>&#128421;&#65039; Pantallas Personalizables</h3>
+                    <h3>🖥️ Pantallas Personalizables</h3>
                     <p>
-                        Personaliza la Pantalla Cron&oacute;metro y usa la Pantalla P&uacute;blica para mostrar medios y contenido visual en una salida separada.
+                        Personaliza la Pantalla del cronómetro y usa la Pantalla pública para mostrar medios y contenidos visuales en una salida separada.
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>&#128274; Servidor Local</h3>
+                    <h3>🔒 Servidor Local</h3>
                     <p>
-                        Todo funciona en tu red local. El Servidor Web puede abrirse mediante QR y, si est&aacute; habilitado, usarse para controlar temporizadores y programa de forma remota.
+                        El Monitor Web funciona en tu red local y puede abrirse mediante un código QR. Si se habilita, permite controlar el temporizador y el programa de forma remota.
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>&#127757; Multiling&uuml;e</h3>
-                    <p>Disponible en: Italiano, English, Espa&ntilde;ol, Deutsch, Nederlands, Fran&ccedil;ais, Portugu&ecirc;s (BR), Magyar, Polski, Filipino/Tagalog, &#26085;&#26412;&#35486;. La interfaz se adapta autom&aacute;ticamente a tu idioma.</p>
+                    <h3>🌍 Multilingüe</h3>
+                    <p>Disponible en: Italiano, English, Español, Deutsch, Nederlands, Français, Português (BR), Magyar, Polski, Filipino/Tagalog, 日本語. La interfaz se adapta automáticamente a tu idioma.</p>
                 </div>
-
             </div>
         </section>
 
         <!-- Call to Action -->
         <section class="content text-center">
             <h2>Comienza Ahora</h2>
-            <p>JW Time 4.2.2 disponible</p>
+            <p>Prepara el programa, gestiona los medios y sigue los tiempos de la reunión con JW Time.</p>
             <div class="hero-buttons">
                 <a href="https://apps.microsoft.com/detail/9ns057zl8jsn?hl=es-ES&gl=ES" class="btn btn-primary" target="_blank" rel="noopener">
                     Descargar Ahora
@@ -181,14 +179,14 @@
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>Proyecto voluntario para la gesti&#243;n de tiempos de reuniones.</p>
+                <p>Proyecto independiente, gratuito y no comercial para gestionar los tiempos de las reuniones.</p>
             </div>
 
             <div class="footer-section">
                 <h3>Recursos</h3>
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
-                    <li><a href="manual.html">Manual de Uso</a></li>
+                    <li><a href="manual.html">Manual de uso</a></li>
                     <li><a href="news.html">Novedades</a></li>
                     <li><a href="faq.html">FAQ</a></li>
                     <li><a href="contacts.html">Contactos</a></li>
@@ -196,20 +194,21 @@
             </div>
 
             <div class="footer-section">
-                <h3>Informaci&#243;n</h3>
+                <h3>Información</h3>
                 <ul>
-                    <li><a href="privacy-policy.html">Pol&#237;tica de Privacidad</a></li>
+                    <li><a href="privacy-policy.html">Política de privacidad</a></li>
                 </ul>
             </div>
 
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2025-2026 JW Time - Proyecto independiente, gratuito y no comercial creado por voluntarios</p>
+            <p>© 2025-2026 JW Time - Proyecto independiente, gratuito y no comercial creado por voluntarios</p>
         </div>
     </footer>
 
     <!-- JavaScript -->
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

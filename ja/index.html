@@ -6,57 +6,50 @@
     <meta name="description" content="JW Time - 集会の時間を正確かつ柔軟に総合管理">
     <title>JW Time - 日本語</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
+<body class="site-it">
     <!-- Header / Navigation -->
-    <header class="header">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Timeロゴ" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
-                <a href="index.html" class="active">ホーム</a>
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="サイト内のページ">
+                <a href="index.html" aria-current="page">ホーム</a>
                 <a href="manual.html">マニュアル</a>
                 <a href="news.html">新機能</a>
                 <a href="faq.html">FAQ</a>
                 <a href="contacts.html">お問い合わせ</a>
-
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>日本語</span>
-                        <span>&#9662;</span>
+                <details class="site-language"><summary>日本語</summary>
+                    <div class="site-language-list">
+                        <a href="../en/index.html" data-lang="en">English</a>
+                        <a href="../es/index.html" data-lang="es">Español</a>
+                        <a href="../de/index.html" data-lang="de">Deutsch</a>
+                        <a href="../nl/index.html" data-lang="nl">Nederlands</a>
+                        <a href="../fr/index.html" data-lang="fr">Français</a>
+                        <a href="../pt_BR/index.html" data-lang="pt_BR">Português (Brasil)</a>
+                        <a href="../hu/index.html" data-lang="hu">Magyar</a>
+                        <a href="../pl/index.html" data-lang="pl">Polski</a>
+                        <a href="../tl/index.html" data-lang="tl">Filipino</a>
+                        <a href="../it/index.html" data-lang="it">Italiano</a>
                     </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/" data-lang="it">Italiano</a>
-                        <a href="../en/" data-lang="en">English</a>
-                        <a href="../es/" data-lang="es">Español</a>
-                        <a href="../de/" data-lang="de">Deutsch</a>
-                        <a href="../nl/" data-lang="nl">Nederlands</a>
-                        <a href="../fr/" data-lang="fr">Français</a>
-                        <a href="../pt_BR/" data-lang="pt_BR">Português (Brasil)</a>
-                        <a href="../hu/" data-lang="hu">Magyar</a>
-                        <a href="../pl/" data-lang="pl">Polski</a>
-                        <a href="../tl/" data-lang="tl">Filipino</a>
-                    </div>
-                </div>
-<!-- Theme Toggle -->
-                <button id="theme-toggle" class="theme-toggle" aria-label="テーマを切り替え">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>メニュー</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="テーマを切り替える"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">サイト内のページ</h2><button class="site-button" type="button" data-close-drawer aria-label="メニューを閉じる">閉じる ×</button></div>
+    </dialog>
 
     <!-- Hero Section -->
     <section class="hero hero-with-bg">
         <div class="hero-content">
             <h1>JW Time</h1>
-            <p>集会の時間、メディア、画面を正確に管理できます。会衆プロフィール、会場表示画面、Webサーバーからのリモートコントロールにも対応しています。</p>
+            <p>集会の時間、メディア、画面を正確に管理できます。会衆ごとのプロファイル、会場表示画面、ウェブモニターからの操作に対応しています。</p>
             <div class="hero-buttons">
                 <a href="https://apps.microsoft.com/detail/9ns057zl8jsn?hl=ja-JP&gl=JP" class="btn btn-primary" target="_blank" rel="noopener">
                     アプリをダウンロード
@@ -70,6 +63,12 @@
 
     <!-- Main Content -->
     <div class="container">
+        <section class="content" id="anteprima-4-5">
+            <h2>JW Time 4.5.0の新機能</h2>
+            <p>タイマーのカスタマイズがさらに充実し、カウントアップとカウントダウンを選べるようになりました。ウェブモニターのメディア操作機能と、話し手のための発表者モードも加わりました。</p>
+            <p>OBSとの連携、コンテンツ用の400を超える言語、刷新された内蔵ブラウザーも利用できます。音声の保存も改善され、同期フォルダーへの保存がより確実になりました。</p>
+            <p><a href="news.html#versione-4-5-0">更新の9つのポイントを見る →</a> · <a href="manual.html">日本語マニュアルを見る →</a></p>
+        </section>
         <!-- Features Section -->
         <section>
             <h2 class="text-center">主な機能</h2>
@@ -81,9 +80,9 @@
                             <path fill-rule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zM12.75 6a.75.75 0 00-1.5 0v6c0 .414.336.75.75.75h4.5a.75.75 0 000-1.5h-3.75V6z" clip-rule="evenodd"/>
                         </svg>
                     </div>
-                    <h3>タイムカウンター担当者向け</h3>
+                    <h3>タイムカウンター担当者のために</h3>
                     <p>
-                        公式ソースから準備された進行表、コンテンツを準備するためのメディアウィンドウ、カスタマイズ可能なタイムカウンター画面、Webサーバーからのリモートコントロールを利用できます。
+                        公式ソースから作成した進行表、コンテンツを準備するメディアウィンドウ、カスタマイズ可能なタイムカウンター画面、ウェブモニターからのリモート操作を利用できます。
                     </p>
                 </div>
 
@@ -95,9 +94,9 @@
                             <path d="M6 10.5a.75.75 0 01.75.75v1.5a5.25 5.25 0 1010.5 0v-1.5a.75.75 0 011.5 0v1.5a6.751 6.751 0 01-6 6.709v2.291h3a.75.75 0 010 1.5h-7.5a.75.75 0 010-1.5h3v-2.291a6.751 6.751 0 01-6-6.709v-1.5A.75.75 0 016 10.5z"/>
                         </svg>
                     </div>
-                    <h3>話し手向け</h3>
+                    <h3>話し手のために</h3>
                     <p>
-                        経過時間と残り時間を常に表示するタイマー、分かりやすい視覚サイン、操作担当者からの状況に応じたメッセージを、カスタマイズしたモニターに直接表示できます。
+                        経過時間と残り時間を示すタイマーが常に表示されます。カスタマイズしたモニターに、分かりやすい視覚的な合図と、会場のPCでJW Timeを操作する担当者からの状況に応じたメッセージが直接表示されます。
                     </p>
                 </div>
 
@@ -109,9 +108,9 @@
                             <path fill-rule="evenodd" d="M8.625.75A3.375 3.375 0 005.25 4.125v15.75a3.375 3.375 0 003.375 3.375h6.75a3.375 3.375 0 003.375-3.375V4.125A3.375 3.375 0 0015.375.75h-6.75zM7.5 4.125C7.5 3.504 8.004 3 8.625 3H9.75v.375c0 .621.504 1.125 1.125 1.125h2.25c.621 0 1.125-.504 1.125-1.125V3h1.125c.621 0 1.125.504 1.125 1.125v15.75c0 .621-.504 1.125-1.125 1.125h-6.75A1.125 1.125 0 017.5 19.875V4.125z" clip-rule="evenodd"/>
                         </svg>
                     </div>
-                    <h3>集会司会者向け</h3>
+                    <h3>集会の司会者のために</h3>
                     <p>
-                        ローカルネットワーク上のスマートフォンやタブレットからWebモニターにアクセスし、タイマーとプログラムをリモート操作できます。QRによる素早いアクセス、設定されている場合のPIN保護、リアルタイム監視にも対応しています。
+                        ローカルネットワーク上のスマートフォンやタブレットからウェブモニターを開き、タイマーとプログラムをリモート操作できます。QRコードですぐにアクセスでき、設定されている場合はPINで保護されます。進行状況もリアルタイムで確認できます。
                     </p>
                 </div>
             </div>
@@ -123,36 +122,36 @@
 
             <div class="features">
                 <div class="feature-card">
-                    <h3>⚡ 柔軟性を保った正確さ</h3>
+                    <h3>⚡ 正確で柔軟な時間管理</h3>
                     <p>
-                        集会の時間を正確に管理しながら、予期しない事態にも対応できる柔軟性を保ち、進行を見失わないようにします。
+                        集会の時間を正確に管理しながら、予期しないことにも柔軟に対応でき、進行を把握し続けられます。
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>📷 統合メディア</h3>
+                    <h3>📷 メディア機能を統合</h3>
                     <p>
-                        画像、歌、動画、PDF、URL、プレイリストを専用ウィンドウで準備できます。不足しているコンテンツ、公式メディア、オフラインパッケージの確認にも対応しています。
+                        専用ウィンドウで画像、歌、動画、PDF、URL、プレイリストを準備できます。不足しているコンテンツの確認、公式メディア、オフラインパッケージのための機能もあります。
                     </p>
                 </div>
 
                 <div class="feature-card">
                     <h3>🖥️ カスタマイズ可能な画面</h3>
                     <p>
-                        タイムカウンター画面をカスタマイズし、会場表示画面を使って別の出力にメディアや視覚コンテンツを表示できます。
+                        タイムカウンター画面をカスタマイズできます。会場表示画面を使えば、別の出力先にメディアや視覚資料を表示できます。
                     </p>
                 </div>
 
                 <div class="feature-card">
                     <h3>🔒 ローカルサーバー</h3>
                     <p>
-                        すべてはあなたのローカルネットワーク上で動作します。WebサーバーはQRから開くことができ、有効にしていればタイマーとプログラムをリモートで操作できます。
+                        ウェブモニターはローカルネットワーク上で動作し、QRコードから開けます。リモート操作が有効になっていれば、タイマーとプログラムを操作することもできます。
                     </p>
                 </div>
 
                 <div class="feature-card">
                     <h3>🌍 多言語対応</h3>
-                    <p>&#23550;&#24540;&#35328;&#35486;: Italiano, English, Espa&ntilde;ol, Deutsch, Nederlands, Fran&ccedil;ais, Portugu&ecirc;s (BR), Magyar, Polski, Filipino/Tagalog, &#26085;&#26412;&#35486;. &#12452;&#12531;&#12479;&#12540;&#12501;&#12455;&#12540;&#12473;&#12399;&#35328;&#35486;&#12395;&#33258;&#21205;&#30340;&#12395;&#21512;&#12431;&#12379;&#12425;&#12428;&#12414;&#12377;.</p>
+                    <p>対応言語：Italiano、English、Español、Deutsch、Nederlands、Français、Português (BR)、Magyar、Polski、Filipino/Tagalog、日本語。インターフェースは使用する言語に自動で切り替わります。</p>
                 </div>
             </div>
         </section>
@@ -160,7 +159,7 @@
         <!-- Call to Action -->
         <section class="content text-center">
             <h2>今すぐ始める</h2>
-            <p>JW Time 4.2.2：4.2シリーズでは、タイムカウンター画面、会場表示画面、設定の保護が改善されました。</p>
+            <p>JW Timeでプログラムを準備し、メディアを管理して、集会の時間を確認しましょう。</p>
             <div class="hero-buttons">
                 <a href="https://apps.microsoft.com/detail/9ns057zl8jsn?hl=ja-JP&gl=JP" class="btn btn-primary" target="_blank" rel="noopener">
                     今すぐダウンロード
@@ -180,14 +179,14 @@
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>集会の時間管理のための、独立した無料の非営利プロジェクトです。</p>
+                <p>集会の時間管理を支援する、独立した無料の非営利プロジェクトです。</p>
             </div>
 
             <div class="footer-section">
-                <h3>リソース</h3>
+                <h3>関連情報</h3>
                 <ul>
                     <li><a href="index.html">ホーム</a></li>
-                    <li><a href="manual.html">ユーザーマニュアル</a></li>
+                    <li><a href="manual.html">使用マニュアル</a></li>
                     <li><a href="news.html">新機能</a></li>
                     <li><a href="faq.html">FAQ</a></li>
                     <li><a href="contacts.html">お問い合わせ</a></li>
@@ -195,7 +194,7 @@
             </div>
 
             <div class="footer-section">
-                <h3>情報</h3>
+                <h3>このサイトについて</h3>
                 <ul>
                     <li><a href="privacy-policy.html">プライバシーポリシー</a></li>
                 </ul>
@@ -204,11 +203,12 @@
         </div>
 
         <div class="footer-bottom">
-            <p>© 2025-2026 JW Time - ボランティアによって作成された、独立した無料の非営利プロジェクト</p>
+            <p>© 2025-2026 JW Time - ボランティアによる、独立した無料の非営利プロジェクト</p>
         </div>
     </footer>
 
     <!-- JavaScript -->
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

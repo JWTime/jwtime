@@ -14,42 +14,24 @@
 
     <link rel="stylesheet" href="../css/style.css">
 
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
 
-<body>
+<body class="site-it">
 
     <!-- Header / Navigation -->
 
-    <header class="header">
-
+    <header class="header site-header">
         <div class="header-content">
-
-            <a href="index.html" class="logo">
-
-                <img src="../images/jwtime-logo.png" alt="JW Timeロゴ" style="height: 32px; margin-right: 8px;">
-
-                JW Time
-
-            </a>
-            <nav class="nav">
-
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="サイト内のページ">
                 <a href="index.html">ホーム</a>
-
                 <a href="manual.html">マニュアル</a>
-
                 <a href="news.html">新機能</a>
-
                 <a href="faq.html">FAQ</a>
-
-                <a href="contacts.html" class="active">お問い合わせ</a>
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>日本語</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/contacts.html" data-lang="it">Italiano</a>
+                <a href="contacts.html" aria-current="page">お問い合わせ</a>
+                <details class="site-language"><summary>日本語</summary>
+                    <div class="site-language-list">
                         <a href="../en/contacts.html" data-lang="en">English</a>
                         <a href="../es/contacts.html" data-lang="es">Español</a>
                         <a href="../de/contacts.html" data-lang="de">Deutsch</a>
@@ -59,25 +41,20 @@
                         <a href="../hu/contacts.html" data-lang="hu">Magyar</a>
                         <a href="../pl/contacts.html" data-lang="pl">Polski</a>
                         <a href="../tl/contacts.html" data-lang="tl">Filipino</a>
+                        <a href="../it/contacts.html" data-lang="it">Italiano</a>
                     </div>
-                </div>
-<!-- Theme Toggle -->
-
-                <button id="theme-toggle" class="theme-toggle" aria-label="テーマを切り替え">
-
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-
-                    </svg>
-
-                </button>
-
+                </details>
             </nav>
+            <div class="site-actions">
 
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>メニュー</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="テーマを切り替える"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
-
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">サイト内のページ</h2><button class="site-button" type="button" data-close-drawer aria-label="メニューを閉じる">閉じる ×</button></div>
+    </dialog>
     <!-- Hero Section -->
 
     <section class="hero">
@@ -86,7 +63,7 @@
 
             <h1>お問い合わせ</h1>
 
-            <p>皆さんからのフィードバックは、JW Timeをすべての人にとってより良いものにする助けになります</p>
+            <p>皆さまのご意見が、誰にとっても使いやすいJW Timeにつながります</p>
 
         </div>
 
@@ -99,23 +76,23 @@
 
         <div class="content">
 
-            <h2>こんにちは!</h2>
+            <h2>こんにちは！</h2>
 
             <p>
 
-                会衆のために作られたこのプロジェクトの開発を続けています。多くの方が使ってくださっていることを本当にうれしく思います。
+                会衆のために始めたこのプロジェクトの開発を続けています。多くの方に使っていただけて、とてもうれしく思っています。
 
             </p>
 
             <p>
 
-                もし <strong>提案、フィードバック、アイデア</strong> がありましたら、改善のために気軽にご連絡ください。
+                改善に向けた<strong>ご提案、ご感想、アイデア</strong>がありましたら、どうぞお気軽にご連絡ください。
 
             </p>
 
             <p style="color: var(--text-tertiary); font-size: 0.9rem; margin-top: var(--spacing-lg);">
 
-                <em>JW Timeは、ボランティアによって作成された、独立した無料の非営利プロジェクトです。</em>
+                <em>JW Timeは、ボランティアが作る独立した無料の非営利プロジェクトです。</em>
 
             </p>
 
@@ -144,7 +121,7 @@
 
                     <h3>メール</h3>
 
-                    <p>お問い合わせに最も適した方法はメールです:</p>
+                    <p>メールでのお問い合わせが最も確実です。</p>
 
                     <p style="font-size: 1.2rem; margin-top: var(--spacing-md);">
 
@@ -167,19 +144,19 @@
 
                     </div>
 
-                    <h3>提案</h3>
+                    <h3>ご提案</h3>
 
-                    <p>次のような内容を歓迎しています:</p>
+                    <p>次のようなご連絡を歓迎します。</p>
 
                     <ul>
 
-                        <li>新機能のリクエスト</li>
+                        <li>新しい機能のご要望</li>
 
-                        <li>バグや技術的な問題の報告</li>
+                        <li>不具合や技術的な問題のご報告</li>
 
-                        <li>改善のためのアイデア</li>
+                        <li>改善のアイデア</li>
 
-                        <li>使い勝手に関する一般的なフィードバック</li>
+                        <li>使い心地についてのご感想</li>
 
                     </ul>
 
@@ -191,13 +168,13 @@
 
         <!-- Thank You -->
 
-        <div class="content text-center" style="background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%); border-radius: var(--radius-lg); padding: var(--spacing-2xl);">
+        <div class="content text-center">
 
-            <h2>ありがとうございます!</h2>
+            <h2>ありがとうございます！</h2>
 
             <p>
 
-                皆さんのサポートとフィードバックは、世界中の会衆にとってJW Timeをより良いものにする助けになります。いただくすべてのメッセージに感謝しています。
+                皆さまの支援やご意見は、世界中の会衆にとってJW Timeをさらに役立つものにする助けになります。お寄せいただく一つ一つのメッセージに感謝しています。
 
             </p>
 
@@ -214,18 +191,18 @@
 
                 <h3>JW Time</h3>
 
-                <p>集会の時間管理のための、独立した無料の非営利プロジェクトです。</p>
+                <p>集会の時間管理を支援する、独立した無料の非営利プロジェクトです。</p>
 
             </div>
             <div class="footer-section">
 
-                <h3>リソース</h3>
+                <h3>関連情報</h3>
 
                 <ul>
 
                     <li><a href="index.html">ホーム</a></li>
 
-                    <li><a href="manual.html">ユーザーマニュアル</a></li>
+                    <li><a href="manual.html">使用マニュアル</a></li>
 
                     <li><a href="news.html">新機能</a></li>
 
@@ -238,7 +215,7 @@
             </div>
             <div class="footer-section">
 
-                <h3>情報</h3>
+                <h3>このサイトについて</h3>
 
                 <ul>
 
@@ -250,7 +227,7 @@
         </div>
         <div class="footer-bottom">
 
-            <p>© 2025-2026 JW Time - ボランティアによって作成された、独立した無料の非営利プロジェクト</p>
+            <p>© 2025-2026 JW Time - ボランティアによる、独立した無料の非営利プロジェクト</p>
 
         </div>
 
@@ -258,6 +235,7 @@
     <!-- JavaScript -->
 
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 
 </body>
 

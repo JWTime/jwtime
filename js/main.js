@@ -6,6 +6,19 @@
 (function() {
     'use strict';
 
+    const frenchPage = /^fr(?:[-_]|$)/i.test(document.documentElement.lang || '');
+    const uiText = frenchPage ? {
+        lightTheme: 'Passer au thème clair',
+        darkTheme: 'Passer au thème sombre',
+        copy: 'Copier',
+        copied: 'Copié !'
+    } : {
+        lightTheme: 'Switch to light mode',
+        darkTheme: 'Switch to dark mode',
+        copy: 'Copy',
+        copied: 'Copied!'
+    };
+
     // ==========================================
     // Theme Management
     // ==========================================
@@ -77,6 +90,7 @@
                 const savedTheme = this.getSavedTheme();
                 if (savedTheme === this.AUTO || !savedTheme) {
                     this.applyTheme(e.matches ? this.DARK : this.LIGHT);
+                    this.updateToggleButton(this.getCurrentTheme());
                 }
             });
         },
@@ -138,7 +152,7 @@
             </svg>`;
 
             toggleBtn.innerHTML = theme === this.DARK ? sunIcon : moonIcon;
-            toggleBtn.setAttribute('title', theme === this.DARK ? 'Switch to light mode' : 'Switch to dark mode');
+            toggleBtn.setAttribute('title', theme === this.DARK ? uiText.lightTheme : uiText.darkTheme);
         }
     };
 
@@ -295,7 +309,7 @@
                 const button = document.createElement('button');
 
                 button.className = 'copy-code-btn';
-                button.textContent = 'Copy';
+                button.textContent = uiText.copy;
                 button.style.cssText = 'position: absolute; top: 8px; right: 8px; padding: 4px 8px; font-size: 0.8rem; background: var(--accent-green); color: white; border: none; border-radius: 4px; cursor: pointer;';
 
                 pre.style.position = 'relative';
@@ -304,9 +318,9 @@
                 button.addEventListener('click', () => {
                     const code = codeBlock.textContent;
                     navigator.clipboard.writeText(code).then(() => {
-                        button.textContent = 'Copied!';
+                        button.textContent = uiText.copied;
                         setTimeout(() => {
-                            button.textContent = 'Copy';
+                            button.textContent = uiText.copy;
                         }, 2000);
                     });
                 });

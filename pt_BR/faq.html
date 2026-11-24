@@ -6,28 +6,20 @@
     <meta name="description" content="FAQ do JW Time - Privacidade, conteúdo, mídia, cache e conexões">
     <title>FAQ - JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
-    <header class="header">
+<body class="site-it">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Time Logo" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
-                <a href="index.html">Home</a>
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Páginas do site">
+                <a href="index.html">Início</a>
                 <a href="manual.html">Manual</a>
                 <a href="news.html">Novidades</a>
-                <a href="faq.html" class="active">FAQ</a>
+                <a href="faq.html" aria-current="page">FAQ</a>
                 <a href="contacts.html">Contatos</a>
-
-                                                                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Português (Brasil)</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
+                <details class="site-language"><summary>Português (Brasil)</summary>
+                    <div class="site-language-list">
                         <a href="../it/faq.html" data-lang="it">Italiano</a>
                         <a href="../en/faq.html" data-lang="en">English</a>
                         <a href="../es/faq.html" data-lang="es">Español</a>
@@ -39,16 +31,18 @@
                         <a href="../tl/faq.html" data-lang="tl">Filipino</a>
                         <a href="../ja/faq.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-
-<button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menu</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Alterar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Páginas do site</h2><button class="site-button" type="button" data-close-drawer aria-label="Fechar menu">Fechar ×</button></div>
+    </dialog>
 
     <section class="hero">
         <div class="hero-content">
@@ -109,15 +103,22 @@
             <div class="features">
                 <div class="feature-card">
                     <h3>Os arquivos baixados ficam para sempre?</h3>
-                    <p>Não. Os arquivos baixados são usados como cache local ou pacotes offline. Alguns arquivos temporários ou antigos são limpos automaticamente quando a função prevê isso; você também pode limpar cache, pacotes e mídia offline nas configurações. Arquivos locais adicionados manualmente permanecem no local escolhido pelo usuário.</p>
+                    <p>Não. Os arquivos baixados são usados como cache local ou programas offline. Alguns arquivos temporários ou antigos são limpos automaticamente quando a função prevê isso; você também pode limpar cache, programas e mídia offline nas configurações. Arquivos locais adicionados manualmente permanecem no local escolhido pelo usuário.</p>
                 </div>
                 <div class="feature-card">
                     <h3>Posso usar o JW Time offline?</h3>
-                    <p>Sim, para conteúdo já baixado, importado ou adicionado manualmente. O primeiro download e as atualizações de conteúdo exigem conexão com a Internet.</p>
+                    <p>Sim, para os arquivos já baixados ou importados que ainda estão disponíveis no caminho usado pelo aplicativo. Se a playlist contiver apenas referências, os caminhos originais precisam continuar acessíveis. URLs e mídias remotas ainda não baixadas, o primeiro download e as atualizações dos conteúdos exigem uma conexão com a Internet.</p>
                 </div>
             </div>
         </section>
 
+        <section id="faq-4-5"><h2 class="text-center">As novas funções da 4.5.0</h2><p>Respostas sobre as funções do JW Time 4.5.0.</p><div class="features"><div class="feature-card"><h3>Posso usar uma pasta sincronizada para as gravações?</h3><p>Sim. Na 4.5.0, o JW Time prepara o áudio no PC e transfere o arquivo concluído para o destino escolhido, mesmo que seja sincronizado por um serviço como o Google Drive. A sincronização online posterior é gerenciada por esse serviço.</p><p><a href="manual.html#registrazioni-in-attesa">Instruções no manual →</a></p></div>
+<div class="feature-card"><h3>O que significa "Gravações pendentes"?</h3><p>A transferência para o destino falhou, mas o arquivo está guardado localmente. O JW Time tenta novamente de forma automática, inclusive ao ser reaberto. Você pode usar Tentar novamente ou Mostrar gravações pendentes. Os arquivos já pendentes mantêm o destino original mesmo se você mudar de pasta ou congregação.</p><p><a href="manual.html#registrazioni-in-attesa">Instruções no manual →</a></p></div>
+<div class="feature-card"><h3>Qual é a diferença entre Controle e Apresentador?</h3><p>A função Controle (Controlador nas Configurações) gerencia o programa, os cronômetros e as mídias. O Apresentador solicita o controle e usa apenas as imagens, os vídeos e os PDFs atribuídos pelo operador, ou seja, quem usa o JW Time no PC do salão. O operador pode alterar a atribuição ou revogar o controle.</p><p><a href="manual.html#monitor-web-presentatore">Instruções no manual →</a></p></div>
+<div class="feature-card"><h3>O OBS é necessário para usar o JW Time?</h3><p>Não. É uma integração opcional. Se ativá-la, você pode associar as cenas aos tipos de mídia e usar trocas automáticas, semiautomáticas ou manuais. Áudio, gravação e câmera virtual continuam sendo gerenciados pelo OBS e pelo Zoom.</p><p><a href="manual.html#impostazioni-obs">Instruções no manual →</a></p></div>
+<div class="feature-card"><h3>Mais de 400 idiomas significa que o idioma do aplicativo também muda?</h3><p>O idioma da interface e o dos conteúdos são escolhidos separadamente. O catálogo de conteúdos inclui mais de 400 idiomas com pesquisa e favoritos; a disponibilidade de cada programa, vídeo ou cântico depende do idioma.</p><p><a href="manual.html#lingue-contenuti">Instruções no manual →</a></p></div>
+<div class="feature-card"><h3>O navegador integrado lembra meu acesso ao JW Stream?</h3><p>Não: após reiniciar o JW Time, você precisa entrar novamente nos conteúdos que exigem autenticação. A sessão é privada e os dados de navegação não são mantidos entre uma execução do aplicativo e a seguinte. Durante a mesma execução, podem aparecer sugestões temporárias. A preferência de tema do JW.org é lembrada.</p><p><a href="manual.html#browser-session-privacy">Instruções no manual →</a></p></div>
+</div></section>
     </div>
 
     <footer class="footer">
@@ -130,7 +131,7 @@
             <div class="footer-section">
                 <h3>Recursos</h3>
                 <ul>
-                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html">Início</a></li>
                     <li><a href="manual.html">Manual do usuário</a></li>
                     <li><a href="news.html">Novidades</a></li>
                     <li><a href="faq.html">FAQ</a></li>
@@ -147,10 +148,11 @@
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2025-2026 JW Time - Projeto independente, gratuito e não comercial criado por voluntários</p>
+            <p>© 2025-2026 JW Time - Projeto independente, gratuito e não comercial criado por voluntários</p>
         </div>
     </footer>
 
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

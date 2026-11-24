@@ -1,32 +1,26 @@
-html
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="JW Time news and updates - Check out the latest features added to the app" name="description"/>
-<title>What's New - JW Time</title>
-<link href="../css/style.css" rel="stylesheet"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="JW Time news and updates - Check out the latest features added to the app">
+    <title>News - JW Time</title>
+    <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
-<!-- Header / Navigation -->
-<header class="header">
-<div class="header-content">
-<a class="logo" href="index.html">
-<img alt="JW Time Logo" src="../images/jwtime-logo.png" style="height: 32px; margin-right: 8px;"/>
-                JW Time
-            </a>
-<nav class="nav">
-<a href="index.html">Home</a>
-<a href="manual.html">Manual</a>
-<a class="active" href="news.html">News</a>
-<a href="contacts.html">Contacts</a>
-<!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>English</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
+<body class="site-it">
+    <!-- Header / Navigation -->
+    <header class="header site-header">
+        <div class="header-content">
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Site pages">
+                <a href="index.html">Home</a>
+                <a href="manual.html">Manual</a>
+                <a href="news.html" aria-current="page">News</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contacts.html">Contacts</a>
+                <details class="site-language"><summary>English</summary>
+                    <div class="site-language-list">
                         <a href="../it/news.html" data-lang="it">Italiano</a>
                         <a href="../es/news.html" data-lang="es">Español</a>
                         <a href="../de/news.html" data-lang="de">Deutsch</a>
@@ -38,36 +32,64 @@ html
                         <a href="../tl/news.html" data-lang="tl">Filipino</a>
                         <a href="../ja/news.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-<!-- Theme Toggle -->
-<button aria-label="Toggle theme" class="theme-toggle" id="theme-toggle">
-<svg fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"></path>
-</svg>
-</button>
-</nav>
-</div>
-</header>
-<!-- Hero Section -->
-<section class="hero">
-<div class="hero-content">
-<h1>News</h1>
-<p>Discover the latest features and improvements in JW Time</p>
-</div>
-</section>
-<!-- Main Content -->
-<div class="container">
+                </details>
+            </nav>
+            <div class="site-actions">
 
-        <!-- 4.2 series -->
-        <article class="news-item">
-            <div class="news-header"><h2 class="news-version">Latest version available in the Store: 4.2.2</h2></div>
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menu</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Change theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
+        </div>
+    </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Site pages</h2><button class="site-button" type="button" data-close-drawer aria-label="Close menu">Close ×</button></div>
+    </dialog>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>News</h1>
+            <p>Discover the latest features and improvements in JW Time</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Presentazione italiana delle novità 4.5.0. -->
+        <article class="news-item" id="versione-4-5-0">
+            <div class="news-header"><h2 class="news-version">JW Time 4.5.0</h2></div>
             <div class="news-content">
-                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">The JW Time 4.2 series adds media previews on the Timer Display, messages on the Public Display, and Settings protection.</p>
+                <p>One update brings together the features developed since 4.2.2: a customizable timer, media from the Web Monitor, Presenter, OBS and new tools to prepare for and follow the meeting.</p>
+
+                <div class="news-cards-grid">
+                    <div class="news-card"><h3>Timer interface and customization <span class="feature-badge improved">IMPROVED</span></h3><p>Improved program display, with new customization options and a choice between count-up and countdown.</p><p><a href="manual.html#manipolazione-timer">Learn more in the manual →</a></p></div>
+                    <div class="news-card"><h3>New Web Monitor features <span class="feature-badge new">NEW</span></h3><p>Improved control from phones and tablets, with the ability to manage media directly from the browser. Presenter mode has also been introduced, allowing the speaker to control content assigned by the operator, meaning the person using JW Time on the hall's PC.</p><p><a href="manual.html#monitor-web-media">Learn more in the manual →</a></p></div>
+                    <div class="news-card"><h3>OBS integration <span class="feature-badge new">NEW</span></h3><p>You can manage OBS scenes automatically or manually, coordinating them with the media being presented.</p><p><a href="manual.html#impostazioni-obs">Learn more in the manual →</a></p></div>
+                    <div class="news-card"><h3>Over 400 languages for JW content <span class="feature-badge new">NEW</span></h3><p>You can choose from over 400 languages for programs, media, songs and the yeartext, with search, recent languages and favorites.</p><p><a href="manual.html#lingue-contenuti">Learn more in the manual →</a></p></div>
+                    <div class="news-card"><h3>Built-in browser and JW Stream <span class="feature-badge improved">IMPROVED</span></h3><p>The built-in browser has been redesigned for better compatibility with website videos and JW Stream. Presentation on the Public Screen has also been improved.</p><p><a href="manual.html#browser-integrato">Learn more in the manual →</a></p></div>
+                    <div class="news-card"><h3>Saving audio recordings <span class="feature-badge improved">IMPROVED</span></h3><p>Fixed saving problems involving online-synced folders, such as Google Drive. Recordings are prepared on the PC and transferred to the chosen folder when complete; if the transfer fails, they are kept and the attempt is repeated automatically.</p><p><a href="manual.html#registrazioni-in-attesa">Learn more in the manual →</a></p></div>
+                    <div class="news-card"><h3>Meeting report <span class="feature-badge new">NEW</span></h3><p>At the end of the meeting you can view the times, open a PDF summary or copy them. From the Web Monitor you can also copy or print the program summary.</p><p><a href="manual.html#resoconto-adunanza">Learn more in the manual →</a></p></div>
+                    <div class="news-card"><h3>Media and transitions <span class="feature-badge improved">IMPROVED</span></h3><p>Smoother transitions between content, with fixes to media management, importing, playback and downloading.</p><p><a href="manual.html#media-importazione">Learn more in the manual →</a></p></div>
+                    <div class="news-card"><h3>Reliability and bug fixes <span class="feature-badge improved">IMPROVED</span></h3><p>Improved overall app reliability and fixed several issues in the interface, saving and meeting recovery. App translations have also been improved.</p><p><a href="manual.html#ripristino-adunanza">Learn more in the manual →</a></p></div>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:var(--spacing-lg); align-items:flex-start; margin-top:var(--spacing-xl);">
+                    <figure style="flex:1 1 300px; margin:0;"><img src="../images/manual/en/timer-panoramica-v4-5.png" alt="New 4.5.0 timer interface" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                    <figure style="flex:1 1 420px; margin:0;"><img src="../images/manual/en/monitor-web-controllo-v4-5.png" alt="Program and media management side by side in Web Monitor 4.5.0" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                </div>
+            </div>
+        </article>
+
+        <!-- Serie 4.2 -->
+        <article class="news-item">
+            <div class="news-header"><h2 class="news-version">JW Time 4.2.2</h2></div>
+            <div class="news-content">
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">The JW Time 4.2 series adds media previews on the Time Counter Screen, messages on the Public Screen, and Settings protection.</p>
                 <h3 style="margin-bottom: var(--spacing-lg);">In This Version 4.2.2</h3>
                 <div class="news-cards-grid" style="margin-bottom: var(--spacing-xl);">
                     <div class="news-card">
                         <h3>Media stability <span class="feature-badge improved">IMPROVED</span></h3>
-                        <p>Fixed a rare issue that could cause JW Time to close unexpectedly at the end of a video while returning to the Public Display. Closing and switching between videos, images, PDFs, websites, and audio are now safer as well.</p>
+                        <p>Fixed a rare issue that could cause JW Time to close unexpectedly at the end of a video while returning to the Public Screen. Closing and switching between videos, images, PDFs, websites, and audio are now safer as well.</p>
                     </div>
                     <div class="news-card">
                         <h3>Diagnostics <span class="feature-badge improved">IMPROVED</span></h3>
@@ -78,21 +100,21 @@ html
                 <h3 style="margin-bottom: var(--spacing-lg);">In This Version 4.2.1</h3>
                 <div class="news-cards-grid" style="margin-bottom: var(--spacing-xl);">
                     <div class="news-card">
-                        <h3>A more accurate Timer Display editor <span class="feature-badge improved">IMPROVED</span></h3>
-                        <p>The editor now matches the real behavior of the Public Display preview: it keeps it always on top and outlines in orange any items that will be covered.</p>
+                        <h3>A more accurate Time Counter Screen editor <span class="feature-badge improved">IMPROVED</span></h3>
+                        <p>The editor now matches the real behavior of the Public Screen preview: it keeps it always on top and outlines in orange any items that will be covered.</p>
                         <p>The preview can still be moved and resized freely.</p>
                     </div>
                 </div>
                 <h3 style="margin-bottom: var(--spacing-lg);">In This Version 4.2.0</h3>
                 <div class="news-cards-grid">
                     <div class="news-card">
-                        <h3>Media preview on the Timer Display <span class="feature-badge new">NEW</span></h3>
-                        <p>Images, videos, PDFs, and websites shown on the Public Display can also be displayed on the Timer Display.</p>
-                        <p>The feature is optional: choose the <strong>Digital with media preview</strong> layout or configure the new <strong>Media</strong> scene in the Timer Display editor.</p>
+                        <h3>Media preview on the Time Counter Screen <span class="feature-badge new">NEW</span></h3>
+                        <p>Images, videos, PDFs, and websites shown on the Public Screen can also be displayed on the Time Counter Screen.</p>
+                        <p>The feature is optional: choose the <strong>Digital with media preview</strong> layout or configure the new <strong>Media</strong> scene in the Time Counter Screen editor.</p>
                     </div>
                     <div class="news-card">
-                        <h3>Messages on the Public Display <span class="feature-badge new">NEW</span></h3>
-                        <p>In the Message panel, you can choose either the <strong>Timer Display</strong> or the <strong>Public Display</strong> as the destination.</p>
+                        <h3>Messages on the Public Screen <span class="feature-badge new">NEW</span></h3>
+                        <p>In the Message panel, you can choose either the <strong>Time Counter Screen</strong> or the <strong>Public Screen</strong> as the destination.</p>
                         <p>Public messages are intended for the periods before and after the meeting and can be shown in partial or full-screen mode.</p>
                     </div>
                     <div class="news-card">
@@ -165,11 +187,11 @@ html
                             <li>Added <strong>Polish</strong> translation.</li>
                             <li>Added <strong>Filipino/Tagalog</strong> translation.</li>
                             <li>Added <strong>Japanese</strong> translation, with improved text rendering on the Public Screen.</li>
-                            <li>Improved management of manual programs and automatic downloads of official media: downloads stay anchored to the current week, and progress for later weeks is shown more clearly.</li>
+                            <li>Automatic downloads of official media are easier to follow, stay anchored to the current week, and show progress for later weeks more clearly.</li>
                             <li>The Media window now makes better use of official media that has already been downloaded: details, thumbnails, and local files remain available even without a connection.</li>
-                            <li>Added the ability in the Web Monitor to edit song numbers and part names, in both Editor mode and Controller mode.</li>
-                            <li>General settings now include Start with Windows, so JW Time can open automatically when you sign in to Windows.</li>
-                            <li>Improved the stability of video startup with automatic Zoom sharing.</li>
+                            <li>Zooming and panning images and PDFs are smoother and more natural.</li>
+                            <li>In the Web Monitor, both Editors and Controllers can edit song numbers and part names.</li>
+                            <li>Added the <strong>Start with Windows</strong> option and improved stability when using videos and automatic Zoom sharing.</li>
                         </ul>
                     </div>
 
@@ -270,9 +292,9 @@ html
 <ul>
 <li>View and organize images, videos, PDFs, URLs, songs, and already available official content with support from the Media Window.</li>
 <li>Show media and visual content on a Public Screen separate from the Time Counter Screen.</li>
-<li>Customize the Time Counter Screen with presets, editors, backgrounds, colors, logo, clock and levels.</li>
+<li>Customize the Time Counter Screen with presets, the editor, backgrounds, colors, logo, clock and layers.</li>
 <li>Use separate congregation profiles for screens, windows, servers, recording, media, and layout.</li>
-<li>Open the Web Monitor via QR and, if authorized, check the timer and schedule from the browser.</li>
+<li>Open the Web Monitor via QR and, if authorized, control the timer and schedule from the browser.</li>
 <li>Prepare more complete packages and backups for working offline or moving your configuration.</li>
 </ul>
 </div>
@@ -351,7 +373,7 @@ html
 <div class="news-card">
 <h3>Recording and audio <span class="feature-badge improved">IMPROVED</span></h3>
 <p>
-                            Recording has been better adapted to the actual flow of the meeting, where pauses, resumes and quick checks can be useful.
+                            Recording has been better adapted to the actual flow of the meeting, where pauses, resumes and quick controls can be useful.
                         </p>
 <ul>
 <li>Manage pause and resume recording more directly.</li>
@@ -363,17 +385,17 @@ html
 <div class="news-card">
 <h3>Settings, Startup Wizard and Interface <span class="feature-badge improved">IMPROVED</span></h3>
 <p>
-                            Settings have been reorganized by region and the Startup Wizard helps you set up the essential parts.
+                            Settings have been reorganized by area and the Startup Wizard helps you set up the essential parts.
                         </p>
 <ul>
-<li>Configure language, displays, server, backup and main options during first boot.</li>
+<li>Configure language, displays, server, backup and main options when you first launch the app.</li>
 <li>Find the theme, interface scale and language of the program more easily.</li>
 <li>Use separate settings panels for Media, Zoom, Web Server, Recordings and Backups.</li>
 <li>Consult the What's new window within the app even after the first launch.</li>
 </ul>
 </div>
 <div class="news-card">
-<h3>Stability and fixes <span class="feature-badge fixed">CORRECT</span></h3>
+<h3>Stability and fixes <span class="feature-badge fixed">FIXED</span></h3>
 <p>
                             Many fixes concern practical situations that may occur during weekly use.
                         </p>
@@ -410,17 +432,17 @@ html
                 WARNING: Before proceeding, make a backup of the app as you will need to uninstall it.
                 </p>
 <p>
-                Some users upgrading from previous versions may experience issues with the <strong>Web Server</strong>feature.                If the Web Server is unresponsive, follow these steps to clean the firewall rules:
+                Some users upgrading from previous versions may experience issues with the <strong>Web Server</strong> feature.                If the Web Server is unresponsive, follow these steps to clean the firewall rules:
                 </p>
 <p><strong>Solution (one-time use):</strong></p>
 <ol style="margin-left: 20px; margin-bottom: 10px;">
 <li>Press <strong>Start</strong> and search for: "Windows Defender Firewall with Advanced Security". Open it.</li>
-<li>On the left click on <strong>Incoming connection rules</strong>.</li>
+<li>On the left click on <strong>Inbound Rules</strong>.</li>
 <li>In the list, look for entries that contain <strong>JWTime</strong>.</li>
 <li>Delete them all (right click on the rule → Delete).</li>
 </ol>
 <p>
-                After deleting the rules, reinstall JWTime and reload the settings. Then try using the WEB Monitor.
+                After deleting the rules, reinstall JW Time and reload the settings. Then try using the WEB Monitor.
                 <br/><em>Once you have done this operation, you will no longer need to do it again.</em>
 </p>
 </div>
@@ -491,8 +513,7 @@ html
                         With this version many new options are added that are not present in the old backups:
                         the new saving format is <strong>.jwtimesettings</strong>, but you can still load the
                         old backup files in .json format. After configuring the new version 2.0 settings,
-                        it is advisable to also create a new backup in .jwtimesettings format, so they will be stored
-                        all new options too.
+                        it is advisable to also create a new backup in .jwtimesettings format, so that all the new options are saved too.
                     </p>
 </div>
 <!-- News Cards Grid -->
@@ -528,7 +549,7 @@ html
 <!-- Card 3: Backup OFFLINE -->
 <div class="news-card">
 <h3>Backup for OFFLINE Mode <span class="feature-badge new">NEW</span></h3>
-<p><strong>Backup automatic weekly programs:</strong></p>
+<p><strong>Automatic backup of weekly programs:</strong></p>
 <ul>
 <li>Up to 12 weeks stored automatically</li>
 <li>Program recovery even without connection</li>
@@ -593,10 +614,10 @@ html
                         </p>
 <p><strong>Light theme improvements:</strong></p>
 <ul>
-<li>More readable colors for Christian Life and Exercises</li>
+<li>More readable colors for Living as Christians and Apply Yourself to the Field Ministry</li>
 <li>More obvious cell selection</li>
 <li>Corrected text colors in table and active display</li>
-<li>Fixed orator hymn popup defect</li>
+<li>Fixed an issue with the speaker’s song popup</li>
 </ul>
 <p><strong>General interface:</strong></p>
 <ul>
@@ -658,9 +679,9 @@ html
 <li><strong>Resume:</strong> Continue from the point where it was interrupted</li>
 <li><strong>Reset:</strong> Reset the accumulated technical time</li>
 </ul>
-<h3>Adaptive Bible Study</h3>
+<h3>Adaptive Congregation Bible Study</h3>
 <p>
-                    First version of the adaptive function, applied to the Biblical Study of the Congregation.
+                    First version of the adaptive function, applied to the Congregation Bible Study.
                     The app automatically adjusts the duration to maintain the scheduled closing time.
                 </p>
 <h3>Bug Fixes</h3>
@@ -677,7 +698,7 @@ html
 <span class="news-date">Compatibility Update</span>
 </div>
 <div class="news-content">
-<h3>Playlist Update</h3>
+<h3>Schedule Update</h3>
 <p>
                     Fixed issues relating to the Time Counter table, in line with the changes
                     carried out on the official website jw.org.
@@ -689,37 +710,42 @@ html
 </ul>
 </div>
 </article>
-</div>
+    </div>
 
-<!-- Footer -->
-<footer class="footer">
-<div class="footer-content">
-<div class="footer-section">
-<h3>JW Time</h3>
-<p>Independent, free, non-commercial project for meeting time management.</p>
-</div>
-<div class="footer-section">
-<h3>Resources</h3>
-<ul>
-<li><a href="index.html">Home</a></li>
-<li><a href="manual.html">User Manual</a></li>
-<li><a href="news.html">News</a></li>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>JW Time</h3>
+                <p>Independent, free, non-commercial project for meeting time management.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="manual.html">User Manual</a></li>
+                    <li><a href="news.html">News</a></li>
                     <li><a href="faq.html">FAQ</a></li>
-<li><a href="contacts.html">Contacts</a></li>
-</ul>
-</div>
-<div class="footer-section">
-<h3>Information</h3>
-<ul>
-<li><a href="privacy-policy.html">Privacy Policy</a></li>
-</ul>
-</div>
-</div>
-<div class="footer-bottom">
-<p>&copy; 2025-2026 JW Time - Independent, free, non-commercial project created by volunteers</p>
-</div>
-</footer>
-<!-- JavaScript -->
-<script src="../js/main.js?v=20260630-2"></script>
+                    <li><a href="contacts.html">Contacts</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Information</h3>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025-2026 JW Time - Independent, free, non-commercial project created by volunteers</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

@@ -1,0 +1,91 @@
+/* Base di lettura della guida italiana, condivisa da manuale-guida.css. */
+.timer-trial { font-size: 17px; line-height: 1.65; }
+.timer-trial a:focus-visible, .timer-trial summary:focus-visible, .timer-trial button:focus-visible { outline: 3px solid var(--accent-primary); outline-offset: 4px; border-radius: 4px; }
+.trial-skip { position: fixed; top: -100px; left: 1rem; z-index: 2000; background: var(--bg-secondary); padding: .75rem; }
+.trial-skip:focus { top: .5rem; }
+.trial-header .header-content { max-width: 1180px; }
+.trial-header .logo { gap: .5rem; }
+.trial-header-links { display: flex; gap: 1rem; align-items: center; font-size: .9rem; }
+.trial-header-links > a { text-decoration: underline; text-underline-offset: .2em; }
+.trial-header .theme-toggle { flex-shrink: 0; }
+.trial-shell { max-width: 1180px; margin: 0 auto; padding: 1.25rem 1.5rem 3rem; }
+.trial-notice { font-size: .85rem; margin-bottom: 2rem; padding-bottom: .8rem; border-bottom: 1px solid var(--border-color); }
+.trial-layout { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 3.5rem; align-items: start; }
+.trial-sidebar { position: sticky; top: 100px; font-size: .9rem; }
+.trial-nav-title { font-weight: 700; color: var(--text-primary); margin: 0 0 .6rem; }
+.trial-sidebar nav > a { display: block; padding: .5rem 0; line-height: 1.45; }
+.trial-sidebar a:hover { text-decoration: underline; text-underline-offset: .2em; }
+.trial-reference { display: block; margin-top: 1rem; padding-top: 1rem; border-top: 1px solid var(--border-color); }
+.trial-layout main { min-width: 0; max-width: 800px; }
+.trial-intro { padding: 0 0 1.75rem; }
+.trial-eyebrow, .trial-section-number { font-size: .82rem; font-weight: 650; letter-spacing: .025em; color: var(--text-secondary); margin-bottom: .5rem; }
+.trial-intro h1 { font-size: clamp(2rem, 3.2vw, 2.8rem); line-height: 1.15; max-width: 20ch; }
+.trial-lead { font-size: 1.13rem; line-height: 1.65; }
+.trial-layout main a { text-decoration: underline; text-underline-offset: .2em; }
+.trial-layout main strong { color: var(--text-primary); }
+.trial-section { padding: 2rem 0; border-top: 1px solid var(--border-color); scroll-margin-top: 100px; }
+.trial-section h2 { font-size: clamp(1.5rem, 2.2vw, 1.85rem); line-height: 1.25; margin: 0 0 1rem; }
+.trial-section h3 { font-size: 1.1rem; line-height: 1.4; margin: 1rem 0 .5rem; }
+.trial-steps { list-style: none; counter-reset: step; margin: 1.2rem 0; padding: 0; }
+.trial-steps > li { counter-increment: step; position: relative; padding: 0 0 .65rem 3rem; min-height: 2rem; }
+.trial-steps > li::before { content: counter(step); position: absolute; top: .1rem; left: 0; display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 50%; background: var(--accent-primary-soft); color: var(--text-primary); border: 1px solid var(--accent-primary); font-weight: 700; }
+.trial-steps > li p { margin: .25rem 0 .6rem; }
+.trial-figure { margin: 1.25rem 0; max-width: 680px; }
+.trial-figure a { display: block; }
+.trial-figure img { display: block; max-width: 100%; width: 100%; height: auto; border-radius: 8px; }
+.trial-figure figcaption { color: var(--text-secondary); font-size: .85rem; line-height: 1.5; margin-top: .6rem; }
+.trial-comparison { margin-top: 1.75rem; }
+.trial-controls-auto { max-width: 255px; }
+.trial-end-time { max-width: 350px; }
+.trial-note { margin: 1.25rem 0; padding: .3rem 0 .3rem 1rem; border-left: 3px solid var(--accent-primary); }
+.trial-detail { margin-top: .7rem; border: 1px solid var(--border-color); border-radius: 10px; background: var(--bg-secondary); scroll-margin-top: 100px; }
+.trial-detail summary { cursor: pointer; padding: .9rem 1rem; color: var(--text-primary); font-weight: 600; line-height: 1.5; }
+.trial-detail summary:hover { background: var(--accent-primary-soft); border-radius: 10px; }
+.trial-detail[open] > summary { border-bottom: 1px solid var(--border-color); }
+.trial-detail-body { padding: 1rem; }
+.trial-detail-body > :last-child { margin-bottom: 0; }
+.trial-list { padding-left: 1.4rem; margin: .25rem 0 1rem; color: var(--text-secondary); }
+.trial-list li { padding-left: .2rem; margin-bottom: .65rem; }
+.trial-appearance { display: grid; grid-template-columns: minmax(0, 290px) minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.trial-appearance .trial-figure { max-width: 290px; margin-top: .5rem; }
+.trial-definitions { margin: 1rem 0; }
+.trial-definitions dt { font-weight: 650; margin-top: 1rem; }
+.trial-definitions dd { color: var(--text-secondary); margin: .15rem 0 .8rem; }
+.trial-footer { padding: 1.5rem 0; border-top: 1px solid var(--border-color); font-size: .9rem; }
+.timer-trial #contenuto { scroll-margin-top: 100px; }
+@media (max-width: 980px) {
+    .trial-layout { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
+    .trial-sidebar { position: static; }
+    .trial-sidebar nav { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; }
+    .trial-nav-title { flex: 0 0 100%; }
+    .trial-sidebar nav > a { padding: .3rem 0; text-decoration: underline; text-underline-offset: .2em; }
+    .trial-reference { margin-top: .6rem; padding-top: .6rem; }
+    .trial-layout main { max-width: 800px; }
+}
+@media (max-width: 600px) {
+    .timer-trial { font-size: 16px; }
+    .trial-header .header-content { padding: 0 1rem; flex-direction: row; flex-wrap: nowrap; align-items: center; gap: .65rem; }
+    .trial-header .logo { font-size: 1rem; white-space: nowrap; }
+    .trial-header .logo img { width: 25px; height: 25px; }
+    .trial-header-links { font-size: .75rem; gap: .5rem; }
+    .trial-header-links > a { max-width: 125px; line-height: 1.35; }
+    .trial-header .theme-toggle { width: 32px; height: 36px; padding: 5px; }
+    .trial-shell { padding: 1rem 1rem 2rem; }
+    .trial-notice { margin-bottom: 1.25rem; }
+    .trial-lead { font-size: 1.05rem; }
+    .trial-intro, .trial-section { padding-bottom: 1.5rem; }
+    .trial-section { padding-top: 1.5rem; }
+    .trial-steps > li { padding-left: 2.6rem; }
+    .trial-appearance { grid-template-columns: minmax(0, 1fr); gap: .25rem; }
+    .trial-appearance .trial-figure { margin-left: auto; margin-right: auto; }
+    .trial-detail-body { padding: .85rem; }
+}
+@media (prefers-reduced-motion: reduce) { .timer-trial { transition: none; } }
+@media print {
+    .trial-header, .trial-sidebar, .trial-notice, .trial-footer, .trial-skip { display: none; }
+    .trial-shell { padding: 0; }
+    .trial-layout { display: block; }
+    .trial-detail::details-content { display: block; content-visibility: visible; }
+    .trial-detail-body { display: block; }
+    .trial-section { break-inside: auto; }
+}

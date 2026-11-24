@@ -3,66 +3,59 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="JW Time - Vollst&#228;ndige Zeitverwaltung f&#252;r Zusammenk&#252;nfte mit Pr&#228;zision und Flexibilit&#228;t">
-    <title>JW Time - Deutsch</title>
+    <meta name="description" content="JW Time – Umfassende Zeitsteuerung für Zusammenkünfte mit Präzision und Flexibilität">
+    <title>JW Time – Deutsch</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
+<body class="site-it">
     <!-- Header / Navigation -->
-    <header class="header">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Time Logo" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
-                <a href="index.html" class="active">Startseite</a>
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Seiten der Website">
+                <a href="index.html" aria-current="page">Startseite</a>
                 <a href="manual.html">Handbuch</a>
                 <a href="news.html">Neuigkeiten</a>
                 <a href="faq.html">FAQ</a>
-                <a href="contacts.html">Kontakte</a>
-
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Deutsch</span>
-                        <span>&#9662;</span>
+                <a href="contacts.html">Kontakt</a>
+                <details class="site-language"><summary>Deutsch</summary>
+                    <div class="site-language-list">
+                        <a href="../en/index.html" data-lang="en">English</a>
+                        <a href="../es/index.html" data-lang="es">Español</a>
+                        <a href="../it/index.html" data-lang="it">Italiano</a>
+                        <a href="../nl/index.html" data-lang="nl">Nederlands</a>
+                        <a href="../fr/index.html" data-lang="fr">Français</a>
+                        <a href="../pt_BR/index.html" data-lang="pt_BR">Português (Brasil)</a>
+                        <a href="../hu/index.html" data-lang="hu">Magyar</a>
+                        <a href="../pl/index.html" data-lang="pl">Polski</a>
+                        <a href="../tl/index.html" data-lang="tl">Filipino</a>
+                        <a href="../ja/index.html" data-lang="ja">日本語</a>
                     </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/" data-lang="it">Italiano</a>
-                        <a href="../en/" data-lang="en">English</a>
-                        <a href="../es/" data-lang="es">Español</a>
-                        <a href="../nl/" data-lang="nl">Nederlands</a>
-                        <a href="../fr/" data-lang="fr">Français</a>
-                        <a href="../pt_BR/" data-lang="pt_BR">Português (Brasil)</a>
-                        <a href="../hu/" data-lang="hu">Magyar</a>
-                        <a href="../pl/" data-lang="pl">Polski</a>
-                        <a href="../tl/" data-lang="tl">Filipino</a>
-                        <a href="../ja/" data-lang="ja">日本語</a>
-                    </div>
-                </div>
-<!-- Theme Toggle -->
-                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menü</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Darstellung wechseln"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Seiten der Website</h2><button class="site-button" type="button" data-close-drawer aria-label="Menü schließen">Schließen ×</button></div>
+    </dialog>
 
     <!-- Hero Section -->
     <section class="hero hero-with-bg">
         <div class="hero-content">
             <h1>JW Time</h1>
-            <p>Verwalte Zeiten, Medien und Bildschirme der Zusammenkunft pr&auml;zise, mit Versammlungsprofilen, &Ouml;ffentlichem Bildschirm und Fernsteuerung &uuml;ber den Web-Server.</p>
+            <p>Steuere Zeiten, Medien und Bildschirme der Zusammenkunft präzise: mit Versammlungsprofilen, Öffentlichem Bildschirm und Steuerung über den Web-Monitor.</p>
             <div class="hero-buttons">
                 <a href="https://apps.microsoft.com/detail/9ns057zl8jsn?hl=de-DE&gl=DE" class="btn btn-primary" target="_blank" rel="noopener">
-                    App Herunterladen
+                    App herunterladen
                 </a>
                 <a href="manual.html" class="btn btn-secondary">
-                    Handbuch Lesen
+                    Handbuch lesen
                 </a>
             </div>
         </div>
@@ -70,9 +63,15 @@
 
     <!-- Main Content -->
     <div class="container">
+        <section class="content" id="anteprima-4-5">
+            <h2>Neu in JW Time 4.5.0</h2>
+            <p>Ein flexibler anpassbarer Timer mit aufwärts oder abwärts laufender Zeitmessung, neue Mediensteuerung im Web-Monitor und ein Präsentator-Modus für den Redner.</p>
+            <p>Hinzu kommen die OBS-Integration, über 400 Inhaltssprachen, ein überarbeiteter integrierter Browser und zuverlässigeres Speichern von Audioaufnahmen auch in synchronisierten Ordnern.</p>
+            <p><a href="news.html#versione-4-5-0">Die neun Neuerungen des Updates entdecken →</a> · <a href="manual.html">Das deutsche Handbuch öffnen →</a></p>
+        </section>
         <!-- Features Section -->
         <section>
-            <h2 class="text-center">Hauptmerkmale</h2>
+            <h2 class="text-center">Wichtigste Funktionen</h2>
             <div class="features">
                 <!-- For Time Manager -->
                 <div class="feature-card">
@@ -81,9 +80,9 @@
                             <path fill-rule="evenodd" d="M12 2.25c-5.385 0-9.75 4.365-9.75 9.75s4.365 9.75 9.75 9.75 9.75-4.365 9.75-9.75S17.385 2.25 12 2.25zM12.75 6a.75.75 0 00-1.5 0v6c0 .414.336.75.75.75h4.5a.75.75 0 000-1.5h-3.75V6z" clip-rule="evenodd"/>
                         </svg>
                     </div>
-                    <h3>F&#252;r den Zeitnehmer</h3>
+                    <h3>Für den Zeitnehmer</h3>
                     <p>
-                        Aus offiziellen Quellen vorbereitetes Programm, Medienfenster zur Vorbereitung der Inhalte, anpassbarer Timer-Bildschirm und Fernsteuerung &uuml;ber den Web-Server.
+                        Ablaufplan aus offiziellen Quellen, Medienfenster zur Vorbereitung der Inhalte, anpassbarer Zeitzähler-Bildschirm und Fernsteuerung über den Web-Monitor.
                     </p>
                 </div>
 
@@ -95,9 +94,9 @@
                             <path d="M6 10.5a.75.75 0 01.75.75v1.5a5.25 5.25 0 1010.5 0v-1.5a.75.75 0 011.5 0v1.5a6.751 6.751 0 01-6 6.709v2.291h3a.75.75 0 010 1.5h-7.5a.75.75 0 010-1.5h3v-2.291a6.751 6.751 0 01-6-6.709v-1.5A.75.75 0 016 10.5z"/>
                         </svg>
                     </div>
-                    <h3>F&#252;r Redner</h3>
+                    <h3>Für Redner</h3>
                     <p>
-                        Immer sichtbarer Timer mit verstrichener und verbleibender Zeit, klare visuelle Signale und kontextbezogene Nachrichten von der Regie direkt auf dem angepassten Monitor.
+                        Stets sichtbarer Timer mit verstrichener und verbleibender Zeit, klare visuelle Signale und passende Nachrichten vom Bediener von JW Time am Saal-PC direkt auf dem individuell gestalteten Monitor.
                     </p>
                 </div>
 
@@ -109,9 +108,9 @@
                             <path fill-rule="evenodd" d="M8.625.75A3.375 3.375 0 005.25 4.125v15.75a3.375 3.375 0 003.375 3.375h6.75a3.375 3.375 0 003.375-3.375V4.125A3.375 3.375 0 0015.375.75h-6.75zM7.5 4.125C7.5 3.504 8.004 3 8.625 3H9.75v.375c0 .621.504 1.125 1.125 1.125h2.25c.621 0 1.125-.504 1.125-1.125V3h1.125c.621 0 1.125.504 1.125 1.125v15.75c0 .621-.504 1.125-1.125 1.125h-6.75A1.125 1.125 0 017.5 19.875V4.125z" clip-rule="evenodd"/>
                         </svg>
                     </div>
-                    <h3>F&#252;r den Zusammenkunftsvorsitzenden</h3>
+                    <h3>Für den Vorsitzenden der Zusammenkunft</h3>
                     <p>
-                        Web-Monitor erreichbar von Smartphone oder Tablet im lokalen Netzwerk, Fernsteuerung von Timer und Programm, schneller Zugriff per QR, PIN-Schutz wo konfiguriert und Echtzeit-&Uuml;berwachung.
+                        Web-Monitor auf Smartphone oder Tablet im lokalen Netzwerk, Fernsteuerung von Timer und Programm, schneller Zugriff per QR-Code, PIN-Schutz, sofern eingerichtet, und Überwachung in Echtzeit.
                     </p>
                 </div>
             </div>
@@ -119,58 +118,57 @@
 
         <!-- Key Features -->
         <section class="content">
-            <h2>Warum JW Time W&auml;hlen</h2>
+            <h2>Warum JW Time?</h2>
 
             <div class="features">
                 <div class="feature-card">
-                    <h3>&#9889; Pr&auml;zision ohne Starrheit</h3>
+                    <h3>⚡ Präzision mit Flexibilität</h3>
                     <p>
-                        Verwalte die Zeiten der Zusammenkunft pr&auml;zise, mit der n&ouml;tigen Flexibilit&auml;t, um auf Unvorhergesehenes zu reagieren, ohne die Kontrolle zu verlieren.
+                        Steuere die Zeiten der Zusammenkunft präzise und bleibe dabei flexibel genug, um auf Unvorhergesehenes zu reagieren, ohne den Überblick zu verlieren.
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>&#128247; Integrierte Medien</h3>
+                    <h3>📷 Integrierte Medien</h3>
                     <p>
-                        Bereite Bilder, Lieder, Videos, PDFs, URLs und Playlists in einem eigenen Fenster vor, mit Pr&uuml;fungen f&uuml;r fehlende Inhalte, offizielle Medien und Offline-Pakete.
+                        Bereite Bilder, Lieder, Videos, PDF-Dateien, URLs und Wiedergabelisten in einem eigenen Fenster vor, mit Prüfungen auf fehlende Inhalte, offiziellen Medien und Offline-Paketen.
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>&#128421;&#65039; Anpassbare Bildschirme</h3>
+                    <h3>🖥️ Anpassbare Bildschirme</h3>
                     <p>
-                        Passe den Timer-Bildschirm an und nutze den &Ouml;ffentlichen Bildschirm, um Medien und visuelle Inhalte auf einer getrennten Ausgabe zu zeigen.
+                        Gestalte den Zeitzähler-Bildschirm und zeige Medien und visuelle Inhalte über den Öffentlichen Bildschirm auf einer getrennten Anzeige.
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>&#128274; Lokaler Server</h3>
+                    <h3>🔒 Lokaler Server</h3>
                     <p>
-                        Alles funktioniert in deinem lokalen Netzwerk. Der Web-Server kann per QR ge&ouml;ffnet und, wenn aktiviert, zur Fernsteuerung von Timern und Programm verwendet werden.
+                        Der Web-Monitor funktioniert in deinem lokalen Netzwerk und lässt sich per QR-Code öffnen. Bei entsprechender Aktivierung kannst du damit Timer und Programm fernsteuern.
                     </p>
                 </div>
 
                 <div class="feature-card">
-                    <h3>&#127757; Mehrsprachig</h3>
-                    <p>Verf&uuml;gbar in: Italiano, English, Espa&ntilde;ol, Deutsch, Nederlands, Fran&ccedil;ais, Portugu&ecirc;s (BR), Magyar, Polski, Filipino/Tagalog, &#26085;&#26412;&#35486;. Die Benutzeroberfl&auml;che passt sich automatisch an deine Sprache an.</p>
+                    <h3>🌍 Mehrsprachig</h3>
+                    <p>Verfügbar auf: Italiano, English, Español, Deutsch, Nederlands, Français, Português (BR), Magyar, Polski, Filipino/Tagalog, 日本語. Die Oberfläche passt sich automatisch deiner Sprache an.</p>
                 </div>
-
             </div>
         </section>
 
         <!-- Call to Action -->
         <section class="content text-center">
-            <h2>Jetzt Beginnen</h2>
-            <p>JW Time 4.2.2 verfügbar</p>
+            <h2>Jetzt loslegen</h2>
+            <p>Bereite das Programm vor, steuere Medien und verfolge die Zeiten der Zusammenkunft mit JW Time.</p>
             <div class="hero-buttons">
                 <a href="https://apps.microsoft.com/detail/9ns057zl8jsn?hl=de-DE&gl=DE" class="btn btn-primary" target="_blank" rel="noopener">
-                    Jetzt Herunterladen
+                    Jetzt herunterladen
                 </a>
                 <a href="manual.html" class="btn btn-secondary">
-                    Handbuch Lesen
+                    Handbuch öffnen
                 </a>
                 <a href="news.html" class="btn btn-secondary">
-                    Neuigkeiten Ansehen
+                    Neuerungen ansehen
                 </a>
             </div>
         </section>
@@ -181,7 +179,7 @@
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>Freiwilligenprojekt f&#252;r die Verwaltung von Zusammenkunftszeiten.</p>
+                <p>Unabhängiges, kostenloses und nicht kommerzielles Projekt zur Zeitsteuerung von Zusammenkünften.</p>
             </div>
 
             <div class="footer-section">
@@ -191,25 +189,26 @@
                     <li><a href="manual.html">Benutzerhandbuch</a></li>
                     <li><a href="news.html">Neuigkeiten</a></li>
                     <li><a href="faq.html">FAQ</a></li>
-                    <li><a href="contacts.html">Kontakte</a></li>
+                    <li><a href="contacts.html">Kontakt</a></li>
                 </ul>
             </div>
 
             <div class="footer-section">
                 <h3>Informationen</h3>
                 <ul>
-                    <li><a href="privacy-policy.html">Datenschutzrichtlinie</a></li>
+                    <li><a href="privacy-policy.html">Datenschutzerklärung</a></li>
                 </ul>
             </div>
 
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2025-2026 JW Time - Unabhängiges, kostenloses und nicht-kommerzielles Projekt von Freiwilligen</p>
+            <p>© 2025–2026 JW Time – Unabhängiges, kostenloses und nicht kommerzielles Projekt von Freiwilligen</p>
         </div>
     </footer>
 
     <!-- JavaScript -->
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

@@ -1,0 +1,4560 @@
+{
+  "version": "v4.5",
+  "app_version": "4.5.0",
+  "language": "it",
+  "allow_online_sources": false,
+  "default_scenario": "midweek",
+  "default_position": [
+    20,
+    20
+  ],
+  "default_main_size": [
+    680,
+    760
+  ],
+  "clock_text": "19:46:35",
+  "output_root": "website/images/manual/it",
+  "scenarios": {
+    "midweek": {
+      "program_key": "midweek",
+      "week_start": "2026-05-18",
+      "rows_by_lang": {
+        "it": [
+          [
+            "cantico",
+            "Cantico 44",
+            "5:00"
+          ],
+          [
+            "commento_introduttivo",
+            "Commenti introduttivi",
+            "1:00"
+          ],
+          [
+            "parte_numerata",
+            "1. Un Vasaio che agisce con amore e compassione",
+            "10:00"
+          ],
+          [
+            "parte_numerata",
+            "2. Gemme spirituali",
+            "10:00"
+          ],
+          [
+            "lettura_biblica",
+            "3. Lettura biblica",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "4. Iniziare una conversazione",
+            "3:00"
+          ],
+          [
+            "parte_numerata",
+            "5. Coltivare l'interesse",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "6. Fare discepoli",
+            "5:00"
+          ],
+          [
+            "cantico",
+            "Cantico 115",
+            "5:00"
+          ],
+          [
+            "parte_numerata",
+            "7. Preparati per un disastro: non farti prendere alla sprovvista",
+            "15:00"
+          ],
+          [
+            "parte_numerata",
+            "8. Studio biblico di congregazione",
+            "30:00"
+          ],
+          [
+            "commento_conclusivo",
+            "Commenti conclusivi",
+            "3:00"
+          ],
+          [
+            "cantico",
+            "Cantico 151",
+            "5:00"
+          ]
+        ],
+        "en": [
+          [
+            "cantico",
+            "Song 44",
+            "5:00"
+          ],
+          [
+            "commento_introduttivo",
+            "Opening comments",
+            "1:00"
+          ],
+          [
+            "parte_numerata",
+            "1. A Potter Who Acts With Love and Compassion",
+            "10:00"
+          ],
+          [
+            "parte_numerata",
+            "2. Spiritual Gems",
+            "10:00"
+          ],
+          [
+            "lettura_biblica",
+            "3. Bible Reading",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "4. Starting a Conversation",
+            "3:00"
+          ],
+          [
+            "parte_numerata",
+            "5. Following Up",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "6. Making Disciples",
+            "5:00"
+          ],
+          [
+            "cantico",
+            "Song 115",
+            "5:00"
+          ],
+          [
+            "parte_numerata",
+            "7. Prepare for a Disaster: Don’t Be Caught Off Guard",
+            "15:00"
+          ],
+          [
+            "parte_numerata",
+            "8. Congregation Bible Study",
+            "30:00"
+          ],
+          [
+            "commento_conclusivo",
+            "Concluding Comments",
+            "3:00"
+          ],
+          [
+            "cantico",
+            "Song 151",
+            "5:00"
+          ]
+        ],
+        "es": [
+          [
+            "cantico",
+            "Canción 44",
+            "5:00"
+          ],
+          [
+            "commento_introduttivo",
+            "Palabras de introducción",
+            "1:00"
+          ],
+          [
+            "parte_numerata",
+            "1. Un alfarero que actúa con amor y compasión",
+            "10:00"
+          ],
+          [
+            "parte_numerata",
+            "2. Busquemos perlas escondidas",
+            "10:00"
+          ],
+          [
+            "lettura_biblica",
+            "3. Lectura de la Biblia",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "4. Empiece conversaciones",
+            "3:00"
+          ],
+          [
+            "parte_numerata",
+            "5. Haga revisitas",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "6. Haga discípulos",
+            "5:00"
+          ],
+          [
+            "cantico",
+            "Canción 115",
+            "5:00"
+          ],
+          [
+            "parte_numerata",
+            "7. Prepárese para un desastre: no se deje sorprender",
+            "15:00"
+          ],
+          [
+            "parte_numerata",
+            "8. Estudio bíblico de la congregación",
+            "30:00"
+          ],
+          [
+            "commento_conclusivo",
+            "Palabras de conclusión",
+            "3:00"
+          ],
+          [
+            "cantico",
+            "Canción 151",
+            "5:00"
+          ]
+        ],
+        "de": [
+          [
+            "cantico",
+            "Lied 44",
+            "5:00"
+          ],
+          [
+            "commento_introduttivo",
+            "Einleitende Worte",
+            "1:00"
+          ],
+          [
+            "parte_numerata",
+            "1. Der liebevolle und einfühlsame Töpfer",
+            "10:00"
+          ],
+          [
+            "parte_numerata",
+            "2. Nach geistigen Schätzen graben",
+            "10:00"
+          ],
+          [
+            "lettura_biblica",
+            "3. Bibellesung",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "4. Gespräche beginnen",
+            "3:00"
+          ],
+          [
+            "parte_numerata",
+            "5. Interesse fördern",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "6. Menschen zu Jüngern machen",
+            "5:00"
+          ],
+          [
+            "cantico",
+            "Lied 115",
+            "5:00"
+          ],
+          [
+            "parte_numerata",
+            "7. Katastrophenvorsorge – stell dich auf alles ein",
+            "15:00"
+          ],
+          [
+            "parte_numerata",
+            "8. Versammlungsbibelstudium",
+            "30:00"
+          ],
+          [
+            "commento_conclusivo",
+            "Schlussworte",
+            "3:00"
+          ],
+          [
+            "cantico",
+            "Lied 151",
+            "5:00"
+          ]
+        ],
+        "nl": [
+          [
+            "cantico",
+            "Lied 44",
+            "5:00"
+          ],
+          [
+            "commento_introduttivo",
+            "Inleidende woorden",
+            "1:00"
+          ],
+          [
+            "parte_numerata",
+            "1. Een pottenbakker die liefdevol en meelevend handelt",
+            "10:00"
+          ],
+          [
+            "parte_numerata",
+            "2. Geestelijke juweeltjes",
+            "10:00"
+          ],
+          [
+            "lettura_biblica",
+            "3. Bijbellezen",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "4. Begin een gesprek",
+            "3:00"
+          ],
+          [
+            "parte_numerata",
+            "5. Kweek belangstelling",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "6. Maak discipelen",
+            "5:00"
+          ],
+          [
+            "cantico",
+            "Lied 115",
+            "5:00"
+          ],
+          [
+            "parte_numerata",
+            "7. Bereid je voor op een ramp: laat je niet verrassen",
+            "15:00"
+          ],
+          [
+            "parte_numerata",
+            "8. Gemeentebijbelstudie",
+            "30:00"
+          ],
+          [
+            "commento_conclusivo",
+            "Slotopmerkingen",
+            "3:00"
+          ],
+          [
+            "cantico",
+            "Lied 151",
+            "5:00"
+          ]
+        ],
+        "fr": [
+          [
+            "cantico",
+            "Cantique 44",
+            "5:00"
+          ],
+          [
+            "commento_introduttivo",
+            "Paroles d’introduction",
+            "1:00"
+          ],
+          [
+            "parte_numerata",
+            "1. Un potier qui agit avec amour et compassion",
+            "10:00"
+          ],
+          [
+            "parte_numerata",
+            "2. Perles spirituelles",
+            "10:00"
+          ],
+          [
+            "lettura_biblica",
+            "3. Lecture de la Bible",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "4. Engage la conversation",
+            "3:00"
+          ],
+          [
+            "parte_numerata",
+            "5. Entretiens l’intérêt",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "6. Fais des disciples",
+            "5:00"
+          ],
+          [
+            "cantico",
+            "Cantique 115",
+            "5:00"
+          ],
+          [
+            "parte_numerata",
+            "7. Prépare-toi à une catastrophe : ne te fais pas surprendre",
+            "15:00"
+          ],
+          [
+            "parte_numerata",
+            "8. Étude biblique de l’assemblée",
+            "30:00"
+          ],
+          [
+            "commento_conclusivo",
+            "Paroles de conclusion",
+            "3:00"
+          ],
+          [
+            "cantico",
+            "Cantique 151",
+            "5:00"
+          ]
+        ],
+        "pt_BR": [
+          [
+            "cantico",
+            "Cântico 44",
+            "5:00"
+          ],
+          [
+            "commento_introduttivo",
+            "Comentários iniciais",
+            "1:00"
+          ],
+          [
+            "parte_numerata",
+            "1. Um Oleiro que age com amor e compaixão",
+            "10:00"
+          ],
+          [
+            "parte_numerata",
+            "2. Joias espirituais",
+            "10:00"
+          ],
+          [
+            "lettura_biblica",
+            "3. Leitura da Bíblia",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "4. Iniciando conversas",
+            "3:00"
+          ],
+          [
+            "parte_numerata",
+            "5. Cultivando o interesse",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "6. Fazendo discípulos",
+            "5:00"
+          ],
+          [
+            "cantico",
+            "Cântico 115",
+            "5:00"
+          ],
+          [
+            "parte_numerata",
+            "7. Prepare-se para um desastre: não seja pego de surpresa",
+            "15:00"
+          ],
+          [
+            "parte_numerata",
+            "8. Estudo bíblico de congregação",
+            "30:00"
+          ],
+          [
+            "commento_conclusivo",
+            "Comentários finais",
+            "3:00"
+          ],
+          [
+            "cantico",
+            "Cântico 151",
+            "5:00"
+          ]
+        ],
+        "hu": [
+          [
+            "cantico",
+            "44. ének",
+            "5:00"
+          ],
+          [
+            "commento_introduttivo",
+            "Bevezetés",
+            "1:00"
+          ],
+          [
+            "parte_numerata",
+            "1. Jehova irgalmasan és szeretettel formál minket",
+            "10:00"
+          ],
+          [
+            "parte_numerata",
+            "2. Szellemi kincsek",
+            "10:00"
+          ],
+          [
+            "lettura_biblica",
+            "3. Bibliaolvasás",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "4. Kezdj el beszélgetni!",
+            "3:00"
+          ],
+          [
+            "parte_numerata",
+            "5. Ápold az érdeklődést!",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "6. Képezz tanítványokat!",
+            "5:00"
+          ],
+          [
+            "cantico",
+            "115. ének",
+            "5:00"
+          ],
+          [
+            "parte_numerata",
+            "7. Készülj fel minden veszélyhelyzetre!",
+            "15:00"
+          ],
+          [
+            "parte_numerata",
+            "8. Gyülekezeti bibliatanulmányozás",
+            "30:00"
+          ],
+          [
+            "commento_conclusivo",
+            "Befejezés",
+            "3:00"
+          ],
+          [
+            "cantico",
+            "151. ének",
+            "5:00"
+          ]
+        ],
+        "pl": [
+          [
+            "cantico",
+            "Pieśń 44",
+            "5:00"
+          ],
+          [
+            "commento_introduttivo",
+            "Uwagi wstępne",
+            "1:00"
+          ],
+          [
+            "parte_numerata",
+            "1. Garncarz, który działa z miłością i współczuciem",
+            "10:00"
+          ],
+          [
+            "parte_numerata",
+            "2. Wyszukujemy duchowe skarby",
+            "10:00"
+          ],
+          [
+            "lettura_biblica",
+            "3. Czytanie Biblii",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "4. Rozpoczynanie rozmowy",
+            "3:00"
+          ],
+          [
+            "parte_numerata",
+            "5. Podtrzymywanie zainteresowania",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "6. Pozyskiwanie uczniów",
+            "5:00"
+          ],
+          [
+            "cantico",
+            "Pieśń 115",
+            "5:00"
+          ],
+          [
+            "parte_numerata",
+            "7. Przygotuj się na katastrofę: nie daj się zaskoczyć",
+            "15:00"
+          ],
+          [
+            "parte_numerata",
+            "8. Zborowe studium Biblii",
+            "30:00"
+          ],
+          [
+            "commento_conclusivo",
+            "Uwagi końcowe",
+            "3:00"
+          ],
+          [
+            "cantico",
+            "Pieśń 151",
+            "5:00"
+          ]
+        ],
+        "tl": [
+          [
+            "cantico",
+            "Awit 44",
+            "5:00"
+          ],
+          [
+            "commento_introduttivo",
+            "Pambungad na Komento",
+            "1:00"
+          ],
+          [
+            "parte_numerata",
+            "1. Isang Magpapalayok na Kumikilos Nang May Pag-ibig at Habag",
+            "10:00"
+          ],
+          [
+            "parte_numerata",
+            "2. Espirituwal na Hiyas",
+            "10:00"
+          ],
+          [
+            "lettura_biblica",
+            "3. Pagbabasa ng Bibliya",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "4. Pasimula ng Pakikipag-usap",
+            "3:00"
+          ],
+          [
+            "parte_numerata",
+            "5. Paglinang sa Interes",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "6. Paggawa ng mga Alagad",
+            "5:00"
+          ],
+          [
+            "cantico",
+            "Awit 115",
+            "5:00"
+          ],
+          [
+            "parte_numerata",
+            "7. Maghanda Para sa Sakuna: Huwag Magpabaya",
+            "15:00"
+          ],
+          [
+            "parte_numerata",
+            "8. Pag-aaral ng Kongregasyon sa Bibliya",
+            "30:00"
+          ],
+          [
+            "commento_conclusivo",
+            "Pangwakas na Komento",
+            "3:00"
+          ],
+          [
+            "cantico",
+            "Awit 151",
+            "5:00"
+          ]
+        ],
+        "ja": [
+          [
+            "cantico",
+            "44番の歌",
+            "5:00"
+          ],
+          [
+            "commento_introduttivo",
+            "開会の言葉",
+            "1:00"
+          ],
+          [
+            "parte_numerata",
+            "1. 愛と思いやりのある陶芸家",
+            "10:00"
+          ],
+          [
+            "parte_numerata",
+            "2. 宝石を探し出す",
+            "10:00"
+          ],
+          [
+            "lettura_biblica",
+            "3. 聖書朗読",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "4. 会話を始める",
+            "3:00"
+          ],
+          [
+            "parte_numerata",
+            "5. 再び話し合う",
+            "4:00"
+          ],
+          [
+            "parte_numerata",
+            "6. 教えて育てる",
+            "5:00"
+          ],
+          [
+            "cantico",
+            "115番の歌",
+            "5:00"
+          ],
+          [
+            "parte_numerata",
+            "7. 非常事態に備えて，予想外のことも予期しておく",
+            "15:00"
+          ],
+          [
+            "parte_numerata",
+            "8. 会衆の聖書研究",
+            "30:00"
+          ],
+          [
+            "commento_conclusivo",
+            "閉会の言葉",
+            "3:00"
+          ],
+          [
+            "cantico",
+            "151番の歌",
+            "5:00"
+          ]
+        ]
+      },
+      "media": {
+        "source": "cached_jwpub",
+        "title": "18-24 maggio 2026",
+        "title_by_lang": {
+          "it": "18-24 maggio 2026",
+          "en": "May 18-24, 2026",
+          "es": "18-24 de mayo de 2026",
+          "de": "18.-24. Mai 2026",
+          "nl": "18-24 mei 2026",
+          "fr": "18-24 mai 2026",
+          "pt_BR": "18-24 de maio de 2026",
+          "hu": "2026. május 18–24.",
+          "pl": "18-24 maja 2026",
+          "tl": "Mayo 18-24, 2026",
+          "ja": "2026年5月18日 – 24日"
+        },
+        "target_date": "20260518",
+        "date_from": "20260518",
+        "date_to": "20260524",
+        "song_info_by_lang": {
+          "it": {
+            "44": {
+              "title": "La preghiera di chi è afflitto",
+              "scripture": "Salmo 4:1",
+              "duration": 156
+            },
+            "115": {
+              "title": "Grati per la pazienza di Dio",
+              "scripture": "2 Pietro 3:15",
+              "duration": 140
+            },
+            "151": {
+              "title": "Chiamerà",
+              "scripture": "Giobbe 14:13-15",
+              "duration": 233
+            }
+          },
+          "en": {
+            "44": {
+              "title": "A Prayer of the Lowly One",
+              "scripture": "Psalm 4:1",
+              "duration": 156
+            },
+            "115": {
+              "title": "Gratitude for Divine Patience",
+              "scripture": "2 Peter 3:15",
+              "duration": 140
+            },
+            "151": {
+              "title": "He Will Call",
+              "scripture": "Job 14:13-15",
+              "duration": 233
+            }
+          },
+          "es": {
+            "44": {
+              "title": "La oración del humilde",
+              "scripture": "Salmo 4:1",
+              "duration": 156
+            },
+            "115": {
+              "title": "Agradecidos por la paciencia de Dios",
+              "scripture": "2 Pedro 3:15",
+              "duration": 140
+            },
+            "151": {
+              "title": "Él llamará",
+              "scripture": "Job 14:13-15",
+              "duration": 233
+            }
+          },
+          "de": {
+            "44": {
+              "title": "Gebet eines Niedergedrückten",
+              "scripture": "Psalm 4:1",
+              "duration": 156
+            },
+            "115": {
+              "title": "Dankbar für Gottes Geduld",
+              "scripture": "2. Petrus 3:15",
+              "duration": 140
+            },
+            "151": {
+              "title": "Er wird sie rufen",
+              "scripture": "Hiob 14:13-15",
+              "duration": 233
+            }
+          },
+          "nl": {
+            "44": {
+              "title": "Een gebed van de moedeloze",
+              "scripture": "Psalm 4:1",
+              "duration": 156
+            },
+            "115": {
+              "title": "Dankbaar voor Gods geduld",
+              "scripture": "2 Petrus 3:15",
+              "duration": 140
+            },
+            "151": {
+              "title": "God zal roepen",
+              "scripture": "Job 14:13-15",
+              "duration": 233
+            }
+          },
+          "fr": {
+            "44": {
+              "title": "La prière du petit",
+              "scripture": "Psaume 4:1",
+              "duration": 156
+            },
+            "115": {
+              "title": "Reconnaissants de la patience de Dieu",
+              "scripture": "2 Pierre 3:15",
+              "duration": 140
+            },
+            "151": {
+              "title": "Il appellera",
+              "scripture": "Job 14:13-15",
+              "duration": 233
+            }
+          },
+          "pt_BR": {
+            "44": {
+              "title": "A oração do humilde",
+              "scripture": "Salmo 4:1",
+              "duration": 156
+            },
+            "115": {
+              "title": "Gratidão pela paciência de Deus",
+              "scripture": "2 Pedro 3:15",
+              "duration": 140
+            },
+            "151": {
+              "title": "Ele chamará",
+              "scripture": "Jó 14:13-15",
+              "duration": 233
+            }
+          },
+          "hu": {
+            "44": {
+              "title": "A kétségbeesett szív imája",
+              "scripture": "Zsoltárok 4:1",
+              "duration": 156
+            },
+            "115": {
+              "title": "Hálásak vagyunk Isten türelméért",
+              "scripture": "2 Péter 3:15",
+              "duration": 140
+            },
+            "151": {
+              "title": "„Szólítani fogsz”",
+              "scripture": "Jób 14:13-15",
+              "duration": 233
+            }
+          },
+          "pl": {
+            "44": {
+              "title": "Modlitwa uciśnionego",
+              "scripture": "Psalm 4:1",
+              "duration": 156
+            },
+            "115": {
+              "title": "Wdzięczni za cierpliwość Boga",
+              "scripture": "2 Piotra 3:15",
+              "duration": 140
+            },
+            "151": {
+              "title": "On zawoła",
+              "scripture": "Hioba 14:13-15",
+              "duration": 233
+            }
+          },
+          "tl": {
+            "44": {
+              "title": "Panalangin ng Napipighati",
+              "scripture": "Awit 4:1",
+              "duration": 156
+            },
+            "115": {
+              "title": "Pasasalamat sa Pagtitiis ng Diyos",
+              "scripture": "2 Pedro 3:15",
+              "duration": 140
+            },
+            "151": {
+              "title": "Tatawag Siya",
+              "scripture": "Job 14:13-15",
+              "duration": 233
+            }
+          },
+          "ja": {
+            "44": {
+              "title": "苦しむ人の祈り",
+              "scripture": "詩編 4:1",
+              "duration": 156
+            },
+            "115": {
+              "title": "神の辛抱に感謝する",
+              "scripture": "ペテロ第二 3:15",
+              "duration": 140
+            },
+            "151": {
+              "title": "呼んでくださる",
+              "scripture": "ヨブ 14:13-15",
+              "duration": 233
+            }
+          }
+        },
+        "publication_media_by_lang": {
+          "it": {
+            "mwbv:1:20260500:32": {
+              "pub_symbol": "mwbv",
+              "title": "Prepariamoci per un disastro: non facciamoci prendere alla sprovvista",
+              "duration": 291.583,
+              "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
+            }
+          },
+          "en": {
+            "mwbv:1:20260500:32": {
+              "pub_symbol": "mwbv",
+              "title": "Prepare for a Disaster: Don’t Be Caught Off Guard",
+              "duration": 291.583,
+              "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
+            }
+          },
+          "es": {
+            "mwbv:1:20260500:32": {
+              "pub_symbol": "mwbv",
+              "title": "Prepárese para un desastre: no se deje sorprender",
+              "duration": 291.583,
+              "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
+            }
+          },
+          "de": {
+            "mwbv:1:20260500:32": {
+              "pub_symbol": "mwbv",
+              "title": "Katastrophenvorsorge – stell dich auf alles ein",
+              "duration": 291.583,
+              "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
+            }
+          },
+          "nl": {
+            "mwbv:1:20260500:32": {
+              "pub_symbol": "mwbv",
+              "title": "Wees voorbereid op onverwachte rampen",
+              "duration": 291.583,
+              "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
+            }
+          },
+          "fr": {
+            "mwbv:1:20260500:32": {
+              "pub_symbol": "mwbv",
+              "title": "Prépare-toi à une catastrophe : ne te fais pas surprendre",
+              "duration": 291.583,
+              "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
+            }
+          },
+          "pt_BR": {
+            "mwbv:1:20260500:32": {
+              "pub_symbol": "mwbv",
+              "title": "Prepare-se para um desastre: não seja pego de surpresa",
+              "duration": 291.583,
+              "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
+            }
+          },
+          "hu": {
+            "mwbv:1:20260500:32": {
+              "pub_symbol": "mwbv",
+              "title": "Készülj fel minden veszélyhelyzetre!",
+              "duration": 291.583,
+              "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
+            }
+          },
+          "pl": {
+            "mwbv:1:20260500:32": {
+              "pub_symbol": "mwbv",
+              "title": "Przygotuj się na katastrofę: nie daj się zaskoczyć",
+              "duration": 291.583,
+              "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
+            }
+          },
+          "tl": {
+            "mwbv:1:20260500:32": {
+              "pub_symbol": "mwbv",
+              "title": "Maghanda Para sa Sakuna: Huwag Magpabaya",
+              "duration": 291.583,
+              "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
+            }
+          },
+          "ja": {
+            "mwbv:1:20260500:32": {
+              "pub_symbol": "mwbv",
+              "title": "非常事態に備えて，予想外のことも予期しておく",
+              "duration": 291.583,
+              "thumbnail_cache_hash": "a6f4be33096164c39379823d519f04a7"
+            }
+          }
+        },
+        "pub_image_fixtures_by_lang": {
+          "it": [
+            {
+              "docid": 1102021351,
+              "begin_para": 1,
+              "end_para": 9,
+              "cache_hash": "4d67ddeae4764dfbced697b2413d10f4",
+              "caption": "Iff: Sono pronto?",
+              "color": "#c9a43b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 5,
+              "end_para": 14,
+              "cache_hash": "2b2f01f308db1240e0566fc0d5ce7ee9",
+              "caption": "Disastri e calamità",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016096,
+              "cache_hash": "94bdbc77ef66722c3deab700f27dd7fa",
+              "caption": "Gesù risuscita Lazzaro",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016143,
+              "cache_hash": "a72ee062f656a3038ee00380087b167e",
+              "caption": "Introduzione alla sezione 13",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016097,
+              "cache_hash": "b1bc32c0de447834aa35aed62cca0cb8",
+              "caption": "L'ultima cena di Gesù",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 37,
+              "end_para": 53,
+              "cache_hash": "c2da86a503d68ed6ef9a971392d36b87",
+              "caption": "Disastri e calamità",
+              "color": "#c95b5b",
+              "text": "1"
+            }
+          ],
+          "en": [
+            {
+              "docid": 1102021351,
+              "begin_para": 1,
+              "end_para": 9,
+              "cache_hash": "4d67ddeae4764dfbced697b2413d10f4",
+              "caption": "lff: Am I ready?",
+              "color": "#c9a43b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 5,
+              "end_para": 14,
+              "cache_hash": "2b2f01f308db1240e0566fc0d5ce7ee9",
+              "caption": "Disasters and emergencies",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016096,
+              "cache_hash": "94bdbc77ef66722c3deab700f27dd7fa",
+              "caption": "Jesus resurrects Lazarus",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016143,
+              "cache_hash": "a72ee062f656a3038ee00380087b167e",
+              "caption": "Introduction to section 13",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016097,
+              "cache_hash": "b1bc32c0de447834aa35aed62cca0cb8",
+              "caption": "Jesus’ last supper",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 37,
+              "end_para": 53,
+              "cache_hash": "c2da86a503d68ed6ef9a971392d36b87",
+              "caption": "Disasters and emergencies",
+              "color": "#c95b5b",
+              "text": "1"
+            }
+          ],
+          "es": [
+            {
+              "docid": 1102021351,
+              "begin_para": 1,
+              "end_para": 9,
+              "cache_hash": "4d67ddeae4764dfbced697b2413d10f4",
+              "caption": "lff: ¿Estoy listo?",
+              "color": "#c9a43b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 5,
+              "end_para": 14,
+              "cache_hash": "2b2f01f308db1240e0566fc0d5ce7ee9",
+              "caption": "Desastres y emergencias",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016096,
+              "cache_hash": "94bdbc77ef66722c3deab700f27dd7fa",
+              "caption": "Jesús resucita a Lázaro",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016143,
+              "cache_hash": "a72ee062f656a3038ee00380087b167e",
+              "caption": "Introducción a la sección 13",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016097,
+              "cache_hash": "b1bc32c0de447834aa35aed62cca0cb8",
+              "caption": "La última cena de Jesús",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 37,
+              "end_para": 53,
+              "cache_hash": "c2da86a503d68ed6ef9a971392d36b87",
+              "caption": "Desastres y emergencias",
+              "color": "#c95b5b",
+              "text": "1"
+            }
+          ],
+          "de": [
+            {
+              "docid": 1102021351,
+              "begin_para": 1,
+              "end_para": 9,
+              "cache_hash": "4d67ddeae4764dfbced697b2413d10f4",
+              "caption": "lff: Bin ich bereit?",
+              "color": "#c9a43b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 5,
+              "end_para": 14,
+              "cache_hash": "2b2f01f308db1240e0566fc0d5ce7ee9",
+              "caption": "Katastrophen und Notfälle",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016096,
+              "cache_hash": "94bdbc77ef66722c3deab700f27dd7fa",
+              "caption": "Jesus auferweckt Lazarus",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016143,
+              "cache_hash": "a72ee062f656a3038ee00380087b167e",
+              "caption": "Einführung zu Teil 13",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016097,
+              "cache_hash": "b1bc32c0de447834aa35aed62cca0cb8",
+              "caption": "Jesu letztes Abendmahl",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 37,
+              "end_para": 53,
+              "cache_hash": "c2da86a503d68ed6ef9a971392d36b87",
+              "caption": "Katastrophen und Notfälle",
+              "color": "#c95b5b",
+              "text": "1"
+            }
+          ],
+          "nl": [
+            {
+              "docid": 1102021351,
+              "begin_para": 1,
+              "end_para": 9,
+              "cache_hash": "4d67ddeae4764dfbced697b2413d10f4",
+              "caption": "lff: Ben ik voorbereid?",
+              "color": "#c9a43b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 5,
+              "end_para": 14,
+              "cache_hash": "2b2f01f308db1240e0566fc0d5ce7ee9",
+              "caption": "Rampen en noodsituaties",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016096,
+              "cache_hash": "94bdbc77ef66722c3deab700f27dd7fa",
+              "caption": "Jezus wekt Lazarus op",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016143,
+              "cache_hash": "a72ee062f656a3038ee00380087b167e",
+              "caption": "Inleiding tot deel 13",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016097,
+              "cache_hash": "b1bc32c0de447834aa35aed62cca0cb8",
+              "caption": "Jezus' laatste avondmaal",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 37,
+              "end_para": 53,
+              "cache_hash": "c2da86a503d68ed6ef9a971392d36b87",
+              "caption": "Rampen en noodsituaties",
+              "color": "#c95b5b",
+              "text": "1"
+            }
+          ],
+          "fr": [
+            {
+              "docid": 1102021351,
+              "begin_para": 1,
+              "end_para": 9,
+              "cache_hash": "4d67ddeae4764dfbced697b2413d10f4",
+              "caption": "lff : Suis-je prêt ?",
+              "color": "#c9a43b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 5,
+              "end_para": 14,
+              "cache_hash": "2b2f01f308db1240e0566fc0d5ce7ee9",
+              "caption": "Catastrophes et situations d’urgence",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016096,
+              "cache_hash": "94bdbc77ef66722c3deab700f27dd7fa",
+              "caption": "Jésus ressuscite Lazare",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016143,
+              "cache_hash": "a72ee062f656a3038ee00380087b167e",
+              "caption": "Introduction à la partie 13",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016097,
+              "cache_hash": "b1bc32c0de447834aa35aed62cca0cb8",
+              "caption": "Le dernier repas de Jésus",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 37,
+              "end_para": 53,
+              "cache_hash": "c2da86a503d68ed6ef9a971392d36b87",
+              "caption": "Catastrophes et situations d’urgence",
+              "color": "#c95b5b",
+              "text": "1"
+            }
+          ],
+          "pt_BR": [
+            {
+              "docid": 1102021351,
+              "begin_para": 1,
+              "end_para": 9,
+              "cache_hash": "4d67ddeae4764dfbced697b2413d10f4",
+              "caption": "lff: Estou pronto?",
+              "color": "#c9a43b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 5,
+              "end_para": 14,
+              "cache_hash": "2b2f01f308db1240e0566fc0d5ce7ee9",
+              "caption": "Desastres e emergências",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016096,
+              "cache_hash": "94bdbc77ef66722c3deab700f27dd7fa",
+              "caption": "Jesus ressuscita Lázaro",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016143,
+              "cache_hash": "a72ee062f656a3038ee00380087b167e",
+              "caption": "Introdução à seção 13",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016097,
+              "cache_hash": "b1bc32c0de447834aa35aed62cca0cb8",
+              "caption": "A última ceia de Jesus",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 37,
+              "end_para": 53,
+              "cache_hash": "c2da86a503d68ed6ef9a971392d36b87",
+              "caption": "Desastres e emergências",
+              "color": "#c95b5b",
+              "text": "1"
+            }
+          ],
+          "hu": [
+            {
+              "docid": 1102021351,
+              "begin_para": 1,
+              "end_para": 9,
+              "cache_hash": "4d67ddeae4764dfbced697b2413d10f4",
+              "caption": "lff: Készen állok?",
+              "color": "#c9a43b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 5,
+              "end_para": 14,
+              "cache_hash": "2b2f01f308db1240e0566fc0d5ce7ee9",
+              "caption": "Katasztrófák és vészhelyzetek",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016096,
+              "cache_hash": "94bdbc77ef66722c3deab700f27dd7fa",
+              "caption": "Jézus feltámasztja Lázárt",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016143,
+              "cache_hash": "a72ee062f656a3038ee00380087b167e",
+              "caption": "Bevezetés a 13. részhez",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016097,
+              "cache_hash": "b1bc32c0de447834aa35aed62cca0cb8",
+              "caption": "Jézus utolsó vacsorája",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 37,
+              "end_para": 53,
+              "cache_hash": "c2da86a503d68ed6ef9a971392d36b87",
+              "caption": "Katasztrófák és vészhelyzetek",
+              "color": "#c95b5b",
+              "text": "1"
+            }
+          ],
+          "pl": [
+            {
+              "docid": 1102021351,
+              "begin_para": 1,
+              "end_para": 9,
+              "cache_hash": "4d67ddeae4764dfbced697b2413d10f4",
+              "caption": "lff: Czy jestem gotowy?",
+              "color": "#c9a43b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 5,
+              "end_para": 14,
+              "cache_hash": "2b2f01f308db1240e0566fc0d5ce7ee9",
+              "caption": "Katastrofy i sytuacje kryzysowe",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016096,
+              "cache_hash": "94bdbc77ef66722c3deab700f27dd7fa",
+              "caption": "Jezus wskrzesza Łazarza",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016143,
+              "cache_hash": "a72ee062f656a3038ee00380087b167e",
+              "caption": "Wprowadzenie do części 13",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016097,
+              "cache_hash": "b1bc32c0de447834aa35aed62cca0cb8",
+              "caption": "Ostatnia wieczerza Jezusa",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 37,
+              "end_para": 53,
+              "cache_hash": "c2da86a503d68ed6ef9a971392d36b87",
+              "caption": "Katastrofy i sytuacje kryzysowe",
+              "color": "#c95b5b",
+              "text": "1"
+            }
+          ],
+          "tl": [
+            {
+              "docid": 1102021351,
+              "begin_para": 1,
+              "end_para": 9,
+              "cache_hash": "4d67ddeae4764dfbced697b2413d10f4",
+              "caption": "lff: Handa ba ako?",
+              "color": "#c9a43b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 5,
+              "end_para": 14,
+              "cache_hash": "2b2f01f308db1240e0566fc0d5ce7ee9",
+              "caption": "Mga sakuna at emergency",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016096,
+              "cache_hash": "94bdbc77ef66722c3deab700f27dd7fa",
+              "caption": "Binuhay-muli ni Jesus si Lazaro",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016143,
+              "cache_hash": "a72ee062f656a3038ee00380087b167e",
+              "caption": "Introduksiyon sa seksiyon 13",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016097,
+              "cache_hash": "b1bc32c0de447834aa35aed62cca0cb8",
+              "caption": "Ang huling hapunan ni Jesus",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 37,
+              "end_para": 53,
+              "cache_hash": "c2da86a503d68ed6ef9a971392d36b87",
+              "caption": "Mga sakuna at emergency",
+              "color": "#c95b5b",
+              "text": "1"
+            }
+          ],
+          "ja": [
+            {
+              "docid": 1102021351,
+              "begin_para": 1,
+              "end_para": 9,
+              "cache_hash": "4d67ddeae4764dfbced697b2413d10f4",
+              "caption": "暮: 準備はできていますか",
+              "color": "#c9a43b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 5,
+              "end_para": 14,
+              "cache_hash": "2b2f01f308db1240e0566fc0d5ce7ee9",
+              "caption": "災害と緊急事態",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016096,
+              "cache_hash": "94bdbc77ef66722c3deab700f27dd7fa",
+              "caption": "イエスはラザロを復活させる",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016143,
+              "cache_hash": "a72ee062f656a3038ee00380087b167e",
+              "caption": "セクション13の紹介",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 1102016097,
+              "cache_hash": "b1bc32c0de447834aa35aed62cca0cb8",
+              "caption": "イエスの最後の晩餐",
+              "color": "#c95b5b",
+              "text": "1"
+            },
+            {
+              "docid": 102017165,
+              "begin_para": 37,
+              "end_para": 53,
+              "cache_hash": "c2da86a503d68ed6ef9a971392d36b87",
+              "caption": "災害と緊急事態",
+              "color": "#c95b5b",
+              "text": "1"
+            }
+          ]
+        },
+        "simulate_online_media": true,
+        "conversation_label_by_lang": {
+          "it": "Illustrazione per una conversazione",
+          "en": "Illustration for a conversation",
+          "de": "Bild für ein Gespräch",
+          "es": "Ilustración para una conversación",
+          "fr": "Illustration pour une conversation",
+          "nl": "Afbeelding voor een gesprek",
+          "pt_BR": "Ilustração para uma conversa",
+          "hu": "Szemléltető kép egy beszélgetéshez",
+          "pl": "Ilustracja do rozmowy",
+          "tl": "Larawan para sa isang pag-uusap",
+          "ja": "会話で使う挿絵"
+        }
+      }
+    }
+  },
+  "captures": [
+    {
+      "id": "timer_overview",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-panoramica-v4-5.png",
+      "timer_demo": {
+        "auto_pause": true
+      },
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli",
+          "text_by_lang": {
+            "it": "4. Consigli",
+            "en": "4. Counsel",
+            "es": "4. Consejos",
+            "de": "4. Ratschläge",
+            "nl": "4. Raad",
+            "fr": "4. Conseils",
+            "pt_BR": "4. Conselhos",
+            "hu": "4. Tanács",
+            "pl": "4. Rada",
+            "tl": "4. Payo",
+            "ja": "4. アドバイス"
+          }
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli",
+          "text_by_lang": {
+            "it": "5. Consigli",
+            "en": "5. Counsel",
+            "es": "5. Consejos",
+            "de": "5. Ratschläge",
+            "nl": "5. Raad",
+            "fr": "5. Conseils",
+            "pt_BR": "5. Conselhos",
+            "hu": "5. Tanács",
+            "pl": "5. Rada",
+            "tl": "5. Payo",
+            "ja": "5. アドバイス"
+          }
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli",
+          "text_by_lang": {
+            "it": "6. Consigli",
+            "en": "6. Counsel",
+            "es": "6. Consejos",
+            "de": "6. Ratschläge",
+            "nl": "6. Raad",
+            "fr": "6. Conseils",
+            "pt_BR": "6. Conselhos",
+            "hu": "6. Tanács",
+            "pl": "6. Rada",
+            "tl": "6. Payo",
+            "ja": "6. アドバイス"
+          }
+        }
+      ],
+      "display_title_by_lang": {
+        "it": "2. Gemme spirituali",
+        "en": "2. Spiritual Gems",
+        "es": "2. Busquemos perlas escondidas",
+        "de": "2. Nach geistigen Schätzen graben",
+        "nl": "2. Geestelijke juweeltjes",
+        "fr": "2. Perles spirituelles",
+        "pt_BR": "2. Joias espirituais",
+        "hu": "2. Szellemi kincsek",
+        "pl": "2. Wyszukujemy duchowe skarby",
+        "tl": "2. Espirituwal na Hiyas",
+        "ja": "2. 宝石を探し出す"
+      },
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "timer_controls",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-comandi-v4-5.png",
+      "timer_demo": {
+        "auto_pause": false
+      },
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli",
+          "text_by_lang": {
+            "it": "4. Consigli",
+            "en": "4. Counsel",
+            "es": "4. Consejos",
+            "de": "4. Ratschläge",
+            "nl": "4. Raad",
+            "fr": "4. Conseils",
+            "pt_BR": "4. Conselhos",
+            "hu": "4. Tanács",
+            "pl": "4. Rada",
+            "tl": "4. Payo",
+            "ja": "4. アドバイス"
+          }
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli",
+          "text_by_lang": {
+            "it": "5. Consigli",
+            "en": "5. Counsel",
+            "es": "5. Consejos",
+            "de": "5. Ratschläge",
+            "nl": "5. Raad",
+            "fr": "5. Conseils",
+            "pt_BR": "5. Conselhos",
+            "hu": "5. Tanács",
+            "pl": "5. Rada",
+            "tl": "5. Payo",
+            "ja": "5. アドバイス"
+          }
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli",
+          "text_by_lang": {
+            "it": "6. Consigli",
+            "en": "6. Counsel",
+            "es": "6. Consejos",
+            "de": "6. Ratschläge",
+            "nl": "6. Raad",
+            "fr": "6. Conseils",
+            "pt_BR": "6. Conselhos",
+            "hu": "6. Tanács",
+            "pl": "6. Rada",
+            "tl": "6. Payo",
+            "ja": "6. アドバイス"
+          }
+        }
+      ],
+      "crop": [
+        10,
+        661,
+        660,
+        91
+      ],
+      "display_title_by_lang": {
+        "it": "2. Gemme spirituali",
+        "en": "2. Spiritual Gems",
+        "es": "2. Busquemos perlas escondidas",
+        "de": "2. Nach geistigen Schätzen graben",
+        "nl": "2. Geestelijke juweeltjes",
+        "fr": "2. Perles spirituelles",
+        "pt_BR": "2. Joias espirituais",
+        "hu": "2. Szellemi kincsek",
+        "pl": "2. Wyszukujemy duchowe skarby",
+        "tl": "2. Espirituwal na Hiyas",
+        "ja": "2. 宝石を探し出す"
+      },
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "timer_controls_auto",
+      "source": "timer_overview",
+      "crop": [
+        500,
+        660,
+        170,
+        55
+      ],
+      "output": "timer-comandi-pausa-automatica-v4-5.png"
+    },
+    {
+      "id": "timer_overview_annotated",
+      "source": "timer_overview",
+      "output": "timer-panoramica-annotata-v4-5.png",
+      "annotations": [
+        {
+          "rect": [
+            10,
+            43,
+            660,
+            39
+          ],
+          "color": "#ff1d1d",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            9,
+            83,
+            662,
+            542
+          ],
+          "color": "#2f9cff",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            10,
+            664,
+            200,
+            47
+          ],
+          "color": "#ff40ff",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            217,
+            664,
+            100,
+            47
+          ],
+          "color": "#ffaa00",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            460,
+            662,
+            210,
+            50
+          ],
+          "color": "#48dc48",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            14,
+            626,
+            653,
+            36
+          ],
+          "color": "#2dd4bf",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            10,
+            713,
+            115,
+            36
+          ],
+          "color": "#a88cff",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "rect": [
+            127,
+            713,
+            399,
+            36
+          ],
+          "color": "#31c565",
+          "line_width": 3,
+          "radius": 5
+        },
+        {
+          "color": "#ff1d1d",
+          "label": "1",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            475,
+            46,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#2f9cff",
+          "label": "2",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            340,
+            341,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#ff40ff",
+          "label": "3",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            169,
+            654,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#ffaa00",
+          "label": "4",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            280,
+            654,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#48dc48",
+          "label": "5",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            473,
+            673,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#2dd4bf",
+          "label": "6",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            500,
+            630,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#a88cff",
+          "label": "7",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            48,
+            718,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        },
+        {
+          "color": "#31c565",
+          "label": "8",
+          "label_style": "badge",
+          "font_size": 18,
+          "label_width": 30,
+          "label_height": 24,
+          "label_pos": [
+            487,
+            718,
+            0,
+            0
+          ],
+          "label_dx": 1,
+          "label_radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_1_header",
+      "source": "timer_overview",
+      "output": "area-1-titolo-orologio-v4-5.png",
+      "crop": [
+        0,
+        22,
+        680,
+        88
+      ],
+      "blur_except": [
+        [
+          10,
+          21,
+          660,
+          39
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            10,
+            21,
+            660,
+            39
+          ],
+          "color": "#ff1d1d",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_2_table",
+      "source": "timer_overview",
+      "output": "area-2-tabella-timer-v4-5.png",
+      "crop": [
+        0,
+        60,
+        680,
+        586
+      ],
+      "blur_except": [
+        [
+          9,
+          23,
+          662,
+          542
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            9,
+            23,
+            662,
+            542
+          ],
+          "color": "#2f9cff",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_3_end_time",
+      "source": "timer_overview",
+      "output": "area-3-orario-fine-v4-5.png",
+      "crop": [
+        0,
+        625,
+        332,
+        135
+      ],
+      "blur_except": [
+        [
+          10,
+          39,
+          200,
+          47
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            10,
+            39,
+            200,
+            47
+          ],
+          "color": "#ff40ff",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_4_pause_time",
+      "source": "timer_overview",
+      "output": "area-4-tempo-pausa-v4-5.png",
+      "crop": [
+        174,
+        625,
+        205,
+        135
+      ],
+      "blur_except": [
+        [
+          43,
+          39,
+          100,
+          47
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            43,
+            39,
+            100,
+            47
+          ],
+          "color": "#ffaa00",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_5_controls",
+      "source": "timer_overview",
+      "output": "area-5-tasti-principali-v4-5.png",
+      "crop": [
+        444,
+        625,
+        236,
+        135
+      ],
+      "blur_except": [
+        [
+          16,
+          37,
+          210,
+          50
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            16,
+            37,
+            210,
+            50
+          ],
+          "color": "#48dc48",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_6_news",
+      "source": "timer_overview",
+      "output": "area-6-notizie-v4-5.png",
+      "crop": [
+        0,
+        605,
+        680,
+        111
+      ],
+      "blur_except": [
+        [
+          14,
+          21,
+          653,
+          36
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            14,
+            21,
+            653,
+            36
+          ],
+          "color": "#2dd4bf",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_7_tools",
+      "source": "timer_overview",
+      "output": "area-7-strumenti-v4-5.png",
+      "crop": [
+        0,
+        679,
+        185,
+        81
+      ],
+      "blur_except": [
+        [
+          10,
+          34,
+          115,
+          36
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            10,
+            34,
+            115,
+            36
+          ],
+          "color": "#a88cff",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_area_8_modes",
+      "source": "timer_overview",
+      "output": "area-8-modalita-v4-5.png",
+      "crop": [
+        99,
+        679,
+        459,
+        81
+      ],
+      "blur_except": [
+        [
+          28,
+          34,
+          399,
+          36
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 82,
+      "annotations": [
+        {
+          "rect": [
+            28,
+            34,
+            399,
+            36
+          ],
+          "color": "#31c565",
+          "line_width": 3,
+          "radius": 5
+        }
+      ]
+    },
+    {
+      "id": "timer_countdown",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-decrescente-v4-5.png",
+      "timer_demo": {},
+      "crop": [
+        10,
+        83,
+        660,
+        212
+      ],
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli",
+          "text_by_lang": {
+            "it": "4. Consigli",
+            "en": "4. Counsel",
+            "es": "4. Consejos",
+            "de": "4. Ratschläge",
+            "nl": "4. Raad",
+            "fr": "4. Conseils",
+            "pt_BR": "4. Conselhos",
+            "hu": "4. Tanács",
+            "pl": "4. Rada",
+            "tl": "4. Payo",
+            "ja": "4. アドバイス"
+          }
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli",
+          "text_by_lang": {
+            "it": "5. Consigli",
+            "en": "5. Counsel",
+            "es": "5. Consejos",
+            "de": "5. Ratschläge",
+            "nl": "5. Raad",
+            "fr": "5. Conseils",
+            "pt_BR": "5. Conselhos",
+            "hu": "5. Tanács",
+            "pl": "5. Rada",
+            "tl": "5. Payo",
+            "ja": "5. アドバイス"
+          }
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli",
+          "text_by_lang": {
+            "it": "6. Consigli",
+            "en": "6. Counsel",
+            "es": "6. Consejos",
+            "de": "6. Ratschläge",
+            "nl": "6. Raad",
+            "fr": "6. Conseils",
+            "pt_BR": "6. Conselhos",
+            "hu": "6. Tanács",
+            "pl": "6. Rada",
+            "tl": "6. Payo",
+            "ja": "6. アドバイス"
+          }
+        }
+      ],
+      "display_title_by_lang": {
+        "it": "2. Gemme spirituali",
+        "en": "2. Spiritual Gems",
+        "es": "2. Busquemos perlas escondidas",
+        "de": "2. Nach geistigen Schätzen graben",
+        "nl": "2. Geestelijke juweeltjes",
+        "fr": "2. Perles spirituelles",
+        "pt_BR": "2. Joias espirituais",
+        "hu": "2. Szellemi kincsek",
+        "pl": "2. Wyszukujemy duchowe skarby",
+        "tl": "2. Espirituwal na Hiyas",
+        "ja": "2. 宝石を探し出す"
+      },
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "timer_countup",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-crescente-v4-5.png",
+      "timer_demo": {
+        "mode": "countup"
+      },
+      "crop": [
+        10,
+        83,
+        660,
+        212
+      ],
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli",
+          "text_by_lang": {
+            "it": "4. Consigli",
+            "en": "4. Counsel",
+            "es": "4. Consejos",
+            "de": "4. Ratschläge",
+            "nl": "4. Raad",
+            "fr": "4. Conseils",
+            "pt_BR": "4. Conselhos",
+            "hu": "4. Tanács",
+            "pl": "4. Rada",
+            "tl": "4. Payo",
+            "ja": "4. アドバイス"
+          }
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli",
+          "text_by_lang": {
+            "it": "5. Consigli",
+            "en": "5. Counsel",
+            "es": "5. Consejos",
+            "de": "5. Ratschläge",
+            "nl": "5. Raad",
+            "fr": "5. Conseils",
+            "pt_BR": "5. Conselhos",
+            "hu": "5. Tanács",
+            "pl": "5. Rada",
+            "tl": "5. Payo",
+            "ja": "5. アドバイス"
+          }
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli",
+          "text_by_lang": {
+            "it": "6. Consigli",
+            "en": "6. Counsel",
+            "es": "6. Consejos",
+            "de": "6. Ratschläge",
+            "nl": "6. Raad",
+            "fr": "6. Conseils",
+            "pt_BR": "6. Conselhos",
+            "hu": "6. Tanács",
+            "pl": "6. Rada",
+            "tl": "6. Payo",
+            "ja": "6. アドバイス"
+          }
+        }
+      ],
+      "display_title_by_lang": {
+        "it": "2. Gemme spirituali",
+        "en": "2. Spiritual Gems",
+        "es": "2. Busquemos perlas escondidas",
+        "de": "2. Nach geistigen Schätzen graben",
+        "nl": "2. Geestelijke juweeltjes",
+        "fr": "2. Perles spirituelles",
+        "pt_BR": "2. Joias espirituais",
+        "hu": "2. Szellemi kincsek",
+        "pl": "2. Wyszukujemy duchowe skarby",
+        "tl": "2. Espirituwal na Hiyas",
+        "ja": "2. 宝石を探し出す"
+      },
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "timer_appearance",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-personalizzazione-v4-5.png",
+      "timer_demo": {
+        "view": "appearance"
+      },
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli",
+          "text_by_lang": {
+            "it": "4. Consigli",
+            "en": "4. Counsel",
+            "es": "4. Consejos",
+            "de": "4. Ratschläge",
+            "nl": "4. Raad",
+            "fr": "4. Conseils",
+            "pt_BR": "4. Conselhos",
+            "hu": "4. Tanács",
+            "pl": "4. Rada",
+            "tl": "4. Payo",
+            "ja": "4. アドバイス"
+          }
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli",
+          "text_by_lang": {
+            "it": "5. Consigli",
+            "en": "5. Counsel",
+            "es": "5. Consejos",
+            "de": "5. Ratschläge",
+            "nl": "5. Raad",
+            "fr": "5. Conseils",
+            "pt_BR": "5. Conselhos",
+            "hu": "5. Tanács",
+            "pl": "5. Rada",
+            "tl": "5. Payo",
+            "ja": "5. アドバイス"
+          }
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli",
+          "text_by_lang": {
+            "it": "6. Consigli",
+            "en": "6. Counsel",
+            "es": "6. Consejos",
+            "de": "6. Ratschläge",
+            "nl": "6. Raad",
+            "fr": "6. Conseils",
+            "pt_BR": "6. Conselhos",
+            "hu": "6. Tanács",
+            "pl": "6. Rada",
+            "tl": "6. Payo",
+            "ja": "6. アドバイス"
+          }
+        }
+      ],
+      "display_title_by_lang": {
+        "it": "2. Gemme spirituali",
+        "en": "2. Spiritual Gems",
+        "es": "2. Busquemos perlas escondidas",
+        "de": "2. Nach geistigen Schätzen graben",
+        "nl": "2. Geestelijke juweeltjes",
+        "fr": "2. Perles spirituelles",
+        "pt_BR": "2. Joias espirituais",
+        "hu": "2. Szellemi kincsek",
+        "pl": "2. Wyszukujemy duchowe skarby",
+        "tl": "2. Espirituwal na Hiyas",
+        "ja": "2. 宝石を探し出す"
+      },
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "timer_pause",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-pausa-v4-5.png",
+      "timer_demo": {
+        "paused": true
+      },
+      "crop": [
+        10,
+        185,
+        660,
+        110
+      ],
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli",
+          "text_by_lang": {
+            "it": "4. Consigli",
+            "en": "4. Counsel",
+            "es": "4. Consejos",
+            "de": "4. Ratschläge",
+            "nl": "4. Raad",
+            "fr": "4. Conseils",
+            "pt_BR": "4. Conselhos",
+            "hu": "4. Tanács",
+            "pl": "4. Rada",
+            "tl": "4. Payo",
+            "ja": "4. アドバイス"
+          }
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli",
+          "text_by_lang": {
+            "it": "5. Consigli",
+            "en": "5. Counsel",
+            "es": "5. Consejos",
+            "de": "5. Ratschläge",
+            "nl": "5. Raad",
+            "fr": "5. Conseils",
+            "pt_BR": "5. Conselhos",
+            "hu": "5. Tanács",
+            "pl": "5. Rada",
+            "tl": "5. Payo",
+            "ja": "5. アドバイス"
+          }
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli",
+          "text_by_lang": {
+            "it": "6. Consigli",
+            "en": "6. Counsel",
+            "es": "6. Consejos",
+            "de": "6. Ratschläge",
+            "nl": "6. Raad",
+            "fr": "6. Conseils",
+            "pt_BR": "6. Conselhos",
+            "hu": "6. Tanács",
+            "pl": "6. Rada",
+            "tl": "6. Payo",
+            "ja": "6. アドバイス"
+          }
+        }
+      ],
+      "display_title_by_lang": {
+        "it": "2. Gemme spirituali",
+        "en": "2. Spiritual Gems",
+        "es": "2. Busquemos perlas escondidas",
+        "de": "2. Nach geistigen Schätzen graben",
+        "nl": "2. Geestelijke juweeltjes",
+        "fr": "2. Perles spirituelles",
+        "pt_BR": "2. Joias espirituais",
+        "hu": "2. Szellemi kincsek",
+        "pl": "2. Wyszukujemy duchowe skarby",
+        "tl": "2. Espirituwal na Hiyas",
+        "ja": "2. 宝石を探し出す"
+      },
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "timer_menu",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "output": "timer-menu-riga-v4-5.png",
+      "timer_demo": {},
+      "row_options_menu": 3,
+      "row_options_menu_pos": [
+        370,
+        210
+      ],
+      "crop": [
+        10,
+        83,
+        660,
+        420
+      ],
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli",
+          "text_by_lang": {
+            "it": "4. Consigli",
+            "en": "4. Counsel",
+            "es": "4. Consejos",
+            "de": "4. Ratschläge",
+            "nl": "4. Raad",
+            "fr": "4. Conseils",
+            "pt_BR": "4. Conselhos",
+            "hu": "4. Tanács",
+            "pl": "4. Rada",
+            "tl": "4. Payo",
+            "ja": "4. アドバイス"
+          }
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli",
+          "text_by_lang": {
+            "it": "5. Consigli",
+            "en": "5. Counsel",
+            "es": "5. Consejos",
+            "de": "5. Ratschläge",
+            "nl": "5. Raad",
+            "fr": "5. Conseils",
+            "pt_BR": "5. Conselhos",
+            "hu": "5. Tanács",
+            "pl": "5. Rada",
+            "tl": "5. Payo",
+            "ja": "5. アドバイス"
+          }
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli",
+          "text_by_lang": {
+            "it": "6. Consigli",
+            "en": "6. Counsel",
+            "es": "6. Consejos",
+            "de": "6. Ratschläge",
+            "nl": "6. Raad",
+            "fr": "6. Conseils",
+            "pt_BR": "6. Conselhos",
+            "hu": "6. Tanács",
+            "pl": "6. Rada",
+            "tl": "6. Payo",
+            "ja": "6. アドバイス"
+          }
+        }
+      ],
+      "display_title_by_lang": {
+        "it": "2. Gemme spirituali",
+        "en": "2. Spiritual Gems",
+        "es": "2. Busquemos perlas escondidas",
+        "de": "2. Nach geistigen Schätzen graben",
+        "nl": "2. Geestelijke juweeltjes",
+        "fr": "2. Perles spirituelles",
+        "pt_BR": "2. Joias espirituais",
+        "hu": "2. Szellemi kincsek",
+        "pl": "2. Wyszukujemy duchowe skarby",
+        "tl": "2. Espirituwal na Hiyas",
+        "ja": "2. 宝石を探し出す"
+      },
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "timer_pinned",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "",
+      "output": "timer-parte-fissa-v4-5.png",
+      "timer_demo": {
+        "view": "pinned",
+        "scroll_row": 10
+      },
+      "size": [
+        680,
+        460
+      ],
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli",
+          "text_by_lang": {
+            "it": "4. Consigli",
+            "en": "4. Counsel",
+            "es": "4. Consejos",
+            "de": "4. Ratschläge",
+            "nl": "4. Raad",
+            "fr": "4. Conseils",
+            "pt_BR": "4. Conselhos",
+            "hu": "4. Tanács",
+            "pl": "4. Rada",
+            "tl": "4. Payo",
+            "ja": "4. アドバイス"
+          }
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli",
+          "text_by_lang": {
+            "it": "5. Consigli",
+            "en": "5. Counsel",
+            "es": "5. Consejos",
+            "de": "5. Ratschläge",
+            "nl": "5. Raad",
+            "fr": "5. Conseils",
+            "pt_BR": "5. Conselhos",
+            "hu": "5. Tanács",
+            "pl": "5. Rada",
+            "tl": "5. Payo",
+            "ja": "5. アドバイス"
+          }
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli",
+          "text_by_lang": {
+            "it": "6. Consigli",
+            "en": "6. Counsel",
+            "es": "6. Consejos",
+            "de": "6. Ratschläge",
+            "nl": "6. Raad",
+            "fr": "6. Conseils",
+            "pt_BR": "6. Conselhos",
+            "hu": "6. Tanács",
+            "pl": "6. Rada",
+            "tl": "6. Payo",
+            "ja": "6. アドバイス"
+          }
+        }
+      ],
+      "display_title_by_lang": {
+        "it": "2. Gemme spirituali",
+        "en": "2. Spiritual Gems",
+        "es": "2. Busquemos perlas escondidas",
+        "de": "2. Nach geistigen Schätzen graben",
+        "nl": "2. Geestelijke juweeltjes",
+        "fr": "2. Perles spirituelles",
+        "pt_BR": "2. Joias espirituais",
+        "hu": "2. Szellemi kincsek",
+        "pl": "2. Wyszukujemy duchowe skarby",
+        "tl": "2. Espirituwal na Hiyas",
+        "ja": "2. 宝石を探し出す"
+      }
+    },
+    {
+      "id": "timer_compact",
+      "widget": "timer_demo",
+      "running_row": 3,
+      "running_remaining": 405,
+      "display_title": "2. Gemme spirituali",
+      "display_timer": "6:45",
+      "display_timer_color": "#00ff3c",
+      "display_title_bg": "#1fb9c8",
+      "estimated_finish": "21:10:20",
+      "estimated_delta": "+1:20",
+      "estimated_delta_color": "#e74c3c",
+      "technical_time": "01:15",
+      "communication_text": "",
+      "output": "timer-vista-ridotta-v4-5.png",
+      "timer_demo": {
+        "view": "compact"
+      },
+      "table_cells": [
+        {
+          "row": 6,
+          "column": "title",
+          "text": "4. Consigli",
+          "text_by_lang": {
+            "it": "4. Consigli",
+            "en": "4. Counsel",
+            "es": "4. Consejos",
+            "de": "4. Ratschläge",
+            "nl": "4. Raad",
+            "fr": "4. Conseils",
+            "pt_BR": "4. Conselhos",
+            "hu": "4. Tanács",
+            "pl": "4. Rada",
+            "tl": "4. Payo",
+            "ja": "4. アドバイス"
+          }
+        },
+        {
+          "row": 8,
+          "column": "title",
+          "text": "5. Consigli",
+          "text_by_lang": {
+            "it": "5. Consigli",
+            "en": "5. Counsel",
+            "es": "5. Consejos",
+            "de": "5. Ratschläge",
+            "nl": "5. Raad",
+            "fr": "5. Conseils",
+            "pt_BR": "5. Conselhos",
+            "hu": "5. Tanács",
+            "pl": "5. Rada",
+            "tl": "5. Payo",
+            "ja": "5. アドバイス"
+          }
+        },
+        {
+          "row": 10,
+          "column": "title",
+          "text": "6. Consigli",
+          "text_by_lang": {
+            "it": "6. Consigli",
+            "en": "6. Counsel",
+            "es": "6. Consejos",
+            "de": "6. Ratschläge",
+            "nl": "6. Raad",
+            "fr": "6. Conseils",
+            "pt_BR": "6. Conselhos",
+            "hu": "6. Tanács",
+            "pl": "6. Rada",
+            "tl": "6. Payo",
+            "ja": "6. アドバイス"
+          }
+        }
+      ],
+      "display_title_by_lang": {
+        "it": "2. Gemme spirituali",
+        "en": "2. Spiritual Gems",
+        "es": "2. Busquemos perlas escondidas",
+        "de": "2. Nach geistigen Schätzen graben",
+        "nl": "2. Geestelijke juweeltjes",
+        "fr": "2. Perles spirituelles",
+        "pt_BR": "2. Joias espirituais",
+        "hu": "2. Szellemi kincsek",
+        "pl": "2. Wyszukujemy duchowe skarby",
+        "tl": "2. Espirituwal na Hiyas",
+        "ja": "2. 宝石を探し出す"
+      }
+    },
+    {
+      "id": "startup_wizard",
+      "widget": "wizard",
+      "size": [
+        1020,
+        825
+      ],
+      "wizard_page": 0,
+      "output": "primo-avvio-guidato-v4-5.png"
+    },
+    {
+      "id": "settings_general",
+      "widget": "settings",
+      "settings_tab": "general",
+      "output": "impostazioni-generale-v4-5.png",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "settings_congregations",
+      "widget": "settings",
+      "settings_tab": "congregations",
+      "output": "impostazioni-congregazioni-v4-5.png",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "settings_popup",
+      "widget": "settings",
+      "settings_tab": "popup",
+      "output": "impostazioni-adunanze-v4-5.png",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "settings_screen",
+      "widget": "settings",
+      "settings_tab": "screen",
+      "output": "impostazioni-schermo-v4-5.png",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "settings_media",
+      "widget": "settings",
+      "settings_tab": "media",
+      "output": "impostazioni-media-v4-5.png",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "settings_zoom",
+      "widget": "settings",
+      "settings_tab": "zoom",
+      "output": "impostazioni-zoom-v4-5.png",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "settings_connections",
+      "widget": "settings",
+      "settings_tab": "connections",
+      "output": "impostazioni-connessioni-v4-5.png",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "settings_recording",
+      "widget": "settings",
+      "settings_tab": "recording",
+      "output": "impostazioni-registrazioni-v4-5.png",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "settings_backup",
+      "widget": "settings",
+      "settings_tab": "backup",
+      "output": "impostazioni-backup-v4-5.png",
+      "communication_text": "Novità di JW Time 4.5.0",
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "settings_obs",
+      "widget": "settings",
+      "settings_tab": "obs",
+      "output": "impostazioni-obs-v4-5.png",
+      "size": [
+        1116,
+        1290
+      ],
+      "communication_text": "Novità di JW Time 4.5.0",
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    },
+    {
+      "id": "feature_obs",
+      "widget": "documentation_feature",
+      "feature": "obs",
+      "output": "obs-pannello-v4-5.png"
+    },
+    {
+      "id": "feature_presenter_order",
+      "widget": "documentation_feature",
+      "feature": "presenter_order",
+      "output": "presentatore-ordine-v4-5.png"
+    },
+    {
+      "id": "feature_delivery",
+      "widget": "documentation_feature",
+      "feature": "delivery",
+      "output": "registrazioni-in-attesa-v4-5.png"
+    },
+    {
+      "id": "feature_report",
+      "widget": "documentation_feature",
+      "feature": "report",
+      "output": "resoconto-pannello-v4-5.png"
+    },
+    {
+      "id": "feature_language",
+      "widget": "documentation_feature",
+      "feature": "language",
+      "output": "lingue-contenuti-v4-5.png"
+    },
+    {
+      "id": "feature_browser",
+      "widget": "documentation_feature",
+      "feature": "browser",
+      "show_pointer_menu": true,
+      "output": "browser-comandi-v4-5.png"
+    },
+    {
+      "id": "settings_protection_crop",
+      "source": "settings_general",
+      "output": "protezione-impostazioni-v4-5.png",
+      "crop": [
+        14,
+        640,
+        272,
+        160
+      ],
+      "blur_except": [
+        [
+          6,
+          76,
+          254,
+          66
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 4,
+      "annotations": [
+        {
+          "rect": [
+            6,
+            76,
+            254,
+            66
+          ],
+          "color": "#2dd4bf",
+          "radius": 6,
+          "line_width": 2
+        }
+      ]
+    },
+    {
+      "id": "settings_access_unlock_dialog",
+      "widget": "settings_access_unlock",
+      "settings_tab": "general",
+      "size": [
+        900,
+        620
+      ],
+      "dialog_width": 520,
+      "output": "sblocco-impostazioni-v4-5.png"
+    },
+    {
+      "id": "settings_access_recovery_dialog",
+      "widget": "settings_access_recovery",
+      "settings_tab": "general",
+      "size": [
+        900,
+        760
+      ],
+      "dialog_width": 570,
+      "dialog_max_height": 720,
+      "recovery_code": "23456-789AB-CDEFG-HJKMN",
+      "output": "codice-recupero-impostazioni-v4-5.png"
+    },
+    {
+      "id": "settings_connections_remote_highlight",
+      "source": "settings_connections",
+      "output": "impostazioni-connessioni-accesso-remoto-v4-5.png",
+      "blur_except": [
+        [
+          294,
+          432,
+          792,
+          370
+        ]
+      ],
+      "blur_except_mode": "soft",
+      "blur_except_radius": 5,
+      "blur_except_dim_alpha": 95,
+      "annotations": [
+        {
+          "rect": [
+            294,
+            432,
+            792,
+            370
+          ],
+          "color": "#2dd4bf",
+          "radius": 8,
+          "line_width": 4
+        }
+      ]
+    },
+    {
+      "id": "main_program_panel",
+      "compact_program_detail": true,
+      "widget": "documentation_feature",
+      "size": [
+        1020,
+        1200
+      ],
+      "toggle_panel": "programma",
+      "save": true,
+      "feature": "panel",
+      "output": "navigazione-settimanale-v4-5.png",
+      "include_controls": true
+    },
+    {
+      "id": "program_panel_detail_crop",
+      "widget": "week_calendar",
+      "output": "navigazione-settimanale-pannello-v4-5.png",
+      "size": [
+        460,
+        380
+      ],
+      "dialog_size": [
+        484,
+        404
+      ]
+    },
+    {
+      "id": "main_manual_program_panel",
+      "compact_program_detail": true,
+      "widget": "documentation_feature",
+      "size": [
+        1020,
+        1200
+      ],
+      "toggle_panel": "programma",
+      "program_mode": "manuale",
+      "manual_create_table": true,
+      "display_title": "Scaletta personalizzata\nProgramma manuale",
+      "display_title_by_lang": {
+        "it": "Scaletta personalizzata\nProgramma manuale",
+        "en": "Custom Schedule\nManual Program",
+        "es": "Programa personalizado\nPrograma manual",
+        "de": "Benutzerdefinierter Ablauf\nManuelles Programm",
+        "nl": "Aangepast schema\nHandmatig programma",
+        "fr": "Programme personnalisé\nProgramme manuel",
+        "pt_BR": "Programação personalizada\nPrograma manual",
+        "hu": "Egyéni ütemterv\nManuális program",
+        "pl": "Harmonogram niestandardowy\nProgram ręczny",
+        "tl": "Pasadyang iskedyul\nManwal na programa",
+        "ja": "カスタム進行表\n手動プログラム"
+      },
+      "display_timer": "14:00:35",
+      "display_timer_is_clock": true,
+      "display_timer_color": "#ffffff",
+      "save": true,
+      "feature": "panel",
+      "output": "programma-manuale-pannello-v4-5.png",
+      "include_controls": true
+    },
+    {
+      "id": "manual_save_popup",
+      "widget": "manual_save_dialog",
+      "size": [
+        900,
+        520
+      ],
+      "background_size": [
+        1244,
+        1088
+      ],
+      "background_crop": [
+        0,
+        368,
+        1244,
+        720
+      ],
+      "background_blur_radius": 5,
+      "background_dim_alpha": 92,
+      "dialog_max_width": 760,
+      "toggle_panel": "programma",
+      "program_mode": "manuale",
+      "manual_create_table": true,
+      "display_title": "Scaletta personalizzata\nProgramma manuale",
+      "display_title_by_lang": {
+        "it": "Scaletta personalizzata\nProgramma manuale",
+        "en": "Custom Schedule\nManual Program",
+        "es": "Programa personalizado\nPrograma manual",
+        "de": "Benutzerdefinierter Ablauf\nManuelles Programm",
+        "nl": "Aangepast schema\nHandmatig programma",
+        "fr": "Programme personnalisé\nProgramme manuel",
+        "pt_BR": "Programação personalizada\nPrograma manual",
+        "hu": "Egyéni ütemterv\nManuális program",
+        "pl": "Harmonogram niestandardowy\nProgram ręczny",
+        "tl": "Pasadyang iskedyul\nManwal na programa",
+        "ja": "カスタム進行表\n手動プログラム"
+      },
+      "display_timer": "14:00:35",
+      "display_timer_is_clock": true,
+      "display_timer_color": "#ffffff",
+      "output": "programma-manuale-salvataggio-popup-v4-5.png"
+    },
+    {
+      "id": "main_message_panel",
+      "compact_message_detail": true,
+      "widget": "documentation_feature",
+      "size": [
+        1020,
+        1200
+      ],
+      "toggle_panel": "messaggio",
+      "message_text": "Commento da casa - par. 7",
+      "message_text_by_lang": {
+        "it": "Commento da casa - par. 7",
+        "en": "Home comment 7",
+        "es": "Coment. casa 7",
+        "de": "Kommentar von zu Hause – Abs. 7",
+        "nl": "Commentaar thuis 7",
+        "fr": "Commentaire depuis chez soi – par. 7",
+        "pt_BR": "Coment. casa 7",
+        "hu": "Hozzászólás otthonról – 7. bek.",
+        "pl": "Komentarz z domu - ak. 7",
+        "tl": "Komento mula sa bahay - par. 7",
+        "ja": "自宅からのコメント - 7節"
+      },
+      "save": true,
+      "feature": "panel",
+      "output": "messaggi-elenco-v4-5.png",
+      "include_controls": true
+    },
+    {
+      "id": "main_public_message_panel",
+      "compact_message_detail": true,
+      "widget": "documentation_feature",
+      "size": [
+        1020,
+        1200
+      ],
+      "toggle_panel": "messaggio",
+      "message_destination": "public",
+      "message_text": "Benvenuti all'adunanza",
+      "message_text_by_lang": {
+        "it": "Benvenuti all'adunanza",
+        "en": "Welcome to the meeting",
+        "es": "Bienvenidos a la reunión",
+        "de": "Willkommen zur Zusammenkunft",
+        "nl": "Welkom op de vergadering",
+        "fr": "Bienvenue à la réunion",
+        "pt_BR": "Bem-vindos à reunião",
+        "hu": "Üdvözöljük az összejövetelen",
+        "pl": "Witamy na zebraniu",
+        "tl": "Maligayang pagdating sa pulong",
+        "ja": "集会へようこそ"
+      },
+      "save": true,
+      "feature": "panel",
+      "output": "messaggi-pubblico-elenco-v4-5.png",
+      "include_controls": true
+    },
+    {
+      "id": "main_rec_panel",
+      "widget": "documentation_feature",
+      "size": [
+        1020,
+        1200
+      ],
+      "toggle_panel": "registrazione",
+      "estimated_finish": "13:57:42",
+      "estimated_delta": "-0:00",
+      "estimated_delta_color": "#2ecc71",
+      "main_controls_state": "paused",
+      "recording_status": {
+        "state": "active",
+        "row_title": "Cantico 88",
+        "row_title_by_lang": {
+          "it": "Cantico 88",
+          "en": "Song 88",
+          "es": "Canción 88",
+          "de": "Lied 88",
+          "nl": "Lied 88",
+          "fr": "Cantique 88",
+          "pt_BR": "Cântico 88",
+          "hu": "88. ének",
+          "pl": "Pieśń 88",
+          "tl": "Awit 88",
+          "ja": "88番の歌"
+        },
+        "duration": "00:05",
+        "is_enabled": false,
+        "meters_percent": {
+          "pc": 0,
+          "mic": 28
+        }
+      },
+      "save": true,
+      "feature": "panel",
+      "output": "REC-v4-5.png",
+      "include_controls": true,
+      "compact_recording_detail": true
+    },
+    {
+      "id": "media_overview_450",
+      "widget": "media",
+      "size": [
+        812,
+        2248
+      ],
+      "official_media_state": "complete",
+      "hide_official_offline_prompt": true,
+      "media_footer_zoom_controls": true,
+      "media_footer_mode": "music",
+      "show_music_panel": true,
+      "music_demo": {
+        "mode": "pre",
+        "title": "Musica pre-adunanza",
+        "current": "Cantico 44 - La preghiera di chi è afflitto",
+        "next": "Prossimo: Cantico 115",
+        "position_ms": 74000,
+        "duration_ms": 156000,
+        "time": "1:14 / 2:36",
+        "shuffle": true
+      },
+      "music_demo_by_lang": {
+        "it": {
+          "mode": "pre",
+          "title": "Musica pre-adunanza",
+          "current": "Cantico 44 - La preghiera di chi è afflitto",
+          "next": "Prossimo: Cantico 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "en": {
+          "mode": "post",
+          "title": "Post-meeting music",
+          "current": "Song 44 - A Prayer of the Lowly One",
+          "next": "Next: Song 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "es": {
+          "mode": "post",
+          "title": "Música después de la reunión",
+          "current": "Canción 44 - La oración del humilde",
+          "next": "Siguiente: Canción 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "de": {
+          "mode": "post",
+          "title": "Musik nach der Zusammenkunft",
+          "current": "Lied 44 - Gebet eines Niedergedrückten",
+          "next": "Nächstes: Lied 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "nl": {
+          "mode": "post",
+          "title": "Muziek na de vergadering",
+          "current": "Lied 44 - Een gebed van de moedeloze",
+          "next": "Volgende: Lied 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "fr": {
+          "mode": "post",
+          "title": "Musique après la réunion",
+          "current": "Cantique 44 - La prière du petit",
+          "next": "Suivant : Cantique 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "pt_BR": {
+          "mode": "post",
+          "title": "Música pós-reunião",
+          "current": "Cântico 44 - A oração do humilde",
+          "next": "Próximo: Cântico 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "hu": {
+          "mode": "post",
+          "title": "Összejövetel utáni zene",
+          "current": "44. ének – A kétségbeesett szív imája",
+          "next": "Következő: 115. ének",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "pl": {
+          "mode": "post",
+          "title": "Muzyka po zebraniu",
+          "current": "Pieśń 44 - Modlitwa uciśnionego",
+          "next": "Następna: Pieśń 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "tl": {
+          "mode": "post",
+          "title": "Musika pagkatapos ng pulong",
+          "current": "Awit 44 - Panalangin ng Napipighati",
+          "next": "Susunod: Awit 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "ja": {
+          "mode": "post",
+          "title": "集会後の音楽",
+          "current": "44番の歌 - 苦しむ人の祈り",
+          "next": "次: 115番の歌",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        }
+      },
+      "save": true,
+      "output": "media-window-annotata-v4-5.png",
+      "media_documentation": "overview"
+    },
+    {
+      "id": "media_music_450",
+      "widget": "media",
+      "size": [
+        812,
+        2248
+      ],
+      "official_media_state": "complete",
+      "hide_official_offline_prompt": true,
+      "media_footer_zoom_controls": true,
+      "media_footer_mode": "music",
+      "show_music_panel": true,
+      "music_demo": {
+        "mode": "pre",
+        "title": "Musica pre-adunanza",
+        "current": "Cantico 44 - La preghiera di chi è afflitto",
+        "next": "Prossimo: Cantico 115",
+        "position_ms": 74000,
+        "duration_ms": 156000,
+        "time": "1:14 / 2:36",
+        "shuffle": true
+      },
+      "music_demo_by_lang": {
+        "it": {
+          "mode": "pre",
+          "title": "Musica pre-adunanza",
+          "current": "Cantico 44 - La preghiera di chi è afflitto",
+          "next": "Prossimo: Cantico 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "en": {
+          "mode": "post",
+          "title": "Post-meeting music",
+          "current": "Song 44 - A Prayer of the Lowly One",
+          "next": "Next: Song 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "es": {
+          "mode": "post",
+          "title": "Música después de la reunión",
+          "current": "Canción 44 - La oración del humilde",
+          "next": "Siguiente: Canción 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "de": {
+          "mode": "post",
+          "title": "Musik nach der Zusammenkunft",
+          "current": "Lied 44 - Gebet eines Niedergedrückten",
+          "next": "Nächstes: Lied 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "nl": {
+          "mode": "post",
+          "title": "Muziek na de vergadering",
+          "current": "Lied 44 - Een gebed van de moedeloze",
+          "next": "Volgende: Lied 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "fr": {
+          "mode": "post",
+          "title": "Musique après la réunion",
+          "current": "Cantique 44 - La prière du petit",
+          "next": "Suivant : Cantique 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "pt_BR": {
+          "mode": "post",
+          "title": "Música pós-reunião",
+          "current": "Cântico 44 - A oração do humilde",
+          "next": "Próximo: Cântico 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "hu": {
+          "mode": "post",
+          "title": "Összejövetel utáni zene",
+          "current": "44. ének – A kétségbeesett szív imája",
+          "next": "Következő: 115. ének",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "pl": {
+          "mode": "post",
+          "title": "Muzyka po zebraniu",
+          "current": "Pieśń 44 - Modlitwa uciśnionego",
+          "next": "Następna: Pieśń 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "tl": {
+          "mode": "post",
+          "title": "Musika pagkatapos ng pulong",
+          "current": "Awit 44 - Panalangin ng Napipighati",
+          "next": "Susunod: Awit 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "ja": {
+          "mode": "post",
+          "title": "集会後の音楽",
+          "current": "44番の歌 - 苦しむ人の祈り",
+          "next": "次: 115番の歌",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        }
+      },
+      "save": true,
+      "output": "media-window-musica-v4-5.png",
+      "media_documentation": "music"
+    },
+    {
+      "id": "public_yeartext_450",
+      "widget": "public_screen",
+      "size": [
+        1004,
+        565
+      ],
+      "public_preset_index": 0,
+      "public_scene": "during_meeting",
+      "public_yeartext": "“Felici quelli che sono consapevoli\ndel loro bisogno spirituale”\n(Matteo 5:3)",
+      "public_yeartext_by_lang": {
+        "it": "“Felici quelli che sono consapevoli\ndel loro bisogno spirituale”\n(Matteo 5:3)",
+        "en": "“Happy are those conscious\nof their spiritual need.”\n—Matthew 5:3.",
+        "es": "“Felices los que reconocen\nsus necesidades espirituales”\n(Mateo 5:3).",
+        "de": "„Glücklich sind die, denen bewusst ist,\ndass sie Gott brauchen“\n(Matthäus 5:3)",
+        "nl": "‘Gelukkig zijn degenen die zich bewust\nzijn van hun geestelijke behoeften.’\n– Mattheüs 5:3",
+        "fr": "« Heureux ceux qui sont conscients\nde leurs besoins spirituels »\n(Matthieu 5:3).",
+        "pt_BR": "“Felizes os que têm consciência de\nsua necessidade espiritual.”\n— Mateus 5:3.",
+        "hu": "„Boldogok, akik tudják,\nhogy szükségük van Istenre”\n(Máté 5:3)",
+        "pl": "„Szczęśliwi ci, którzy są świadomi\nswoich potrzeb duchowych”\n(Mateusza 5:3)",
+        "ja": "「神の導きが必要であることを\n自覚している人たちは幸福です」。\nマタイ 5:3",
+        "tl": "“Maligaya ang mga nakauunawa\nna kailangan nila ang Diyos.”\n—Mateo 5:3."
+      },
+      "output": "schermo-pubblico-scrittura-logo-v4-5.png",
+      "logo_placeholder": [
+        846,
+        406,
+        84,
+        84
+      ]
+    },
+    {
+      "id": "public_countdown_450",
+      "widget": "public_screen",
+      "size": [
+        1004,
+        565
+      ],
+      "public_preset_index": 1,
+      "public_scene": "pre_meeting",
+      "public_countdown": "04:55",
+      "public_yeartext": "“Felici quelli che sono consapevoli\ndel loro bisogno spirituale”\n(Matteo 5:3)",
+      "public_yeartext_by_lang": {
+        "it": "“Felici quelli che sono consapevoli\ndel loro bisogno spirituale”\n(Matteo 5:3)",
+        "en": "“Happy are those conscious\nof their spiritual need.”\n—Matthew 5:3.",
+        "es": "“Felices los que reconocen\nsus necesidades espirituales”\n(Mateo 5:3).",
+        "de": "„Glücklich sind die, denen bewusst ist,\ndass sie Gott brauchen“\n(Matthäus 5:3)",
+        "nl": "‘Gelukkig zijn degenen die zich bewust\nzijn van hun geestelijke behoeften.’\n– Mattheüs 5:3",
+        "fr": "« Heureux ceux qui sont conscients\nde leurs besoins spirituels »\n(Matthieu 5:3).",
+        "pt_BR": "“Felizes os que têm consciência de\nsua necessidade espiritual.”\n— Mateus 5:3.",
+        "hu": "„Boldogok, akik tudják,\nhogy szükségük van Istenre”\n(Máté 5:3)",
+        "pl": "„Szczęśliwi ci, którzy są świadomi\nswoich potrzeb duchowych”\n(Mateusza 5:3)",
+        "ja": "「神の導きが必要であることを\n自覚している人たちは幸福です」。\nマタイ 5:3",
+        "tl": "“Maligaya ang mga nakauunawa\nna kailangan nila ang Diyos.”\n—Mateo 5:3."
+      },
+      "output": "schermo-pubblico-countdown-scrittura-v4-5.png",
+      "logo_placeholder": [
+        846,
+        406,
+        84,
+        84
+      ]
+    },
+    {
+      "id": "public_message_450",
+      "widget": "public_screen",
+      "size": [
+        1004,
+        565
+      ],
+      "public_scene": "pre_meeting",
+      "public_countdown": "04:55",
+      "public_yeartext": "“Felici quelli che sono consapevoli\ndel loro bisogno spirituale”\n(Matteo 5:3)",
+      "public_yeartext_by_lang": {
+        "it": "“Felici quelli che sono consapevoli\ndel loro bisogno spirituale”\n(Matteo 5:3)",
+        "en": "“Happy are those conscious\nof their spiritual need.”\n—Matthew 5:3.",
+        "es": "“Felices los que reconocen\nsus necesidades espirituales”\n(Mateo 5:3).",
+        "de": "„Glücklich sind die, denen bewusst ist,\ndass sie Gott brauchen“\n(Matthäus 5:3)",
+        "nl": "‘Gelukkig zijn degenen die zich bewust\nzijn van hun geestelijke behoeften.’\n– Mattheüs 5:3",
+        "fr": "« Heureux ceux qui sont conscients\nde leurs besoins spirituels »\n(Matthieu 5:3).",
+        "pt_BR": "“Felizes os que têm consciência de\nsua necessidade espiritual.”\n— Mateus 5:3.",
+        "hu": "„Boldogok, akik tudják,\nhogy szükségük van Istenre”\n(Máté 5:3)",
+        "pl": "„Szczęśliwi ci, którzy są świadomi\nswoich potrzeb duchowych”\n(Mateusza 5:3)",
+        "ja": "「神の導きが必要であることを\n自覚している人たちは幸福です」。\nマタイ 5:3",
+        "tl": "“Maligaya ang mga nakauunawa\nna kailangan nila ang Diyos.”\n—Mateo 5:3."
+      },
+      "public_message": "Benvenuti all'adunanza",
+      "public_message_by_lang": {
+        "it": "Benvenuti all'adunanza",
+        "en": "Welcome to the meeting",
+        "es": "Bienvenidos a la reunión",
+        "de": "Willkommen zur Zusammenkunft",
+        "nl": "Welkom op de vergadering",
+        "fr": "Bienvenue à la réunion",
+        "pt_BR": "Bem-vindos à reunião",
+        "hu": "Üdvözlünk az összejövetelen!",
+        "pl": "Witamy na zebraniu",
+        "tl": "Maligayang pagdating sa pulong",
+        "ja": "集会へようこそ"
+      },
+      "output": "messaggio-pubblico-parziale-v4-5.png",
+      "logo_placeholder": [
+        846,
+        406,
+        84,
+        84
+      ]
+    }
+  ],
+  "default_settings_size": [
+    1116,
+    1088
+  ],
+  "documentation_text_by_lang": {
+    "it": {
+      "speaker": "Oratore",
+      "images": "Immagini",
+      "video": "Video",
+      "websites": "Siti web",
+      "part_image": "Immagine della parte",
+      "part_outline": "Schema della parte · 3 pagine",
+      "part_video": "Video della parte",
+      "report_title": "Orari adunanza infrasettimanale",
+      "example_image": "Immagine di esempio",
+      "treasures": "TESORI DELLA PAROLA DI DIO",
+      "living": "VITA CRISTIANA"
+    },
+    "en": {
+      "speaker": "Speaker",
+      "images": "Images",
+      "video": "Video",
+      "websites": "Websites",
+      "part_image": "Image for the part",
+      "part_outline": "Part outline · 3 pages",
+      "part_video": "Video for the part",
+      "report_title": "Midweek meeting times",
+      "example_image": "Example image",
+      "treasures": "TREASURES FROM GOD’S WORD",
+      "living": "LIVING AS CHRISTIANS"
+    },
+    "es": {
+      "speaker": "Orador",
+      "images": "Imágenes",
+      "video": "Vídeo",
+      "websites": "Sitios web",
+      "part_image": "Imagen de la intervención",
+      "part_outline": "Esquema de la intervención · 3 páginas",
+      "part_video": "Vídeo de la intervención",
+      "report_title": "Horarios de la reunión de entre semana",
+      "example_image": "Imagen de ejemplo",
+      "treasures": "TESOROS DE LA BIBLIA",
+      "living": "NUESTRA VIDA CRISTIANA"
+    },
+    "de": {
+      "speaker": "Redner",
+      "images": "Bilder",
+      "video": "Video",
+      "websites": "Websites",
+      "part_image": "Bild zum Programmpunkt",
+      "part_outline": "Gliederung des Programmpunkts · 3 Seiten",
+      "part_video": "Video zum Programmpunkt",
+      "report_title": "Zeiten der Zusammenkunft unter der Woche",
+      "example_image": "Beispielbild",
+      "treasures": "SCHÄTZE AUS GOTTES WORT",
+      "living": "UNSER LEBEN ALS CHRIST"
+    },
+    "nl": {
+      "speaker": "Spreker",
+      "images": "Afbeeldingen",
+      "video": "Video",
+      "websites": "Websites",
+      "part_image": "Afbeelding bij het onderdeel",
+      "part_outline": "Schema van het onderdeel · 3 pagina’s",
+      "part_video": "Video bij het onderdeel",
+      "report_title": "Tijden van de doordeweekse vergadering",
+      "example_image": "Voorbeeldafbeelding",
+      "treasures": "SCHATTEN UIT GODS WOORD",
+      "living": "LEVEN ALS CHRISTENEN"
+    },
+    "fr": {
+      "speaker": "Orateur",
+      "images": "Images",
+      "video": "Vidéo",
+      "websites": "Sites web",
+      "part_image": "Image de la partie",
+      "part_outline": "Plan de la partie · 3 pages",
+      "part_video": "Vidéo de la partie",
+      "report_title": "Horaires de la réunion de semaine",
+      "example_image": "Image d’exemple",
+      "treasures": "JOYAUX DE LA PAROLE DE DIEU",
+      "living": "VIE CHRÉTIENNE"
+    },
+    "pt_BR": {
+      "speaker": "Orador",
+      "images": "Imagens",
+      "video": "Vídeo",
+      "websites": "Sites",
+      "part_image": "Imagem da parte",
+      "part_outline": "Esboço da parte · 3 páginas",
+      "part_video": "Vídeo da parte",
+      "report_title": "Horários da reunião do meio de semana",
+      "example_image": "Imagem de exemplo",
+      "treasures": "TESOUROS DA PALAVRA DE DEUS",
+      "living": "NOSSA VIDA CRISTÃ"
+    },
+    "hu": {
+      "speaker": "Előadó",
+      "images": "Képek",
+      "video": "Videó",
+      "websites": "Weboldalak",
+      "part_image": "A programponthoz tartozó kép",
+      "part_outline": "A programpont vázlata · 3 oldal",
+      "part_video": "A programponthoz tartozó videó",
+      "report_title": "Hétközi összejövetel időpontjai",
+      "example_image": "Mintakép",
+      "treasures": "GYÖNGYSZEMEK ISTEN SZAVÁBÓL",
+      "living": "KERESZTÉNYI ÉLETÜNK"
+    },
+    "pl": {
+      "speaker": "Mówca",
+      "images": "Obrazy",
+      "video": "Film",
+      "websites": "Strony internetowe",
+      "part_image": "Ilustracja do punktu programu",
+      "part_outline": "Szkic punktu programu · 3 strony",
+      "part_video": "Film do punktu programu",
+      "report_title": "Godziny zebrania w tygodniu",
+      "example_image": "Przykładowa ilustracja",
+      "treasures": "SKARBY ZE SŁOWA BOŻEGO",
+      "living": "CHRZEŚCIJAŃSKI TRYB ŻYCIA"
+    },
+    "ja": {
+      "speaker": "話し手",
+      "images": "画像",
+      "video": "動画",
+      "websites": "ウェブサイト",
+      "part_image": "この部分の画像",
+      "part_outline": "この部分の筋書き · 3ページ",
+      "part_video": "この部分の動画",
+      "report_title": "週日の集会の時刻",
+      "example_image": "サンプル画像",
+      "treasures": "神の言葉の宝",
+      "living": "クリスチャンとして生活する"
+    },
+    "tl": {
+      "speaker": "Tagapagsalita",
+      "images": "Mga larawan",
+      "video": "Video",
+      "websites": "Mga website",
+      "part_image": "Larawan para sa bahagi",
+      "part_outline": "Balangkas ng bahagi · 3 pahina",
+      "part_video": "Video para sa bahagi",
+      "report_title": "Mga oras ng pulong sa gitnang sanlinggo",
+      "example_image": "Halimbawang larawan",
+      "treasures": "KAYAMANAN MULA SA SALITA NG DIYOS",
+      "living": "PAMUMUHAY BILANG KRISTIYANO"
+    }
+  },
+  "store_capture_recipes": [
+    {
+      "id": "media_store_450",
+      "widget": "media",
+      "size": [
+        1120,
+        1600
+      ],
+      "official_media_state": "complete",
+      "hide_official_offline_prompt": true,
+      "media_footer_zoom_controls": true,
+      "media_footer_mode": "music",
+      "show_music_panel": true,
+      "music_demo": {
+        "mode": "pre",
+        "title": "Musica pre-adunanza",
+        "current": "Cantico 44 - La preghiera di chi è afflitto",
+        "next": "Prossimo: Cantico 115",
+        "position_ms": 74000,
+        "duration_ms": 156000,
+        "time": "1:14 / 2:36",
+        "shuffle": true
+      },
+      "music_demo_by_lang": {
+        "it": {
+          "mode": "pre",
+          "title": "Musica pre-adunanza",
+          "current": "Cantico 44 - La preghiera di chi è afflitto",
+          "next": "Prossimo: Cantico 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "en": {
+          "mode": "post",
+          "title": "Post-meeting music",
+          "current": "Song 44 - A Prayer of the Lowly One",
+          "next": "Next: Song 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "es": {
+          "mode": "post",
+          "title": "Música después de la reunión",
+          "current": "Canción 44 - La oración del humilde",
+          "next": "Siguiente: Canción 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "de": {
+          "mode": "post",
+          "title": "Musik nach der Zusammenkunft",
+          "current": "Lied 44 - Gebet eines Niedergedrückten",
+          "next": "Nächstes: Lied 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "nl": {
+          "mode": "post",
+          "title": "Muziek na de vergadering",
+          "current": "Lied 44 - Een gebed van de moedeloze",
+          "next": "Volgende: Lied 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "fr": {
+          "mode": "post",
+          "title": "Musique après la réunion",
+          "current": "Cantique 44 - La prière du petit",
+          "next": "Suivant : Cantique 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "pt_BR": {
+          "mode": "post",
+          "title": "Música pós-reunião",
+          "current": "Cântico 44 - A oração do humilde",
+          "next": "Próximo: Cântico 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "hu": {
+          "mode": "post",
+          "title": "Összejövetel utáni zene",
+          "current": "44. ének – A kétségbeesett szív imája",
+          "next": "Következő: 115. ének",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "pl": {
+          "mode": "post",
+          "title": "Muzyka po zebraniu",
+          "current": "Pieśń 44 - Modlitwa uciśnionego",
+          "next": "Następna: Pieśń 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "tl": {
+          "mode": "post",
+          "title": "Musika pagkatapos ng pulong",
+          "current": "Awit 44 - Panalangin ng Napipighati",
+          "next": "Susunod: Awit 115",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        },
+        "ja": {
+          "mode": "post",
+          "title": "集会後の音楽",
+          "current": "44番の歌 - 苦しむ人の祈り",
+          "next": "次: 115番の歌",
+          "position_ms": 74000,
+          "duration_ms": 156000,
+          "time": "1:14 / 2:36",
+          "shuffle": true
+        }
+      },
+      "save": true,
+      "output": "media-window-store-v4-5.png",
+      "media_documentation": "store"
+    },
+    {
+      "id": "browser_store_450",
+      "widget": "documentation_feature",
+      "feature": "browser",
+      "include_source_window": true,
+      "output": "browser-store-v4-5.png",
+      "title": "Quaderno aperto",
+      "demo_site": true
+    },
+    {
+      "id": "settings_obs_store_450",
+      "widget": "settings",
+      "settings_tab": "obs",
+      "output": "impostazioni-obs-store-v4-5.png",
+      "size": [
+        1116,
+        1290
+      ],
+      "communication_text": "Novità di JW Time 4.5.0",
+      "communication_text_by_lang": {
+        "it": "Novità di JW Time 4.5.0",
+        "en": "What’s new in JW Time 4.5.0",
+        "es": "Novedades de JW Time 4.5.0",
+        "de": "Neues in JW Time 4.5.0",
+        "nl": "Nieuw in JW Time 4.5.0",
+        "fr": "Nouveautés de JW Time 4.5.0",
+        "pt_BR": "Novidades do JW Time 4.5.0",
+        "hu": "A JW Time 4.5.0 újdonságai",
+        "pl": "Nowości w JW Time 4.5.0",
+        "tl": "Mga bago sa JW Time 4.5.0",
+        "ja": "JW Time 4.5.0の新機能"
+      }
+    }
+  ],
+  "manual_capture_recipes": [
+    {
+      "id": "event_visit", "widget": "documentation_feature", "feature": "special_event",
+      "output": "evento-visita-v4-5.png", "logical_width": 830, "capture_device_pixel_ratio": 1.5,
+      "event": {
+        "type": "circuit_overseer", "start_date": "2026-05-18",
+        "rows": [
+          {"program_type": "midweek", "day_of_week": 2, "hour": 20, "minute": 0, "offset_min": 5,
+           "final_hymn": 58, "visit_media": [
+             {"key": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "asset": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.mp4", "title": "2026-05-20.mp4"}
+           ]},
+          {"program_type": "weekend", "day_of_week": 5, "hour": 18, "minute": 30, "offset_min": 5,
+           "final_hymn": 84, "visit_media": [
+             {"key": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "asset": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb.pdf", "title": "2026-05-23.pdf"}
+           ]}
+        ]
+      }
+    },
+    {
+      "id": "event_memorial", "widget": "documentation_feature", "feature": "special_event",
+      "output": "evento-commemorazione-v4-5.png", "logical_width": 680, "capture_device_pixel_ratio": 1.5,
+      "event": {"type": "memorial", "date": "2026-04-02", "hour": 20, "minute": 0, "offset_min": 15}
+    },
+    {
+      "id": "event_assembly", "widget": "documentation_feature", "feature": "special_event",
+      "output": "evento-assemblea-v4-5.png", "logical_width": 860, "capture_device_pixel_ratio": 1.5,
+      "event": {
+        "type": "custom", "category": "assembly", "date": "2026-05-23",
+        "rows": [
+          {"id": "A", "date": "2026-05-23", "hour": 9, "minute": 30,
+           "custom_program": {"source_file_name": "2026-05-23-A.jwtimeplan", "rows": [{"title": "A", "duration": 600}]}},
+          {"id": "B", "date": "2026-05-23", "hour": 13, "minute": 30,
+           "custom_program": {"source_file_name": "2026-05-23-B.jwtimeplan", "rows": [{"title": "B", "duration": 600}]}}
+        ]
+      }
+    },
+    {
+      "id": "event_convention", "widget": "documentation_feature", "feature": "special_event",
+      "output": "evento-congresso-v4-5.png", "logical_width": 860, "capture_device_pixel_ratio": 1.5,
+      "event": {
+        "type": "custom", "category": "convention",
+        "rows": [
+          {"id": "A", "date": "2026-05-22", "hour": 9, "minute": 30,
+           "custom_program": {"source_file_name": "2026-05-22.jwtimeplan", "rows": [{"title": "A", "duration": 600}]}},
+          {"id": "B", "date": "2026-05-23", "hour": 9, "minute": 30,
+           "custom_program": {"source_file_name": "2026-05-23.jwtimeplan", "rows": [{"title": "B", "duration": 600}]}}
+        ]
+      }
+    },
+    {
+      "id": "event_override", "widget": "documentation_feature", "feature": "special_event",
+      "output": "evento-variazione-v4-5.png", "logical_width": 680, "capture_device_pixel_ratio": 1.5,
+      "event": {"type": "meeting_override", "rows": [
+        {"date": "2026-05-21", "program_type": "midweek", "hour": 20, "minute": 0, "offset_min": 5}
+      ]}
+    },
+    {
+      "id": "event_manual", "widget": "documentation_feature", "feature": "special_event",
+      "output": "evento-manuale-v4-5.png", "logical_width": 760, "capture_device_pixel_ratio": 1.5,
+      "event": {"type": "custom", "replaces": "none", "rows": [
+        {"date": "2026-05-24", "hour": 16, "minute": 0, "offset_min": 5,
+         "custom_program": {"source_file_name": "2026-05-24.jwtimeplan", "rows": [
+           {"title": "I", "duration": 600}, {"title": "II", "duration": 900}, {"title": "III", "duration": 300}
+         ]}}
+      ]}
+    },
+    {
+      "id": "contatempo_display",
+      "widget": "contatempo",
+      "display_state": "timer",
+      "display_title": "Tesori dalla Parola di Dio",
+      "display_title_by_lang": {
+        "it": "Tesori dalla Parola di Dio",
+        "en": "Treasures From God’s Word",
+        "es": "Tesoros de la Biblia",
+        "de": "Schätze aus Gottes Wort",
+        "nl": "Schatten uit Gods Woord",
+        "fr": "Joyaux de la Parole de Dieu",
+        "pt_BR": "Tesouros da Palavra de Deus",
+        "hu": "Kincsek Isten Igéjéből",
+        "pl": "Skarby ze Słowa Bożego",
+        "tl": "KAYAMANAN MULA SA SALITA NG DIYOS",
+        "ja": "神の言葉の宝"
+      },
+      "display_timer": "04:55",
+      "display_timer_color": "#00ff00",
+      "output": "schermo-contattempo-v4.png"
+    },
+    {
+      "id": "public_message_fullscreen_v42",
+      "widget": "public_screen",
+      "size": [
+        1004,
+        565
+      ],
+      "public_scene": "pre_meeting",
+      "public_countdown": "04:55",
+      "public_message_fullscreen": true,
+      "public_message": "Benvenuti all'adunanza",
+      "public_message_by_lang": {
+        "it": "Benvenuti all'adunanza",
+        "en": "Welcome to the meeting",
+        "es": "Bienvenidos a la reunión",
+        "de": "Willkommen zur Zusammenkunft",
+        "nl": "Welkom op de vergadering",
+        "fr": "Bienvenue à la réunion",
+        "pt_BR": "Bem-vindos à reunião",
+        "hu": "Üdvözöljük az összejövetelen",
+        "pl": "Witamy na zebraniu",
+        "tl": "Maligayang pagdating sa pulong",
+        "ja": "集会へようこそ"
+      },
+      "output": "messaggio-pubblico-tutto-schermo-v4-2.png"
+    },
+    {
+      "id": "message_fullscreen_display",
+      "widget": "contatempo",
+      "display_state": "message_fullscreen",
+      "display_title": "Tesori dalla Parola di Dio",
+      "display_title_by_lang": {
+        "it": "Tesori dalla Parola di Dio",
+        "en": "Treasures From God’s Word",
+        "es": "Tesoros de la Biblia",
+        "de": "Schätze aus Gottes Wort",
+        "nl": "Schatten uit Gods Woord",
+        "fr": "Joyaux de la Parole de Dieu",
+        "pt_BR": "Tesouros da Palavra de Deus",
+        "hu": "Kincsek Isten Igéjéből",
+        "pl": "Skarby ze Słowa Bożego",
+        "tl": "KAYAMANAN MULA SA SALITA NG DIYOS",
+        "ja": "神の言葉の宝"
+      },
+      "display_timer": "04:55",
+      "message_text": "Commento da casa - par. 7",
+      "message_text_by_lang": {
+        "it": "Commento da casa - par. 7",
+        "en": "Home comment 7",
+        "es": "Coment. casa 7",
+        "de": "Kommentar von zu Hause – Abs. 7",
+        "nl": "Commentaar thuis 7",
+        "fr": "Commentaire depuis chez soi – par. 7",
+        "pt_BR": "Coment. casa 7",
+        "hu": "Hozzászólás otthonról - par. 7",
+        "pl": "Komentarz z domu - ak. 7",
+        "tl": "Komento mula sa bahay - par. 7",
+        "ja": "自宅からのコメント - 7節"
+      },
+      "output": "messaggio-tutto-schermo-v4.png"
+    },
+    {
+      "id": "message_partial_display",
+      "widget": "contatempo",
+      "display_state": "message_partial",
+      "display_title": "Tesori dalla Parola di Dio",
+      "display_title_by_lang": {
+        "it": "Tesori dalla Parola di Dio",
+        "en": "Treasures From God’s Word",
+        "es": "Tesoros de la Biblia",
+        "de": "Schätze aus Gottes Wort",
+        "nl": "Schatten uit Gods Woord",
+        "fr": "Joyaux de la Parole de Dieu",
+        "pt_BR": "Tesouros da Palavra de Deus",
+        "hu": "Kincsek Isten Igéjéből",
+        "pl": "Skarby ze Słowa Bożego",
+        "tl": "KAYAMANAN MULA SA SALITA NG DIYOS",
+        "ja": "神の言葉の宝"
+      },
+      "display_timer": "04:55",
+      "message_text": "Commento da casa - par. 7",
+      "message_text_by_lang": {
+        "it": "Commento da casa - par. 7",
+        "en": "Home comment 7",
+        "es": "Coment. casa 7",
+        "de": "Kommentar von zu Hause – Abs. 7",
+        "nl": "Commentaar thuis 7",
+        "fr": "Commentaire depuis chez soi – par. 7",
+        "pt_BR": "Coment. casa 7",
+        "hu": "Hozzászólás otthonról - par. 7",
+        "pl": "Komentarz z domu - ak. 7",
+        "tl": "Komento mula sa bahay - par. 7",
+        "ja": "自宅からのコメント - 7節"
+      },
+      "output": "messaggio-parziale-v4.png"
+    },
+    {
+      "id": "layout_editor_full",
+      "widget": "layout_editor",
+      "layout_scene_row": 0,
+      "layout_layer_row": 1,
+      "output": "personalizzazione_schermo_contatempo_base-v4.png"
+    },
+    {
+      "id": "layout_editor_add_level_dialog",
+      "widget": "layout_add_level_dialog",
+      "size": [
+        900,
+        760
+      ],
+      "background_size": [
+        1447,
+        1173
+      ],
+      "layout_scene_row": 0,
+      "layout_layer_row": 1,
+      "background_blur_radius": 4,
+      "background_dim_alpha": 82,
+      "dialog_width": 560,
+      "dialog_max_height": 710,
+      "show_all_roles": true,
+      "output": "personalizzazione_schermo_contatempo_livelli-v4.png"
+    },
+    {
+      "id": "layout_editor_layout_crop",
+      "source": "layout_editor_full",
+      "include_widgets": [
+        "btn_layer_add",
+        "btn_layer_remove",
+        "btn_layer_up",
+        "btn_layer_down"
+      ],
+      "output": "personalizzazione_schermo_contatempo_base_layout-v4.png",
+      "crop": [
+        14,
+        624,
+        358,
+        645
+      ]
+    },
+    {
+      "id": "layout_editor_transform_crop",
+      "source": "layout_editor_full",
+      "include_widgets": [
+        "spin_pos_x",
+        "spin_pos_y",
+        "spin_size_w",
+        "spin_size_h"
+      ],
+      "output": "personalizzazione_schermo_contatempo_base_trasformazioni-v4.png",
+      "crop": [
+        377,
+        65,
+        1056,
+        740
+      ]
+    },
+    {
+      "id": "layout_editor_media_scene",
+      "widget": "layout_editor",
+      "layout_preset_id": "factory-digitale-media",
+      "layout_scene_id": "media",
+      "layout_layer_row": 0,
+      "output": "personalizzazione_schermo_contatempo_media-v4-2.png"
+    }
+  ]
+}

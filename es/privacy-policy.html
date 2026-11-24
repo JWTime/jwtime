@@ -6,28 +6,20 @@
     <meta name="description" content="Política de privacidad de JW Time - Datos locales, conexiones y control del usuario">
     <title>Política de privacidad - JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
-    <header class="header">
+<body class="site-it">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Time Logo" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
-                <a href="index.html">Home</a>
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Páginas del sitio">
+                <a href="index.html">Inicio</a>
                 <a href="manual.html">Manual</a>
                 <a href="news.html">Novedades</a>
                 <a href="faq.html">FAQ</a>
                 <a href="contacts.html">Contactos</a>
-
-                                                                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Español</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
+                <details class="site-language"><summary>Español</summary>
+                    <div class="site-language-list">
                         <a href="../it/privacy-policy.html" data-lang="it">Italiano</a>
                         <a href="../en/privacy-policy.html" data-lang="en">English</a>
                         <a href="../de/privacy-policy.html" data-lang="de">Deutsch</a>
@@ -39,16 +31,18 @@
                         <a href="../tl/privacy-policy.html" data-lang="tl">Filipino</a>
                         <a href="../ja/privacy-policy.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-
-<button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menú</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cambiar tema"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Páginas del sitio</h2><button class="site-button" type="button" data-close-drawer aria-label="Cerrar menú">Cerrar ×</button></div>
+    </dialog>
 
     <section class="hero">
         <div class="hero-content">
@@ -59,7 +53,7 @@
 
     <div class="container">
         <div class="content">
-            <p><strong>Última actualización: 20 de junio de 2026</strong></p>
+            <p><strong>Última actualización: 23 de octubre de 2026</strong></p>
         </div>
 
         <div class="content">
@@ -70,6 +64,7 @@
 
         <div class="content">
             <h2>2. Datos guardados localmente</h2>
+            <p>En la versión 4.5.0, las grabaciones se preparan en una carpeta temporal local y después se transfieren al destino elegido. Si la transferencia falla, se conservan para los siguientes intentos. Si eliges una carpeta sincronizada en línea, el servicio correspondiente puede sincronizar sus archivos según tus ajustes.</p>
             <p>JW Time puede guardar en el equipo configuración de la aplicación, perfiles de congregación, programas, archivos importados, caché de medios, caché de programas, grabaciones de audio si están habilitadas, copias de seguridad y registros técnicos.</p>
             <p>Estos datos se usan para ejecutar la aplicación, conservar preferencias, trabajar sin conexión y ayudar al usuario a diagnosticar problemas locales.</p>
         </div>
@@ -82,19 +77,22 @@
 
         <div class="content">
             <h2>4. Conexiones a Internet</h2>
+            <p>El navegador integrado abre los sitios solicitados por el usuario, incluido JW Stream. Usa un perfil privado que se elimina al cerrar JW Time y de nuevo al iniciarlo: las credenciales, el historial y los datos introducidos no se conservan entre ejecuciones. Durante la misma sesión pueden aparecer sugerencias temporales. Se recuerda la preferencia del tema de JW.org.</p>
             <p>JW Time puede conectarse a fuentes oficiales para descargar o actualizar programas y medios públicos, al sitio de JW Time para documentación, comunicaciones y archivos de soporte, y a servicios externos solo para funciones explícitas como diagnóstico de red o acceso remoto temporal.</p>
             <p>Estas solicitudes sirven para recuperar contenido o comprobar la conectividad. No son telemetría enviada al desarrollador.</p>
         </div>
 
         <div class="content">
             <h2>5. Servidor web local y acceso remoto</h2>
+            <p>En 4.5.0, el Controlador autorizado puede ver el catálogo y las vistas previas de los medios y enviar comandos de reproducción. El Presentador ve los contenidos asignados tras la aprobación del operador; el nombre introducido identifica su solicitud. El operador puede revocar el control.</p>
+            <p>La integración con OBS se comunica con OBS en el mismo PC. El puerto y la contraseña de conexión permanecen localmente, protegidos por la cuenta de Windows, y no se incluyen en la exportación de la congregación.</p>
             <p>Si se activa, el servidor web de JW Time publica funciones de monitoreo y control en la red local. Los dispositivos de la misma LAN pueden ver datos operativos como el título de la parte, el tiempo restante y el estado del temporizador.</p>
             <p>Si el usuario habilita un acceso remoto temporal, el tráfico pasa por el servicio externo necesario para crear ese enlace. El usuario controla la activación y las protecciones disponibles, como PIN o roles.</p>
         </div>
 
         <div class="content">
             <h2>6. Conservación y eliminación</h2>
-            <p>Los datos permanecen en el equipo del usuario. Algunos archivos temporales, caché o paquetes antiguos se limpian automáticamente cuando la aplicación lo permite; otros pueden eliminarse manualmente desde la configuración o borrando las carpetas locales de la aplicación.</p>
+            <p>Los datos de la aplicación permanecen en el ordenador, salvo los destinos y el uso compartido elegidos por el usuario y descritos arriba. Algunos archivos temporales, cachés o paquetes antiguos se limpian automáticamente cuando la aplicación lo prevé; otros se pueden eliminar manualmente desde los ajustes o borrando las carpetas locales de la aplicación.</p>
             <p>Los archivos locales añadidos manualmente permanecen en la ubicación elegida por el usuario y JW Time no los elimina sin una acción explícita.</p>
         </div>
 
@@ -117,7 +115,7 @@
             <div class="footer-section">
                 <h3>Recursos</h3>
                 <ul>
-                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html">Inicio</a></li>
                     <li><a href="manual.html">Manual de uso</a></li>
                     <li><a href="news.html">Novedades</a></li>
                     <li><a href="faq.html">FAQ</a></li>
@@ -134,10 +132,11 @@
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2025-2026 JW Time - Proyecto independiente, gratuito y no comercial creado por voluntarios</p>
+            <p>© 2025-2026 JW Time - Proyecto independiente, gratuito y no comercial creado por voluntarios</p>
         </div>
     </footer>
 
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

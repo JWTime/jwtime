@@ -8,48 +8,30 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Skontaktuj się z nami, aby uzyskać opinie, sugestie i wsparcie na JW Time">
+    <meta name="description" content="Skontaktuj się z nami, aby przekazać opinię, sugestie lub uzyskać pomoc dotyczącą JW Time">
 
-    <title>Kontakty - JW Time</title>
+    <title>Kontakt — JW Time</title>
 
     <link rel="stylesheet" href="../css/style.css">
 
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
 
-<body>
+<body class="site-it">
 
     <!-- Header / Navigation -->
 
-    <header class="header">
-
+    <header class="header site-header">
         <div class="header-content">
-
-            <a href="index.html" class="logo">
-
-                <img src="../images/jwtime-logo.png" alt="JW Time Logo" style="height: 32px; margin-right: 8px;">
-
-                JW Time
-
-            </a>
-            <nav class="nav">
-
-                <a href="index.html">Dom</a>
-
-                <a href="manual.html">Podręcznik</a>
-
-                <a href="news.html">Nowość</a>
-
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Strony witryny">
+                <a href="index.html">Strona główna</a>
+                <a href="manual.html">Instrukcja</a>
+                <a href="news.html">Nowości</a>
                 <a href="faq.html">FAQ</a>
-
-                <a href="contacts.html" class="active">Kontakty</a>
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Polski</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/contacts.html" data-lang="it">Italiano</a>
+                <a href="contacts.html" aria-current="page">Kontakt</a>
+                <details class="site-language"><summary>Polski</summary>
+                    <div class="site-language-list">
                         <a href="../en/contacts.html" data-lang="en">English</a>
                         <a href="../es/contacts.html" data-lang="es">Español</a>
                         <a href="../de/contacts.html" data-lang="de">Deutsch</a>
@@ -57,27 +39,22 @@
                         <a href="../fr/contacts.html" data-lang="fr">Français</a>
                         <a href="../pt_BR/contacts.html" data-lang="pt_BR">Português (Brasil)</a>
                         <a href="../hu/contacts.html" data-lang="hu">Magyar</a>
+                        <a href="../it/contacts.html" data-lang="it">Italiano</a>
                         <a href="../tl/contacts.html" data-lang="tl">Filipino</a>
                         <a href="../ja/contacts.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-<!-- Theme Toggle -->
-
-                <button id="theme-toggle" class="theme-toggle" aria-label="Przełącz motyw">
-
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-
-                    </svg>
-
-                </button>
-
+                </details>
             </nav>
+            <div class="site-actions">
 
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menu</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Zmień motyw"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
-
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Strony witryny</h2><button class="site-button" type="button" data-close-drawer aria-label="Zamknij menu">Zamknij ×</button></div>
+    </dialog>
     <!-- Hero Section -->
 
     <section class="hero">
@@ -86,7 +63,7 @@
 
             <h1>Skontaktuj się z nami</h1>
 
-            <p>Twoja opinia pomoże nam ulepszyć JW Time dla wszystkich</p>
+            <p>Twoje opinie pomagają nam ulepszać JW Time dla wszystkich</p>
 
         </div>
 
@@ -99,17 +76,17 @@
 
         <div class="content">
 
-            <h2>Witam!</h2>
+            <h2>Cześć!</h2>
 
             <p>
 
-                Nadal pracuję nad tym projektem przeznaczonym dla zborów i bardzo się cieszę, że tak wiele osób z niego korzysta.
+                Nadal pracuję nad tym projektem przeznaczonym dla zborów i bardzo się cieszę, że korzysta z niego tak wiele osób.
 
             </p>
 
             <p>
 
-                Jeśli masz <strong>sugestie, uwagi lub pomysły</strong> aby to ulepszyć, skontaktuj się ze mną!
+                Jeśli masz <strong>sugestie, opinie lub pomysły</strong> na ulepszenia, śmiało do mnie napisz!
 
             </p>
 
@@ -124,7 +101,7 @@
 
         <section>
 
-            <h2 class="text-center">Jak do nas dotrzeć</h2>
+            <h2 class="text-center">Jak się z nami skontaktować</h2>
 
             <div class="features contact-grid">
 
@@ -144,7 +121,7 @@
 
                     <h3>E-mail</h3>
 
-                    <p>Najlepszym sposobem na kontakt z nami jest e-mail:</p>
+                    <p>Najlepiej skontaktować się z nami e-mailem:</p>
 
                     <p style="font-size: 1.2rem; margin-top: var(--spacing-md);">
 
@@ -167,19 +144,19 @@
 
                     </div>
 
-                    <h3>Wskazówki</h3>
+                    <h3>Sugestie</h3>
 
-                    <p>Zapraszamy:</p>
+                    <p>Chętnie przyjmujemy:</p>
 
                     <ul>
 
-                        <li>Nowe prośby o funkcje</li>
+                        <li>Propozycje nowych funkcji</li>
 
                         <li>Zgłoszenia błędów lub problemów technicznych</li>
 
                         <li>Pomysły na ulepszenia</li>
 
-                        <li>Ogólna opinia na temat doświadczeń użytkownika</li>
+                        <li>Ogólne opinie o korzystaniu z aplikacji</li>
 
                     </ul>
 
@@ -191,13 +168,13 @@
 
         <!-- Thank You -->
 
-        <div class="content text-center" style="background: linear-gradient(135deg, var(--bg-secondary) 0%, var(--bg-tertiary) 100%); border-radius: var(--radius-lg); padding: var(--spacing-2xl);">
+        <div class="content text-center">
 
-            <h2>Dzięki!</h2>
+            <h2>Dziękujemy!</h2>
 
             <p>
 
-                Twoje wsparcie i opinie pomogą ulepszyć JW Time dla zborów na całym świecie. Jesteśmy wdzięczni za każdą otrzymaną wiadomość.
+                Twoje wsparcie i opinie pomagają ulepszać JW Time dla zborów na całym świecie. Cenimy każdą otrzymaną wiadomość.
 
             </p>
 
@@ -214,24 +191,24 @@
 
                 <h3>JW Time</h3>
 
-                <p>Niezależny, bezpłatny i niekomercyjny projekt do zarządzania czasem spotkań.</p>
+                <p>Niezależny, bezpłatny i niekomercyjny projekt do zarządzania czasem zebrań.</p>
 
             </div>
             <div class="footer-section">
 
-                <h3>Zasoby</h3>
+                <h3>Materiały</h3>
 
                 <ul>
 
-                    <li><a href="index.html">Dom</a></li>
+                    <li><a href="index.html">Strona główna</a></li>
 
                     <li><a href="manual.html">Instrukcja obsługi</a></li>
 
-                    <li><a href="news.html">Nowość</a></li>
+                    <li><a href="news.html">Nowości</a></li>
 
                     <li><a href="faq.html">FAQ</a></li>
 
-                    <li><a href="contacts.html">Kontakty</a></li>
+                    <li><a href="contacts.html">Kontakt</a></li>
 
                 </ul>
 
@@ -250,7 +227,7 @@
         </div>
         <div class="footer-bottom">
 
-            <p>© 2025-2026 JW Time - Niezależny, bezpłatny i niekomercyjny projekt tworzony przez wolontariuszy</p>
+            <p>© 2025-2026 JW Time — Niezależny, bezpłatny i niekomercyjny projekt tworzony przez wolontariuszy</p>
 
         </div>
 
@@ -258,6 +235,7 @@
     <!-- JavaScript -->
 
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 
 </body>
 

@@ -1,38 +1,30 @@
 <!DOCTYPE html>
-
 <html lang="nl">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="Nieuws en updates van JW Time - ontdek de nieuwste functies die aan de app zijn toegevoegd" name="description"/>
-<title>Nieuws - JW Time</title>
-<link href="../css/style.css" rel="stylesheet"/>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nieuws en updates van JW Time – Ontdek de nieuwste functies van de app">
+    <title>Nieuws – JW Time</title>
+    <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
-<!-- Header / Navigation -->
-<header class="header">
-<div class="header-content">
-<a class="logo" href="index.html">
-<img alt="JW Time Logo" src="../images/jwtime-logo.png" style="height: 32px; margin-right: 8px;"/>
-                JW Time
-            </a>
-<nav class="nav">
-<a href="index.html">Home</a>
-<a href="manual.html">Handleiding</a>
-<a class="active" href="news.html">Nieuws</a>
-<a href="faq.html">FAQ</a>
-<a href="contacts.html">Contact</a>
-<!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Nederlands</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/news.html" data-lang="it">Italiano</a>
+<body class="site-it">
+    <!-- Header / Navigation -->
+    <header class="header site-header">
+        <div class="header-content">
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Pagina’s van de website">
+                <a href="index.html">Home</a>
+                <a href="manual.html">Handleiding</a>
+                <a href="news.html" aria-current="page">Nieuws</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contacts.html">Contact</a>
+                <details class="site-language"><summary>Nederlands</summary>
+                    <div class="site-language-list">
                         <a href="../en/news.html" data-lang="en">English</a>
                         <a href="../es/news.html" data-lang="es">Español</a>
                         <a href="../de/news.html" data-lang="de">Deutsch</a>
+                        <a href="../it/news.html" data-lang="it">Italiano</a>
                         <a href="../fr/news.html" data-lang="fr">Français</a>
                         <a href="../pt_BR/news.html" data-lang="pt_BR">Português (Brasil)</a>
                         <a href="../hu/news.html" data-lang="hu">Magyar</a>
@@ -40,31 +32,59 @@
                         <a href="../tl/news.html" data-lang="tl">Filipino</a>
                         <a href="../ja/news.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-<!-- Theme Toggle -->
-<button aria-label="Toggle theme" class="theme-toggle" id="theme-toggle">
-<svg fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-<path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"></path>
-</svg>
-</button>
-</nav>
-</div>
-</header>
-<!-- Hero Section -->
-<section class="hero">
-<div class="hero-content">
-<h1>Nieuws</h1>
-<p>Ontdek de nieuwste functies en verbeteringen van JW Time</p>
-</div>
-</section>
-<!-- Main Content -->
-<div class="container">
+                </details>
+            </nav>
+            <div class="site-actions">
 
-        <!-- 4.2-serie -->
-        <article class="news-item">
-            <div class="news-header"><h2 class="news-version">Nieuwste versie in de Microsoft Store: 4.2.2</h2></div>
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menu</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Thema wijzigen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
+        </div>
+    </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Pagina’s van de website</h2><button class="site-button" type="button" data-close-drawer aria-label="Menu sluiten">Sluiten ×</button></div>
+    </dialog>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Nieuws</h1>
+            <p>Ontdek de nieuwste functies en verbeteringen van JW Time</p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+
+        <!-- Presentazione italiana delle novità 4.5.0. -->
+        <article class="news-item" id="versione-4-5-0">
+            <div class="news-header"><h2 class="news-version">JW Time 4.5.0</h2></div>
             <div class="news-content">
-                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">De JW Time 4.2-serie voegt mediavoorbeeld op het tijdscherm, berichten op het Openbaar scherm en beveiliging van Instellingen toe.</p>
+                <p>Eén update bundelt de vernieuwingen die na 4.2.2 zijn ontwikkeld: een aanpasbare timer, media vanuit de Webmonitor, Presentator, OBS en nieuwe hulpmiddelen om de vergadering voor te bereiden en te volgen.</p>
+
+                <div class="news-cards-grid">
+                    <div class="news-card"><h3>Timerinterface en aanpassingen <span class="feature-badge improved">VERBETERD</span></h3><p>De programmaweergave is verbeterd, met nieuwe aanpassingsmogelijkheden en de keuze tussen optellen en aftellen.</p><p><a href="manual.html#manipolazione-timer">Meer in de handleiding →</a></p></div>
+                    <div class="news-card"><h3>Nieuwe functies van de Webmonitor <span class="feature-badge new">NIEUW</span></h3><p>De bediening via telefoon en tablet is verbeterd en je kunt media nu rechtstreeks vanuit de browser beheren. Ook is er de Presentatormodus, waarmee de spreker inhoud bedient die de regie heeft toegewezen, dus degene die JW Time op de zaal-pc gebruikt.</p><p><a href="manual.html#monitor-web-media">Meer in de handleiding →</a></p></div>
+                    <div class="news-card"><h3>OBS-integratie <span class="feature-badge new">NIEUW</span></h3><p>Je kunt OBS-scènes automatisch of handmatig beheren en afstemmen op de getoonde media.</p><p><a href="manual.html#impostazioni-obs">Meer in de handleiding →</a></p></div>
+                    <div class="news-card"><h3>Meer dan 400 talen voor JW-inhoud <span class="feature-badge new">NIEUW</span></h3><p>Je kunt kiezen uit meer dan 400 talen voor programma’s, media, liederen en de jaartekst, met zoeken, recente talen en favorieten.</p><p><a href="manual.html#lingue-contenuti">Meer in de handleiding →</a></p></div>
+                    <div class="news-card"><h3>Ingebouwde browser en JW Stream <span class="feature-badge improved">VERBETERD</span></h3><p>De ingebouwde browser is vernieuwd voor betere compatibiliteit met websitevideo’s en JW Stream. Ook de weergave op het Openbaar scherm is verbeterd.</p><p><a href="manual.html#browser-integrato">Meer in de handleiding →</a></p></div>
+                    <div class="news-card"><h3>Audio-opnamen opslaan <span class="feature-badge improved">VERBETERD</span></h3><p>Opslagproblemen met online gesynchroniseerde mappen, zoals Google Drive, zijn opgelost. Opnamen worden op de pc voorbereid en na afloop naar de gekozen map overgezet. Als de overdracht mislukt, blijven ze bewaard en wordt het automatisch opnieuw geprobeerd.</p><p><a href="manual.html#registrazioni-in-attesa">Meer in de handleiding →</a></p></div>
+                    <div class="news-card"><h3>Verslag van de vergadering <span class="feature-badge new">NIEUW</span></h3><p>Na de vergadering kun je de tijden bekijken, een PDF-overzicht openen of de tijden kopiëren. Vanuit de Webmonitor kun je ook het programmaoverzicht kopiëren of afdrukken.</p><p><a href="manual.html#resoconto-adunanza">Meer in de handleiding →</a></p></div>
+                    <div class="news-card"><h3>Media en overgangen <span class="feature-badge improved">VERBETERD</span></h3><p>Vloeiendere overgangen tussen inhoud en verbeteringen bij het beheren, importeren, afspelen en downloaden van media.</p><p><a href="manual.html#media-importazione">Meer in de handleiding →</a></p></div>
+                    <div class="news-card"><h3>Betrouwbaarheid en foutoplossingen <span class="feature-badge improved">VERBETERD</span></h3><p>De algemene betrouwbaarheid van de app is verbeterd. Verschillende problemen met de interface, opslaan en herstel van de vergadering zijn opgelost. Ook de vertalingen van de app zijn verbeterd.</p><p><a href="manual.html#ripristino-adunanza">Meer in de handleiding →</a></p></div>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:var(--spacing-lg); align-items:flex-start; margin-top:var(--spacing-xl);">
+                    <figure style="flex:1 1 300px; margin:0;"><img src="../images/manual/nl/timer-panoramica-v4-5.png" alt="Nieuwe timerinterface 4.5.0" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                    <figure style="flex:1 1 420px; margin:0;"><img src="../images/manual/nl/monitor-web-controllo-v4-5.png" alt="Programma en mediabeheer naast elkaar in de Webmonitor 4.5.0" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                </div>
+            </div>
+        </article>
+
+        <!-- Serie 4.2 -->
+        <article class="news-item">
+            <div class="news-header"><h2 class="news-version">JW Time 4.2.2</h2></div>
+            <div class="news-content">
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">De JW Time 4.2-serie voegt mediavoorbeeld op het Contatempo-scherm, berichten op het Openbaar scherm en beveiliging van Instellingen toe.</p>
                 <h3 style="margin-bottom: var(--spacing-lg);">In deze versie 4.2.2</h3>
                 <div class="news-cards-grid" style="margin-bottom: var(--spacing-xl);">
                     <div class="news-card">
@@ -80,7 +100,7 @@
                 <h3 style="margin-bottom: var(--spacing-lg);">In deze versie 4.2.1</h3>
                 <div class="news-cards-grid" style="margin-bottom: var(--spacing-xl);">
                     <div class="news-card">
-                        <h3>Een nauwkeurigere editor voor het tijdscherm <span class="feature-badge improved">VERBETERD</span></h3>
+                        <h3>Een nauwkeurigere editor voor het Contatempo-scherm <span class="feature-badge improved">VERBETERD</span></h3>
                         <p>De editor komt nu overeen met het werkelijke gedrag van het voorbeeld van het Openbaar scherm: hij houdt dit altijd op de voorgrond en markeert onderdelen die worden bedekt met een oranje rand.</p>
                         <p>Het voorbeeld kan nog steeds vrij worden verplaatst en vergroot of verkleind.</p>
                     </div>
@@ -88,13 +108,13 @@
                 <h3 style="margin-bottom: var(--spacing-lg);">In deze versie 4.2.0</h3>
                 <div class="news-cards-grid">
                     <div class="news-card">
-                        <h3>Mediavoorbeeld op het tijdscherm <span class="feature-badge new">Nieuw</span></h3>
-                        <p>Afbeeldingen, video’s, pdf’s en websites die op het Openbaar scherm worden getoond, kunnen ook op het tijdscherm verschijnen.</p>
-                        <p>De functie is optioneel: kies de lay-out <strong>Digitaal met mediavoorbeeld</strong> of configureer de nieuwe scène <strong>Media</strong> in de editor van het tijdscherm.</p>
+                        <h3>Mediavoorbeeld op het Contatempo-scherm <span class="feature-badge new">Nieuw</span></h3>
+                        <p>Afbeeldingen, video’s, pdf’s en websites die op het Openbaar scherm worden getoond, kunnen ook op het Contatempo-scherm verschijnen.</p>
+                        <p>De functie is optioneel: kies de lay-out <strong>Digitaal met mediavoorbeeld</strong> of configureer de nieuwe scène <strong>Media</strong> in de editor van het Contatempo-scherm.</p>
                     </div>
                     <div class="news-card">
                         <h3>Berichten op het Openbaar scherm <span class="feature-badge new">Nieuw</span></h3>
-                        <p>In het paneel Bericht kun je het <strong>tijdscherm</strong> of het <strong>Openbaar scherm</strong> als bestemming kiezen.</p>
+                        <p>In het paneel Bericht kun je het <strong>Contatempo-scherm</strong> of het <strong>Openbaar scherm</strong> als bestemming kiezen.</p>
                         <p>Openbare berichten zijn bedoeld voor vóór en na de vergadering en kunnen gedeeltelijk of op volledig scherm worden getoond.</p>
                     </div>
                     <div class="news-card">
@@ -129,7 +149,7 @@
                             <li><strong>Vergadering herstellen:</strong> als de computer of JW Time tijdens een vergadering opnieuw wordt gestart, kun je verdergaan waar je was gebleven, ook bij speciale gebeurtenissen.</li>
                             <li><strong>Handmatige gebeurtenissen:</strong> je kunt kiezen of een gebeurtenis de vergadering vervangt of aan de programma's van de week wordt toegevoegd en beschikbaar blijft via de knop <strong>Gebeurtenis</strong>.</li>
                             <li><strong>Zoom-deling:</strong> het delen van media is nu eenvoudiger en betrouwbaarder. De lichtblauwe rand en het monitornummer verdwijnen sneller.</li>
-                            <li><strong>Tijden en handmatige programma's:</strong> tijden invoeren en een programma opslaan is nu eenvoudiger. Gewijzigde titels worden onthouden en de keuze om media op te nemen is duidelijker.</li>
+                            <li><strong>Tijden en handmatige programma's:</strong> tijden invoeren en een schema opslaan is nu eenvoudiger. Gewijzigde titels worden onthouden en de keuze om media op te nemen is duidelijker.</li>
                         </ul>
                     </div>
 
@@ -152,7 +172,7 @@
                             <li><strong>Zoom-deling:</strong> wanneer JW Time het delen start, blijven de lichtblauwe selectierand en het monitornummer niet zichtbaar op het Openbaar scherm of het Contatempo-scherm. Schakel in Zoom de optie “Groene rand weergeven rond mijn gedeelde inhoud” uit om ook de groene rand rond de gedeelde inhoud te verbergen; met ingeschakelde video-optimalisatie kan Zoom die toch weergeven.</li>
                             <li><strong>Media:</strong> voorvertoningen en de bediening voor het positioneren van afbeeldingen en PDF-bestanden zijn gecorrigeerd, en het muziekpaneel, downloads en de synchronisatie van websites zijn verbeterd; liederen die niet beschikbaar zijn, worden nu onderscheiden van verbindingsfouten.</li>
                             <li><strong>Gemeenten:</strong> de positie, grootte en schaal van vensters worden per gemeente betrouwbaarder opgeslagen en hersteld, ook bij gebruik van verschillende monitoren en DPI-waarden.</li>
-                            <li><strong>Engelse vertaling:</strong> de terminologie voor vergaderingen, tips, programmastatus en bezoeken van de kringopziener is uniform gemaakt.</li>
+                            <li><strong>Engelse vertaling:</strong> de terminologie voor vergaderingen, raad, programmastatus en bezoeken van de kringopziener is uniform gemaakt.</li>
                             <li><strong>Afspelen:</strong> direct schakelen tussen audio, video, afbeeldingen, PDF-bestanden en websites is stabieler; gebeurtenissen van het vorige medium die te laat binnenkomen, verstoren het huidige medium niet meer.</li>
                             <li><strong>Bezoek van de kringopziener:</strong> wanneer het bezoek vanuit een geplande gebeurtenis wordt geactiveerd, blijft de knop als actief weergegeven, maar kan het bezoek alleen via de speciale gebeurtenis worden gewijzigd. Zo worden onbedoelde wijzigingen voorkomen.</li>
                             <li><strong>Toegangsbeveiliging:</strong> PIN-codes die op de pc zijn opgeslagen, worden nu door het Windows-account beveiligd. Wanneer een back-up op een andere pc of onder een ander account wordt hersteld, schakelt JW Time alleen de toegangsfuncties uit waarvoor de PIN-code niet kan worden hersteld en begeleidt het je bij het opnieuw instellen van de betreffende PIN-codes.</li>
@@ -165,13 +185,13 @@
                             <li>De <strong>Nederlandse</strong> vertaling is toegevoegd.</li>
                             <li>De <strong>Hongaarse</strong> vertaling is toegevoegd.</li>
                             <li>De <strong>Poolse</strong> vertaling is toegevoegd.</li>
-                            <li>De vertaling in <strong>Filipino/Tagalog</strong> is toegevoegd.</li>
-                            <li>De <strong>Japanse</strong> vertaling is toegevoegd, met verbeterde tekstweergave op het Openbaar scherm.</li>
-                            <li>Het beheer van handmatige programma’s en automatische downloads van officiële media is verbeterd: downloads blijven gekoppeld aan de huidige week en de voortgang voor latere weken wordt duidelijker weergegeven.</li>
-                            <li>Het Media-venster gebruikt eerder gedownloade officiële media beter: details, miniaturen en lokale bestanden blijven beschikbaar, ook zonder verbinding.</li>
-                            <li>In de Webmonitor is de mogelijkheid toegevoegd om liednummers en namen van onderdelen te wijzigen, zowel in Editor-modus als in Controller-modus.</li>
-                            <li>Bij Algemene instellingen is de optie Starten met Windows toegevoegd, zodat JW Time automatisch kan openen wanneer je je bij Windows aanmeldt.</li>
-                            <li>De stabiliteit bij het starten van video's met automatische Zoom-deling is verbeterd.</li>
+                            <li>De vertaling in het <strong>Filipino/Tagalog</strong> is toegevoegd.</li>
+                            <li>De <strong>Japanse</strong> vertaling is toegevoegd, met betere tekstweergave op het Openbaar scherm.</li>
+                            <li>Automatisch downloaden van officiële media is duidelijker, begint bij de huidige week en is overzichtelijker voor volgende weken.</li>
+                            <li>Het mediavenster benut al gedownloade officiële media beter: details, miniaturen en lokale bestanden blijven ook zonder verbinding beschikbaar.</li>
+                            <li>Zoomen en verschuiven van afbeeldingen en PDF’s verloopt vloeiender en natuurlijker.</li>
+                            <li>In de Webmonitor kunnen Editor en Controller de liednummers en namen van onderdelen wijzigen.</li>
+                            <li>De optie <strong>Start met Windows</strong> is toegevoegd en de stabiliteit met video’s en automatisch delen via Zoom is verbeterd.</li>
                         </ul>
                     </div>
 
@@ -187,7 +207,7 @@
 <div class="news-card">
 <h3>Versie 4.0.6 <span class="feature-badge new">NIEUW</span></h3>
 <ul>
-<li>In het Media-venster kun je externe HTTPS-URL's buiten jw.org en wol.jw.org toestaan, als je dat in de instellingen inschakelt.</li>
+<li>In het mediavenster kun je externe HTTPS-URL's buiten jw.org en wol.jw.org toestaan, als je dat in de instellingen inschakelt.</li>
 <li>De Verbindingstest bevat uitgebreidere controles voor de lokale server, de ingebouwde browser, externe URL's en mediamappen.</li>
 <li>Zoom-delen gaat beter om met wachtende video's wanneer het selectievenster open blijft.</li>
 <li>Je kunt een media-item handmatig als gebruikt of niet gebruikt markeren via het contextmenu.</li>
@@ -196,9 +216,9 @@
 <div class="news-card">
 <h3>Versie 4.0.5 <span class="feature-badge improved">VERBETERD</span></h3>
 <ul>
-<li>Wanneer je van gemeente wisselt, respecteren het Media-venster en het Openbaar scherm beter de opgeslagen status van het profiel.</li>
+<li>Wanneer je van gemeente wisselt, respecteren het mediavenster en het Openbaar scherm beter de opgeslagen status van het profiel.</li>
 <li>De voorbeeldweergave van afbeeldingen en PDF's gaat beter om met niet-opgeslagen wijzigingen.</li>
-<li>Bij het sluiten van het Media-venster biedt JW Time duidelijkere keuzes voor wat er met het actieve Openbaar scherm moet gebeuren.</li>
+<li>Bij het sluiten van het mediavenster biedt JW Time duidelijkere keuzes voor wat er met het actieve Openbaar scherm moet gebeuren.</li>
 <li>De knop Zoom-delen start het delen alleen als het nog niet actief is.</li>
 </ul>
 </div>
@@ -214,7 +234,7 @@
 <div class="news-card">
 <h3>Versie 4.0.3 <span class="feature-badge improved">VERBETERD</span></h3>
 <ul>
-<li>Afbeeldingen en video's kunnen de actieve inhoud in het Media-venster direct vervangen, zonder eerst op Stop te drukken.</li>
+<li>Afbeeldingen en video's kunnen de actieve inhoud in het mediavenster direct vervangen, zonder eerst op Stop te drukken.</li>
 <li>De Webmonitor bewaart de door de gebruiker gekozen instelling beter tijdens updates, migraties en het opslaan van profielen.</li>
 </ul>
 </div>
@@ -230,7 +250,7 @@
 <h3>Versie 4.0.1 <span class="feature-badge improved">VERBETERD</span></h3>
 <ul>
 <li>Verbeterd ophalen van officiële Wachttoren-media wanneer de studieweek op de grens tussen twee uitgaven valt.</li>
-<li>Het Media-venster accepteert ook het slepen van JW Library-playlists en JW Time-playlists.</li>
+<li>Het mediavenster accepteert ook het slepen van JW Library-playlists en JW Time-playlists.</li>
 <li>In de startwizard wordt bij het wijzigen van de taal de jaartekst van het Openbaar scherm direct bijgewerkt naar de effectieve taal.</li>
 </ul>
 </div>
@@ -261,16 +281,16 @@
 <img alt="Voorbeeld van de nieuwe interface van JW Time 4.0" class="manual-image news-showcase-image" src="../images/manual/nl/schermata-principale-v4-news.png"/>
 </figure>
 <figure class="news-showcase-media">
-<img alt="Nieuw Media-venster van JW Time 4.0" class="manual-image news-showcase-image" src="../images/manual/nl/media-window-v4-1-real.png"/>
+<img alt="Nieuw mediavenster van JW Time 4.0" class="manual-image news-showcase-image" src="../images/manual/nl/media-window-v4-1-real.png"/>
 </figure>
 </div>
-<p class="image-caption">Voorbeeld van de nieuwe interface en het Media-venster van JW Time 4.0.</p>
+<p class="image-caption">Voorbeeld van de nieuwe interface en het mediavenster van JW Time 4.0.</p>
 </div>
 <div class="news-cards-grid">
 <div class="news-card">
 <h3>Kort samengevat <span class="feature-badge new">NIEUW</span></h3>
 <ul>
-<li>Je kunt afbeeldingen, video's, PDF's, URL's, liederen en al beschikbare officiële inhoud bekijken en ordenen met ondersteuning van het Media-venster.</li>
+<li>Je kunt afbeeldingen, video's, PDF's, URL's, liederen en al beschikbare officiële inhoud bekijken en ordenen met ondersteuning van het mediavenster.</li>
 <li>Toon media en visuele inhoud op een Openbaar scherm dat gescheiden is van het Contatempo-scherm.</li>
 <li>Pas het Contatempo-scherm aan met presets, editor, achtergronden, kleuren, logo, klok en lagen.</li>
 <li>Gebruik afzonderlijke gemeenteprofielen voor schermen, vensters, server, opname, media en lay-out.</li>
@@ -281,10 +301,10 @@
 <div class="news-card">
 <h3>Media en voorbereiding van de vergadering <span class="feature-badge new">NIEUW</span></h3>
 <p>
-                            Het Media-venster biedt een hulpmiddel om beschikbare inhoud makkelijker voor te bereiden en te controleren.
+                            Het mediavenster biedt een hulpmiddel om beschikbare inhoud makkelijker voor te bereiden en te controleren.
                         </p>
 <p>
-<strong>Opmerking:</strong> het Media-venster is een technische ondersteuningsfunctie. Het helpt beschikbare inhoud makkelijker voor te bereiden en te controleren, maar het praktische gebruik blijft altijd afhankelijk van plaatselijke behoeften, aanwijzingen van de gemeente en regelingen.
+<strong>Opmerking:</strong> het mediavenster is een technische ondersteuningsfunctie. Het helpt beschikbare inhoud makkelijker voor te bereiden en te controleren, maar het praktische gebruik blijft altijd afhankelijk van plaatselijke behoeften, aanwijzingen van de gemeente en regelingen.
                         </p>
 <ul>
 <li>Voeg lokale bestanden, afbeeldingen, video's, PDF's en URL's toe.</li>
@@ -308,7 +328,7 @@
 <li>Kopieer controledetails wanneer je een probleem moet controleren of delen.</li>
 </ul>
 <p>
-<strong>Belangrijke opmerking:</strong> het alternatieve pad dat in JW Time 2.1.0 is ingevoerd, geldt voor doordeweekse en weekendprogramma's. Voor officiële media bestaat er geen tweede downloadserver. Als router, firewall, DNS of inhoudsfilters JW Time blokkeren bij toegang tot jw.org of religieuze sites, kan het Media-venster mogelijk geen officiële media downloaden. Reeds gedownloade bestanden, lokale media en handmatig toegevoegde inhoud blijven bruikbaar.
+<strong>Belangrijke opmerking:</strong> het alternatieve pad dat in JW Time 2.1.0 is ingevoerd, geldt voor doordeweekse en weekendprogramma's. Voor officiële media bestaat er geen tweede downloadserver. Als router, firewall, DNS of inhoudsfilters JW Time blokkeren bij toegang tot jw.org of religieuze sites, kan het mediavenster mogelijk geen officiële media downloaden. Reeds gedownloade bestanden, lokale media en handmatig toegevoegde inhoud blijven bruikbaar.
                         </p>
 </div>
 <div class="news-card">
@@ -353,7 +373,7 @@
 <div class="news-card">
 <h3>Opname en audio <span class="feature-badge improved">VERBETERD</span></h3>
 <p>
-                            De opname is beter aangepast aan de echte gang van zaken tijdens de vergadering, waarbij pauzes, hervattingen en snelle controles nodig kunnen zijn.
+                            De opname is beter aangepast aan de echte gang van zaken tijdens de vergadering, waarbij pauzes, hervattingen en snelle bediening nodig kunnen zijn.
                         </p>
 <ul>
 <li>Beheer pauzeren en hervatten van de opname directer.</li>
@@ -412,17 +432,17 @@
                 LET OP: maak voordat je verdergaat een back-up van de app, omdat je de app moet verwijderen.
                 </p>
 <p>
-                Sommige gebruikers die vanaf eerdere versies bijwerken, kunnen problemen ondervinden met de functie <strong>Server Web</strong>. Als de Webserver niet reageert, volg dan deze stappen om de firewallregels op te schonen:
+                Sommige gebruikers die vanaf eerdere versies bijwerken, kunnen problemen ondervinden met de functie <strong>Webserver</strong>. Als de Webserver niet reageert, volg dan deze stappen om de firewallregels op te schonen:
                 </p>
 <p><strong>Oplossing (eenmalig uitvoeren):</strong></p>
 <ol style="margin-left: 20px; margin-bottom: 10px;">
 <li>Druk op <strong>Start</strong> en zoek naar: "Windows Defender Firewall met geavanceerde beveiliging". Open dit.</li>
 <li>Klik links op <strong>Regels voor binnenkomende verbindingen</strong>.</li>
-<li>Zoek in de lijst naar vermeldingen die <strong>JWTime</strong>.</li>
+<li>Zoek in de lijst naar vermeldingen die <strong>JWTime</strong> bevatten.</li>
 <li>Verwijder ze allemaal (klik met rechts op de regel -&gt; Verwijderen).</li>
 </ol>
 <p>
-                Nadat je de regels hebt verwijderd, installeer je JWTime opnieuw en laad je de instellingen opnieuw. Probeer daarna de Webmonitor te gebruiken.
+                Nadat je de regels hebt verwijderd, installeer je JW Time opnieuw en laad je de instellingen opnieuw. Probeer daarna de Webmonitor te gebruiken.
                 <br/><em>Zodra je dit hebt gedaan, hoef je het niet meer te herhalen.</em>
 </p>
 </div>
@@ -654,7 +674,7 @@
 <li><strong>Hervatten:</strong> Gaat verder vanaf het punt waar je was gestopt</li>
 <li><strong>Resetten:</strong> Zet de opgebouwde technische tijd terug op nul</li>
 </ul>
-<h3>Adaptieve Bijbelstudie</h3>
+<h3>Adaptieve Gemeentebijbelstudie</h3>
 <p>
                     Eerste versie van de adaptieve functie, toegepast op de gemeentebijbelstudie. De app past automatisch de duur aan om de geplande eindtijd te behouden.
                 </p>
@@ -683,36 +703,42 @@
 </ul>
 </div>
 </article>
-</div>
-<!-- Footer -->
-<footer class="footer">
-<div class="footer-content">
-<div class="footer-section">
-<h3>JW Time</h3>
-<p>Onafhankelijk, gratis en niet-commercieel project voor het beheer van vergadertijden.</p>
-</div>
-<div class="footer-section">
-<h3>Bronnen</h3>
-<ul>
-<li><a href="index.html">Home</a></li>
-<li><a href="manual.html">Gebruikershandleiding</a></li>
-<li><a href="news.html">Nieuws</a></li>
-<li><a href="faq.html">FAQ</a></li>
-<li><a href="contacts.html">Contact</a></li>
-</ul>
-</div>
-<div class="footer-section">
-<h3>Informatie</h3>
-<ul>
-<li><a href="privacy-policy.html">Privacybeleid</a></li>
-</ul>
-</div>
-</div>
-<div class="footer-bottom">
-<p>© 2025-2026 JW Time - Onafhankelijk, gratis en niet-commercieel project gemaakt door vrijwilligers</p>
-</div>
-</footer>
-<!-- JavaScript -->
-<script src="../js/main.js?v=20260630-2"></script>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>JW Time</h3>
+                <p>Onafhankelijk, gratis en niet-commercieel project voor het tijdbeheer van vergaderingen.</p>
+            </div>
+
+            <div class="footer-section">
+                <h3>Bronnen</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="manual.html">Gebruikershandleiding</a></li>
+                    <li><a href="news.html">Nieuws</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                    <li><a href="contacts.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Informatie</h3>
+                <ul>
+                    <li><a href="privacy-policy.html">Privacybeleid</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2025–2026 JW Time – Onafhankelijk, gratis en niet-commercieel project gemaakt door vrijwilligers</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>

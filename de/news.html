@@ -3,36 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="JW Time Neuigkeiten und Updates - Entdecke die neuesten Funktionen der App">
-    <title>Neuigkeiten - JW Time</title>
+    <meta name="description" content="Neuigkeiten und Updates von JW Time – Entdecke die neuesten Funktionen der App">
+    <title>Neuigkeiten – JW Time</title>
     <link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head>
-<body>
+<body class="site-it">
     <!-- Header / Navigation -->
-    <header class="header">
+    <header class="header site-header">
         <div class="header-content">
-            <a href="index.html" class="logo">
-                <img src="../images/jwtime-logo.png" alt="JW Time Logo" style="height: 32px; margin-right: 8px;">
-                JW Time
-            </a>
-
-            <nav class="nav">
+            <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
+            <nav class="site-nav" aria-label="Seiten der Website">
                 <a href="index.html">Startseite</a>
                 <a href="manual.html">Handbuch</a>
-                <a href="news.html" class="active">Neuigkeiten</a>
+                <a href="news.html" aria-current="page">Neuigkeiten</a>
                 <a href="faq.html">FAQ</a>
-                <a href="contacts.html">Kontakte</a>
-
-                <!-- Language Selector -->
-                <div class="lang-selector">
-                    <div class="lang-current">
-                        <span>Deutsch</span>
-                        <span>&#9662;</span>
-                    </div>
-                    <div class="lang-dropdown">
-                        <a href="../it/news.html" data-lang="it">Italiano</a>
+                <a href="contacts.html">Kontakt</a>
+                <details class="site-language"><summary>Deutsch</summary>
+                    <div class="site-language-list">
                         <a href="../en/news.html" data-lang="en">English</a>
                         <a href="../es/news.html" data-lang="es">Español</a>
+                        <a href="../it/news.html" data-lang="it">Italiano</a>
                         <a href="../nl/news.html" data-lang="nl">Nederlands</a>
                         <a href="../fr/news.html" data-lang="fr">Français</a>
                         <a href="../pt_BR/news.html" data-lang="pt_BR">Português (Brasil)</a>
@@ -41,33 +32,59 @@
                         <a href="../tl/news.html" data-lang="tl">Filipino</a>
                         <a href="../ja/news.html" data-lang="ja">日本語</a>
                     </div>
-                </div>
-<!-- Theme Toggle -->
-                <button id="theme-toggle" class="theme-toggle" aria-label="Thema umschalten">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
-                        <path d="M12 2.25a.75.75 0 01.75.75v2.25a.75.75 0 01-1.5 0V3a.75.75 0 01.75-.75zM7.5 12a4.5 4.5 0 119 0 4.5 4.5 0 01-9 0zM18.894 6.166a.75.75 0 00-1.06-1.06l-1.591 1.59a.75.75 0 101.06 1.061l1.591-1.59zM21.75 12a.75.75 0 01-.75.75h-2.25a.75.75 0 010-1.5H21a.75.75 0 01.75.75zM17.834 18.894a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 10-1.061 1.06l1.59 1.591zM12 18a.75.75 0 01.75.75V21a.75.75 0 01-1.5 0v-2.25A.75.75 0 0112 18zM7.758 17.303a.75.75 0 00-1.061-1.06l-1.591 1.59a.75.75 0 001.06 1.061l1.591-1.59zM6 12a.75.75 0 01-.75.75H3a.75.75 0 010-1.5h2.25A.75.75 0 016 12zM6.697 7.757a.75.75 0 001.06-1.06l-1.59-1.591a.75.75 0 00-1.061 1.06l1.59 1.591z"/>
-                    </svg>
-                </button>
+                </details>
             </nav>
+            <div class="site-actions">
+
+                <button id="site-menu-button" class="site-button" type="button" aria-haspopup="dialog" aria-controls="site-menu-drawer" aria-expanded="false" hidden>Menü</button>
+                <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Darstellung wechseln"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" fill="currentColor"/></svg></button>
+            </div>
         </div>
     </header>
+    <dialog id="site-menu-drawer" class="site-drawer site-drawer--right" aria-labelledby="site-menu-title">
+        <div class="site-drawer-heading"><h2 id="site-menu-title">Seiten der Website</h2><button class="site-button" type="button" data-close-drawer aria-label="Menü schließen">Schließen ×</button></div>
+    </dialog>
 
     <!-- Hero Section -->
     <section class="hero">
         <div class="hero-content">
             <h1>Neuigkeiten</h1>
-            <p>Entdecke die neuesten Funktionen und Verbesserungen in JW Time</p>
+            <p>Entdecke die neuesten Funktionen und Verbesserungen von JW Time</p>
         </div>
     </section>
 
     <!-- Main Content -->
     <div class="container">
 
-        <!-- 4.2-Reihe -->
-        <article class="news-item">
-            <div class="news-header"><h2 class="news-version">Neueste im Microsoft Store verfügbare Version: 4.2.2</h2></div>
+        <!-- Presentazione italiana delle novità 4.5.0. -->
+        <article class="news-item" id="versione-4-5-0">
+            <div class="news-header"><h2 class="news-version">JW Time 4.5.0</h2></div>
             <div class="news-content">
-                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">Die JW Time 4.2-Reihe ergänzt die Medienvorschau auf der Zeitanzeige, Nachrichten auf dem Öffentlichen Bildschirm und den Schutz der Einstellungen.</p>
+                <p>Ein gemeinsames Update bündelt die seit 4.2.2 entwickelten Neuerungen: anpassbarer Timer, Medien im Web-Monitor, Präsentator-Modus, OBS und neue Werkzeuge zur Vorbereitung und Begleitung der Zusammenkunft.</p>
+
+                <div class="news-cards-grid">
+                    <div class="news-card"><h3>Timer-Oberfläche und Anpassung <span class="feature-badge improved">VERBESSERT</span></h3><p>Verbesserte Programmanzeige mit neuen Anpassungsmöglichkeiten und der Wahl zwischen aufwärts und abwärts laufender Zeitmessung.</p><p><a href="manual.html#manipolazione-timer">Mehr dazu im Handbuch →</a></p></div>
+                    <div class="news-card"><h3>Neue Funktionen des Web-Monitors <span class="feature-badge new">NEU</span></h3><p>Die Steuerung per Telefon und Tablet wurde verbessert und um die direkte Mediensteuerung im Browser erweitert. Neu ist auch der Präsentator-Modus: Der Redner kann Inhalte steuern, die die Regie zugewiesen hat, also die Person, die JW Time am Saal-PC bedient.</p><p><a href="manual.html#monitor-web-media">Mehr dazu im Handbuch →</a></p></div>
+                    <div class="news-card"><h3>OBS-Integration <span class="feature-badge new">NEU</span></h3><p>Du kannst OBS-Szenen automatisch oder manuell steuern und auf die präsentierten Medien abstimmen.</p><p><a href="manual.html#impostazioni-obs">Mehr dazu im Handbuch →</a></p></div>
+                    <div class="news-card"><h3>Über 400 Sprachen für JW-Inhalte <span class="feature-badge new">NEU</span></h3><p>Für Programme, Medien, Lieder und Jahrestext kannst du aus über 400 Sprachen wählen, mit Suche, zuletzt verwendeten Sprachen und Favoriten.</p><p><a href="manual.html#lingue-contenuti">Mehr dazu im Handbuch →</a></p></div>
+                    <div class="news-card"><h3>Integrierter Browser und JW Stream <span class="feature-badge improved">VERBESSERT</span></h3><p>Der integrierte Browser wurde für eine bessere Kompatibilität mit Websitevideos und JW Stream überarbeitet. Auch die Anzeige auf dem Öffentlichen Bildschirm wurde verbessert.</p><p><a href="manual.html#browser-integrato">Mehr dazu im Handbuch →</a></p></div>
+                    <div class="news-card"><h3>Audioaufnahmen speichern <span class="feature-badge improved">VERBESSERT</span></h3><p>Probleme beim Speichern in online synchronisierten Ordnern wie Google Drive wurden behoben. Aufnahmen werden auf dem PC vorbereitet und anschließend in den gewählten Ordner übertragen. Schlägt die Übertragung fehl, bleiben sie gespeichert und der Versuch wird automatisch wiederholt.</p><p><a href="manual.html#registrazioni-in-attesa">Mehr dazu im Handbuch →</a></p></div>
+                    <div class="news-card"><h3>Bericht zur Zusammenkunft <span class="feature-badge new">NEU</span></h3><p>Am Ende der Zusammenkunft kannst du die Zeiten ansehen, eine PDF-Übersicht öffnen oder die Zeiten kopieren. Im Web-Monitor kannst du außerdem die Programmübersicht kopieren oder drucken.</p><p><a href="manual.html#resoconto-adunanza">Mehr dazu im Handbuch →</a></p></div>
+                    <div class="news-card"><h3>Medien und Übergänge <span class="feature-badge improved">VERBESSERT</span></h3><p>Flüssigere Übergänge zwischen Inhalten und Korrekturen beim Verwalten, Importieren, Wiedergeben und Herunterladen von Medien.</p><p><a href="manual.html#media-importazione">Mehr dazu im Handbuch →</a></p></div>
+                    <div class="news-card"><h3>Zuverlässigkeit und Fehlerbehebungen <span class="feature-badge improved">VERBESSERT</span></h3><p>Die allgemeine Zuverlässigkeit der App wurde verbessert. Verschiedene Probleme mit der Oberfläche, dem Speichern und der Wiederherstellung der Zusammenkunft wurden behoben. Auch die Übersetzungen der App wurden verbessert.</p><p><a href="manual.html#ripristino-adunanza">Mehr dazu im Handbuch →</a></p></div>
+                </div>
+                <div style="display:flex; flex-wrap:wrap; gap:var(--spacing-lg); align-items:flex-start; margin-top:var(--spacing-xl);">
+                    <figure style="flex:1 1 300px; margin:0;"><img src="../images/manual/de/timer-panoramica-v4-5.png" alt="Neue Timer-Oberfläche in 4.5.0" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                    <figure style="flex:1 1 420px; margin:0;"><img src="../images/manual/de/monitor-web-controllo-v4-5.png" alt="Programm und Mediensteuerung nebeneinander im Web-Monitor 4.5.0" style="max-width:100%; height:auto;" loading="lazy"></figure>
+                </div>
+            </div>
+        </article>
+
+        <!-- Serie 4.2 -->
+        <article class="news-item">
+            <div class="news-header"><h2 class="news-version">JW Time 4.2.2</h2></div>
+            <div class="news-content">
+                <p style="font-size: 1.1rem; margin-bottom: var(--spacing-xl);">Die JW Time 4.2-Reihe ergänzt die Medienvorschau auf dem Zeitzähler-Bildschirm, Nachrichten auf dem Öffentlichen Bildschirm und den Schutz der Einstellungen.</p>
                 <h3 style="margin-bottom: var(--spacing-lg);">In dieser Version 4.2.2</h3>
                 <div class="news-cards-grid" style="margin-bottom: var(--spacing-xl);">
                     <div class="news-card">
@@ -83,7 +100,7 @@
                 <h3 style="margin-bottom: var(--spacing-lg);">In dieser Version 4.2.1</h3>
                 <div class="news-cards-grid" style="margin-bottom: var(--spacing-xl);">
                     <div class="news-card">
-                        <h3>Realitätsgetreuer Editor der Zeitanzeige <span class="feature-badge improved">VERBESSERT</span></h3>
+                        <h3>Realitätsgetreuer Editor des Zeitzähler-Bildschirms <span class="feature-badge improved">VERBESSERT</span></h3>
                         <p>Der Editor bildet nun das tatsächliche Verhalten der Vorschau des Öffentlichen Bildschirms ab: Er hält sie immer im Vordergrund und markiert verdeckte Elemente orange.</p>
                         <p>Die Vorschau kann weiterhin frei verschoben und in der Größe geändert werden.</p>
                     </div>
@@ -91,18 +108,18 @@
                 <h3 style="margin-bottom: var(--spacing-lg);">In dieser Version 4.2.0</h3>
                 <div class="news-cards-grid">
                     <div class="news-card">
-                        <h3>Medienvorschau auf der Zeitanzeige <span class="feature-badge new">Neuerungen</span></h3>
-                        <p>Bilder, Videos, PDF-Dateien und Webseiten, die auf dem Öffentlichen Bildschirm gezeigt werden, können auch auf der Zeitanzeige erscheinen.</p>
-                        <p>Die Funktion ist optional: Wählen Sie das Layout <strong>Digital mit Medienvorschau</strong> oder konfigurieren Sie die neue Szene <strong>Medien</strong> im Editor der Zeitanzeige.</p>
+                        <h3>Medienvorschau auf dem Zeitzähler-Bildschirm <span class="feature-badge new">Neu</span></h3>
+                        <p>Bilder, Videos, PDF-Dateien und Webseiten, die auf dem Öffentlichen Bildschirm gezeigt werden, können auch auf dem Zeitzähler-Bildschirm erscheinen.</p>
+                        <p>Die Funktion ist optional: Wähle das Layout <strong>Digital mit Medienvorschau</strong> oder konfiguriere die neue Szene <strong>Medien</strong> im Editor des Zeitzähler-Bildschirms.</p>
                     </div>
                     <div class="news-card">
-                        <h3>Nachrichten auf dem Öffentlichen Bildschirm <span class="feature-badge new">Neuerungen</span></h3>
-                        <p>Im Bereich Nachricht können Sie als Ziel die <strong>Zeitanzeige</strong> oder den <strong>Öffentlichen Bildschirm</strong> auswählen.</p>
+                        <h3>Nachrichten auf dem Öffentlichen Bildschirm <span class="feature-badge new">Neu</span></h3>
+                        <p>Im Bereich Nachricht kannst du als Ziel den <strong>Zeitzähler-Bildschirm</strong> oder den <strong>Öffentlichen Bildschirm</strong> auswählen.</p>
                         <p>Öffentliche Nachrichten sind für die Zeit vor und nach der Zusammenkunft vorgesehen und können als Teilbild oder im Vollbild angezeigt werden.</p>
                     </div>
                     <div class="news-card">
-                        <h3>Schutz der Einstellungen <span class="feature-badge new">Neuerungen</span></h3>
-                        <p>Sie können den Zugriff auf die Einstellungen mit einem Passwort schützen. Mit dem nur einmal und auch als QR-Code angezeigten Wiederherstellungscode lässt sich bei Bedarf ein neues Passwort festlegen.</p>
+                        <h3>Schutz der Einstellungen <span class="feature-badge new">Neu</span></h3>
+                        <p>Du kannst den Zugriff auf die Einstellungen mit einem Passwort schützen. Mit dem nur einmal und auch als QR-Code angezeigten Wiederherstellungscode lässt sich bei Bedarf ein neues Passwort festlegen.</p>
                         <p>Wenn weder Passwort noch Code verfügbar sind, kann JW Time vor dem Zurücksetzen der App eine Notfallsicherung erstellen.</p>
                     </div>
                     <div class="news-card">
@@ -135,7 +152,7 @@
                             <li><strong>Wiederherstellung der Zusammenkunft:</strong> Wenn der Computer oder JW Time während einer Zusammenkunft neu gestartet wird, kannst du dort fortfahren, wo du aufgehört hast, auch bei besonderen Ereignissen.</li>
                             <li><strong>Manuelle Ereignisse:</strong> Du kannst wählen, ob ein Ereignis die Zusammenkunft ersetzt oder zu den Programmen der Woche hinzugefügt wird und über die Schaltfläche <strong>Ereignis</strong> verfügbar bleibt.</li>
                             <li><strong>Zoom-Freigabe:</strong> Das Teilen von Medien ist jetzt einfacher und zuverlässiger. Der hellblaue Rahmen und die Monitornummer verschwinden schneller.</li>
-                            <li><strong>Zeiten und manuelle Programme:</strong> Das Eingeben von Zeiten und Speichern eines Programms ist jetzt einfacher. Geänderte Titel werden gespeichert, und die Auswahl, ob Medien einbezogen werden, ist klarer.</li>
+                            <li><strong>Zeiten und manuelle Programme:</strong> Das Eingeben von Zeiten und Speichern eines Ablaufplans ist jetzt einfacher. Geänderte Titel werden gespeichert, und die Auswahl, ob Medien einbezogen werden, ist klarer.</li>
                         </ul>
                     </div>
 
@@ -155,12 +172,12 @@
                     <div class="news-card">
                         <h3>In dieser Version 4.1.1 <span class="feature-badge improved">VERBESSERT</span></h3>
                         <ul>
-                            <li><strong>Zoom-Freigabe:</strong> wenn JW Time die Freigabe startet, sind der hellblaue Auswahlrahmen und die Monitornummer weder auf dem öffentlichen Bildschirm noch auf dem Zeitzähler-Bildschirm sichtbar. Um auch den grünen Freigaberahmen auszublenden, deaktiviere in Zoom die Option „Grünen Rand um meinen freigegebenen Inhalt anzeigen“; bei aktivierter Videooptimierung kann Zoom ihn dennoch anzeigen.</li>
+                            <li><strong>Zoom-Freigabe:</strong> Wenn JW Time die Freigabe startet, sind der hellblaue Auswahlrahmen und die Monitornummer weder auf dem öffentlichen Bildschirm noch auf dem Zeitzähler-Bildschirm sichtbar. Um auch den grünen Freigaberahmen auszublenden, deaktiviere in Zoom die Option „Grünen Rand um meinen freigegebenen Inhalt anzeigen“; bei aktivierter Videooptimierung kann Zoom ihn dennoch anzeigen.</li>
                             <li><strong>Medien:</strong> Vorschauen und Bedienelemente zur Positionierung von Bildern und PDF-Dateien wurden korrigiert; der Musikbereich, Downloads und die Synchronisierung von Websites wurden verbessert. Nicht verfügbare Lieder werden jetzt von Verbindungsfehlern unterschieden.</li>
                             <li><strong>Versammlungen:</strong> Position, Größe und Skalierung der Fenster werden für jede Versammlung zuverlässiger gespeichert und wiederhergestellt, auch beim Wechsel zwischen Monitoren oder unterschiedlichen DPI-Werten.</li>
-                            <li><strong>Englische Übersetzung:</strong> die englische Terminologie für Zusammenkünfte, Ratschläge, Programmstatus und Besuche des Kreisaufsehers wurde vereinheitlicht.</li>
-                            <li><strong>Wiedergabe:</strong> die Wiedergabe ist beim direkten Wechsel zwischen Audio, Video, Bildern, PDF-Dateien und Websites stabiler; verspätete Ereignisse des vorherigen Mediums beeinträchtigen das aktuelle Medium nicht mehr.</li>
-                            <li><strong>Besuch des Kreisaufsehers:</strong> wird der Besuch über ein geplantes Ereignis aktiviert, bleibt die Schaltfläche sichtbar aktiv; Änderungen werden jedoch über das besondere Ereignis vorgenommen, wodurch unbeabsichtigte Änderungen vermieden werden.</li>
+                            <li><strong>Englische Übersetzung:</strong> Die Terminologie für Zusammenkünfte, Ratschläge, Programmstatus und Besuche des Kreisaufsehers wurde vereinheitlicht.</li>
+                            <li><strong>Wiedergabe:</strong> Die Wiedergabe ist beim direkten Wechsel zwischen Audio, Video, Bildern, PDF-Dateien und Websites stabiler; verspätete Ereignisse des vorherigen Mediums beeinträchtigen das aktuelle Medium nicht mehr.</li>
+                            <li><strong>Besuch des Kreisaufsehers:</strong> Wird der Besuch über ein geplantes Ereignis aktiviert, bleibt die Schaltfläche sichtbar aktiv; Änderungen werden jedoch über das besondere Ereignis vorgenommen, wodurch unbeabsichtigte Änderungen vermieden werden.</li>
                             <li><strong>Zugriffssicherheit:</strong> Auf dem PC gespeicherte PINs werden jetzt durch das Windows-Konto geschützt. Wird eine Sicherung auf einem anderen PC oder unter einem anderen Konto wiederhergestellt, deaktiviert JW Time nur die Zugänge, deren PINs nicht wiederhergestellt werden können, und führt durch die Neueinrichtung der betreffenden PINs.</li>
                         </ul>
                     </div>
@@ -172,12 +189,12 @@
                             <li>Die <strong>ungarische</strong> Übersetzung wurde hinzugefügt.</li>
                             <li>Die <strong>polnische</strong> Übersetzung wurde hinzugefügt.</li>
                             <li>Die Übersetzung in <strong>Filipino/Tagalog</strong> wurde hinzugefügt.</li>
-                            <li>Die <strong>japanische</strong> Übersetzung wurde hinzugefügt, mit verbesserter Textdarstellung auf dem öffentlichen Bildschirm.</li>
-                            <li>Die Verwaltung manueller Programme und automatischer Downloads offizieller Medien wurde verbessert: Downloads bleiben an die aktuelle Woche gebunden, und der Fortschritt für spätere Wochen wird klarer angezeigt.</li>
-                            <li>Das Medien-Fenster nutzt bereits heruntergeladene offizielle Medien besser: Details, Vorschaubilder und lokale Dateien bleiben auch ohne Verbindung verfügbar.</li>
-                            <li>Im Web-Monitor wurde die Möglichkeit hinzugefügt, die Liednummern und die Namen der Programmpunkte sowohl im Editor-Modus als auch im Controller-Modus zu ändern.</li>
-                            <li>In den allgemeinen Einstellungen gibt es jetzt Mit Windows starten, damit JW Time beim Anmelden bei Windows automatisch geöffnet werden kann.</li>
-                            <li>Die Stabilität beim Starten von Videos mit automatischer Zoom-Freigabe wurde verbessert.</li>
+                            <li>Die <strong>japanische</strong> Übersetzung wurde hinzugefügt, mit verbesserter Textdarstellung auf dem Öffentlichen Bildschirm.</li>
+                            <li>Automatische Downloads offizieller Medien sind übersichtlicher, beginnen bei der aktuellen Woche und zeigen den Fortschritt für folgende Wochen klarer an.</li>
+                            <li>Das Medienfenster nutzt bereits heruntergeladene offizielle Medien besser: Details, Miniaturbilder und lokale Dateien bleiben auch ohne Verbindung verfügbar.</li>
+                            <li>Bei Bildern und PDF-Dateien sind Zoomen und Verschieben flüssiger und natürlicher.</li>
+                            <li>Im Web-Monitor können Bearbeiter und Controller die Liednummern und die Namen der Programmpunkte ändern.</li>
+                            <li>Die Option <strong>Mit Windows starten</strong> wurde hinzugefügt und die Stabilität bei Videos und automatischer Zoom-Freigabe verbessert.</li>
                         </ul>
                     </div>
 
@@ -287,10 +304,10 @@
                         <h3>Kurz gesagt <span class="feature-badge new">NEU</span></h3>
                         <ul>
                             <li>Zeige und organisiere Bilder, Videos, PDFs, URLs, Lieder und bereits verf&uuml;gbare offizielle Inhalte mit Unterst&uuml;tzung des Medienfensters.</li>
-                            <li>Zeige Medien und visuelle Inhalte auf einem &Ouml;ffentlichen Bildschirm, getrennt vom Timer-Bildschirm.</li>
-                            <li>Passe den Timer-Bildschirm mit Presets, Editor, Hintergr&uuml;nden, Farben, Logo, Uhr und Ebenen an.</li>
+                            <li>Zeige Medien und visuelle Inhalte auf einem Öffentlichen Bildschirm, getrennt vom Zeitzähler-Bildschirm.</li>
+                            <li>Passe den Zeitzähler-Bildschirm mit Presets, Editor, Hintergründen, Farben, Logo, Uhr und Ebenen an.</li>
                             <li>Nutze getrennte Versammlungsprofile f&uuml;r Bildschirme, Fenster, Server, Aufzeichnung, Medien und Layout.</li>
-                            <li>&Ouml;ffne den Web-Monitor per QR-Code und steuere Timer und Programm im Browser, wenn die Rolle autorisiert ist.</li>
+                            <li>Öffne den Web-Monitor per QR-Code und steuere Timer und Ablaufplan im Browser, wenn die Rolle autorisiert ist.</li>
                             <li>Bereite vollst&auml;ndigere Pakete und Backups vor, um offline zu arbeiten oder eine Konfiguration umzuziehen.</li>
                         </ul>
                     </div>
@@ -322,21 +339,21 @@
                             <li>Verwalte einen eigenen Cache f&uuml;r offizielle Lieder mit Verf&uuml;gbarkeitspr&uuml;fung.</li>
                             <li>Importiere Playlists und verbinde bereits vorbereitetes Material.</li>
                             <li>Erstelle oder nutze Medienpakete mit lokalen Dateien, URLs, Bildern und offiziellen Inhalten.</li>
-                            <li>&Ouml;ffne den Media Checker, um fehlende Dateien, Offline-Inhalte, Probleme und lokale Gr&ouml;&szlig;en zu sehen.</li>
+                            <li>Öffne die Medienprüfung, um fehlende Dateien, Offline-Inhalte, Probleme und lokale Größen zu sehen.</li>
                             <li>Kopiere Pr&uuml;fdetails, wenn du ein Problem kontrollieren oder weitergeben musst.</li>
                         </ul>
                         <p>
-                            <strong>Wichtiger Hinweis:</strong> Der in JW Time 2.1.0 eingef&uuml;hrte alternative Weg gilt f&uuml;r Wochen- und Wochenendprogramme. F&uuml;r offizielle Medien gibt es keinen zweiten Wiederherstellungsserver. Wenn Router, Firewall, DNS oder Inhaltsfilter JW Time beim Zugriff auf jw.org oder religi&ouml;se Websites blockieren, kann das Medienfenster die offiziellen Medien m&ouml;glicherweise nicht herunterladen. Bereits heruntergeladene Dateien, lokale Medien und manuell hinzugef&uuml;gte Inhalte bleiben nutzbar.
+                            <strong>Wichtiger Hinweis:</strong> Der in JW Time 2.1.0 eingef&uuml;hrte alternative Weg gilt f&uuml;r Wochen- und Wochenendprogramme. F&uuml;r offizielle Medien gibt es keinen zweiten Server zum Herunterladen. Wenn Router, Firewall, DNS oder Inhaltsfilter JW Time beim Zugriff auf jw.org oder religi&ouml;se Websites blockieren, kann das Medienfenster die offiziellen Medien m&ouml;glicherweise nicht herunterladen. Bereits heruntergeladene Dateien, lokale Medien und manuell hinzugef&uuml;gte Inhalte bleiben nutzbar.
                         </p>
                     </div>
 
                     <div class="news-card">
-                        <h3>Timer-Bildschirm und &Ouml;ffentlicher Bildschirm <span class="feature-badge new">NEU</span></h3>
+                        <h3>Zeitzähler-Bildschirm und Öffentlicher Bildschirm <span class="feature-badge new">NEU</span></h3>
                         <p>
-                            Die Ansichten sind getrennt: Der Timer-Bildschirm ist f&uuml;r die Moderation, der &Ouml;ffentliche Bildschirm f&uuml;r den Saal.
+                            Die Ansichten sind getrennt: Der Zeitzähler-Bildschirm ist für die Moderation, der Öffentliche Bildschirm für den Saal.
                         </p>
                         <ul>
-                            <li>Starte mit fertigen Presets f&uuml;r den Timer-Bildschirm.</li>
+                            <li>Starte mit fertigen Presets für den Zeitzähler-Bildschirm.</li>
                             <li>Bearbeite Layout, Ebenen, Farben, Hintergr&uuml;nde, Logo, Uhr und Texte im Editor.</li>
                             <li>Zeige Bilder, PDFs, Videos und visuelle Inhalte auf dem &Ouml;ffentlichen Bildschirm.</li>
                             <li>Halte den Timer f&uuml;r den Vorsitzenden getrennt von dem Inhalt, den das Publikum sieht.</li>
@@ -350,7 +367,7 @@
                             Versammlungsprofile verhindern, dass JW Time in unterschiedlichen Situationen immer wieder neu eingerichtet werden muss.
                         </p>
                         <ul>
-                            <li>Halte Sprache, Theme, Oberfl&auml;chenskalierung, Bildschirme und Fenster getrennt.</li>
+                            <li>Halte Sprache, Design, Oberfl&auml;chenskalierung, Bildschirme und Fenster getrennt.</li>
                             <li>Speichere verschiedene Konfigurationen f&uuml;r Web-Server, Aufzeichnung, Medien und Layout.</li>
                             <li>Importiere, exportiere und dupliziere Profile, um &auml;hnliche Setups schneller vorzubereiten.</li>
                             <li>&Uuml;bertrage Einstellungen mit vollst&auml;ndigeren Backups auf einen anderen Computer.</li>
@@ -367,15 +384,15 @@
                             <li>&Ouml;ffne den Web-Monitor vom Smartphone, Tablet oder einem anderen Computer im selben Netzwerk.</li>
                             <li>Nutze den QR-Code, um die Adresse des Web-Servers schneller zu erreichen.</li>
                             <li>Verfolge Timer, Programm und gesch&auml;tzte Endzeit in Echtzeit.</li>
-                            <li>Mit der Controller-Rolle kannst du starten, stoppen, zum n&auml;chsten Programmpunkt wechseln und verf&uuml;gbare Werte in der Playlist &auml;ndern.</li>
-                            <li>Sch&uuml;tze Editor, Controller und Fernzugriff bei Bedarf mit PIN.</li>
+                            <li>Mit der Controller-Rolle kannst du starten, stoppen, zum nächsten Programmpunkt wechseln und verfügbare Werte im Ablaufplan ändern.</li>
+                            <li>Sch&uuml;tze Bearbeiter, Controller und Fernzugriff bei Bedarf mit PIN.</li>
                         </ul>
                     </div>
 
                     <div class="news-card">
                         <h3>Aufzeichnung und Audio <span class="feature-badge improved">VERBESSERT</span></h3>
                         <p>
-                            Die Aufzeichnung ist besser an den realen Ablauf der Zusammenkunft angepasst, wo Pausen, Wiederaufnahme und schnelle Kontrollen n&uuml;tzlich sein k&ouml;nnen.
+                            Die Aufzeichnung ist besser an den realen Ablauf der Zusammenkunft angepasst, wo Pausen, Wiederaufnahme und schnelle Bedienelemente nützlich sein können.
                         </p>
                         <ul>
                             <li>Pausiere und setze Aufzeichnungen direkter fort.</li>
@@ -388,13 +405,13 @@
                     <div class="news-card">
                         <h3>Einstellungen, Start-Assistent und Oberfl&auml;che <span class="feature-badge improved">VERBESSERT</span></h3>
                         <p>
-                            Die Einstellungen wurden neu geordnet und der Start-Assistent hilft, die wesentlichen Bereiche einzurichten.
+                            Die Einstellungen wurden nach Bereichen neu geordnet und der Start-Assistent hilft, die wesentlichen Bereiche einzurichten.
                         </p>
                         <ul>
                             <li>Konfiguriere Sprache, Bildschirme, Server, Backup und Hauptoptionen beim ersten Start.</li>
-                            <li>Finde Theme, Oberfl&auml;chenskalierung und Programmsprache leichter.</li>
+                            <li>Finde Design, Oberfl&auml;chenskalierung und Programmsprache leichter.</li>
                             <li>Nutze getrennte Einstellungsbereiche f&uuml;r Medien, Zoom, Web-Server, Aufzeichnungen und Backups.</li>
-                            <li>&Ouml;ffne das Fenster "Was ist neu" auch nach dem ersten Start direkt in der App.</li>
+                            <li>&Ouml;ffne das Fenster "Neuigkeiten" auch nach dem ersten Start direkt in der App.</li>
                         </ul>
                     </div>
 
@@ -449,7 +466,7 @@
                 <li>L&ouml;sche sie alle (Rechtsklick auf die Regel &#8594; L&ouml;schen).</li>
                 </ol>
                 <p>
-                Nachdem du die Regeln gel&ouml;scht hast, installiere JWTime erneut und lade die Einstellungen neu. Teste dann den Web-Monitor.
+                Nachdem du die Regeln gel&ouml;scht hast, installiere JW Time erneut und lade die Einstellungen neu. Teste dann den Web-Monitor.
                 <br><em>Nach diesem Vorgang musst du ihn nicht erneut wiederholen.</em>
                 </p>
                 </div>
@@ -490,7 +507,7 @@
                     <div class="news-card">
                         <h3>Bildschirm- und Fensterverwaltung <span class="feature-badge improved">VERBESSERT</span></h3>
                         <p>
-                            Die Verwaltung von Vollbildfenstern (Timer-Bildschirm und Start der Zusammenkunft) wurde verbessert. Das System verhindert jetzt unbeabsichtigte &Uuml;berlagerungen der Hauptoberfl&auml;che, auch wenn der externe Monitor pl&ouml;tzlich getrennt wird, sodass du immer die volle Kontrolle &uuml;ber die App beh&auml;ltst.
+                            Die Verwaltung von Vollbildfenstern (Zeitzähler-Bildschirm und Start der Zusammenkunft) wurde verbessert. Das System verhindert jetzt unbeabsichtigte Überlagerungen der Hauptoberfläche, auch wenn der externe Monitor plötzlich getrennt wird, sodass du immer die volle Kontrolle über die App behältst.
                         </p>
                     </div>
 
@@ -636,7 +653,7 @@
                         </p>
                         <p><strong>Verbesserungen am hellen Design:</strong></p>
                         <ul>
-                            <li>Besser lesbare Farben f&uuml;r Leben als Christ und Dienst</li>
+                            <li>Besser lesbare Farben für Unser Leben als Christ und Übungen</li>
                             <li>Deutlichere Zellenauswahl</li>
                             <li>Korrigierte Textfarben in Tabelle und aktiver Anzeige</li>
                             <li>Fehler im Lied-Popup des Redners behoben</li>
@@ -679,7 +696,7 @@
                 <h3>Technische Verbesserungen</h3>
                 <ul>
                     <li>Timer-Synchronisierung f&uuml;r h&ouml;here Genauigkeit optimiert</li>
-                    <li>Stabilit&auml;t des Timer-Bildschirms auf externen Monitoren verbessert</li>
+                    <li>Stabilität des Zeitzähler-Bildschirms auf externen Monitoren verbessert</li>
                     <li>Kleinere grafische Korrekturen an der Oberfl&auml;che</li>
                     <li>Allgemeine Leistung optimiert</li>
                 </ul>
@@ -708,8 +725,7 @@
 
                 <h3>Adaptives Bibelstudium</h3>
                 <p>
-                    Erste Version der adaptiven Funktion, angewendet auf das Bibelstudium der Versammlung.
-                    Die App passt die Dauer automatisch an, um die vorgesehene Schlusszeit einzuhalten.
+                    Erste Version der adaptiven Funktion, angewendet auf das Versammlungsbibelstudium. Die App passt die Dauer automatisch an, um die vorgesehene Schlusszeit einzuhalten.
                 </p>
 
                 <h3>Fehlerbehebungen</h3>
@@ -727,13 +743,13 @@
                 <span class="news-date">Kompatibilit&auml;tsupdate</span>
             </div>
             <div class="news-content">
-                <h3>Programm-Update</h3>
+                <h3>Aktualisierung der Ablaufpläne</h3>
                 <p>
                     Probleme mit der Timer-Tabelle wurden entsprechend den &Auml;nderungen
                     auf der offiziellen Website jw.org behoben.
                 </p>
                 <ul>
-                    <li>Synchronisierung mit dem neuen Programmformat aktualisiert</li>
+                    <li>Synchronisierung mit dem neuen Format der Ablaufpläne aktualisiert</li>
                     <li>Kompatibilit&auml;t mit den letzten &Auml;nderungen an den Zusammenkunftsprogrammen</li>
                     <li>Kleinere Anzeigeprobleme behoben</li>
                 </ul>
@@ -746,7 +762,7 @@
         <div class="footer-content">
             <div class="footer-section">
                 <h3>JW Time</h3>
-                <p>Freiwilligenprojekt f&uuml;r die Verwaltung von Zusammenkunftszeiten.</p>
+                <p>Unabhängiges, kostenloses und nicht kommerzielles Projekt zur Zeitsteuerung von Zusammenkünften.</p>
             </div>
 
             <div class="footer-section">
@@ -756,24 +772,25 @@
                     <li><a href="manual.html">Benutzerhandbuch</a></li>
                     <li><a href="news.html">Neuigkeiten</a></li>
                     <li><a href="faq.html">FAQ</a></li>
-                    <li><a href="contacts.html">Kontakte</a></li>
+                    <li><a href="contacts.html">Kontakt</a></li>
                 </ul>
             </div>
 
             <div class="footer-section">
                 <h3>Informationen</h3>
                 <ul>
-                    <li><a href="privacy-policy.html">Datenschutzrichtlinie</a></li>
+                    <li><a href="privacy-policy.html">Datenschutzerklärung</a></li>
                 </ul>
             </div>
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; 2025-2026 JW Time - Unabhängiges, kostenloses und nicht-kommerzielles Projekt von Freiwilligen</p>
+            <p>© 2025–2026 JW Time – Unabhängiges, kostenloses und nicht kommerzielles Projekt von Freiwilligen</p>
         </div>
     </footer>
 
     <!-- JavaScript -->
     <script src="../js/main.js?v=20260630-2"></script>
+<script src="../js/site-it.js?v=20261023-15"></script>
 </body>
 </html>
