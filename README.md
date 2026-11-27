@@ -12,9 +12,9 @@ Prima di pubblicare:
 python -X utf8 scripts/audit_site_release.py
 ```
 
-Il controllo verifica le sei pagine pubbliche per lingua, risorse locali, ancore, selettori e i nove badge della 4.5.0. La qualità delle traduzioni richiede anche la revisione semantica separata nel repository dell’app, con `tools/add_language.py --certify --surface website --language all`; un audit strutturale non la sostituisce.
+Il controllo verifica le sei pagine pubbliche per lingua, le risorse locali, le ancore e i selettori. Controlla il collegamento dalla home alle tre correzioni della 4.5.1 e i nove badge dell’articolo storico sulla 4.5.0. La revisione semantica delle traduzioni avviene nel repository dell’app con `tools/add_language.py --certify --surface website --language all`.
 
-`communications.html` è una comunicazione letta dall’app, distinta dal manuale: è predisposta in tutte le lingue per annunciare la **4.5.0**, con identificativo `release-4.5.0-2026-10`. I file restano locali fino alla richiesta di pubblicazione del sito: per accordo con il responsabile del progetto, quella richiesta conferma che la nuova app è già disponibile. Non serve modificare gli indirizzi usati dall’app.
+`communications.html` fornisce all’app il testo del banner nelle undici lingue. Annuncia la **4.5.1** con l’identificativo `release-4.5.1-2026-11`. I file restano locali fino alla richiesta di pubblicazione del sito, che conferma la disponibilità della nuova versione dell’app.
 
 Le immagini storiche delle Novità si conservano. Le catture correnti e le ricette sono documentate in [SCREENSHOT_GUIDE_IT.md](SCREENSHOT_GUIDE_IT.md). Il codice che avvia e cattura l’app resta nel repository dell’app; HTML, CSS, JavaScript, immagini e manifest del sito restano qui.
 
