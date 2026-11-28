@@ -14,9 +14,10 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_LANGUAGES = {'de','en','es','fr','hu','it','ja','nl','pl','pt_BR','tl'}
 DOCUMENTED_VERSION = '4.5.0'
-ANNOUNCEMENT_VERSION = '4.5.1'
-ANNOUNCEMENT_ID = 'release-4.5.1-2026-11'
+ANNOUNCEMENT_VERSION = '4.5.2'
+ANNOUNCEMENT_ID = 'release-4.5.2-2026-11'
 ANNOUNCEMENT_ANCHOR = 'versione-' + ANNOUNCEMENT_VERSION.replace('.', '-')
+NEWS_LINK = f'news.html#{ANNOUNCEMENT_ANCHOR}'
 PAGES = ('index.html','manual.html','news.html','faq.html','contacts.html','privacy-policy.html')
 COLOR_DIRECTIVE_RE = re.compile(r'\[([^\]=\s]+)\s*=\s*#[0-9A-Fa-f]{6}\]')
 
@@ -49,6 +50,7 @@ def audit(root: Path = ROOT) -> list[str]:
     for language in sorted(EXPECTED_LANGUAGES):
         announcement = root / language / 'communications.html'
         announcement_details = []
+        announcement_title = ''
         if not announcement.is_file():
             errors.append(f'{language}/communications.html: missing')
         else:
@@ -58,6 +60,15 @@ def audit(root: Path = ROOT) -> list[str]:
             title = re.search(r'<span class="C9DxTc"><b>([^<]+)</b></span>', text)
             if not title or ANNOUNCEMENT_VERSION not in title[1]:
                 errors.append(f'{language}/communications.html: incorrect banner title')
+            else:
+                announcement_title = unescape(title[1])
+            fallback = re.search(r'<noscript>(.*?)</noscript>', text, re.S)
+            if f'window.location.href = "{NEWS_LINK}"' not in text or not fallback:
+                errors.append(f'{language}/communications.html: missing redirect or fallback to current news')
+            else:
+                fallback_links = re.findall(r'<a\b[^>]*\bhref="([^"]+)"', fallback[1])
+                if not fallback_links or any(link != NEWS_LINK for link in fallback_links):
+                    errors.append(f'{language}/communications.html: incorrect fallback destination')
             announcement_details = [unescape(item) for item in re.findall(r'<span class="C9DxTc">([^<]+)</span>', text)
                                     if not COLOR_DIRECTIVE_RE.fullmatch(item)]
             for expected in ('jwtime-message-type: update', f'jwtime-target-version: {ANNOUNCEMENT_VERSION}', f'jwtime-message-id: {ANNOUNCEMENT_ID}'):
@@ -82,10 +93,14 @@ def audit(root: Path = ROOT) -> list[str]:
             if name in ('manual.html','news.html') and DOCUMENTED_VERSION not in document.text:
                 errors.append(f'{label}: documentation version {DOCUMENTED_VERSION} missing')
             if name == 'index.html':
-                if not re.search(rf'<h2>[^<]*{re.escape(ANNOUNCEMENT_VERSION)}[^<]*</h2>', document.text):
-                    errors.append(f'{label}: missing current announcement heading')
-                if not any(tag == 'a' and attrs.get('href') == f'news.html#{ANNOUNCEMENT_ANCHOR}' for tag, attrs in document.tags):
-                    errors.append(f'{label}: missing link to current release notes')
+                announcement_section = re.search(r'<section\b[^>]*id="anteprima-4-5"[^>]*>(.*?)</section>', document.text, re.S)
+                section = unescape(announcement_section[1]) if announcement_section else ''
+                if not announcement_title or f'<h2>{announcement_title}</h2>' not in section:
+                    errors.append(f'{label}: heading does not match app announcement')
+                if f'href="{NEWS_LINK}"' not in section or 'href="manual.html#evento-visita"' not in section:
+                    errors.append(f'{label}: announcement must link to current news and the visit manual')
+                if any(detail not in section for detail in announcement_details):
+                    errors.append(f'{label}: missing release detail in home announcement')
             if name == 'manual.html':
                 for required in ('novita','monitor-web','impostazioni-obs','guide-index-drawer'):
                     if required not in document.ids:
@@ -97,11 +112,13 @@ def audit(root: Path = ROOT) -> list[str]:
                 first_article = re.search(r'<article\b([^>]*)>(.*?)</article>', document.text, re.S)
                 if (not first_article or f'id="{ANNOUNCEMENT_ANCHOR}"' not in first_article[1]
                         or f'JW Time {ANNOUNCEMENT_VERSION}</h2>' not in first_article[2]):
-                    errors.append(f'{label}: expected the current release first with its three corrections')
+                    errors.append(f'{label}: expected the current release first')
                 else:
                     items = [unescape(item) for item in re.findall(r'<li>([^<]+)</li>', first_article[2])]
                     if len(items) != 3 or items != announcement_details:
-                        errors.append(f'{label}: the three corrections must also appear in the app announcement')
+                        errors.append(f'{label}: the three release notes must also appear in the app announcement')
+                if 'versione-4-5-1' not in document.ids:
+                    errors.append(f'{label}: missing 4.5.1 article anchor')
                 article = re.search(r'<article\b[^>]*id="versione-4-5-0"[^>]*>(.*?)</article>',document.text,re.S)
                 if not article:
                     errors.append(f'{label}: missing 4.5.0 article')
