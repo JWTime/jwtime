@@ -3212,6 +3212,7 @@
       "id": "settings_recording",
       "widget": "settings",
       "settings_tab": "recording",
+      "size": [1182, 1122],
       "output": "impostazioni-registrazioni-v4-5.png",
       "communication_text": "Novità di JW Time 4.5.0",
       "communication_text_by_lang": {
