@@ -3298,6 +3298,24 @@
       "output": "resoconto-pannello-v4-5.png"
     },
     {
+      "id": "feature_report_history",
+      "widget": "documentation_feature",
+      "feature": "report_history",
+      "output": "resoconto-storico-v4-5-3.png"
+    },
+    {
+      "id": "feature_publication_search",
+      "widget": "documentation_feature",
+      "feature": "publication_search",
+      "output": "ricerca-immagini-v4-5-3.png"
+    },
+    {
+      "id": "feature_article_reference",
+      "widget": "documentation_feature",
+      "feature": "article_reference",
+      "output": "rimandi-articolo-v4-5-3.png"
+    },
+    {
       "id": "feature_language",
       "widget": "documentation_feature",
       "feature": "language",
@@ -3986,6 +4004,107 @@
     1116,
     1088
   ],
+  "documentation_article_by_lang": {
+    "it": {
+      "title": "Disastri e calamità. Cosa fare prima, durante e dopo",
+      "caption": "Articoli per il kit di emergenza",
+      "query": "emergenza",
+      "category": "Riviste",
+      "reference": "g17 n. 5 pp. 3-7",
+      "cover_caption": "Pompieri spengono un fuoco",
+      "url": "https://wol.jw.org/it/wol/d/r6/lp-i/102017165"
+    },
+    "en": {
+      "title": "When Disaster Strikes—Steps That Can Save Lives",
+      "caption": "Emergency supplies",
+      "query": "emergency",
+      "category": "Magazines",
+      "reference": "g17 No. 5 pp. 3-7",
+      "cover_caption": "Firemen fight a fire",
+      "url": "https://wol.jw.org/en/wol/d/r1/lp-e/102017165"
+    },
+    "es": {
+      "title": "Cuando golpea un desastre. Qué hacer para sobrevivir",
+      "caption": "Suministros de emergencia",
+      "query": "emergencia",
+      "category": "Revistas",
+      "reference": "g17 núm. 5 págs. 3-7",
+      "cover_caption": "Bomberos luchando contra un incendio",
+      "url": "https://wol.jw.org/es/wol/d/r4/lp-s/102017165"
+    },
+    "de": {
+      "title": "Was bei einer Katastrophe Leben retten kann",
+      "caption": "Notfallversorgung",
+      "query": "Notfallversorgung",
+      "category": "Zeitschriften",
+      "reference": "g17 Nr. 5 S. 3-7",
+      "cover_caption": "Feuerwehrleute im Einsatz",
+      "url": "https://wol.jw.org/de/wol/d/r10/lp-x/102017165"
+    },
+    "nl": {
+      "title": "Een ramp! Tips die levens kunnen redden",
+      "caption": "Noodpakket",
+      "query": "noodpakket",
+      "category": "Tijdschriften",
+      "reference": "g17 nr. 5 blz. 3-7",
+      "cover_caption": "Brandweermannen die een brand blussen",
+      "url": "https://wol.jw.org/nl/wol/d/r18/lp-o/102017165"
+    },
+    "fr": {
+      "title": "Catastrophes : des mesures qui sauvent des vies",
+      "caption": "Des produits de première nécessité",
+      "query": "nécessité",
+      "category": "Revues",
+      "reference": "g17 n° 5 p. 3-7",
+      "cover_caption": "Des pompiers en train de lutter contre un incendie",
+      "url": "https://wol.jw.org/fr/wol/d/r30/lp-f/102017165"
+    },
+    "pt_BR": {
+      "title": "Tragédias — O que fazer quando sua vida está em jogo",
+      "caption": "Itens de um kit de emergência",
+      "query": "emergência",
+      "category": "Revistas",
+      "reference": "g17 N.° 5 págs. 3-7",
+      "cover_caption": "Bombeiros apagando um incêndio",
+      "url": "https://wol.jw.org/pt/wol/d/r5/lp-t/102017165"
+    },
+    "hu": {
+      "title": "Életmentő lépések katasztrófa idején",
+      "caption": "Tartalékkészlet",
+      "query": "tartalékkészlet",
+      "category": "Folyóiratok",
+      "reference": "g17 5. sz. 3–7. o.",
+      "cover_caption": "Tűzoltók munka közben",
+      "url": "https://wol.jw.org/hu/wol/d/r17/lp-h/102017165"
+    },
+    "pl": {
+      "title": "Katastrofy — co zrobić, żeby przeżyć?",
+      "caption": "Zestaw ewakuacyjny",
+      "query": "ewakuacyjny",
+      "category": "Czasopisma",
+      "reference": "g17 nr 5 ss. 3-7",
+      "cover_caption": "Strażacy gaszą pożar",
+      "url": "https://wol.jw.org/pl/wol/d/r12/lp-p/102017165"
+    },
+    "tl": {
+      "title": "Kapag May Sakuna—Mga Hakbang na Makapagliligtas ng Buhay",
+      "caption": "Mga suplay para sa emergency",
+      "query": "emergency",
+      "category": "Mga Magasin",
+      "reference": "g17 Blg. 5 p. 3-7",
+      "cover_caption": "Pinapatay ng mga bombero ang apoy",
+      "url": "https://wol.jw.org/tl/wol/d/r27/lp-tg/102017165"
+    },
+    "ja": {
+      "title": "防災 いざという時に備える",
+      "caption": "災害用備蓄",
+      "query": "災害用備蓄",
+      "category": "雑誌",
+      "reference": "目17 No. 5 3–7ページ",
+      "cover_caption": "消防士たちが消火にあたっている。",
+      "url": "https://wol.jw.org/ja/wol/d/r7/lp-j/102017165"
+    }
+  },
   "documentation_text_by_lang": {
     "it": {
       "speaker": "Oratore",

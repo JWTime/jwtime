@@ -1,5 +1,46 @@
 # Immagini del manuale italiano
 
+## Storico resoconti, ricerca immagini e rimandi della versione 4.5.3
+
+Queste quattro figure usano i widget reali dell'app PySide6, il profilo dimostrativo
+isolato e la ricetta `screenshot-fixtures/v4.5/manifest.json`. Eseguire dalla radice
+del repository dell'app. Il primo comando di cattura produce i PNG nella cartella
+esterna del run per il confronto visivo.
+
+```powershell
+$py = '.\.venv-pyside6\Scripts\python.exe'
+$env:JW_TIME_TEST_RUN_ID = [guid]::NewGuid().ToString('N').Substring(0, 16)
+$env:QT_SCREEN_SCALE_FACTORS = '1.5'
+$env:QT_FONT_DPI = '96'
+$env:PYTHONUTF8 = '1'
+$run = & $py -B scripts/test_workspace.py run
+$ids = 'feature_report,feature_report_history,feature_publication_search,feature_article_reference'
+& $py -B scripts/run_website_screenshots.py --version v4.5 --languages all --captures $ids --offscreen --no-user-data --no-seed-cache --text-audit --output-root (Join-Path $run 'output') --report-root (Join-Path $run 'reports')
+```
+
+Il primo elemento dello storico è il resoconto concluso illustrato nel dettaglio.
+Gli altri due esempi mostrano gli stati parziale e interrotto. Nella figura del
+selettore la ricerca superiore trova il titolo della rivista e il campo inferiore
+filtra due didascalie della pubblicazione aperta. Il riquadro di Media usa una
+domanda dimostrativa, il titolo dell'articolo, il contatore delle immagini e la
+nota relativa alle immagini dell'intero articolo. Titolo e didascalie sono
+quelli delle undici edizioni dell'articolo WOL 102017165. Il manifest riporta
+l'indirizzo di ogni edizione. La miniatura è il derivato già sfocato
+`media-previews/emergency.png`, controllato con SHA-256 prima della cattura.
+
+Verificare il rapporto di ciascuna lingua, i tre stati dello storico, i quattro
+comandi del dettaglio, il risultato della ricerca e il riquadro espanso del
+rimando. Dopo il confronto visivo copiare i quattro PNG in
+`images/manual/<lingua>/`. **Per l'italiano** installare il nuovo dettaglio
+`resoconto-pannello-v4-5.png` con il nome `resoconto-pannello-v4-5-r20261205.png`.
+Il confronto storico italiano legge ancora il vecchio nome. Per le altre dieci
+lingue installare il dettaglio con il nome prodotto dalla ricetta. Aggiornare
+gli attributi HTML alle dimensioni riportate per la lingua.
+
+```powershell
+Copy-Item -LiteralPath (Join-Path $run 'output/it/resoconto-pannello-v4-5.png') -Destination 'website/images/manual/it/resoconto-pannello-v4-5-r20261205.png'
+```
+
 ## Ricostruzione delle immagini approvate 4.5.0
 
 Il generatore Store legge le schermate correnti in `images/manual/` e le sorgenti

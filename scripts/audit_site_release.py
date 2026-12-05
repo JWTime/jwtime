@@ -13,9 +13,9 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_LANGUAGES = {'de','en','es','fr','hu','it','ja','nl','pl','pt_BR','tl'}
-DOCUMENTED_VERSION = '4.5.0'
-ANNOUNCEMENT_VERSION = '4.5.2'
-ANNOUNCEMENT_ID = 'release-4.5.2-2026-11'
+DOCUMENTED_VERSION = '4.5.3'
+ANNOUNCEMENT_VERSION = '4.5.3'
+ANNOUNCEMENT_ID = 'release-4.5.3-2026-12'
 ANNOUNCEMENT_ANCHOR = 'versione-' + ANNOUNCEMENT_VERSION.replace('.', '-')
 NEWS_LINK = f'news.html#{ANNOUNCEMENT_ANCHOR}'
 PAGES = ('index.html','manual.html','news.html','faq.html','contacts.html','privacy-policy.html')
@@ -71,6 +71,8 @@ def audit(root: Path = ROOT) -> list[str]:
                     errors.append(f'{language}/communications.html: incorrect fallback destination')
             announcement_details = [unescape(item) for item in re.findall(r'<span class="C9DxTc">([^<]+)</span>', text)
                                     if not COLOR_DIRECTIVE_RE.fullmatch(item)]
+            if len(announcement_details) != 7 or len(set(announcement_details)) != 7:
+                errors.append(f'{language}/communications.html: expected seven distinct release notes')
             for expected in ('jwtime-message-type: update', f'jwtime-target-version: {ANNOUNCEMENT_VERSION}', f'jwtime-message-id: {ANNOUNCEMENT_ID}'):
                 if expected not in text:
                     errors.append(f'{language}/communications.html: missing {expected}')
@@ -97,10 +99,10 @@ def audit(root: Path = ROOT) -> list[str]:
                 section = unescape(announcement_section[1]) if announcement_section else ''
                 if not announcement_title or f'<h2>{announcement_title}</h2>' not in section:
                     errors.append(f'{label}: heading does not match app announcement')
-                if f'href="{NEWS_LINK}"' not in section or 'href="manual.html#evento-visita"' not in section:
-                    errors.append(f'{label}: announcement must link to current news and the visit manual')
-                if any(detail not in section for detail in announcement_details):
-                    errors.append(f'{label}: missing release detail in home announcement')
+                if f'href="{NEWS_LINK}"' not in section or 'href="manual.html#novita"' not in section:
+                    errors.append(f'{label}: announcement must link to current news and the manual overview')
+                if 'MP3' not in section or '30' not in section or any(detail not in section for detail in announcement_details[-2:]):
+                    errors.append(f'{label}: missing recording, history or image search update in home announcement')
             if name == 'manual.html':
                 for required in ('novita','monitor-web','impostazioni-obs','guide-index-drawer'):
                     if required not in document.ids:
@@ -115,10 +117,14 @@ def audit(root: Path = ROOT) -> list[str]:
                     errors.append(f'{label}: expected the current release first')
                 else:
                     items = [unescape(item) for item in re.findall(r'<li>([^<]+)</li>', first_article[2])]
-                    if len(items) != 3 or items != announcement_details:
-                        errors.append(f'{label}: the three release notes must also appear in the app announcement')
-                if 'versione-4-5-1' not in document.ids:
-                    errors.append(f'{label}: missing 4.5.1 article anchor')
+                    if len(items) != 7 or items != announcement_details:
+                        errors.append(f'{label}: the seven release notes must also appear in the app announcement')
+                    for anchor in ('impostazioni-registrazioni', 'resoconto-adunanza', 'media-elenco'):
+                        if f'href="manual.html#{anchor}"' not in first_article[2]:
+                            errors.append(f'{label}: missing link to {anchor} in release article')
+                for historical_anchor in ('versione-4-5-2', 'versione-4-5-1'):
+                    if historical_anchor not in document.ids:
+                        errors.append(f'{label}: missing historical article {historical_anchor}')
                 article = re.search(r'<article\b[^>]*id="versione-4-5-0"[^>]*>(.*?)</article>',document.text,re.S)
                 if not article:
                     errors.append(f'{label}: missing 4.5.0 article')
