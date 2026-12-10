@@ -1,6 +1,6 @@
 # Manuale JW Time
 
-Questo repository contiene il sito statico multilingue di JW Time. La documentazione descrive **JW Time 4.5.3** in undici lingue.
+Questo repository contiene il sito statico multilingue di JW Time. La documentazione descrive **JW Time 4.5.4** in undici lingue.
 
 La fonte editoriale è `it/`: le traduzioni mantengono contenuti, struttura, collegamenti, immagini numerate e sfocature dell’italiano approvato. `it/manuale-confronto.html` resta disponibile per il confronto; non è una pagina da tradurre.
 
@@ -12,9 +12,9 @@ Prima di pubblicare:
 python -X utf8 scripts/audit_site_release.py
 ```
 
-Il controllo verifica le sei pagine pubbliche per lingua, le risorse locali, le ancore e i selettori. Confronta le sette note della 4.5.3 fra Novità e banner e controlla che la Home presenti registrazioni, storico e immagini. Verifica anche i collegamenti al manuale, il reindirizzamento del banner con e senza JavaScript e gli articoli delle versioni precedenti. La revisione semantica delle traduzioni avviene nel repository dell’app con `tools/add_language.py --certify --surface website --language all`.
+Il controllo verifica le sei pagine pubbliche per lingua, le risorse locali, le ancore e i selettori. Confronta la nota della 4.5.4 fra Home, Novità e banner e controlla il collegamento al manuale delle registrazioni. Verifica anche il reindirizzamento del banner con e senza JavaScript e gli articoli delle versioni precedenti, comprese le sette note della 4.5.3. La revisione semantica delle traduzioni avviene nel repository dell’app con `tools/add_language.py --certify --surface website --language all`.
 
-`communications.html` fornisce all’app il testo del banner nelle undici lingue. Annuncia la **4.5.3** con l’identificativo `release-4.5.3-2026-12`. I file restano locali fino alla richiesta di pubblicazione del sito, che conferma la disponibilità della nuova versione dell’app.
+`communications.html` fornisce all’app il testo del banner nelle undici lingue. Annuncia la **4.5.4** con l’identificativo `release-4.5.4-2026-12`. I file restano locali fino alla richiesta di pubblicazione del sito, che conferma la disponibilità della nuova versione dell’app.
 
 Le immagini storiche delle Novità si conservano. Le catture correnti e le ricette sono documentate in [SCREENSHOT_GUIDE_IT.md](SCREENSHOT_GUIDE_IT.md). Il codice che avvia e cattura l’app resta nel repository dell’app; HTML, CSS, JavaScript, immagini e manifest del sito restano qui.
 
