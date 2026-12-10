@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "language": "pl",
+  "releases": [
+    {
+      "version": "4.5.4",
+      "sections": [
+        {
+          "title": "Co nowego w wersji 4.5.4",
+          "items": [
+            "Naprawiono błąd, przez który nagrania mogły być wyświetlane jako oczekujące, mimo że folder tymczasowy był pusty."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.3",
+      "sections": [
+        {
+          "title": "Co nowego w wersji 4.5.3",
+          "items": [
+            "Domyślnym ustawieniem nagrań MP3 jest Stereo. Wybierz Mono, aby połączyć lewy i prawy kanał w jeden i zaoszczędzić miejsce.",
+            "Opcja „Wyrównaj głośność nagrania” zmniejsza różnicę głośności między cichszymi i głośniejszymi fragmentami. Domyślnie jest wyłączona.",
+            "Jeśli zamkniesz JW Time w trakcie konwersji do MP3, pojawi się okno z postępem konwersji. Możesz wtedy zakończyć pracę programu i zachować plik WAV.",
+            "Dziękujemy Alessandro za sugestie dotyczące nowych opcji dźwięku i lepszej kompresji nagrań.",
+            "**Historia podsumowań.** JW Time automatycznie zapisuje czasy poszczególnych punktów po naciśnięciu przycisku Stop lub zamknięciu aplikacji w trakcie zebrania. Po kliknięciu ikony podsumowania możesz wyświetlić czasy z ostatnich 30 dni dla wybranego zboru na tym komputerze i zapisać je w pliku PDF.",
+            "W oknie Media znajdziesz też ilustracje z artykułów, do których odsyłają materiały na zebranie.",
+            "W oknie „Oficjalne obrazy JW” możesz wyszukiwać książki i rozdziały według tytułu oraz filtrować ilustracje według podpisu."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.2",
+      "sections": [
+        {
+          "title": "Co nowego w wersji 4.5.2",
+          "items": [
+            "Przy włączonej automatycznej pauzie przycisk ▶▶ nie zmienia już szerokości, gdy timer odmierza czas.",
+            "Jeśli na liście odtwarzania na wizytę nadzorcy obwodu brakuje pliku, możesz go wskazać przyciskiem „Wybierz plik” podczas przygotowywania wizyty lub w oknie Media. Tytuł pozostanie na swoim miejscu na liście wybranego zebrania.",
+            "Przygotowując wizytę, możesz wybrać multimedia z programu ręcznego (.jwtimeplan) lub z artykułu w publikacji (.jwpub)."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.1",
+      "sections": [
+        {
+          "title": "W tej wersji 4.5.1",
+          "items": [
+            "Ekran publiczny nie miga już na czarno, gdy strona internetowa stopniowo się pojawia.",
+            "Naprawiono błąd, przez który niektóre okna pozostawały otwarte po zamknięciu aplikacji.",
+            "Przywrócono jednominutowy punkt „Pochwały i rady” po czytaniu Biblii."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.0",
+      "sections": [
+        {
+          "title": "W tej wersji 4.5.0",
+          "items": [
+            "**Ulepszony interfejs timera z możliwością dostosowania:** Ulepszono wyświetlanie programu, dodając nowe opcje dostosowania oraz wybór między liczeniem czasu w górę a odliczaniem w dół.",
+            "**Nowe funkcje Monitora Web:** Ulepszono sterowanie z telefonu i tabletu oraz dodano możliwość zarządzania multimediami bezpośrednio z przeglądarki. Nowy tryb Prezentera pozwala też mówcy sterować treściami przydzielonymi przez operatora.",
+            "**Integracja z OBS:** Możesz zarządzać scenami OBS automatycznie lub ręcznie, dopasowując je do prezentowanych multimediów.",
+            "**Ponad 400 języków treści JW:** Możesz wybierać spośród ponad 400 języków programów, multimediów, pieśni i myśli przewodniej na rok, korzystając z wyszukiwania, ostatnio używanych języków i ulubionych.",
+            "**Wbudowana przeglądarka i JW Stream:** Ulepszono wbudowaną przeglądarkę, aby poprawić zgodność z filmami na stronach internetowych i JW Stream. Ulepszono też prezentowanie treści na Ekranie publicznym.",
+            "**Ulepszony zapis nagrań audio:** Usunięto problemy z zapisem do folderów synchronizowanych online, takich jak Google Drive. Nagrania są przygotowywane na komputerze i po zakończeniu przenoszone do wybranego folderu. Jeśli przeniesienie się nie powiedzie, pliki zostają zachowane, a próba jest ponawiana automatycznie.",
+            "**Raport z zebrania:** Po zakończeniu zebrania możesz sprawdzić godziny, otworzyć podsumowanie w PDF lub skopiować godziny. Z Monitora Web możesz też skopiować lub wydrukować podsumowanie programu.",
+            "**Ulepszone multimedia i przejścia:** Płynniejsze przejścia między treściami oraz poprawki w zarządzaniu, importowaniu, odtwarzaniu i pobieraniu multimediów.",
+            "**Ulepszenia i poprawki błędów:** Poprawiono ogólną niezawodność aplikacji i usunięto różne problemy z interfejsem, zapisem i przywracaniem zebrania. Poprawiono również tłumaczenia aplikacji."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.2",
+      "sections": [
+        {
+          "title": "W tej wersji 4.2.2",
+          "items": [
+            "**Stabilność multimediów:** naprawiono rzadki problem, który mógł powodować nieoczekiwane zamknięcie JW Time po zakończeniu filmu podczas powrotu do Ekranu publicznego. Bezpieczniejsze jest również zamykanie i przełączanie między filmami, obrazami, plikami PDF, stronami internetowymi i dźwiękiem.",
+            "**Diagnostyka:** najnowsze dzienniki techniczne są przechowywane przez siedem dni, co ułatwia analizę ewentualnych problemów bez gromadzenia plików z upływem czasu."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.1",
+      "sections": [
+        {
+          "title": "W tej wersji 4.2.1",
+          "items": [
+            "**Ekran odmierzania czasu:** edytor odzwierciedla teraz rzeczywiste działanie podglądu Ekranu publicznego, utrzymuje go zawsze na pierwszym planie i oznacza na pomarańczowo elementy, które zostaną zasłonięte.",
+            "**Listy odtwarzania wykładów publicznych:** w selektorze S-34/S-34mp multimedia są teraz numerowane od 1 dla każdego wykładu, dzięki czemu lista jest czytelniejsza bez zmiany oryginalnych odwołań."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.0",
+      "sections": [
+        {
+          "title": "W tej wersji 4.2.0",
+          "items": [],
+          "groups": [
+            {
+              "label": "Nowości:",
+              "items": [
+                "Podgląd obrazów, filmów, plików PDF i stron internetowych na Ekranie odmierzania czasu.",
+                "Możliwość wyświetlania wiadomości na Ekranie publicznym.",
+                "Ochrona Ustawień za pomocą hasła, kodu odzyskiwania i awaryjnej kopii zapasowej."
+              ]
+            },
+            {
+              "label": "Ulepszenia:",
+              "items": [
+                "Dokładniejsze przywracanie zebrania po ponownym uruchomieniu.",
+                "Sprawniejsza i bardziej niezawodna obsługa multimediów oraz udostępniania w Zoomie.",
+                "**Odtwarzanie filmów:** usunięto problem, przez który niektóre filmy mogły zatrzymywać się i uruchamiać ponownie podczas rozpoczynania odtwarzania.",
+                "Lepsza wydajność, płynność i bezpieczeństwo: liczne zmiany wewnętrzne zwiększają szybkość reakcji i stabilność JW Time, ograniczają spowolnienia oraz wzmacniają ochronę danych, kopii zapasowych i operacji odzyskiwania."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "4.1.3",
+      "sections": [
+        {
+          "title": "W tej wersji 4.1.3",
+          "items": [
+            "**Przywracanie zebrania:** jeśli komputer lub JW Time uruchomi się ponownie podczas zebrania, możesz kontynuować od miejsca przerwania, również podczas wydarzeń specjalnych.",
+            "**Wydarzenia ręczne:** możesz wybrać, czy wydarzenie zastąpi zebranie, czy zostanie dodane do programów tygodnia i pozostanie dostępne pod przyciskiem **Wydarzenie**.",
+            "**Udostępnianie w Zoomie:** udostępnianie multimediów jest teraz prostsze i bardziej niezawodne. Jasnoniebieska ramka i numer monitora znikają szybciej.",
+            "**Godziny i programy ręczne:** wprowadzanie godzin i zapisywanie harmonogramu jest teraz prostsze. Zmienione tytuły są zapamiętywane, a wybór dołączenia multimediów jest bardziej przejrzysty."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.2",
+      "sections": [
+        {
+          "title": "W tej wersji 4.1.2",
+          "items": [
+            "**Obrazy do zborowego studium Biblii:** poprawiono pobieranie obrazów. Teraz wyświetlane są również obrazy w formacie odpowiednim dla ekranu.",
+            "**Wydarzenia specjalne:** możesz przygotować zgromadzenia i kongresy z wieloma sesjami, na przykład poranną i popołudniową. Każda sesja może mieć własną datę, godzinę, program i multimedia.",
+            "**Ochrona wskaźnika:** dodano funkcję Ochrona wskaźnika, która zapobiega przechodzeniu wskaźnika myszy na Ekran publiczny i Ekran odmierzania czasu, gdy są wyświetlane w trybie pełnoekranowym. Można ją włączyć w Ustawienia > Ekran i tymczasowo wstrzymać za pomocą Ctrl+Alt+Shift+M.",
+            "**Ustawienia:** okno Ustawienia działa teraz szybciej i sprawniej."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.1",
+      "sections": [
+        {
+          "title": "W tej wersji 4.1.1",
+          "items": [
+            "**Udostępnianie w Zoomie:** gdy JW Time rozpoczyna udostępnianie, jasnoniebieska ramka zaznaczenia i numer monitora nie pozostają widoczne na Ekranie publicznym ani na Ekranie odmierzania czasu. Aby ukryć również zieloną ramkę udostępniania, wyłącz w Zoomie opcję „Pokaż zieloną ramkę wokół udostępnionych treści”; przy włączonej optymalizacji wideo Zoom może mimo to ją wyświetlać.",
+            "**Media:** poprawiono podglądy oraz elementy sterujące położeniem obrazów i plików PDF, a także ulepszono panel muzyki, pobieranie i synchronizację witryn internetowych; niedostępne pieśni są teraz odróżniane od błędów połączenia.",
+            "**Zbory:** położenie, rozmiar i skalowanie okien są teraz zapisywane i przywracane z większą niezawodnością osobno dla każdego zboru, również w przypadku różnych monitorów i wartości DPI.",
+            "**Tłumaczenie angielskie:** ujednolicono terminologię dotyczącą zebrań, porad, stanu programu i wizyt nadzorcy obwodu.",
+            "**Odtwarzanie:** bezpośrednie przełączanie między materiałami audio i wideo, obrazami, plikami PDF oraz witrynami internetowymi jest stabilniejsze; zdarzenia z poprzedniego materiału, które docierają z opóźnieniem, nie zakłócają już odtwarzania bieżącego materiału.",
+            "**Wizyta nadzorcy obwodu:** gdy wizyta zostanie aktywowana przez zaplanowane wydarzenie, przycisk nadal jest oznaczony jako aktywny, ale wizytę można zmienić wyłącznie z poziomu wydarzenia specjalnego, co zapobiega przypadkowym zmianom.",
+            "**Bezpieczeństwo dostępu:** kody PIN zapisane na komputerze są teraz chronione przez konto Windows. Po przywróceniu kopii zapasowej na innym komputerze lub koncie JW Time wyłącza tylko te opcje dostępu, których kodów PIN nie można odzyskać, i pomaga ponownie skonfigurować odpowiednie kody PIN."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.0",
+      "sections": [
+        {
+          "title": "W tej wersji 4.1.0",
+          "items": [
+            "Dodano tłumaczenie na język **niderlandzki**.",
+            "Dodano tłumaczenie na język **węgierski**.",
+            "Dodano tłumaczenie na język **polski**.",
+            "Dodano tłumaczenie na język **filipiński/tagalog**.",
+            "Dodano tłumaczenie na język **japoński**, z lepszym wyświetlaniem tekstów na Ekranie publicznym.",
+            "Zoom Auto używa teraz skrótu udostępniania tylko wtedy, gdy wykryje trwające spotkanie Zoom, dzięki czemu unika niepotrzebnego oczekiwania, gdy Zoom jest tylko otwarty.",
+            "Ulepszono zarządzanie programami ręcznymi i automatycznym pobieraniem oficjalnych multimediów: pobieranie pozostaje powiązane z bieżącym tygodniem, a postęp dla kolejnych tygodni jest pokazywany czytelniej.",
+            "Ulepszono wyświetlanie obrazów i plików PDF: powiększanie i przesuwanie są teraz płynniejsze i bardziej naturalne.",
+            "Okno Media lepiej wykorzystuje już pobrane oficjalne multimedia: szczegóły, miniatury i pliki lokalne pozostają dostępne nawet bez połączenia.",
+            "Dodano przycisk do usuwania wszystkich pobranych multimediów.",
+            "Poprawiono szybkość reakcji okna Media i timera, gdy film jest odtwarzany na Ekranie publicznym.",
+            "Ulepszono pobieranie z oficjalnych źródeł programów, obrazów i oficjalnych multimediów przez internet, zapewniając bardziej niezawodną obsługę sytuacji, w których dane nie są od razu dostępne.",
+            "Okno Media: poprawiono informacje o stanie i postępie automatycznego pobierania oficjalnych multimediów dla otwartego tygodnia.",
+            "Dodano w Monitorze Web możliwość zmiany numerów pieśni i nazw punktów, zarówno w trybie Edytora, jak i Kontrolera.",
+            "W ustawieniach ogólnych dodano opcję Uruchom z Windows, aby automatycznie otwierać JW Time podczas logowania do Windows.",
+            "Ulepszenia i poprawki interfejsu, w tym stabilniejsze wyświetlanie tekstów w oknie Media.",
+            "Poprawiono stabilność uruchamiania filmów z automatycznym udostępnianiem w Zoomie."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.7",
+      "sections": [
+        {
+          "title": "W tej wersji 4.0.7",
+          "items": [
+            "Baner nowości w oknie głównym pojawia się teraz tylko wtedy, gdy komunikat online dotyczy nowszej wersji. Nowości nadal można przeglądać w Ustawieniach i otwierać ręcznie.",
+            "Możesz wyświetlić nową kolumnę Koniec w tabeli programu: wskazuje ona przewidywaną godzinę zakończenia punktów zgodnie z rzeczywistym przebiegiem zebrania i aktualizuje się w jego trakcie.",
+            "Ulepszone profile i kopie zapasowe: ustawienia, okna i urządzenia nagrywające są lepiej zapamiętywane i przywracane po zmianie zboru, ponownym uruchomieniu aplikacji lub zaimportowaniu kopii zapasowej.",
+            "Funkcja nagrywania dźwięku lepiej rozpoznaje wybrane urządzenia: jeśli Windows zmieni indeks mikrofonu lub dźwięku z komputera, JW Time próbuje odnaleźć je po nazwie i przygotowuje listę urządzeń w tle.",
+            "Po zaimportowaniu kopii zapasowej lub zmianie komputera albo ekranu okno odmierzania czasu lepiej zachowuje położenie, rozmiar i skalę.",
+            "Ulepszono zarządzanie grupami multimediów: przenoszenie materiałów do grup, poza grupy i wewnątrz grup działa teraz bardziej przewidywalnie.",
+            "Ulepszono wskaźniki wizualne podczas przeciągania multimediów: miejsce wstawienia jest czytelniejsze dzięki łagodniejszemu cieniowaniu nad lub pod elementem docelowym.",
+            "Poprawiono stabilność odtwarzania audio i wideo na niektórych komputerach Windows.",
+            "Usunięto problem, przez który podczas zmiany zboru Ekran publiczny mógł ponownie się aktywować, zamykać lub niespójnie żądać potwierdzenia."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.6",
+      "sections": [
+        {
+          "title": "W tej wersji 4.0.6",
+          "items": [
+            "W ustawieniach Media dostępny jest nowy przełącznik Zezwalaj na zewnętrzne URL: jeśli zostanie aktywowany po potwierdzeniu, okno Media akceptuje adresy URL HTTPS spoza jw.org i wol.jw.org i wyświetla je jako strony internetowe w zintegrowanej przeglądarce.",
+            "Test połączenia obejmuje teraz dodatkowe kontrole QtWebEngine, serwera lokalnego, stanu zewnętrznych adresów URL oraz możliwości zapisu w folderach multimediów użytkownika, pamięci podręcznej oficjalnych multimediów, pieśni offline i filmów z pieśniami.",
+            "Przy automatycznym udostępnianiu w Zoomie, jeśli okno wyboru pozostaje otwarte dłużej, filmy czekają i uruchamiają się automatycznie po potwierdzeniu udostępniania. Po zmianie filmu oczekiwanie dotyczy nowego materiału.",
+            "W oknie Media możesz ręcznie oznaczyć element jako wykorzystany lub niewykorzystany za pomocą menu kontekstowego.",
+            "Wykorzystane multimedia są łatwiejsze do rozpoznania także wewnątrz grup dzięki przyciemnionej miniaturze i małemu wskaźnikowi wizualnemu.",
+            "Podczas zmiany kolejności elementów wewnątrz grupy multimediów wskaźnik wstawiania pokazuje teraz miejsce, w które zostaną przeniesione.",
+            "W oknach Oficjalne filmy JW, Oficjalne nagranie audio JW i Oficjalne obrazy JW dostępny jest tryb globalny umożliwiający wyszukiwanie poza wybraną kategorią.",
+            "Przejrzystsze i bardziej responsywne wyszukiwanie globalne podczas ładowania oficjalnych treści.",
+            "JW Time lepiej rozpoznaje ekrany wybrane dla Ekranu odmierzania czasu i Ekranu publicznego: jeśli Windows zmieni kolejność monitorów po ponownym uruchomieniu lub zmianie podłączenia, aplikacja próbuje umieścić te okna na właściwych monitorach."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.5",
+      "sections": [
+        {
+          "title": "W tej wersji 4.0.5",
+          "items": [
+            "Po zmianie zboru okno Media uwzględnia teraz stan wybranego profilu: jeśli w tym zborze było zamknięte, pozostaje zamknięte również po powrocie ze zboru, w którym było otwarte.",
+            "W oknie podglądu obrazów i plików PDF zmiana strony nie powoduje już wyświetlania pytań o zapis. Przycisk Zapisz wyróżnia się na zmienionych stronach, a przy zamykaniu okna komunikat wskazuje strony PDF z niezapisanymi zmianami.",
+            "Gdy zamykasz okno Media przy aktywnym Ekranie publicznym, JW Time pyta teraz, czy ukryć ekran na czas sesji, wyłączyć go na stałe, pozostawić aktywny, czy anulować. Po wyłączeniu na stałe możesz ponownie go włączyć przy kolejnym otwarciu okna Media lub w Ustawienia > Ekran.",
+            "Przycisk Udostępnianie Zoom rozpoczyna teraz udostępnianie tylko wtedy, gdy nie jest ono już aktywne.",
+            "Nowa opcja Zatrzymaj udostępnianie po zamknięciu multimediów dotyczy wszystkich obsługiwanych multimediów i kończy udostępnianie w Zoomie tylko wtedy, gdy zostało ono uruchomione przez JW Time.",
+            "Usunięto problem z blokowaniem ładowania harmonogramu: po zmianie zboru, tygodnia lub rodzaju zebrania wcześniejsze ładowanie nie może już pozostawić pustej tabeli ze stanem ładowania."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.4",
+      "sections": [
+        {
+          "title": "W tej wersji 4.0.4",
+          "items": [
+            "Gdy punkt przekroczy przewidziany czas, jego timery pokazują teraz przekroczenie ze znakiem + (na przykład +0:20) zamiast znaku minus. Obliczenia wewnętrzne, różnice czasowe i kolory pozostają bez zmian.",
+            "Przycisk przejścia do następnego punktu (▶▶) jest teraz wyróżniany pomarańczową ramką tylko wtedy, gdy kolejne kliknięcie spowoduje automatyczną pauzę.",
+            "Na Ekranie odmierzania czasu timery ze znakiem + lub - używają teraz odniesienia o stałej szerokości, co zapobiega niewielkim przesunięciom tekstu na boki podczas zmiany sekund.",
+            "W Monitorze Web elementy sterujące trybu timera ukrywają się teraz automatycznie i pojawiają ponownie po dotknięciu, ruchu myszy lub użyciu klawiatury. W natywnym trybie pełnoekranowym widoczny pozostaje tylko przycisk Wyjdź.",
+            "Import pojedynczego zboru przywraca teraz także położenie i rozmiar okna timera.",
+            "Okno Media pozostaje zamknięte podczas uruchamiania, jeśli zostało zamknięte w poprzedniej sesji.",
+            "Poprawiono aktualizację okna Media po przełączeniu pomiędzy Server 2 i WOL, unikając niekompletnej zawartości WOL.",
+            "Pytanie o włączenie Ekranu publicznego pojawia się teraz we właściwym momencie, po otwarciu okna Media."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.3",
+      "sections": [
+        {
+          "title": "W tej wersji 4.0.3",
+          "items": [
+            "Poprawiono bezpośrednie przełączanie między materiałami wizualnymi: obrazy i filmy mogą zastępować aktywną treść bez wcześniejszego naciskania przycisku Stop.",
+            "Awaryjne otwieranie plików w programie zewnętrznym używa teraz prawidłowych adresów URL plików lokalnych, zgodnych ze ścieżkami instalacji z Windows Store.",
+            "Monitor Web zachowuje ustawienie wybrane przez użytkownika podczas aktualizacji, migracji i zapisywania profili."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.2",
+      "sections": [
+        {
+          "title": "W tej wersji 4.0.2",
+          "items": [
+            "W oknie S-34/S-34mp z multimediami do wykładów publicznych liczby elementów, szczegóły multimediów, przyciski i komunikaty są teraz poprawnie wyświetlane w języku aplikacji.",
+            "Poprawiono też formy liczby pojedynczej i mnogiej, dzięki czemu podczas importowania list odtwarzania w innych językach nie pojawiają się już teksty mieszające różne języki.",
+            "Import list odtwarzania JW Library .jwlplaylist rozpoznaje teraz pieśń początkową wykładu, jeśli znajduje się ona na liście, i poprawnie importuje także multimedia zapisane bez rozszerzenia, ale z zadeklarowanym typem pliku."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.1",
+      "sections": [
+        {
+          "title": "Wersja 4.0.1 - poprzednie poprawki",
+          "items": [
+            "Poprawiono pobieranie oficjalnych multimediów Strażnicy, gdy tydzień studium wypada na granicy dwóch wydań WT.",
+            "Sprawdzono rzeczywiste przypadki dotyczące przyszłych dat, w tym 1–7 czerwca 2026 i 9 sierpnia 2026, w których właściwe jest sąsiednie, wcześniejsze wydanie.",
+            "Okno Media akceptuje teraz także przeciąganie list odtwarzania JW Library .jwlplaylist i list odtwarzania JW Time .jwtimeplaylist.",
+            "Jeśli w kreatorze pierwszego uruchomienia zmienisz język, myśl przewodnia na rok na Ekranie publicznym zostanie od razu zaktualizowana w wybranym języku.",
+            "Lista odtwarzania S-34/S-34mp z wykładami publicznymi jest teraz instalowana w nowej pamięci podręcznej przy każdym wczytaniu, dzięki czemu stary folder zablokowany przez Windows nie uniemożliwia wczytania zaktualizowanego pliku.",
+            "Listy odtwarzania JWPUB S-428/S-428-26mp z wykładem specjalnym lub materiałami kampanii można importować jak zwykłe listy odtwarzania, także przez przeciąganie i upuszczanie, bez zastępowania pamięci podręcznej S-34/S-34mp.",
+            "Okno wyboru pliku S-34/S-34mp otwiera początkowo folder Pobrane lub Pulpit i zapamiętuje ostatnio używany folder."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.0",
+      "sections": [
+        {
+          "title": "Wersja 4.0.0 - aktualizacja główna",
+          "items": [
+            "Kolejne sekcje zachowują podsumowanie wersji 4.0.0, ponieważ było to ważne wydanie z wieloma nowymi funkcjami ułatwiającymi obsługę."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Główne nowości",
+          "items": [
+            "Nowe okno Media do gromadzenia obrazów, pieśni, filmów i innych treści z tygodnia w jednym miejscu.",
+            "Pobieranie i weryfikacja oficjalnych mediów, z możliwością pracy z treściami już dostępnymi lokalnie.",
+            "Konfigurowalny Ekran odmierzania czasu z ustawieniami wstępnymi, edytowalnymi układami, kolorami, tłem, logo, zegarem i większą kontrolą układu.",
+            "Zarządzanie wieloma zborami, z oddzielnymi ustawieniami i oknami dla każdego profilu oraz szybszym przełączaniem pomiędzy różnymi konfiguracjami.",
+            "Automatyczny wybór najodpowiedniejszego zboru na podstawie kolejnego skonfigurowanego zebrania.",
+            "Bardziej przydatny serwer WWW: dostęp za pomocą kodu QR, zdalne sterowanie programem i timerem, czytelniejszy stan oraz ochrona kodem PIN tam, gdzie jest potrzebna.",
+            "Nowy Ekran publiczny do wyświetlania multimediów i treści na osobnym wyjściu, z bardziej stabilną obsługą."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Multimedia i przygotowanie zebrania",
+          "items": [
+            "Wyszukiwanie i importowanie obrazów, filmów, pieśni i treści powiązanych z publikacjami z większą liczbą wskazówek dla użytkownika.",
+            "Zarządzanie oficjalnymi pieśniami za pomocą lokalnej pamięci podręcznej, automatyczne aktualizacje i kontrola dostępnej zawartości.",
+            "Obsługa list odtwarzania i pakietów multimedialnych ułatwia przygotowanie lub przenoszenie materiałów do wykorzystania.",
+            "Kontrola multimediów z zestawieniem brakujących plików, treści offline, rozmiarów plików lokalnych i szczegółów, które można skopiować.",
+            "Lepszy podgląd multimediów i bardziej bezpośrednia integracja z Ekranem publicznym."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Zbory i kopie zapasowe",
+          "items": [
+            "Każdy zbór może mieć oddzielne ustawienia języka, motywu, skali interfejsu, ekranów, okien, serwerów, nagrywania, multimediów i układów.",
+            "Import, eksport i powielanie profili zborów ułatwiają przygotowanie podobnych konfiguracji.",
+            "Migracja dotychczasowych ustawień do pierwszego profilu z pomocą kreatora, bez rozpoczynania od zera.",
+            "Pełniejsze kopie zapasowe, z większą dbałością o ustawienia, profile i powiązane zasoby."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Ulepszenia",
+          "items": [
+            "Ulepszony i bardziej spójny interfejs z jasnym/ciemnym motywem, przejrzystszymi elementami sterującymi i zreorganizowanymi ustawieniami.",
+            "Więcej wskazówek podczas pierwszej konfiguracji, ułatwiających wybór języka, ekranów, serwerów, kopii zapasowych i podstawowych ustawień.",
+            "Bardziej niezawodne zarządzanie oknami podczas przełączania monitorów, odłączania wyświetlacza lub ponownego otwierania aplikacji.",
+            "Bardziej elastyczne nagrywanie z możliwością pauzy/wznowienia, zarządzaniem urządzeniami audio i wyraźniejszymi opcjami.",
+            "Bardziej niezawodne programy tygodniowe dzięki kontrolom połączenia, alternatywnym sposobom pobierania i lepszej obsłudze błędów sieciowych.",
+            "Lepsza obsługa Zooma i skrótów udostępniania, ograniczająca liczbę ręcznych czynności podczas zebrania."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Poprawki i stabilność",
+          "items": [
+            "Mniej problemów związanych z oknami poza ekranem, źle zapisaną geometrią i zmianami monitora.",
+            "Ulepszono zamykanie aplikacji i powiązanych procesów, w tym serwera, Ekranu publicznego, multimediów i nagrywania.",
+            "Usprawniono obsługę plików lokalnych, ścieżek instalacji ze Store i plików tymczasowych w Windows.",
+            "Poprawiono obsługę różnych błędów pobierania, pamięci podręcznej multimediów i weryfikacji treści.",
+            "Dodano kontrole zapobiegające blokowaniu lub niespójnym stanom podczas ładowania, zmiany zboru i zmiany programu."
+          ],
+          "groups": []
+        }
+      ]
+    }
+  ]
+}

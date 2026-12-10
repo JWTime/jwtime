@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "language": "nl",
+  "releases": [
+    {
+      "version": "4.5.4",
+      "sections": [
+        {
+          "title": "In deze versie 4.5.4",
+          "items": [
+            "Soms meldde de app dat er nog opnamen op overdracht wachtten terwijl de tijdelijke map leeg was. Dit is verholpen."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.3",
+      "sections": [
+        {
+          "title": "In deze versie 4.5.3",
+          "items": [
+            "MP3-opnamen gebruiken standaard Stereo. Kies Mono om het linker- en rechterkanaal samen te voegen tot één kanaal en ruimte te besparen.",
+            "Met ‘Volume van de opname gelijkmatiger maken’ wordt het volumeverschil tussen zachtere en luidere passages kleiner. Deze optie staat standaard uit.",
+            "Als je JW Time sluit tijdens het omzetten naar MP3, toont een venster de voortgang. Je kunt JW Time afsluiten en het WAV-bestand behouden.",
+            "Bedankt, Alessandro, voor je suggesties voor de nieuwe audio-opties en voor een betere compressie van de opnamen.",
+            "**Geschiedenis van overzichten.** JW Time slaat de tijden van elk programmaonderdeel automatisch op wanneer je op Stop drukt of de app tijdens de vergadering sluit. Via het overzichtspictogram kun je de tijden van de afgelopen 30 dagen voor de geselecteerde gemeente op deze pc bekijken en als pdf opslaan.",
+            "In het mediavenster vind je ook de afbeeldingen uit artikelen waarnaar in het vergadermateriaal wordt verwezen.",
+            "In ‘Officiële JW-afbeeldingen’ kun je boeken en hoofdstukken op titel zoeken en afbeeldingen op bijschrift filteren."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.2",
+      "sections": [
+        {
+          "title": "In deze versie 4.5.2",
+          "items": [
+            "Als automatisch pauzeren is ingeschakeld, blijft de knop ▶▶ nu even breed terwijl de timer loopt.",
+            "Ontbreekt er een bestand in de afspeellijst voor het bezoek van de kringopziener? Gebruik dan ‘Bestand kiezen’ tijdens de voorbereiding of in het mediavenster. De titel behoudt zijn plek in de gekozen vergadering.",
+            "Bij het voorbereiden van het bezoek kun je media kiezen uit een handmatig programma (.jwtimeplan) of uit een artikel in een publicatie (.jwpub)."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.1",
+      "sections": [
+        {
+          "title": "In deze versie 4.5.1",
+          "items": [
+            "De korte zwarte flits bij het geleidelijk tonen van webpagina’s op het Openbaar scherm is verholpen.",
+            "Een probleem verholpen waardoor sommige vensters openbleven bij het afsluiten van de app.",
+            "Na het Bijbellezen is er weer één minuut voor ‘Complimenten en raad’."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.0",
+      "sections": [
+        {
+          "title": "In deze versie 4.5.0",
+          "items": [
+            "**Verbeterde en aanpasbare timerinterface:** De programmaweergave is verbeterd, met nieuwe aanpassingsmogelijkheden en de keuze tussen optellen en aftellen.",
+            "**Nieuwe functies in de Webmonitor:** De bediening via telefoon en tablet is verbeterd. Ook is de mogelijkheid toegevoegd om media rechtstreeks vanuit de browser te bedienen. Met de nieuwe Presentatormodus kan de spreker de inhoud bedienen die door de bediener is toegewezen.",
+            "**Integratie met OBS:** Je kunt OBS-scènes automatisch of handmatig beheren en afstemmen op de media die worden getoond.",
+            "**Meer dan 400 talen voor JW-inhoud:** Je kunt kiezen uit meer dan 400 talen voor programma’s, media, liederen en de jaartekst, met zoeken, recente talen en favorieten.",
+            "**Ingebouwde browser en JW Stream:** De ingebouwde browser is vernieuwd voor betere compatibiliteit met video’s op websites en JW Stream. Ook de weergave op het Openbaar scherm is verbeterd.",
+            "**Verbeterd opslaan van audio-opnamen:** Problemen met opslaan in online gesynchroniseerde mappen, zoals Google Drive, zijn verholpen. Opnamen worden op de pc voorbereid en na voltooiing naar de gekozen map overgebracht. Als dat niet lukt, blijven ze bewaard en wordt de overdracht automatisch opnieuw geprobeerd.",
+            "**Vergaderingsverslag:** Na afloop van de vergadering kun je de tijden bekijken, een PDF-overzicht openen of de tijden kopiëren. Vanuit de Webmonitor kun je ook het programmaoverzicht kopiëren of afdrukken.",
+            "**Verbeterde media en overgangen:** Vloeiendere overgangen tussen inhoud en oplossingen voor problemen met mediabeheer, importeren, afspelen en downloaden.",
+            "**Verbeteringen en foutoplossingen:** De algemene betrouwbaarheid van de app is verbeterd en verschillende problemen met de interface, opslaan en het hervatten van de vergadering zijn opgelost. Ook de vertalingen van de app zijn verbeterd."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.2",
+      "sections": [
+        {
+          "title": "In deze versie 4.2.2",
+          "items": [
+            "**Mediastabiliteit:** een zeldzaam probleem is opgelost waardoor JW Time aan het einde van een video onverwacht kon worden afgesloten tijdens het terugkeren naar het Openbaar scherm. Ook het sluiten en wisselen tussen video's, afbeeldingen, pdf's, websites en audio is nu veiliger.",
+            "**Diagnostiek:** recente technische logboeken worden zeven dagen bewaard, zodat eventuele problemen gemakkelijker kunnen worden onderzocht zonder dat bestanden zich na verloop van tijd opstapelen."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.1",
+      "sections": [
+        {
+          "title": "In deze versie 4.2.1",
+          "items": [
+            "**Contatempo-scherm:** de editor komt nu overeen met het werkelijke gedrag van het voorbeeld van het Openbaar scherm, houdt dit altijd op de voorgrond en markeert onderdelen die worden bedekt met een oranje rand.",
+            "**Afspeellijsten voor openbare lezingen:** in de S-34/S-34mp-kiezer worden media nu voor elke lezing vanaf 1 genummerd. Hierdoor is de lijst overzichtelijker, zonder de oorspronkelijke verwijzingen te wijzigen."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.0",
+      "sections": [
+        {
+          "title": "In deze versie 4.2.0",
+          "items": [],
+          "groups": [
+            {
+              "label": "Nieuw:",
+              "items": [
+                "Voorbeeld van afbeeldingen, video's, pdf's en websites op het Contatempo-scherm.",
+                "Mogelijkheid om berichten op het Openbaar scherm te tonen.",
+                "Beveiliging van Instellingen met een wachtwoord, herstelcode en noodback-up."
+              ]
+            },
+            {
+              "label": "Verbeteringen:",
+              "items": [
+                "Nauwkeuriger herstel van de vergadering na een herstart.",
+                "Responsiever en betrouwbaarder beheer van media en Zoom-deling.",
+                "**Videoweergave:** er is een probleem opgelost waardoor sommige video's tijdens het starten konden worden onderbroken en opnieuw gestart.",
+                "Betere prestaties, soepelere bediening en sterkere beveiliging: talrijke interne verbeteringen maken JW Time responsiever en stabieler, verminderen vertragingen en versterken de bescherming van gegevens, back-ups en herstelbewerkingen."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "4.1.3",
+      "sections": [
+        {
+          "title": "In deze versie 4.1.3",
+          "items": [
+            "**Vergadering herstellen:** als de computer of JW Time tijdens een vergadering opnieuw wordt gestart, kun je verdergaan waar je was gebleven, ook bij speciale gebeurtenissen.",
+            "**Handmatige gebeurtenissen:** je kunt kiezen of een gebeurtenis de vergadering vervangt of aan de programma's van de week wordt toegevoegd en beschikbaar blijft via de knop **Gebeurtenis**.",
+            "**Zoom-deling:** het delen van media is nu eenvoudiger en betrouwbaarder. De lichtblauwe rand en het monitornummer verdwijnen sneller.",
+            "**Tijden en handmatige programma's:** tijden invoeren en een schema opslaan is nu eenvoudiger. Gewijzigde titels worden onthouden en de keuze om media op te nemen is duidelijker."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.2",
+      "sections": [
+        {
+          "title": "In deze versie 4.1.2",
+          "items": [
+            "**Afbeeldingen voor de gemeentebijbelstudie:** het ophalen van afbeeldingen is gecorrigeerd. Afbeeldingen in een voor het scherm geschikt formaat worden nu ook weergegeven.",
+            "**Speciale evenementen:** je kunt Kringvergaderingen en Congressen met meerdere sessies voorbereiden, bijvoorbeeld in de ochtend en de middag. Elke sessie kan een eigen datum, tijd, programma en media hebben.",
+            "**Aanwijzerbeveiliging:** de functie Aanwijzerbeveiliging is toegevoegd. Deze voorkomt dat de muisaanwijzer op het Openbaar scherm of het Contatempo-scherm komt wanneer die schermvullend worden weergegeven. Je kunt de functie inschakelen via Instellingen > Scherm en tijdelijk onderbreken met Ctrl+Alt+Shift+M.",
+            "**Instellingen:** het venster Instellingen is nu sneller en reageert beter."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.1",
+      "sections": [
+        {
+          "title": "In deze versie 4.1.1",
+          "items": [
+            "**Zoom-deling:** wanneer JW Time het delen start, blijven de lichtblauwe selectierand en het monitornummer niet zichtbaar op het Openbaar scherm of het Contatempo-scherm. Schakel in Zoom de optie “Groene rand weergeven rond mijn gedeelde inhoud” uit om ook de groene rand rond de gedeelde inhoud te verbergen; met ingeschakelde video-optimalisatie kan Zoom die toch weergeven.",
+            "**Media:** voorvertoningen en de bediening voor het positioneren van afbeeldingen en PDF-bestanden zijn gecorrigeerd, en het muziekpaneel, downloads en de synchronisatie van websites zijn verbeterd; liederen die niet beschikbaar zijn, worden nu onderscheiden van verbindingsfouten.",
+            "**Gemeenten:** de positie, grootte en schaal van vensters worden per gemeente betrouwbaarder opgeslagen en hersteld, ook bij gebruik van verschillende monitoren en DPI-waarden.",
+            "**Engelse vertaling:** de terminologie voor vergaderingen, tips, programmastatus en bezoeken van de kringopziener is uniform gemaakt.",
+            "**Afspelen:** direct schakelen tussen audio, video, afbeeldingen, PDF-bestanden en websites is stabieler; gebeurtenissen van het vorige medium die te laat binnenkomen, verstoren het huidige medium niet meer.",
+            "**Bezoek van de kringopziener:** wanneer het bezoek vanuit een geplande gebeurtenis wordt geactiveerd, blijft de knop als actief weergegeven, maar kan het bezoek alleen via de speciale gebeurtenis worden gewijzigd. Zo worden onbedoelde wijzigingen voorkomen.",
+            "**Toegangsbeveiliging:** PIN-codes die op de pc zijn opgeslagen, worden nu door het Windows-account beveiligd. Wanneer een back-up op een andere pc of onder een ander account wordt hersteld, schakelt JW Time alleen de toegangsfuncties uit waarvoor de PIN-code niet kan worden hersteld en begeleidt het je bij het opnieuw instellen van de betreffende PIN-codes."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.0",
+      "sections": [
+        {
+          "title": "In deze versie 4.1.0",
+          "items": [
+            "De **Nederlandse** vertaling is toegevoegd.",
+            "De **Hongaarse** vertaling is toegevoegd.",
+            "De **Poolse** vertaling is toegevoegd.",
+            "De vertaling in **Filipino/Tagalog** is toegevoegd.",
+            "De **Japanse** vertaling is toegevoegd, met verbeterde tekstweergave op het Openbaar scherm.",
+            "Zoom Auto gebruikt de sneltoets voor delen nu alleen wanneer een lopende Zoom-vergadering wordt gedetecteerd, zodat onnodig wachten wordt vermeden als Zoom alleen geopend is.",
+            "Het beheer van handmatige programma’s en automatische downloads van officiële media is verbeterd: downloads blijven gekoppeld aan de huidige week en de voortgang voor latere weken wordt duidelijker weergegeven.",
+            "De weergave van afbeeldingen en PDF’s is verbeterd: zoomen en verschuiven verlopen nu soepeler en natuurlijker.",
+            "Het mediavenster gebruikt eerder gedownloade officiële media beter: details, miniaturen en lokale bestanden blijven beschikbaar, ook zonder verbinding.",
+            "Er is een knop toegevoegd om alle gedownloade media te verwijderen.",
+            "De reactiesnelheid van het mediavenster en de timer is verbeterd wanneer een video op het Openbaar scherm wordt afgespeeld.",
+            "Het online ophalen van programma's, afbeeldingen en officiële media uit officiële bronnen is betrouwbaarder, vooral wanneer gegevens niet direct beschikbaar zijn.",
+            "Mediavenster: status en voortgang van automatische downloads van officiële media voor de geopende week zijn gecorrigeerd.",
+            "In de Webmonitor is de mogelijkheid toegevoegd om liednummers en namen van onderdelen te wijzigen, zowel in Editor-modus als in Controller-modus.",
+            "Bij Algemene instellingen is de optie Start met Windows toegevoegd, zodat JW Time automatisch kan openen wanneer je je bij Windows aanmeldt.",
+            "Verbeteringen en correcties in de interface, waaronder stabielere tekstweergave in het mediavenster.",
+            "De stabiliteit bij het starten van video's met automatische Zoom-deling is verbeterd."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.7",
+      "sections": [
+        {
+          "title": "In deze versie 4.0.7",
+          "items": [
+            "De banner met nieuwigheden in het hoofdvenster verschijnt nu alleen wanneer de online mededeling over een nieuwere versie gaat, terwijl de nieuwigheden beschikbaar blijven via de instellingen en via handmatig openen.",
+            "Je kunt de nieuwe kolom Einde tonen in de programmatabel: die geeft de verwachte eindtijd van elk onderdeel aan op basis van de werkelijke tijd en wordt bijgewerkt terwijl de vergadering loopt.",
+            "Profielen en back-ups zijn verbeterd: instellingen, vensters en opnameapparaten worden betrouwbaarder onthouden en hersteld wanneer je van gemeente wisselt, de app opnieuw start of een back-up importeert.",
+            "De audio-opname herkent gekozen apparaten beter: als Windows de index van de microfoon of pc-audio wijzigt, probeert JW Time ze opnieuw op naam te vinden en bereidt het de apparatenlijst op de achtergrond voor.",
+            "Bij het importeren van een back-up of het wisselen naar een andere pc of scherm behoudt het timervenster positie, grootte en schaal betrouwbaarder.",
+            "Het beheer van mediagroepen is verbeterd: media kunnen met voorspelbaarder gedrag in groepen, uit groepen en binnen groepen worden verplaatst.",
+            "De visuele indicatoren tijdens het slepen van media zijn verbeterd: de invoegpositie is duidelijker dankzij een zachtere markering boven of onder het doelitem.",
+            "Verbeterde stabiliteit bij het afspelen van audio en video op sommige Windows-pc's.",
+            "Er is een probleem opgelost waarbij het Openbaar scherm bij het wisselen van gemeente opnieuw kon activeren, sluiten of op een inconsistente manier om bevestiging kon vragen."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.6",
+      "sections": [
+        {
+          "title": "In deze versie 4.0.6",
+          "items": [
+            "Bij Media-instellingen is de nieuwe schakelaar Externe URL's toestaan beschikbaar: na bevestiging accepteert het mediavenster externe HTTPS-URL's buiten jw.org en wol.jw.org en toont ze als webpagina's in de geïntegreerde browser.",
+            "De verbindingstest bevat nu extra controles voor QtWebEngine, de lokale server, de status van externe URL's en schrijfrechten voor de mappen die worden gebruikt voor gebruikersmedia, officiële-mediacache, offline liederen en liedvideo's.",
+            "Bij automatisch delen via Zoom blijven video's wachten als het keuzescherm langer open blijft en starten ze automatisch wanneer het delen wordt bevestigd; bij het wisselen van video gaat de wachtstatus over naar de nieuwe media.",
+            "In het mediavenster kun je een item handmatig markeren als gebruikt of niet gebruikt via het contextmenu.",
+            "Gebruikte media zijn ook binnen mediagroepen beter herkenbaar, met een gedimde miniatuur en een kleine visuele markering.",
+            "Wanneer je items binnen een mediagroep opnieuw ordent, verschijnt nu een invoegindicator op de plek waar het item naartoe wordt verplaatst.",
+            "De vensters Officiële JW-video's, Officiële JW-audio en Officiële JW-afbeeldingen bevatten nu de Globale modus om ook buiten de geselecteerde categorie te zoeken.",
+            "Globaal zoeken is duidelijker en reageert beter terwijl officiële inhoud wordt geladen.",
+            "JW Time herkent de gekozen schermen voor het Contatempo-scherm en het Openbaar scherm beter: als Windows de volgorde van de monitoren wijzigt na een herstart of een andere aansluiting, probeert de app ze terug te plaatsen op het juiste scherm."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.5",
+      "sections": [
+        {
+          "title": "In deze versie 4.0.5",
+          "items": [
+            "Wanneer je van gemeente wisselt, respecteert het mediavenster nu de status van het inkomende profiel: als het in die gemeente gesloten was, blijft het gesloten, ook wanneer je terugkeert vanuit een gemeente waar het open was.",
+            "In het voorbeeldvenster voor afbeeldingen en PDF's toont het wisselen van PDF-pagina's geen opslagmeldingen meer: de knop Opslaan licht op bij gewijzigde pagina's en bij het sluiten vermeldt het bericht welke PDF-pagina's nog niet-opgeslagen wijzigingen hebben.",
+            "Wanneer je het mediavenster sluit terwijl het Openbaar scherm actief is, vraagt JW Time nu of je het voor de sessie wilt verbergen, altijd wilt uitschakelen, actief wilt laten of wilt annuleren; als je het altijd uitschakelt, kun je het opnieuw activeren bij de volgende opening van het mediavenster of via Instellingen > Scherm.",
+            "De knop Zoom delen start het delen nu alleen als het nog niet actief is.",
+            "De nieuwe optie Stoppen bij sluiten van media geldt voor alle ondersteunde media en stopt Zoom-delen alleen als het door JW Time is gestart.",
+            "Een blokkade bij het laden van het schema is opgelost: wanneer je gemeente, week of vergadertype wijzigt, kan een eerdere laadactie de tabel niet meer leeg in de laadstatus achterlaten."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.4",
+      "sections": [
+        {
+          "title": "In deze versie 4.0.4",
+          "items": [
+            "Wanneer een onderdeel langer duurt dan gepland, tonen de timers van het onderdeel nu de overschrijding met + (bijvoorbeeld +0:20) in plaats van een minteken, terwijl interne berekeningen, delta en kleuren ongewijzigd blijven.",
+            "De knop Volgende toont alleen een oranje rand wanneer de volgende klik naar de automatische pauze gaat.",
+            "In het Contatempo-scherm gebruiken timers met een + of - nu een stabiele breedtereferentie, waardoor kleine zijdelingse tekstverschuivingen worden voorkomen terwijl de seconden veranderen.",
+            "In de Webmonitor verbergen de bedieningselementen van Timermodus zich nu automatisch en verschijnen ze opnieuw bij tikken, muisbeweging of toetsenbordactiviteit; in native volledig scherm blijft alleen de knop Afsluiten zichtbaar.",
+            "Bij het importeren van één gemeente worden ook de positie en grootte van het timervenster hersteld.",
+            "Het mediavenster blijft bij het opstarten gesloten als het in de vorige sessie gesloten was.",
+            "De update van het mediavenster na het wisselen tussen Server 2 en WOL is verbeterd, waardoor onvolledige WOL-inhoud wordt vermeden.",
+            "Het verzoek om het Openbaar scherm te activeren verschijnt nu na het openen van het mediavenster, op het juiste moment."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.3",
+      "sections": [
+        {
+          "title": "In deze versie 4.0.3",
+          "items": [
+            "Het direct wisselen tussen visuele media is opgelost: afbeeldingen en video's kunnen de actieve inhoud vervangen zonder eerst op Stop te drukken.",
+            "De externe fallback gebruikt nu correcte lokale bestands-URL's die compatibel zijn met de paden van de Windows Store-installatie.",
+            "De Webmonitor behoudt de door de gebruiker gekozen instelling tijdens updates, migraties en het opslaan van profielen."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.2",
+      "sections": [
+        {
+          "title": "In deze versie 4.0.2",
+          "items": [
+            "In het S-34/S-34mp-dialoogvenster voor media bij openbare lezingen volgen aantallen, mediadetails, knoppen en berichten nu correct de taal van de app.",
+            "Ook enkelvouds- en meervoudsvormen zijn gecorrigeerd, zodat bij het importeren van playlists in andere talen geen gemengde teksten meer verschijnen.",
+            "Het importeren van JW Library .jwlplaylist-playlists herkent nu het beginlied van de lezing wanneer het in de playlist aanwezig is, en importeert ook correct media die zonder extensie zijn opgeslagen maar wel een opgegeven bestandstype hebben."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.1",
+      "sections": [
+        {
+          "title": "Versie 4.0.1 - eerdere correcties",
+          "items": [
+            "Het ophalen van officiële media voor de Wachttoren is gecorrigeerd wanneer de studieweek op de grens tussen twee WT-uitgaven valt.",
+            "Toekomstige echte gevallen zijn gecontroleerd, waaronder 1-7 juni 2026 en 9 augustus 2026, waarbij de juiste uitgave de aangrenzende vorige uitgave is.",
+            "Het mediavenster accepteert nu ook het slepen van JW Library .jwlplaylist-playlists en JW Time .jwtimeplaylist-playlists.",
+            "In de eerste wizard wordt de jaartekst van het Openbaar scherm direct bijgewerkt in de effectieve taal wanneer je van taal wisselt.",
+            "De S-34/S-34mp-playlist voor openbare lezingen wordt nu bij elke laadactie in een nieuwe cache geïnstalleerd, zodat een oude door Windows vergrendelde map het laden van het bijgewerkte bestand niet verhindert.",
+            "De JWPUB S-428/S-428-26mp-playlists van de speciale lezing of campagne kunnen als normale playlists worden geïmporteerd, ook met slepen en neerzetten, zonder de S-34/S-34mp-cache te vervangen.",
+            "De kiezer voor het laden van S-34/S-34mp start bij Downloads of Bureaublad en onthoudt de laatst gebruikte map."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.0",
+      "sections": [
+        {
+          "title": "Versie 4.0.0 - belangrijke update",
+          "items": [
+            "De volgende secties behouden de samenvatting van versie 4.0.0, omdat dit een belangrijke release was met veel praktische nieuwe functies."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Belangrijkste nieuwe functies",
+          "items": [
+            "Nieuw mediavenster om afbeeldingen, liederen, video's en andere inhoud van de week op één plek te verzamelen.",
+            "Download en controle van officiële media, met de mogelijkheid om ook te werken met inhoud die al lokaal beschikbaar is.",
+            "Aanpasbaar Contatempo-scherm met presets, bewerkbare lay-outs, kleuren, achtergronden, logo, klok en meer controle over de indeling.",
+            "Beheer van meerdere gemeenten, met gescheiden instellingen en vensters voor elk profiel en sneller schakelen tussen verschillende configuraties.",
+            "Automatische selectie van de meest geschikte gemeente op basis van de volgende geconfigureerde vergadering.",
+            "Nuttigere webserver: toegang via QR, afstandsbediening van programma en timer, duidelijkere status en PIN-beveiliging waar nodig.",
+            "Nieuw Openbaar scherm om media en inhoud op een afzonderlijke uitgang te tonen met stabieler beheer."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Media en voorbereiding van de vergadering",
+          "items": [
+            "Meer begeleide zoek- en importfuncties voor afbeeldingen, video's, liederen en inhoud die aan publicaties is gekoppeld.",
+            "Beheer van officiële liederen met lokale cache, automatische updates en controle van beschikbare inhoud.",
+            "Ondersteuning voor playlists en mediapakketten, zodat materiaal eenvoudiger kan worden voorbereid of verplaatst.",
+            "Mediacontrole met overzicht van ontbrekende bestanden, offline inhoud, lokale grootte en kopieerbare details.",
+            "Betere mediavoorbeeldweergave en directere integratie met het Openbaar scherm."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Gemeenten en back-ups",
+          "items": [
+            "Elke gemeente kan taal, thema, UI-schaal, schermen, vensters, server, opname, media en lay-out afzonderlijk bewaren.",
+            "Importeren, exporteren en dupliceren van gemeenteprofielen om vergelijkbare configuraties eenvoudiger voor te bereiden.",
+            "Begeleide migratie van bestaande instellingen naar het eerste profiel, zonder opnieuw te hoeven beginnen.",
+            "Completere back-ups, met meer aandacht voor instellingen, profielen en gekoppelde bronnen."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Verbeteringen",
+          "items": [
+            "Vernieuwde en consistentere interface, met licht/donker thema, beter geordende bedieningselementen en opnieuw ingedeelde instellingen.",
+            "Meer begeleide eerste configuratie om taal, schermen, server, back-up en essentiële instellingen te kiezen.",
+            "Robuuster vensterbeheer wanneer je van monitor wisselt, een scherm loskoppelt of de app opnieuw opent.",
+            "Flexibelere opname, met pauzeren/hervatten, beheer van audioapparaten en duidelijkere opties.",
+            "Veerkrachtigere weekprogramma's dankzij verbindingscontroles, alternatieve downloads en betere afhandeling van netwerkfouten.",
+            "Betere ondersteuning voor Zoom en sneltoetsen voor delen, om handmatige stappen tijdens de vergadering te verminderen."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Correcties en stabiliteit",
+          "items": [
+            "Minder problemen met vensters buiten beeld, verkeerd opgeslagen geometrieën en monitorwissels.",
+            "Verbeterde afsluiting van de app en gekoppelde processen, waaronder server, Openbaar scherm, media en opname.",
+            "Versterkt beheer van lokale bestanden, Store-paden en tijdelijke opslag op Windows.",
+            "Verschillende foutgevallen bij downloads, mediacache en inhoudscontrole zijn verbeterd.",
+            "Meer controles om vastlopers of inconsistente toestanden te voorkomen tijdens laden, gemeentewissel en programmawissel."
+          ],
+          "groups": []
+        }
+      ]
+    }
+  ]
+}

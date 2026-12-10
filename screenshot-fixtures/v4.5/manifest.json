@@ -4425,6 +4425,25 @@
   ],
   "manual_capture_recipes": [
     {
+      "id": "settings_cloudflare_versions_455",
+      "widget": "documentation_feature",
+      "feature": "cloudflare_versions",
+      "output": "impostazioni-connessioni-versioni-cloudflare-v4-5-5.png",
+      "cloudflared_current_version": "2026.11.0",
+      "cloudflared_restore_version": "2026.10.0",
+      "window_size": [1040, 825],
+      "capture_device_pixel_ratio": 1.5
+    },
+    {
+      "id": "settings_cloudflare_restore_455",
+      "widget": "documentation_feature",
+      "feature": "cloudflare_restore",
+      "output": "impostazioni-connessioni-ripristino-cloudflare-v4-5-5.png",
+      "cloudflared_current_version": "2026.11.0",
+      "cloudflared_restore_version": "2026.10.0",
+      "capture_device_pixel_ratio": 1.5
+    },
+    {
       "id": "event_visit", "widget": "documentation_feature", "feature": "special_event",
       "output": "evento-visita-v4-5.png", "logical_width": 830, "capture_device_pixel_ratio": 1.5,
       "event": {

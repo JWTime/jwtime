@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "language": "tl",
+  "releases": [
+    {
+      "version": "4.5.4",
+      "sections": [
+        {
+          "title": "Sa bersiyong 4.5.4",
+          "items": [
+            "Inayos ang problemang puwedeng magpalabas ng abisong may nakabinbing recording kahit walang laman ang pansamantalang folder."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.3",
+      "sections": [
+        {
+          "title": "Sa bersiyong 4.5.3",
+          "items": [
+            "Stereo ang default sa mga MP3 recording. Piliin ang Mono para pagsamahin ang kaliwa at kanang channel sa iisang channel at makatipid sa espasyo.",
+            "Binabawasan ng “Pantayin ang lakas ng tunog ng recording” ang pagkakaiba ng volume sa mahihina at malalakas na bahagi ng recording. Naka-off ito bilang default.",
+            "Kung isasara mo ang JW Time habang kino-convert ang recording sa MP3, makikita sa isang window ang progreso. Puwede kang lumabas at panatilihin ang WAV file.",
+            "Salamat kay Alessandro sa mga mungkahi niya tungkol sa mga bagong opsyon sa audio at sa mas mahusay na pag-compress ng mga recording.",
+            "**Kasaysayan ng mga buod.** Awtomatikong sine-save ng JW Time ang oras ng bawat bahagi kapag pinindot mo ang Stop o isinara ang app habang nagpupulong. Gamit ang icon ng buod, makikita mo ang mga oras sa nakaraang 30 araw para sa napiling kongregasyon sa computer na ito at mase-save mo ang mga ito bilang PDF.",
+            "Sa Window ng Media, makikita mo rin ang mga larawan sa mga artikulong binabanggit sa materyal para sa pulong.",
+            "Sa “Mga opisyal na larawan ng JW”, puwede kang maghanap ng mga aklat at kabanata ayon sa pamagat at mag-filter ng mga larawan ayon sa caption."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.2",
+      "sections": [
+        {
+          "title": "Sa bersiyong 4.5.2",
+          "items": [
+            "Kapag naka-on ang awtomatikong pause, hindi na nagbabago ang lapad ng button na ▶▶ habang tumatakbo ang timer.",
+            "Kung may kulang na file sa playlist para sa pagdalaw ng tagapangasiwa ng sirkito, gamitin ang “Pumili ng file” habang inihahanda ang pagdalaw o sa Window ng Media. Mananatili ang pamagat sa puwesto nito sa napiling pulong.",
+            "Kapag naghahanda para sa pagdalaw, puwede kang pumili ng media mula sa isang manwal na programa (.jwtimeplan) o sa isang artikulo sa publikasyon (.jwpub)."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.1",
+      "sections": [
+        {
+          "title": "Sa bersiyong 4.5.1",
+          "items": [
+            "Inalis ang panandaliang pag-itim habang unti-unting lumilitaw ang mga web page sa Pampublikong Screen.",
+            "Naayos ang problema kung saan naiiwang bukas ang ilang window kapag isinasara ang app.",
+            "Ibinalik ang isang minutong “Komendasyon at pagpapayo” pagkatapos ng Pagbabasa ng Bibliya."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.0",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.5.0",
+          "items": [
+            "**Pinahusay at nako-customize na interface ng timer:** Pinahusay ang pagpapakita ng programa, may mga bagong opsyon sa pag-customize at pagpili sa pagbilang pataas o pababa.",
+            "**Mga bagong feature ng Web Monitor:** Pinahusay ang pagkontrol mula sa telepono at tablet, at idinagdag ang kakayahang pamahalaan ang media nang direkta sa browser. Sa bagong mode na Tagapagpresenta, makokontrol din ng tagapagsalita ang mga content na itinalaga ng operator.",
+            "**Integrasyon sa OBS:** Maaari mong pamahalaan ang mga scene ng OBS nang awtomatiko o manu-mano, na nakaayon sa ipinapakitang media.",
+            "**Mahigit 400 wika para sa mga content ng JW:** Makakapili ka sa mahigit 400 wika para sa mga programa, media, awit at taunang teksto, gamit ang paghahanap, mga kamakailang wika at mga paborito.",
+            "**Built-in na browser at JW Stream:** Binago ang built-in na browser para mas maging compatible sa mga video ng website at JW Stream. Pinahusay din ang pagpapakita sa Pampublikong Screen.",
+            "**Pinahusay na pag-save ng mga audio recording:** Naayos ang mga problema sa pag-save sa mga folder na naka-sync online, gaya ng Google Drive. Inihahanda ang mga recording sa PC at inililipat sa napiling folder kapag kumpleto na. Kung hindi mailipat, pinananatili ang mga file at awtomatikong inuulit ang pagsubok.",
+            "**Ulat ng pulong:** Pagkatapos ng pulong, maaari mong tingnan ang mga oras, magbukas ng buod na PDF o kopyahin ang mga oras. Mula sa Web Monitor, maaari mo ring kopyahin o i-print ang buod ng programa.",
+            "**Pinahusay na media at mga transition:** Mas maayos na paglipat sa pagitan ng mga content at mga pag-aayos sa pamamahala, pag-import, pag-play at pag-download ng media.",
+            "**Mga pagpapahusay at pag-aayos ng bug:** Pinahusay ang pangkalahatang pagiging maaasahan ng app at inayos ang iba’t ibang problema sa interface, pag-save at pagbabalik ng pulong. Pinahusay din ang mga salin sa app."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.2",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.2.2",
+          "items": [
+            "**Katatagan ng media:** inayos ang isang bihirang problema na maaaring magsara nang biglaan sa JW Time sa pagtatapos ng isang video habang bumabalik sa Pampublikong Screen. Mas ligtas na rin ang pagsasara at paglipat sa pagitan ng mga video, larawan, PDF, website, at audio.",
+            "**Diagnostics:** pinananatili nang pitong araw ang mga kamakailang technical log, kaya mas madaling suriin ang anumang problema nang hindi naiipon ang mga file sa paglipas ng panahon."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.1",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.2.1",
+          "items": [
+            "**Screen ng Contatempo:** ipinapakita na ngayon ng editor ang aktuwal na kilos ng preview ng Pampublikong Screen, pinananatili itong palaging nasa ibabaw, at nilalagyan ng orange na border ang mga elementong matatakpan.",
+            "**Mga playlist ng pahayag pangmadla:** sa selector ng S-34/S-34mp, binibilang na ngayon ang mga media mula 1 sa bawat pahayag, kaya mas madaling basahin ang listahan nang hindi binabago ang mga orihinal na reference."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.0",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.2.0",
+          "items": [],
+          "groups": [
+            {
+              "label": "Mga bago:",
+              "items": [
+                "Preview ng mga larawan, video, PDF, at website sa Screen ng Contatempo.",
+                "Puwedeng magpakita ng mga mensahe sa Pampublikong Screen.",
+                "Proteksiyon ng Mga Setting gamit ang password, recovery code, at emergency backup."
+              ]
+            },
+            {
+              "label": "Mga pagpapahusay:",
+              "items": [
+                "Mas tumpak na pag-restore ng pulong pagkatapos ng restart.",
+                "Mas responsive at maaasahang pamamahala ng media at pag-share sa Zoom.",
+                "**Pag-play ng video:** inayos ang isyu kung saan maaaring huminto at mag-restart ang ilang video habang nagsisimula.",
+                "Mas mahusay na performance, mas maayos na pagtakbo, at mas matibay na seguridad: maraming panloob na pagpapahusay ang ginagawang mas responsive at stable ang JW Time, binabawasan ang pagbagal, at pinatitibay ang proteksiyon ng data, mga backup, at mga operasyon sa pag-recover."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "4.1.3",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.1.3",
+          "items": [
+            "**Pag-restore ng pulong:** kung mag-restart ang computer o JW Time habang may pulong, maaari kang magpatuloy kung saan ka huminto, pati sa mga espesyal na event.",
+            "**Mga manual na event:** maaari mong piliin kung papalitan ng event ang pulong o idaragdag ito sa mga programa ng linggo at mananatiling available sa button na **Kaganapan**.",
+            "**Pag-share sa Zoom:** mas simple at maaasahan na ngayon ang pag-share ng media. Mas mabilis nawawala ang mapusyaw na asul na border at numero ng monitor.",
+            "**Mga oras at manual na programa:** mas madali na ngayong maglagay ng oras at mag-save ng iskedyul. Naaalala ang mga binagong pamagat at mas malinaw ang pagpiling isama ang media."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.2",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.1.2",
+          "items": [
+            "**Mga larawan para sa Pag-aaral ng Kongregasyon sa Bibliya:** inayos ang pagkuha ng mga larawan. Lumalabas na rin ngayon ang mga larawang nasa format na angkop sa screen.",
+            "**Mga espesyal na event:** puwede kang maghanda ng mga Asamblea at Kombensiyon na may maraming sesyon, gaya ng umaga at hapon. Ang bawat sesyon ay maaaring magkaroon ng sarili nitong petsa, oras, programa, at media.",
+            "**Proteksiyon ng pointer:** idinagdag ang feature na Proteksiyon ng pointer, na pumipigil sa pointer na pumasok sa Pampublikong Screen at Screen ng Contatempo kapag naka-full screen ang mga ito. Puwede mo itong i-on sa Mga Setting > Screen at pansamantalang i-pause gamit ang Ctrl+Alt+Shift+M.",
+            "**Mga Setting:** mas mabilis na at mas responsive ang window ng Mga Setting."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.1",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.1.1",
+          "items": [
+            "**Pag-share sa Zoom:** kapag sinimulan ng JW Time ang pag-share, hindi na nananatiling nakikita sa Pampublikong Screen o Screen ng Contatempo ang mapusyaw na asul na border ng pagpili at ang numero ng monitor. Para maitago rin ang berdeng border ng pag-share, i-off sa Zoom ang opsyon na ang pangalan sa Ingles ay “Show green border around my shared content”; kapag naka-on ang video optimization, maaari pa rin itong ipakita ng Zoom.",
+            "**Media:** inayos ang mga preview at kontrol sa pagpoposisyon ng mga larawan at PDF, at pinahusay ang panel ng musika, mga download, at pag-sync ng mga website; naiiba na ngayon ang mga awit na hindi available sa mga error sa koneksyon.",
+            "**Mga kongregasyon:** mas maaasahan na ngayon ang pag-save at pag-restore ng posisyon, laki, at scale ng mga window para sa bawat kongregasyon, kahit magkaiba ang mga monitor at DPI value.",
+            "**Salin sa Ingles:** ginawang pare-pareho ang terminolohiya para sa mga pulong, payo, status ng programa, at pagdalaw ng tagapangasiwa ng sirkito.",
+            "**Playback:** mas stable na ang direktang paglipat sa pagitan ng audio, video, mga larawan, PDF, at mga website; hindi na naaapektuhan ang kasalukuyang media ng mga nahuling event mula sa naunang media.",
+            "**Pagdalaw ng tagapangasiwa ng sirkito:** kapag inilapat ito mula sa isang naka-iskedyul na kaganapan, patuloy na ipinapakitang aktibo ang pindutan, pero sa espesyal na kaganapan lang ito maaaring baguhin, kaya naiiwasan ang di-sinasadyang pagbabago.",
+            "**Seguridad ng access:** protektado na ngayon ng Windows account ang mga PIN na naka-save sa PC. Kapag nag-restore ng backup sa ibang PC o account, ang mga access lang na hindi mare-recover ang PIN ang dini-disable ng JW Time, at ginagabayan ka nitong i-configure ulit ang kaukulang mga PIN."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.0",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.1.0",
+          "items": [
+            "Idinagdag ang pagsasalin sa **Dutch**.",
+            "Idinagdag ang pagsasalin sa **Hungarian**.",
+            "Idinagdag ang pagsasalin sa **Polish**.",
+            "Idinagdag ang pagsasalin sa **Filipino/Tagalog**.",
+            "Idinagdag ang pagsasalin sa **Japanese**, na may mas mahusay na pagpapakita ng teksto sa Pampublikong Screen.",
+            "Ginagamit na ngayon ng Zoom Auto ang shortcut sa pagbabahagi lang kapag may natukoy na kasalukuyang pulong sa Zoom, kaya naiiwasan ang hindi kailangang paghihintay kapag bukas lang ang Zoom.",
+            "Pinahusay ang pamamahala ng mga manual na programa at awtomatikong pag-download ng opisyal na media: nananatiling nakaangkla ang mga download sa kasalukuyang linggo at mas malinaw na ipinapakita ang progreso para sa mga susunod na linggo.",
+            "Pinahusay ang pagpapakita ng mga larawan at PDF: mas makinis at mas natural na ngayon ang pag-zoom at paggalaw.",
+            "Mas mahusay nang nagagamit ng Window ng Media ang opisyal na media na na-download na: nananatiling available ang mga detalye, thumbnail, at lokal na file kahit walang koneksyon.",
+            "Idinagdag ang button para burahin ang lahat ng na-download na media.",
+            "Pinahusay ang pagtugon ng Window ng Media at ng timer kapag may video na pini-play sa Pampublikong Screen.",
+            "Pinahusay ang online na pagkuha ng mga programa, larawan, at opisyal na media mula sa opisyal na mga source, na may mas maaasahang paghawak kapag hindi agad available ang data.",
+            "Window ng Media: inayos ang katayuan at pag-usad ng mga awtomatikong download ng opisyal na media sa linggong kasalukuyang nakabukas.",
+            "Idinagdag sa Web Monitor ang kakayahang baguhin ang mga numero ng Awit at ang pangalan ng mga bahagi, sa mode na Editor at sa mode na Controller.",
+            "Sa mga pangkalahatang setting, idinagdag ang opsyong Simulan kasabay ng Windows, para awtomatikong buksan ang JW Time kapag nag-sign in sa Windows.",
+            "Mga pagpapahusay at pag-aayos sa interface, kabilang ang mas matatag na pagpapakita ng teksto sa Media window.",
+            "Pinahusay ang katatagan ng pagsisimula ng mga video gamit ang awtomatikong pagbabahagi sa Zoom."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.7",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.0.7",
+          "items": [
+            "Lumalabas lamang ngayon ang banner ng mga bago sa pangunahing window kapag ang online na abiso ay tungkol sa mas bagong bersiyon, habang makikita pa rin ang mga bago mula sa mga setting at sa manu-manong pagbubukas.",
+            "Maaari mong ipakita ang bagong column na Pagtatapos sa talahanayan ng programa: ipinapakita nito ang inaasahang oras ng pagtatapos ng mga bahagi batay sa tunay na oras, at nag-a-update habang nagpapatuloy ang pulong.",
+            "Pinahusay ang mga profile at backup: mas maaasahang natatandaan at naibabalik ang mga setting, window, at device sa recording kapag nagpapalit ka ng kongregasyon, nire-restart ang app, o nag-i-import ng backup.",
+            "Mas mahusay na nakikilala ng audio recording ang mga napiling device: kung babaguhin ng Windows ang index ng mikropono o audio ng PC, sinusubukan ng JW Time na mahanap muli ang mga ito sa pamamagitan ng pangalan at inihahanda sa background ang listahan ng mga device.",
+            "Kapag nag-i-import ng backup o nagpapalit ng PC/screen, mas naipapanatili ng window ng Contatempo ang posisyon, laki, at scale.",
+            "Pinahusay ang pamamahala ng mga grupo ng media: maaaring ilipat ang media papasok, palabas, at sa loob ng mga grupo nang may mas madaling mahulaang paggana.",
+            "Pinahusay ang mga palatandaang nakikita habang dina-drag ang media: mas malinaw ang posisyon ng pagpasok dahil sa mas malambot na shading sa itaas o ibaba ng target na item.",
+            "Pinahusay ang katatagan ng pag-play ng audio at video sa ilang Windows PC.",
+            "Inayos ang problemang kung saan, kapag nagpapalit ng kongregasyon, maaaring muling ma-activate, magsara, o humingi ng kumpirmasyon ang Pampublikong Screen sa hindi pare-parehong paraan."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.6",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.0.6",
+          "items": [
+            "Sa mga setting ng Media, available ang bagong toggle na Payagan ang mga panlabas na URL: kung i-activate pagkatapos ng kumpirmasyon, tinatanggap ng Window ng Media ang mga HTTPS URL na external sa jw.org at wol.jw.org at ipinapakita ang mga ito bilang mga web page sa built-in na browser.",
+            "Kasama na ngayon sa Test ng koneksyon ang mga karagdagang kontrol para sa QtWebEngine, lokal na server, katayuan ng mga external na URL, at pagiging nasusulatan ng mga folder na ginagamit ng media ng user, cache ng opisyal na media, mga offline na Awit, at mga video ng Awit.",
+            "Sa awtomatikong pagbabahagi sa Zoom, kung mananatiling bukas nang mas matagal ang window ng pagpili, maghihintay ang mga video at awtomatikong magsisimula kapag nakumpirma ang pagbabahagi; kapag nagpapalit ng video, lilipat ang paghihintay sa bagong media.",
+            "Sa Window ng Media, maaari mong manu-manong markahan ang isang item bilang nagamit o hindi nagamit mula sa context menu.",
+            "Mas madaling makilala ang media na nagamit na kahit sa loob ng mga grupo ng media, na may pinahinang thumbnail at maliit na visual indicator.",
+            "Kapag inaayos mo muli ang mga item sa loob ng isang grupo ng media, lumalabas na ngayon ang palatandaan ng pagpasok sa puntong paglilipatan ng mga ito.",
+            "Sa mga window na Opisyal na Video ng JW, Opisyal na Audio ng JW, at Opisyal na Larawan ng JW, available ang mode na Pangkalahatan para makapaghanap din sa labas ng napiling kategorya.",
+            "Mas malinaw at mas responsive ang global na paghahanap habang nilo-load ang opisyal na content.",
+            "Mas mahusay na nakikilala ng JW Time ang mga screen na pinili para sa Contatempo at sa Pampublikong Screen: kung babaguhin ng Windows ang pagkakasunod-sunod ng mga monitor pagkatapos ng restart o ibang koneksyon, sinusubukan ng app na ibalik ang mga ito sa tamang monitor."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.5",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.0.5",
+          "items": [
+            "Kapag nagpapalit ng kongregasyon, sinusunod na ngayon ng Window ng Media ang estado ng profile na nililipatan: kung nakasara ito sa kongregasyong iyon, mananatili itong nakasara kahit bumalik mula sa isang kongregasyon kung saan nakabukas ito.",
+            "Sa preview window ng mga larawan at PDF, ang pagpapalit ng page ay hindi na nagpapakita ng mga kahilingang mag-save: umiilaw ang button na I-save sa mga page na binago at, sa pagsasara, ipinapakita ng mensahe kung aling mga PDF page ang may hindi na-save na pagbabago.",
+            "Kapag isinara mo ang Window ng Media habang aktibo ang Pampublikong Screen, tinatanong na ngayon ng JW Time kung itatago ito para sa session, palaging idi-disable, iiwan itong aktibo, o kakanselahin; kung pipiliin mong i-disable ito palagi, maaari mo itong muling i-activate sa susunod na pagbukas ng Window ng Media o mula sa Mga Setting > Screen.",
+            "Sinisimulan na ngayon ng button na Pag-share sa Zoom ang pagbabahagi lamang kung hindi pa ito aktibo.",
+            "Ang bagong opsyong Ihinto kapag isinara ang media ay nalalapat sa lahat ng suportadong media at isinasara ang pagbabahagi sa Zoom lamang kung sinimulan ito ng JW Time.",
+            "Inayos ang pag-block sa pag-load ng iskedyul: kapag nagpapalit ng kongregasyon, linggo, o uri ng pulong, hindi na maaaring iwan ng nakaraang pag-load ang talahanayan na walang laman sa estado ng pag-load."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.4",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.0.4",
+          "items": [
+            "Kapag lumampas sa inaasahang oras ang isang bahagi, ipinapakita na ngayon ng mga timer ng bahagi ang sobrang oras gamit ang + (halimbawa +0:20) sa halip na minus sign, habang hindi nagbabago ang mga panloob na kalkulasyon, delta, at kulay.",
+            "Ihina-highlight ng button na Susunod gamit ang orange na border ang mga kaso lamang kung saan papasok sa awtomatikong pause ang susunod na click.",
+            "Sa Monitor Contatempo, gumagamit na ngayon ang mga timer na may sign na + o - ng stable na reference ng lapad, kaya naiiwasan ang maliliit na paglipat sa gilid ng text habang nagbabago ang mga segundo.",
+            "Sa Web Monitor, awtomatikong nagtatago na ngayon ang mga kontrol ng mode na Timer at muling lumalabas sa tap, galaw ng mouse, o keyboard; sa native fullscreen, ang button na Lumabas lang ang nananatiling nakikita.",
+            "Ibinabalik na ngayon ng pag-import ng isang kongregasyon pati ang posisyon at laki ng window ng timer.",
+            "Mananatiling nakasara ang Window ng Media sa pagsisimula kung nakasara ito sa nakaraang session.",
+            "Pinahusay ang pag-update ng Window ng Media pagkatapos magpalit sa pagitan ng Server 2 at WOL, para maiwasan ang hindi kumpletong content ng WOL.",
+            "Lumalabas na ngayon ang kahilingang i-activate ang Pampublikong Screen pagkatapos mabuksan ang Window ng Media, sa tamang sandali."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.3",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.0.3",
+          "items": [
+            "Inayos ang direktang pagpapalit sa pagitan ng visual media: maaaring palitan ng mga larawan at video ang aktibong content nang hindi muna kailangang pindutin ang Stop.",
+            "Gumagamit na ngayon ang fallback para sa external na pagbubukas ng tamang mga lokal na file URL na compatible sa mga path ng Windows Store installation.",
+            "Pinapanatili ng Web Monitor ang setting na pinili ng user sa panahon ng mga update, migration, at pag-save ng mga profile."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.2",
+      "sections": [
+        {
+          "title": "Sa bersiyong ito 4.0.2",
+          "items": [
+            "Sa dialog na S-34/S-34mp ng media para sa mga Pahayag Pangmadla, sinusunod na ngayon nang tama ng mga bilang, impormasyon ng media, button, at mensahe ang wika ng app.",
+            "Inayos din ang mga anyong singular/plural, kaya kapag nag-i-import ng mga playlist sa ibang wika ay hindi na lumalabas ang magkakahalong text.",
+            "Kinikilala na ngayon ng pag-import ng JW Library .jwlplaylist playlist ang unang Awit ng pahayag kapag nasa playlist ito, at tama ring ini-import ang media na naka-save nang walang extension pero may deklaradong uri ng file."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.1",
+      "sections": [
+        {
+          "title": "Bersiyon 4.0.1 - mga nakaraang pag-aayos",
+          "items": [
+            "Inayos ang pagkuha ng opisyal na media ng Bantayan kapag ang linggo ng pag-aaral ay nasa hangganan ng dalawang isyu ng WT.",
+            "Na-verify ang tunay na mga kaso sa hinaharap, kabilang ang 1-7 Hunyo 2026 at 9 Agosto 2026, kung saan ang tamang isyu ay ang naunang katabing isyu.",
+            "Tumatanggap na rin ngayon ang Window ng Media ng pag-drag ng JW Library .jwlplaylist playlist at JW Time .jwtimeplaylist playlist.",
+            "Sa initial wizard, kung magpapalit ka ng wika, agad na naa-update ang taunang teksto sa Pampublikong Screen sa aktuwal na wika.",
+            "Ang S-34/S-34mp playlist ng mga Pahayag Pangmadla ay ini-install na ngayon sa bagong cache sa bawat pag-load, kaya hindi nahahadlangan ng lumang folder na naka-lock ng Windows ang pag-load ng na-update na file.",
+            "Maaaring i-import ang mga JWPUB S-428/S-428-26mp playlist ng espesyal na pahayag o kampanya bilang normal na mga playlist, pati sa drag & drop, nang hindi pinapalitan ang S-34/S-34mp cache.",
+            "Nagsisimula sa Download o Desktop ang selector para i-load ang S-34/S-34mp at natatandaan nito ang huling folder na ginamit."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.0",
+      "sections": [
+        {
+          "title": "Bersiyon 4.0.0 - mahalagang update",
+          "items": [
+            "Pinapanatili ng mga susunod na seksyon ang buod ng bersiyon 4.0.0, dahil isa itong mahalagang release na may maraming bagong bagay sa operasyon."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Pangunahing mga bago",
+          "items": [
+            "Bagong Window ng Media para tipunin sa iisang lugar ang mga larawan, Awit, video, at iba pang content ng linggo.",
+            "Pag-download at pag-verify ng opisyal na media, na may posibilidad na gumana rin gamit ang content na available na sa lokal.",
+            "Nako-customize na Screen ng Contatempo na may mga preset, nababagong layout, kulay, background, logo, orasan, at mas malaking kontrol sa ayos.",
+            "Pamamahala ng maraming kongregasyon, na may hiwalay na mga setting at window para sa bawat profile at mas mabilis na paglipat sa iba't ibang configuration.",
+            "Awtomatikong pagpili ng pinakababagay na kongregasyon batay sa susunod na naka-configure na pulong.",
+            "Mas kapaki-pakinabang na Web Server: access sa pamamagitan ng QR, remote na kontrol sa programa at timer, mas malinaw na status, at mga proteksyon gamit ang PIN kung kinakailangan.",
+            "Bagong Pampublikong Screen para magpakita ng media at content sa hiwalay na output na may mas matatag na pamamahala."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Media at paghahanda sa pulong",
+          "items": [
+            "Mas ginabayang paghahanap at pag-import ng mga larawan, video, Awit, at content na kaugnay ng mga publikasyon.",
+            "Pamamahala ng opisyal na mga Awit gamit ang lokal na cache, mga awtomatikong update, at pagsusuri sa makukuhang nilalaman.",
+            "Suporta para sa mga playlist at media package, kaya mas simple ang paghahanda o paglilipat ng materyal na gagamitin.",
+            "Pagsusuri ng media: buod ng mga nawawalang file, offline na nilalaman, laki ng mga lokal na file at impormasyong puwedeng kopyahin.",
+            "Mas mahusay na preview ng media at mas direktang integration sa Pampublikong Screen."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Mga kongregasyon at backup",
+          "items": [
+            "Maaaring magkaroon ang bawat kongregasyon ng hiwalay na wika, tema, UI scale, mga screen, window, server, recording, media, at layout.",
+            "Pag-import, pag-export, at pag-duplicate ng mga profile ng kongregasyon para mas madaling maghanda ng magkakatulad na configuration.",
+            "Ginabayang migration ng umiiral na mga setting papunta sa unang profile, nang hindi kailangang magsimula mula sa simula.",
+            "Mas kumpletong mga backup, na may higit na pansin sa mga setting, profile, at kaugnay na resource."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Mga pagpapahusay",
+          "items": [
+            "Na-renew at mas magkakatugmang interface, na may light/dark theme, mas maayos na mga kontrol, at muling inayos na mga setting.",
+            "Mas ginabayang initial configuration para pumili ng wika, mga screen, server, backup, at mahahalagang setting.",
+            "Mas matibay na pamamahala ng mga window kapag nagpapalit ng monitor, nagdi-disconnect ng screen, o muling binubuksan ang app.",
+            "Mas flexible na recording, na may pause/resume, pamamahala ng mga audio device, at mas malinaw na option.",
+            "Mas resilient na lingguhang programa dahil sa mga pagsusuri ng koneksiyon, alternatibong download, at mas mahusay na pamamahala ng mga error sa network.",
+            "Mas mahusay na suporta sa Zoom at sa mga shortcut sa pagbabahagi, para mabawasan ang mga manual na hakbang habang nagpapatuloy ang pulong."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Mga pag-aayos at katatagan",
+          "items": [
+            "Binawasan ang mga problemang nauugnay sa mga window na nasa labas ng screen, maling pagkaka-save ng geometry, at pagpapalit ng monitor.",
+            "Pinahusay ang pagsasara ng app at ng mga kaugnay na proseso, kabilang ang server, Pampublikong Screen, media, at recording.",
+            "Pinatibay ang pamamahala ng mga lokal na file, mga Store path, at mga pansamantalang save sa Windows.",
+            "Pinahusay ang iba't ibang kaso ng error sa mga download, sa cache ng media, at sa pag-verify ng content.",
+            "Mas maraming kontrol para maiwasan ang mga pag-block o hindi pare-parehong estado habang naglo-load, nagpapalit ng kongregasyon, at nagpapalit ng programa."
+          ],
+          "groups": []
+        }
+      ]
+    }
+  ]
+}

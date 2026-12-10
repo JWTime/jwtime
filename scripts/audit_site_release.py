@@ -6,20 +6,77 @@ from __future__ import annotations
 from collections import Counter
 from html import unescape
 from html.parser import HTMLParser
+import json
 from pathlib import Path
 import re
+import struct
 import sys
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_LANGUAGES = {'de','en','es','fr','hu','it','ja','nl','pl','pt_BR','tl'}
-DOCUMENTED_VERSION = '4.5.4'
+DOCUMENTED_VERSION = '4.5.5'
 ANNOUNCEMENT_VERSION = '4.5.4'
 ANNOUNCEMENT_ID = 'release-4.5.4-2026-12'
 ANNOUNCEMENT_ANCHOR = 'versione-' + ANNOUNCEMENT_VERSION.replace('.', '-')
+DOCUMENTED_ANCHOR = 'versione-' + DOCUMENTED_VERSION.replace('.', '-')
+DOCUMENT_PREVIEW = DOCUMENTED_VERSION != ANNOUNCEMENT_VERSION
+PREVIEW_MARKER = f'data-release-preview="{DOCUMENTED_VERSION}"'
+ANNOUNCEMENT_MANUAL = (
+    'novita-' + ANNOUNCEMENT_VERSION.replace('.', '-') if DOCUMENT_PREVIEW else 'novita'
+)
+COMPONENT_GUIDE = 'cloudflare-aggiornamenti'
+COMPONENT_GUIDE_IMAGES = (
+    'impostazioni-connessioni-versioni-cloudflare-v4-5-5.png',
+    'impostazioni-connessioni-ripristino-cloudflare-v4-5-5.png',
+)
 NEWS_LINK = f'news.html#{ANNOUNCEMENT_ANCHOR}'
 PAGES = ('index.html','manual.html','news.html','faq.html','contacts.html','privacy-policy.html')
 COLOR_DIRECTIVE_RE = re.compile(r'\[([^\]=\s]+)\s*=\s*#[0-9A-Fa-f]{6}\]')
+CATALOG_VERSION_RE = re.compile(r'(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)')
+
+
+def audit_release_catalogs(root: Path) -> list[str]:
+    errors = []
+    expected_versions = None
+    latest = tuple(map(int, ANNOUNCEMENT_VERSION.split('.')))
+    for language in sorted(EXPECTED_LANGUAGES):
+        relative = Path('packs') / language / 'release-notes-v1.json'
+        try:
+            data = json.loads((root / relative).read_text(encoding='utf-8'))
+            if (
+                not isinstance(data, dict)
+                or type(data.get('schema')) is not int
+                or data['schema'] != 1
+                or data.get('language') != language
+            ):
+                raise ValueError('incorrect catalog schema or language')
+            releases = data.get('releases')
+            if not isinstance(releases, list) or not releases:
+                raise ValueError('missing releases')
+            versions = []
+            for release in releases:
+                match = CATALOG_VERSION_RE.fullmatch(str(release.get('version'))) if isinstance(release, dict) else None
+                if match is None:
+                    raise ValueError('incorrect release version')
+                version = tuple(map(int, match.groups()))
+                if version > latest:
+                    raise ValueError(f'{release["version"]} is newer than the website announcement')
+                if versions and version >= versions[-1]:
+                    raise ValueError('release versions must be unique and in descending order')
+                versions.append(version)
+                sections = release.get('sections')
+                if not isinstance(sections, list) or not sections or not all(isinstance(s, dict) for s in sections):
+                    raise ValueError('missing or malformed release sections')
+            if versions[0] != latest:
+                raise ValueError(f'latest announced version {ANNOUNCEMENT_VERSION} is missing')
+            if expected_versions is None:
+                expected_versions = versions
+            elif versions != expected_versions:
+                raise ValueError('versions do not match the other languages')
+        except (OSError, ValueError) as error:
+            errors.append(f'{relative.as_posix()}: {error}')
+    return errors
 
 class Page(HTMLParser):
     def __init__(self, path: Path):
@@ -38,8 +95,38 @@ class Page(HTMLParser):
     handle_startendtag = handle_starttag
 
 
-def audit(root: Path = ROOT) -> list[str]:
+def audit_component_figures(document: Page, root: Path, language: str) -> list[str]:
+    label = f'{language}/manual.html'
+    detail = re.search(
+        rf'<details\b[^>]*id="{COMPONENT_GUIDE}"[^>]*>(.*?)</details>',
+        document.text,
+        re.S,
+    )
     errors = []
+    for filename in COMPONENT_GUIDE_IMAGES:
+        source = f'../images/manual/{language}/{filename}'
+        if not detail or f'src="{source}"' not in detail[1] or f'href="{source}"' not in detail[1]:
+            errors.append(f'{label}: {filename} must appear in the Cloudflare instructions')
+            continue
+        figures = [attrs for tag, attrs in document.tags if tag == 'img' and attrs.get('src') == source]
+        if len(figures) != 1 or not figures[0].get('alt', '').strip():
+            errors.append(f'{label}: {filename} must appear once with alternative text')
+            continue
+        try:
+            with (root / 'images' / 'manual' / language / filename).open('rb') as image:
+                data = image.read(24)
+            if not data.startswith(b'\x89PNG\r\n\x1a\n') or data[12:16] != b'IHDR':
+                raise ValueError('invalid PNG')
+            dimensions = tuple(map(str, struct.unpack('>II', data[16:24])))
+            if dimensions != (figures[0].get('width'), figures[0].get('height')):
+                raise ValueError('HTML dimensions do not match the PNG')
+        except (OSError, ValueError, struct.error) as error:
+            errors.append(f'{label}: invalid {filename}: {error}')
+    return errors
+
+
+def audit(root: Path = ROOT) -> list[str]:
+    errors = audit_release_catalogs(root)
     parsed = {}
     def page(path):
         path = path.resolve()
@@ -51,6 +138,7 @@ def audit(root: Path = ROOT) -> list[str]:
         announcement = root / language / 'communications.html'
         announcement_details = []
         announcement_title = ''
+        preview_titles = {}
         if not announcement.is_file():
             errors.append(f'{language}/communications.html: missing')
         else:
@@ -99,27 +187,64 @@ def audit(root: Path = ROOT) -> list[str]:
                 section = unescape(announcement_section[1]) if announcement_section else ''
                 if not announcement_title or f'<h2>{announcement_title}</h2>' not in section:
                     errors.append(f'{label}: heading does not match app announcement')
-                if f'href="{NEWS_LINK}"' not in section or 'href="manual.html#novita"' not in section:
+                if f'href="{NEWS_LINK}"' not in section or f'href="manual.html#{ANNOUNCEMENT_MANUAL}"' not in section:
                     errors.append(f'{label}: announcement must link to current news and the manual overview')
                 if any(f'<p>{detail}</p>' not in section for detail in announcement_details):
                     errors.append(f'{label}: home announcement must match the release note')
+                if DOCUMENT_PREVIEW:
+                    preview = re.search(rf'<section\b[^>]*{PREVIEW_MARKER}[^>]*>(.*?)</section>', document.text, re.S)
+                    heading = re.search(r'<h2>([^<]+)</h2>', preview[1]) if preview else None
+                    if not heading or any(f'href="{link}"' not in preview[1] for link in (
+                        f'news.html#{DOCUMENTED_ANCHOR}', 'manual.html#novita',
+                    )):
+                        errors.append(f'{label}: documented preview must link to its article and manual')
+                    else:
+                        preview_titles[name] = unescape(heading[1])
             if name == 'manual.html':
-                for required in ('novita','novita-4-5-3','registrazioni-in-attesa','monitor-web','impostazioni-obs','guide-index-drawer'):
+                for required in (
+                    'novita', 'novita-4-5-4', 'novita-4-5-3', COMPONENT_GUIDE,
+                    'registrazioni-in-attesa', 'monitor-web', 'impostazioni-obs', 'guide-index-drawer',
+                ):
                     if required not in document.ids:
                         errors.append(f'{label}: missing section {required}')
                 for asset in ('manuale-guida.css','manuale-guida.js'):
                     if asset not in document.text:
                         errors.append(f'{label}: missing {asset}')
+                errors.extend(audit_component_figures(document, root, language))
+                if DOCUMENT_PREVIEW:
+                    marker = re.search(rf'<span {PREVIEW_MARKER}>([^<]+)</span>', document.text)
+                    preview_title = unescape(marker[1]) if marker else ''
+                    title = re.search(r'<title>([^<]+)</title>', document.text)
+                    eyebrow = re.search(r'<p class="trial-eyebrow">([^<]+)</p>', document.text)
+                    if not preview_title or not all(
+                        part and preview_title in unescape(part[1]) for part in (title, eyebrow)
+                    ) or f'href="#{COMPONENT_GUIDE}"' not in document.text:
+                        errors.append(f'{label}: preview title or Cloudflare instructions link missing')
+                    else:
+                        preview_titles[name] = preview_title
             if name == 'news.html':
-                first_article = re.search(r'<article\b([^>]*)>(.*?)</article>', document.text, re.S)
-                if (not first_article or f'id="{ANNOUNCEMENT_ANCHOR}"' not in first_article[1]
-                        or f'JW Time {ANNOUNCEMENT_VERSION}</h2>' not in first_article[2]):
-                    errors.append(f'{label}: expected the current release first')
+                articles = re.findall(r'<article\b([^>]*)>(.*?)</article>', document.text, re.S)
+                if DOCUMENT_PREVIEW and articles:
+                    attrs, preview = articles.pop(0)
+                    heading = re.search(r'<h2 class="news-version">([^<]+)</h2>', preview)
+                    details = re.findall(r'<li>([^<]+)</li>', preview)
+                    if (
+                        not heading or PREVIEW_MARKER not in attrs or f'id="{DOCUMENTED_ANCHOR}"' not in attrs
+                        or len(details) != 3 or len(set(details)) != 3
+                        or f'href="manual.html#{COMPONENT_GUIDE}"' not in preview
+                    ):
+                        errors.append(f'{label}: expected the preview article first with three notes and its guide link')
+                    else:
+                        preview_titles[name] = unescape(heading[1])
+                attrs, release = articles[0] if articles else ('', '')
+                if (f'id="{ANNOUNCEMENT_ANCHOR}"' not in attrs or 'data-release-preview' in attrs
+                        or f'JW Time {ANNOUNCEMENT_VERSION}</h2>' not in release):
+                    errors.append(f'{label}: expected the announced release first among published articles')
                 else:
-                    items = [unescape(item) for item in re.findall(r'<li>([^<]+)</li>', first_article[2])]
+                    items = [unescape(item) for item in re.findall(r'<li>([^<]+)</li>', release)]
                     if len(items) != 1 or items != announcement_details:
                         errors.append(f'{label}: the release note must match the app announcement')
-                    if 'href="manual.html#registrazioni-in-attesa"' not in first_article[2]:
+                    if 'href="manual.html#registrazioni-in-attesa"' not in release:
                         errors.append(f'{label}: missing recording delivery instructions')
                 previous = re.search(r'<article\b[^>]*id="versione-4-5-3"[^>]*>(.*?)</article>', document.text, re.S)
                 if not previous or len(set(re.findall(r'<li>([^<]+)</li>', previous[1]))) != 7:
@@ -164,6 +289,11 @@ def audit(root: Path = ROOT) -> list[str]:
                     source = attrs.get('src','')
                     if '/images/manual/' in source and f'/images/manual/{language}/' not in source:
                         errors.append(f'{label}: screenshot belongs to another language: {source}')
+        if DOCUMENT_PREVIEW and preview_titles:
+            if len(preview_titles) != 3 or len(set(preview_titles.values())) != 1 or any(
+                DOCUMENTED_VERSION not in title for title in preview_titles.values()
+            ):
+                errors.append(f'{language}: the preview must use the same local title on Home, News and Manual')
     return errors
 
 

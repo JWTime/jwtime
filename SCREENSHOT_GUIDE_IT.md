@@ -1,5 +1,23 @@
 # Immagini del manuale italiano
 
+## Menu Versioni e ripristino di Cloudflare nella 4.5.5
+
+Le due ricette acquisiscono i widget reali su un profilo isolato con versioni dimostrative. Eseguire i comandi dalla radice del repository dell’app. Il parametro della piattaforma Qt usa il percorso relativo della configurazione del monitor virtuale.
+
+```powershell
+$py = '.\.venv-pyside6\Scripts\python.exe'
+$env:QT_QPA_PLATFORM = 'offscreen:configfile=website/screenshot-fixtures/v4.5/cloudflare-offscreen-screen.json'
+$env:QT_SCREEN_SCALE_FACTORS = '1.5'
+foreach ($group in 'cloudflare-versions', 'cloudflare-restore') {
+    $env:JW_TIME_TEST_RUN_ID = [guid]::NewGuid().ToString('N').Substring(0, 16)
+    $run = & $py -B scripts/test_workspace.py run
+    $manifest = & $py -B -m tools.website_screenshots.approved_recipes $group
+    & $py -B scripts/run_website_screenshots.py --version v4.5 --manifest $manifest --languages all --no-user-data --no-seed-cache --text-audit --output-root (Join-Path $run 'output') --report-root (Join-Path $run 'reports')
+}
+```
+
+Controllare le due versioni mostrate, la leggibilità dei comandi e il rapporto per ogni lingua. Copiare le nuove immagini in `images/manual/<lingua>/` e aggiornare dimensioni e collegamenti del dettaglio Cloudflare nel manuale.
+
 ## Storico resoconti, ricerca immagini e rimandi della versione 4.5.3
 
 Queste quattro figure usano i widget reali dell'app PySide6, il profilo dimostrativo

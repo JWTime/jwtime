@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="JW Time 4.5.4 English manual: guided instructions, numbered images and detailed explanations."><title>User manual · JW Time 4.5.4</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/manuale-guida.css?v=20261024-1"><link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="JW Time 4.5.5 English manual: guided instructions, numbered images and detailed explanations."><title>User manual · JW Time 4.5.5 preview</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/manuale-guida.css?v=20261024-1"><link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head><body class="site-it timer-trial guide"><a class="trial-skip" href="#contenuto">Skip to content</a><header class="header site-header">
         <div class="header-content">
             <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
@@ -41,7 +41,7 @@
     </dialog><div class="trial-shell"><div class="trial-layout"><aside class="guide-sidebar"><div class="guide-index" id="indice"><h2 class="guide-index-title">Manual contents</h2><nav aria-label="Manual chapters"><div class="guide-index-group">
                     <h3>What's new in 4.5</h3>
                     <ul>
-                        <li><a href="#novita">What's new in 4.5.4</a></li>
+                        <li><a href="#novita">JW Time 4.5.5 preview</a></li>
                         <li><a href="#novita-4-5-0">What's new in 4.5.0</a></li>
                     </ul>
                     <h3>First Start</h3>
@@ -160,18 +160,24 @@
                             <div class="index-chapter-row"><a href="#impostazioni-connessioni">16. Connections</a><button type="button" class="index-toggle" aria-label="Subtopics: 16. Connections" aria-expanded="true" aria-controls="indice-impostazioni-connessioni" hidden><span aria-hidden="true"></span></button></div>
                             <ul class="index-subtopics" id="indice-impostazioni-connessioni">
                                 <li><a href="#server-web-remoto">16.2 · Remote Web Server access</a></li>
+                                <li><a href="#cloudflare-aggiornamenti">Cloudflare updates and restore</a></li>
                                 <li><a href="#controllo-remoto-timer-media">16.3 · Remote timer and media control</a></li>
                             </ul>
                         </li>
                         <li><a href="#impostazioni-registrazioni">17. Recordings</a></li>
                         <li><a href="#impostazioni-backup">18. Offline programs</a></li>
                     </ul>
-                </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">English guide · JW Time 4.5.4</p><h1>User manual</h1><p class="trial-lead">Choose a chapter, follow the main steps and open the detailed explanations when you need them.</p><p class="guide-image-help">Use the numbers and colors in the screenshots to find the matching explanation. Click or tap an image to open it at full size.</p></div><section class="guide-chapter" id="novita">
+                </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">English guide · JW Time 4.5.5 preview</p><h1>User manual</h1><p class="trial-lead">Choose a chapter, follow the main steps and open the detailed explanations when you need them.</p><p class="guide-image-help">Use the numbers and colors in the screenshots to find the matching explanation. Click or tap an image to open it at full size.</p></div><section class="guide-chapter" id="novita">
             <div>
                 <h2 class="guide-chapter-title">What's new in 4.5</h2>
-                <span>What's new in 4.5.4</span>
+                <span data-release-preview="4.5.5">JW Time 4.5.5 preview</span>
             </div>
             <div>
+                <ul class="trial-list">
+                    <li><a href="#cloudflare-aggiornamenti">Cloudflare updates and restore</a></li>
+                    <li>The “What’s new in JW Time” window can also show release notes published online and highlights versions newer than the one installed.</li>
+                </ul>
+                <h3 id="novita-4-5-4">What's new in 4.5.4</h3>
                 <ul class="trial-list">
                     <li><a href="#registrazioni-in-attesa">Saving and pending recordings</a></li>
                 </ul>
@@ -1573,6 +1579,20 @@
                         <li><strong>Connection status</strong>: indicates whether the remote component, active connections, and Cloudflare are available.</li>
                     </ul>
                     <p>The <strong>Remote PIN</strong> lets you open the page from outside the network. To use controls, you also need the PIN for the <strong>Editor</strong> or <strong>Controller</strong> role, or the authorization required for the <strong>Presenter</strong>.</p>
+                    </div></details><details class="trial-detail" id="cloudflare-aggiornamenti"><summary>Cloudflare updates and restore</summary><div class="trial-detail-body">
+                    <p>If the Cloudflare component is installed, JW Time checks for updates in the background when you open <strong>Connections</strong> or generate a remote link, at most once every 24 hours. Use <strong>Check for updates</strong> to check right away.</p>
+                    <p>When an update is available, turn off the remote link if it’s active, then choose <strong>Update component</strong>.</p>
+                    <p>Open <strong>Versions</strong> to see which version is in use. In a narrow window, the button may show only a down arrow. To switch back to the previous version, turn off the remote connection. If <strong>Revert to v…</strong> appears, select it and confirm.</p>
+                    <figure class="trial-figure" style="--figure-width:760px">
+                        <a href="../images/manual/en/impostazioni-connessioni-versioni-cloudflare-v4-5-5.png" target="_blank" rel="noopener" aria-label="Enlarge: Cloudflare Versions menu showing the version in use and the option to switch back"><img src="../images/manual/en/impostazioni-connessioni-versioni-cloudflare-v4-5-5.png" alt="Cloudflare Versions menu showing the version in use and the option to switch back" width="1240" height="300" loading="lazy"></a>
+                        <figcaption>Cloudflare Versions menu showing the version in use and the option to switch back</figcaption>
+                    </figure>
+                    <p>If Cloudflare fails to start, select <strong>Try again</strong> in the warning to try once more. If the warning offers to switch back to the previous version, you can select that option and confirm.</p>
+                    <p>You can also open <strong>Cloudflare component information</strong> using the ⓘ information button next to the remote connection description. The restore action is available when JW Time has a usable copy of a version previously used for the remote connection.</p>
+                    <figure class="trial-figure" style="--figure-width:600px">
+                        <a href="../images/manual/en/impostazioni-connessioni-ripristino-cloudflare-v4-5-5.png" target="_blank" rel="noopener" aria-label="Enlarge: Cloudflare information window with the restore button"><img src="../images/manual/en/impostazioni-connessioni-ripristino-cloudflare-v4-5-5.png" alt="Cloudflare information window with the restore button" width="662" height="268" loading="lazy"></a>
+                        <figcaption>Cloudflare information window with the restore button</figcaption>
+                    </figure>
                     </div></details><details class="trial-detail" id="controllo-remoto-timer-media"><summary>16.3 · Remote timer and media control</summary><div class="trial-detail-body">
                     <p>The <strong>Control</strong> access in the Web Monitor corresponds to the <strong>Controller</strong> role in Settings. It lets you manage both the program and the PC's Media window content from another device.</p>
                     <p><strong>Timer and program.</strong> You can start, pause, resume or stop the timer and change the schedule according to the configured permissions. The controls are described in <a href="#monitor-web-controllo-remoto">8.2 · Control timer and program from browser</a>.</p>

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 
-<html lang="nl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Nederlandse handleiding voor JW Time 4.5.4: stapsgewijze instructies, genummerde afbeeldingen en uitgebreide uitleg."><title>Gebruikershandleiding · JW Time 4.5.4</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/manuale-guida.css?v=20261024-1"><link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
+<html lang="nl"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Nederlandse handleiding voor JW Time 4.5.5: stapsgewijze instructies, genummerde afbeeldingen en uitgebreide uitleg."><title>Gebruikershandleiding · Vooruitblik op JW Time 4.5.5</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/manuale-guida.css?v=20261024-1"><link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head><body class="site-it timer-trial guide"><a class="trial-skip" href="#contenuto">Naar de inhoud</a><header class="header site-header">
         <div class="header-content">
             <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
@@ -41,7 +41,7 @@
     </dialog><div class="trial-shell"><div class="trial-layout"><aside class="guide-sidebar"><div class="guide-index" id="indice"><h2 class="guide-index-title">Inhoudsopgave van de handleiding</h2><nav aria-label="Hoofdstukken van de handleiding"><div class="guide-index-group">
                     <h3>Nieuw in 4.5</h3>
                     <ul>
-                        <li><a href="#novita">Nieuw in 4.5.4</a></li>
+                        <li><a href="#novita">Vooruitblik op JW Time 4.5.5</a></li>
                         <li><a href="#novita-4-5-0">Nieuw in 4.5.0</a></li>
                     </ul>
                     <h3>Eerste keer starten</h3>
@@ -160,18 +160,24 @@
                             <div class="index-chapter-row"><a href="#impostazioni-connessioni">16. Verbindingen</a><button type="button" class="index-toggle" aria-label="Subonderwerpen: 16. Verbindingen" aria-expanded="true" aria-controls="indice-impostazioni-connessioni" hidden><span aria-hidden="true"></span></button></div>
                             <ul class="index-subtopics" id="indice-impostazioni-connessioni">
                                 <li><a href="#server-web-remoto">16.2 · Webserver op afstand</a></li>
+                                <li><a href="#cloudflare-aggiornamenti">Cloudflare bijwerken en herstellen</a></li>
                                 <li><a href="#controllo-remoto-timer-media">16.3 · Timers en media op afstand bedienen</a></li>
                             </ul>
                         </li>
                         <li><a href="#impostazioni-registrazioni">17. Opnamen</a></li>
                         <li><a href="#impostazioni-backup">18. Offline programma’s</a></li>
                     </ul>
-                </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">Nederlandse handleiding · JW Time 4.5.4</p><h1>Gebruikershandleiding</h1><p class="trial-lead">Kies een hoofdstuk, volg de eerste stappen en open de uitgebreidere uitleg wanneer je die nodig hebt.</p><p class="guide-image-help">Gebruik de nummers en kleuren in de schermafbeeldingen om de bijbehorende uitleg te vinden. Klik of tik op een afbeelding om deze op ware grootte te openen.</p></div><section class="guide-chapter" id="novita">
+                </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">Nederlandse handleiding · Vooruitblik op JW Time 4.5.5</p><h1>Gebruikershandleiding</h1><p class="trial-lead">Kies een hoofdstuk, volg de eerste stappen en open de uitgebreidere uitleg wanneer je die nodig hebt.</p><p class="guide-image-help">Gebruik de nummers en kleuren in de schermafbeeldingen om de bijbehorende uitleg te vinden. Klik of tik op een afbeelding om deze op ware grootte te openen.</p></div><section class="guide-chapter" id="novita">
             <div>
                 <h2 class="guide-chapter-title">Nieuw in 4.5</h2>
-                <span>Nieuw in 4.5.4</span>
+                <span data-release-preview="4.5.5">Vooruitblik op JW Time 4.5.5</span>
             </div>
             <div>
+                <ul class="trial-list">
+                    <li><a href="#cloudflare-aggiornamenti">Cloudflare bijwerken en herstellen</a></li>
+                    <li>Het venster ‘Nieuw in JW Time’ kan ook online gepubliceerde versie-informatie tonen en markeert versies die nieuwer zijn dan de geïnstalleerde versie.</li>
+                </ul>
+                <h3 id="novita-4-5-4">Nieuw in 4.5.4</h3>
                 <ul class="trial-list">
                     <li><a href="#registrazioni-in-attesa">Opslaan en wachtende opnamen</a></li>
                 </ul>
@@ -1573,6 +1579,20 @@
                         <li><strong>Verbindingsstatus</strong>: geeft aan of de externe component, actieve verbindingen en Cloudflare beschikbaar zijn.</li>
                     </ul>
                     <p>De <strong>Externe PIN</strong> maakt het openen van de pagina van buiten het netwerk mogelijk. Om de knoppen te gebruiken heb je ook de pincode nodig van de rol <strong>Editor</strong> of <strong>Controller</strong> of de vereiste toestemming voor de <strong>Presentator</strong>.</p>
+                    </div></details><details class="trial-detail" id="cloudflare-aggiornamenti"><summary>Cloudflare bijwerken en herstellen</summary><div class="trial-detail-body">
+                    <p>Als het Cloudflare-onderdeel is geïnstalleerd, zoekt JW Time op de achtergrond naar updates wanneer je <strong>Verbindingen</strong> opent of een externe link maakt, maximaal één keer per 24 uur. Kies <strong>Updates controleren</strong> om meteen te controleren.</p>
+                    <p>Als er een update beschikbaar is, schakel je de externe link uit als die actief is. Kies daarna <strong>Component bijwerken</strong>.</p>
+                    <p>Open <strong>Versies</strong> om te zien welke versie in gebruik is. In een smal venster kan de knop alleen een pijltje omlaag tonen. Schakel de externe verbinding uit om terug te gaan naar de vorige versie. Als <strong>Terug naar v…</strong> verschijnt, selecteer je die opdracht en bevestig je.</p>
+                    <figure class="trial-figure" style="--figure-width:760px">
+                        <a href="../images/manual/nl/impostazioni-connessioni-versioni-cloudflare-v4-5-5.png" target="_blank" rel="noopener" aria-label="Vergroten: Cloudflare-menu Versies met de versie in gebruik en de optie om terug te gaan"><img src="../images/manual/nl/impostazioni-connessioni-versioni-cloudflare-v4-5-5.png" alt="Cloudflare-menu Versies met de versie in gebruik en de optie om terug te gaan" width="1202" height="300" loading="lazy"></a>
+                        <figcaption>Cloudflare-menu Versies met de versie in gebruik en de optie om terug te gaan</figcaption>
+                    </figure>
+                    <p>Als Cloudflare niet start, kies je <strong>Opnieuw proberen</strong> in de melding. Als de melding de optie biedt om naar de vorige versie terug te gaan, kun je die kiezen en bevestigen.</p>
+                    <p>Je kunt <strong>Informatie over Cloudflare-component</strong> ook openen met de informatieknop ⓘ naast de beschrijving van de externe verbinding. Herstellen kan als JW Time een bruikbare kopie heeft van een versie die al voor de externe verbinding is gebruikt.</p>
+                    <figure class="trial-figure" style="--figure-width:600px">
+                        <a href="../images/manual/nl/impostazioni-connessioni-ripristino-cloudflare-v4-5-5.png" target="_blank" rel="noopener" aria-label="Vergroten: Informatievenster over Cloudflare met de herstelknop"><img src="../images/manual/nl/impostazioni-connessioni-ripristino-cloudflare-v4-5-5.png" alt="Informatievenster over Cloudflare met de herstelknop" width="723" height="298" loading="lazy"></a>
+                        <figcaption>Informatievenster over Cloudflare met de herstelknop</figcaption>
+                    </figure>
                     </div></details><details class="trial-detail" id="controllo-remoto-timer-media"><summary>16.3 · Timers en media op afstand bedienen</summary><div class="trial-detail-body">
                     <p>De toegang <strong>Bediening</strong> in de Webmonitor komt overeen met de rol <strong>Controller</strong> in Instellingen. Hiermee kun je vanaf een ander apparaat zowel het programma als de inhoud van het mediavenster op de pc beheren.</p>
                     <p><strong>Timers en programma.</strong> Je kunt de timer starten, pauzeren, hervatten of stoppen en het schema aanpassen volgens de ingestelde rechten. De knoppen staan beschreven in <a href="#monitor-web-controllo-remoto">8.2 · Timers en programma bedienen vanuit de browser</a>.</p>

@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "language": "hu",
+  "releases": [
+    {
+      "version": "4.5.4",
+      "sections": [
+        {
+          "title": "Ebben a 4.5.4-es verzióban",
+          "items": [
+            "Javítottunk egy hibát, amely miatt az alkalmazás akkor is jelezhetett függőben lévő felvételeket, ha az ideiglenes mappa üres volt."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.3",
+      "sections": [
+        {
+          "title": "Ebben a 4.5.3-es verzióban",
+          "items": [
+            "Az MP3-felvételek alapértelmezett beállítása a Sztereó. A Monó beállítás a bal és a jobb csatornát egyetlen csatornába keveri, így helyet takaríthatsz meg.",
+            "„A felvétel hangerejének kiegyenlítése” beállítás csökkenti a halkabb és a hangosabb részek közötti hangerőkülönbséget. Alapértelmezés szerint ki van kapcsolva.",
+            "Ha MP3-konvertálás közben bezárod a JW Time alkalmazást, egy ablakban követheted a folyamatot. A WAV-fájl megőrzésével is kiléphetsz.",
+            "Köszönjük Alessandrónak az új hangbeállításokhoz és a felvételek tömörítésének javításához adott ötleteit.",
+            "**Összesítések előzményei.** A JW Time automatikusan menti az egyes programrészek idejét, amikor megnyomod a Stop gombot, vagy bezárod az alkalmazást az összejövetel közben. Az összesítés ikonjára kattintva megnézheted az ezen a számítógépen kiválasztott gyülekezet elmúlt 30 napban rögzített időadatait, és PDF-ként is mentheted őket.",
+            "A Média ablakban azoknak a cikkeknek a képeit is megtalálod, amelyekre az összejövetel anyaga hivatkozik.",
+            "A „JW hivatalos képek” ablakban cím alapján kereshetsz könyveket és fejezeteket, a képeket pedig képaláírás alapján szűrheted."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.2",
+      "sections": [
+        {
+          "title": "Ebben a 4.5.2-es verzióban",
+          "items": [
+            "Ha az automatikus szünet be van kapcsolva, a ▶▶ gomb szélessége most már az időzítő futása közben is változatlan marad.",
+            "Ha hiányzik egy fájl a körzetfelvigyázó látogatásához összeállított lejátszási listából, a látogatás előkészítésekor vagy a Média ablakban a „Fájl kiválasztása” gombbal társíthatod. A cím a helyén marad a kiválasztott összejövetel programjában.",
+            "A látogatás előkészítésekor egy manuális programból (.jwtimeplan) vagy egy kiadvány (.jwpub) cikkéből is választhatsz médiaelemeket."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.1",
+      "sections": [
+        {
+          "title": "Ebben a 4.5.1-es verzióban",
+          "items": [
+            "Megszűnt a Nyilvános képernyő pillanatnyi elsötétülése a weboldalak áttűnésekor.",
+            "Javítottuk a hibát, amely miatt az alkalmazás bezárásakor néhány ablak nyitva maradt.",
+            "A bibliaolvasás után ismét van egy perc a „Dicséret és tanácsadás” részre."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.0",
+      "sections": [
+        {
+          "title": "Ebben a 4.5.0-s verzióban",
+          "items": [
+            "**Továbbfejlesztett, testreszabható időzítőfelület:** Javult a program megjelenítése, új testreszabási lehetőségekkel, valamint előre- vagy visszaszámlálás közötti választással.",
+            "**Új funkciók a Monitor Web felületén:** Javult a telefonos és táblagépes vezérlés, és most már a médiatartalmak is közvetlenül a böngészőből kezelhetők. Az új Előadó mód lehetővé teszi, hogy az előadó vezérelje a kezelő által hozzárendelt tartalmakat.",
+            "**OBS-integráció:** Az OBS jeleneteit automatikusan vagy kézzel kezelheted, a bemutatott médiatartalmakhoz igazítva.",
+            "**Több mint 400 nyelv a JW-tartalmakhoz:** Több mint 400 nyelv közül választhatsz a programokhoz, médiatartalmakhoz, énekekhez és az éviszöveghez, kereséssel, a legutóbbi nyelvekkel és kedvencekkel.",
+            "**Beépített böngésző és JW Stream:** Megújult a beépített böngésző a weboldalak videóival és a JW Streammel való jobb kompatibilitás érdekében. A nyilvános képernyőn való megjelenítés is javult.",
+            "**A hangfelvételek mentésének javítása:** Javítottuk az online szinkronizált mappákba, például a Google Drive-ba történő mentés problémáit. A felvételek a számítógépen készülnek el, majd a befejezés után a kiválasztott mappába kerülnek. Ha az átvitel sikertelen, a fájlok megmaradnak, és az alkalmazás automatikusan újrapróbálkozik.",
+            "**Összejöveteli jelentés:** Az összejövetel végén megtekintheted az időpontokat, megnyithatsz egy PDF-összefoglalót, vagy kimásolhatod az időpontokat. A Monitor Web felületéről a program összefoglalóját is kimásolhatod vagy kinyomtathatod.",
+            "**Jobb médiakezelés és átmenetek:** Folyamatosabb átmenetek a tartalmak között, valamint javítások a médiatartalmak kezelésében, importálásában, lejátszásában és letöltésében.",
+            "**Fejlesztések és hibajavítások:** Javult az alkalmazás általános megbízhatósága, és több hibát javítottunk a felületen, a mentésben és az összejövetel helyreállításában. Az alkalmazás fordításait is javítottuk."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.2",
+      "sections": [
+        {
+          "title": "Ebben a 4.2.2-es verzióban",
+          "items": [
+            "**Médiastabilitás:** kijavítottunk egy ritka hibát, amely miatt a JW Time egy videó végén, a Nyilvános képernyőre való visszatéréskor váratlanul bezáródhatott. A videók, képek, PDF-ek, weboldalak és hanganyagok bezárása, illetve a közöttük való váltás is biztonságosabb lett.",
+            "**Diagnosztika:** a legutóbbi műszaki naplókat hét napig őrizzük meg, így az esetleges problémák könnyebben elemezhetők anélkül, hogy idővel fájlok halmozódnának fel."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.1",
+      "sections": [
+        {
+          "title": "Ebben a 4.2.1-es verzióban",
+          "items": [
+            "**Időzítő képernyő:** a szerkesztő mostantól a Nyilvános képernyő előnézetének tényleges működését tükrözi, mindig az előtérben tartja, és narancssárgával jelöli a takarásba kerülő elemeket.",
+            "**Nyilvános előadások lejátszási listái:** az S-34/S-34mp választóban a médiaelemek számozása mostantól minden előadásnál 1-től kezdődik, így a lista áttekinthetőbb, miközben az eredeti hivatkozások változatlanok maradnak."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.0",
+      "sections": [
+        {
+          "title": "Ebben a 4.2.0-s verzióban",
+          "items": [],
+          "groups": [
+            {
+              "label": "Újdonságok:",
+              "items": [
+                "Képek, videók, PDF-ek és weboldalak előnézete az Időzítő képernyőn.",
+                "Üzenetek megjelenítése a Nyilvános képernyőn.",
+                "A Beállítások védelme jelszóval, helyreállítási kóddal és vészhelyzeti biztonsági mentéssel."
+              ]
+            },
+            {
+              "label": "Fejlesztések:",
+              "items": [
+                "Az összejövetel pontosabb helyreállítása újraindítás után.",
+                "A média és a Zoom-megosztás gyorsabb, megbízhatóbb kezelése.",
+                "**Videólejátszás:** kijavítottunk egy hibát, amely miatt egyes videók lejátszása indítás közben megszakadhatott, majd újraindulhatott.",
+                "Jobb teljesítmény, gördülékenyebb működés és nagyobb biztonság: számos belső fejlesztés teszi gyorsabban reagálóvá és stabilabbá a JW Time-ot, csökkenti a lassulásokat, valamint erősíti az adatok, a biztonsági mentések és a helyreállítási műveletek védelmét."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "4.1.3",
+      "sections": [
+        {
+          "title": "Ebben a 4.1.3-as verzióban",
+          "items": [
+            "**Összejövetel helyreállítása:** ha a számítógép vagy a JW Time újraindul egy összejövetel közben, ott folytathatod, ahol abbahagytad, különleges események esetén is.",
+            "**Kézi események:** kiválaszthatod, hogy egy esemény felváltsa az összejövetelt, vagy bekerüljön a heti programok közé, és az **Esemény** gombbal elérhető maradjon.",
+            "**Zoom-megosztás:** a média megosztása most egyszerűbb és megbízhatóbb. A világoskék keret és a monitor száma gyorsabban eltűnik.",
+            "**Időpontok és kézi programok:** egyszerűbb lett az időpontok megadása és az ütemterv mentése. A módosított címeket az alkalmazás megjegyzi, és egyértelműbb, hogy a mentés tartalmazza-e a médiát."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.2",
+      "sections": [
+        {
+          "title": "Ebben a 4.1.2-es verzióban",
+          "items": [
+            "**A gyülekezeti bibliatanulmányozás képei:** javítottuk a képek betöltését. Most már a képernyőhöz megfelelő formátumú képek is megjelennek.",
+            "**Különleges események:** több ülésszakból álló Körzetkongresszust és Kongresszust is előkészíthetsz, például délelőtti és délutáni ülésszakkal. Minden ülésszaknak lehet saját dátuma, időpontja, programja és médiája.",
+            "**Mutatóvédelem:** hozzáadtuk a Mutatóvédelem funkciót, amely megakadályozza, hogy az egérmutató a Nyilvános képernyőre vagy az Időzítő képernyőre kerüljön, amikor azok teljes képernyőn láthatók. A Beállítások > Képernyő menüpontban kapcsolhatod be, a Ctrl+Alt+Shift+M billentyűkombinációval pedig ideiglenesen felfüggesztheted.",
+            "**Beállítások:** a Beállítások ablak most gyorsabb és gördülékenyebb."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.1",
+      "sections": [
+        {
+          "title": "Ebben a 4.1.1-es verzióban",
+          "items": [
+            "**Zoom-megosztás:** amikor a JW Time elindítja a megosztást, a világoskék kijelölőkeret és a monitor száma nem marad látható a Nyilvános képernyőn vagy az Időzítő képernyőn. A Zoom nem kínál magyar nyelvű kezelőfelületet; a megosztást jelző zöld keret elrejtéséhez a “Show green border around my shared content” nevű opciót kell kikapcsolni. Bekapcsolt videóoptimalizálás mellett azonban a Zoom továbbra is megjelenítheti a keretet.",
+            "**Média:** kijavítottuk a képek és PDF-ek előnézetét, valamint elhelyezési vezérlőit, továbbfejlesztettük a zenepanelt, a letöltéseket és a webhelyek szinkronizálását; a nem elérhető énekek mostantól egyértelműen elkülönülnek a kapcsolati hibáktól.",
+            "**Gyülekezetek:** a program gyülekezetenként megbízhatóbban menti és állítja vissza az ablakok helyzetét, méretét és méretezési arányát, eltérő monitorok és DPI-értékek használata esetén is.",
+            "**Angol fordítás:** egységesítettük az összejövetelekre, a tanácsadásra, a program állapotára és a körzetfelvigyázó látogatásaira vonatkozó angol terminológiát.",
+            "**Lejátszás:** stabilabbá vált a közvetlen váltás a hanganyagok, videók, képek, PDF-ek és webhelyek között; az előző médiatartalom késve érkező eseményei többé nem zavarják az aktuális médiatartalom lejátszását.",
+            "**Körzetfelvigyázói látogatás:** ha egy ütemezett esemény aktiválja a látogatást, a gomb továbbra is aktívként jelenik meg, de a látogatás csak a különleges esemény beállításainál módosítható, így elkerülhetők a véletlen módosítások.",
+            "**Hozzáférés biztonsága:** a számítógépen mentett PIN-kódokat mostantól a Windows-fiók védi. Ha a biztonsági mentést egy másik számítógépen vagy másik fiókkal állítod vissza, a JW Time csak azokat a hozzáféréseket tiltja le, amelyek PIN-kódja nem állítható vissza, és végigvezet az érintett PIN-kódok újbóli beállításán."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.0",
+      "sections": [
+        {
+          "title": "Ebben a 4.1.0-as verzióban",
+          "items": [
+            "Hozzá lett adva a **holland** fordítás.",
+            "Hozzá lett adva a **magyar** fordítás.",
+            "Hozzá lett adva a **lengyel** fordítás.",
+            "Hozzá lett adva a **filippínó/tagalog** fordítás.",
+            "Hozzá lett adva a **japán** fordítás, jobb szövegmegjelenítéssel a Nyilvános képernyőn.",
+            "A Zoom Auto most csak akkor használja a megosztási gyorsbillentyűt, ha folyamatban lévő Zoom-értekezletet észlel, így elkerülhetők a felesleges várakozások, amikor a Zoom csak meg van nyitva.",
+            "Javult a kézi programok és az automatikus hivatalos média-letöltések kezelése: a letöltések az aktuális héthez maradnak kötve, a következő hetek előrehaladása pedig áttekinthetőbben jelenik meg.",
+            "Javult a képek és PDF-ek megjelenítése: a nagyítás és az eltolás most simább és természetesebb.",
+            "A Média ablak jobban használja a már letöltött hivatalos médiatartalmakat: a részletek, bélyegképek és helyi fájlok kapcsolat nélkül is elérhetők maradnak.",
+            "Hozzá lett adva egy gomb az összes letöltött médiatartalom törléséhez.",
+            "A Média ablak és az időzítő gyorsabban reagál, amikor videó játszódik le a Nyilvános képernyőn.",
+            "Javult a programok, képek és hivatalos médiatartalmak online lekérése hivatalos forrásokból; megbízhatóbb a kezelés, amikor az adatok nem érhetők el azonnal.",
+            "Média ablak: javítva lett a megnyitott hét hivatalos médiatartalmai automatikus letöltésének állapota és előrehaladása.",
+            "A Monitor Web felületén hozzá lett adva az énekszámok és a programrészek nevének módosítása, Szerkesztő és Vezérlő módban is.",
+            "Az általános beállításokhoz hozzá lett adva az Indítás a Windows rendszerrel opció, hogy a JW Time automatikusan megnyíljon Windows-bejelentkezéskor.",
+            "Felületi fejlesztések és javítások, többek között stabilabb szövegmegjelenítéssel a Média ablakban.",
+            "Javult a videók indításának stabilitása az automatikus Zoom-megosztással."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.7",
+      "sections": [
+        {
+          "title": "Ebben a 4.0.7-es verzióban",
+          "items": [
+            "A főablak újdonságokat jelző bannere most csak akkor jelenik meg, amikor az online közlemény újabb verzióra vonatkozik; az újdonságok továbbra is elérhetők a beállításokból és kézi megnyitással.",
+            "Megjelenítheted az új Vége oszlopot a programtáblában: a valós idő alapján mutatja a programrészek várható befejezési idejét, és frissül, miközben az összejövetel halad.",
+            "Javultak a profilok és a biztonsági mentések: a beállítások, ablakok és rögzítőeszközök megbízhatóbban megőrződnek és visszaállnak, amikor gyülekezetet váltasz, újraindítod az appot vagy biztonsági mentést importálsz.",
+            "A hangfelvétel jobban felismeri a kiválasztott eszközöket: ha a Windows megváltoztatja a mikrofon vagy a PC-hang indexét, a JW Time megpróbálja név alapján újra megtalálni őket, és a háttérben előkészíti az eszközlistát.",
+            "Biztonsági mentés importálásakor vagy PC/képernyő váltásakor az időmérő ablak jobban megőrzi a pozícióját, méretét és méretezését.",
+            "Javult a médiacsoportok kezelése: a médiatartalmak kiszámíthatóbban mozgathatók be a csoportokba, ki a csoportokból és a csoportokon belül.",
+            "Javultak a vizuális jelzések a médiatartalmak húzása közben: a beszúrási hely egy lágyabb kiemelésnek köszönhetően egyértelműbb a célelem felett vagy alatt.",
+            "Javult az audio- és videolejátszás stabilitása néhány Windows PC-n.",
+            "Javítva lett egy hiba, amely miatt gyülekezetváltáskor a Nyilvános képernyő következetlenül újraaktiválódhatott, bezáródhatott vagy megerősítést kérhetett."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.6",
+      "sections": [
+        {
+          "title": "Ebben a 4.0.6-os verzióban",
+          "items": [
+            "A Média beállításaiban elérhető az új Külső URL-ek engedélyezése kapcsoló: ha megerősítés után bekapcsolod, a Média ablak elfogad a jw.org és wol.jw.org webhelyen kívüli külső HTTPS URL-eket, és weboldalakként jeleníti meg őket a beépített böngészőben.",
+            "A Kapcsolatteszt most további ellenőrzéseket tartalmaz a QtWebEngine-hez, a helyi szerverhez, a külső URL-ek állapotához és azoknak a mappáknak az írhatóságához, amelyeket a felhasználói médiatartalmak, a hivatalos médiagyorsítótár, az offline énekek és az énekvideók használnak.",
+            "Az automatikus Zoom-megosztással, ha a választóablak hosszabb ideig nyitva marad, a videók várakoznak, és automatikusan elindulnak, amikor a megosztást megerősítik; videóváltáskor a várakozás átkerül az új médiára.",
+            "A Média ablakban a helyi menüből kézzel megjelölhetsz egy elemet használtként vagy nem használtként.",
+            "A már használt médiatartalmak a médiacsoportokon belül is könnyebben felismerhetők, halványított bélyegképpel és egy kis vizuális jelzővel.",
+            "Amikor elemeket rendezel át egy médiacsoporton belül, most megjelenik a beszúrási jelző azon a helyen, ahová át lesznek helyezve.",
+            "A Hivatalos JW-videók, Hivatalos JW-hanganyagok és Hivatalos JW-képek ablakokban elérhető a Globális mód, amellyel a kiválasztott kategórián kívül is lehet keresni.",
+            "A globális keresés áttekinthetőbb és gyorsabban reagál a hivatalos tartalmak betöltése közben.",
+            "A JW Time jobban felismeri az Időzítő képernyőhöz és a Nyilvános képernyőhöz kiválasztott képernyőket: ha a Windows újraindítás vagy másik csatlakoztatás után megváltoztatja a monitorok sorrendjét, az app megpróbálja visszatenni őket a megfelelő monitorra."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.5",
+      "sections": [
+        {
+          "title": "Ebben a 4.0.5-ös verzióban",
+          "items": [
+            "Gyülekezetváltáskor a Média ablak most tiszteletben tartja a bejövő profil állapotát: ha abban a gyülekezetben zárva volt, akkor zárva marad akkor is, amikor visszatérsz egy olyan gyülekezetből, ahol nyitva volt.",
+            "A képek és PDF-ek előnézeti ablakában a lapváltás már nem jelenít meg mentési kéréseket: a Mentés gomb kiemelve jelenik meg a módosított oldalakon, bezáráskor pedig az üzenet jelzi, mely PDF-oldalakon vannak nem mentett módosítások.",
+            "Amikor aktív Nyilvános képernyő mellett bezárod a Média ablakot, a JW Time most megkérdezi, hogy elrejtse-e erre a munkamenetre, tartósan kikapcsolja-e, aktívan hagyja-e vagy megszakítsa-e a műveletet; ha tartósan kikapcsolod, a Média ablak következő megnyitásakor vagy a Beállítások > Képernyő alatt újra bekapcsolhatod.",
+            "A Zoom-megosztás gomb most csak akkor indítja el a megosztást, ha az még nem aktív.",
+            "Az új Leállítás a média bezárásakor opció minden támogatott médiára érvényes, és csak akkor állítja le a Zoom-megosztást, ha azt a JW Time indította el.",
+            "Javítva lett az ütemterv betöltésének elakadása: gyülekezet, hét vagy összejövetel-típus váltásakor egy korábbi betöltés már nem hagyhatja üresen a táblát betöltési állapotban."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.4",
+      "sections": [
+        {
+          "title": "Ebben a 4.0.4-es verzióban",
+          "items": [
+            "Amikor egy programrész túllépi a tervezett időt, a rész időzítői most a túllépést + jellel mutatják (például +0:20) mínuszjel helyett, miközben a belső számítások, a delta és a színek változatlanok maradnak.",
+            "A Következő gomb csak azokban az esetekben kap narancssárga szegélyt, amikor a következő kattintás az automatikus szünetbe lép.",
+            "Az Időzítő képernyő monitorában a + vagy - jelű időzítők most stabil szélességi alapot használnak, így elkerülhetők a szöveg kis oldalirányú elmozdulásai, miközben változnak a másodpercek.",
+            "A Monitor Web felületén az Időzítő mód vezérlői most automatikusan elrejtődnek, és érintésre, egérmozgásra vagy billentyűzet-használatra újra megjelennek; natív teljes képernyőn csak a Kilépés gomb marad látható.",
+            "Egyetlen gyülekezet importálása most az időzítő ablak pozícióját és méretét is visszaállítja.",
+            "A Média ablak indításkor zárva marad, ha az előző munkamenetben be volt zárva.",
+            "Javult a Média ablak frissítése a Server 2 és a WOL közötti váltás után, elkerülve a hiányos WOL-tartalmat.",
+            "A Nyilvános képernyő aktiválására vonatkozó kérés most a Média ablak megnyitása után, a megfelelő pillanatban jelenik meg."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.3",
+      "sections": [
+        {
+          "title": "Ebben a 4.0.3-as verzióban",
+          "items": [
+            "Javítva lett a közvetlen váltás vizuális médiatartalmak között: a képek és videók az aktív tartalmat a Leállítás előzetes megnyomása nélkül is lecserélhetik.",
+            "A külső megnyitás tartalék megoldása most helyes helyi fájl-URL-eket használ, amelyek kompatibilisek a Windows Store-telepítés útvonalaival.",
+            "A Monitor Web megőrzi a felhasználó által választott beállítást frissítések, migrációk és profilmentések során."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.2",
+      "sections": [
+        {
+          "title": "Ebben a 4.0.2-es verzióban",
+          "items": [
+            "A nyilvános előadások médiatartalmaihoz tartozó S-34/S-34mp párbeszédablakban a darabszámok, a médiarészletek, a gombok és az üzenetek most helyesen követik az alkalmazás nyelvét.",
+            "Az egyes/többes számú alakok is javítva lettek, így más nyelveken lévő playlisták importálásakor már nem jelennek meg kevert szövegek.",
+            "A JW Library .jwlplaylist playlisták importálása most felismeri az előadás kezdő énekét, amikor jelen van a playlistában, és helyesen importálja a kiterjesztés nélkül, de megadott fájltípussal mentett médiatartalmakat is."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.1",
+      "sections": [
+        {
+          "title": "4.0.1-es verzió - korábbi javítások",
+          "items": [
+            "Javítva lett Az Őrtorony hivatalos médiatartalmainak lekérése, amikor a tanulmányozási hét két WT-szám határára esik.",
+            "Valós jövőbeli esetek lettek ellenőrizve, köztük 2026. június 1-7. és 2026. augusztus 9., amikor a helyes szám a közvetlenül előző szomszédos szám.",
+            "A Média ablak most a JW Library .jwlplaylist playlisták és a JW Time .jwtimeplaylist playlisták behúzását is elfogadja.",
+            "A kezdeti varázslóban, ha nyelvet váltasz, a Nyilvános képernyő éviszövege azonnal frissül a tényleges nyelvre.",
+            "A nyilvános előadások S-34/S-34mp playlistája most minden betöltéskor új gyorsítótárba települ, így egy régi, Windows által zárolt mappa nem akadályozza meg a frissített fájl betöltését.",
+            "A különleges előadás vagy kampány JWPUB S-428/S-428-26mp playlistái normál playlistaként importálhatók, drag & drop-pal is, anélkül hogy lecserélnék az S-34/S-34mp gyorsítótárát.",
+            "Az S-34/S-34mp betöltésére szolgáló választó a Letöltések vagy Asztal mappából indul, és megjegyzi az utoljára használt mappát."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.0",
+      "sections": [
+        {
+          "title": "4.0.0-s verzió - fontos frissítés",
+          "items": [
+            "A következő szakaszok megtartják a 4.0.0-s verzió összefoglalóját, mert ez fontos kiadás volt sok gyakorlati újdonsággal."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Fő újdonságok",
+          "items": [
+            "Új Média ablak, amely egy helyre gyűjti a hét képeit, énekeit, videóit és egyéb tartalmait.",
+            "Hivatalos médiatartalmak letöltése és ellenőrzése, azzal a lehetőséggel, hogy a már helyben elérhető tartalmakkal is lehessen dolgozni.",
+            "Testreszabható Időzítő képernyő előbeállításokkal, módosítható elrendezésekkel, színekkel, hátterekkel, logóval, órával és az elrendezés nagyobb fokú irányításával.",
+            "Több gyülekezet kezelése, külön beállításokkal és ablakokkal minden profilhoz, valamint gyorsabb váltással a különböző konfigurációk között.",
+            "A legmegfelelőbb gyülekezet automatikus kiválasztása a következő beállított összejövetel alapján.",
+            "Hasznosabb webszerver: hozzáférés QR-rel, a program és az időzítő távoli vezérlése, egyértelműbb állapot és PIN-védelem, ahol szükséges.",
+            "Új Nyilvános képernyő médiatartalmak és tartalmak külön kimeneten való megjelenítésére, stabilabb kezeléssel."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Média és az összejövetel előkészítése",
+          "items": [
+            "Képek, videók, énekek és a kiadványokhoz kapcsolódó tartalmak irányítottabb keresése és importálása.",
+            "A hivatalos énekek kezelése helyi gyorsítótárral, automatikus frissítésekkel és az elérhető tartalmak ellenőrzésével.",
+            "Playlisták és médiacsomagok támogatása, így egyszerűbb előkészíteni vagy áthelyezni a használandó anyagot.",
+            "Médiaellenőrzés a hiányzó fájlok, offline tartalmak, helyi méretek és másolható részletek összefoglalójával.",
+            "Jobb médiaelőnézet és közvetlenebb integráció a Nyilvános képernyővel."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Gyülekezetek és biztonsági mentések",
+          "items": [
+            "Minden gyülekezet külön megtarthatja a nyelvet, témát, UI-méretezést, képernyőket, ablakokat, szervert, felvételt, médiatartalmakat és elrendezést.",
+            "Gyülekezeti profilok importálása, exportálása és duplikálása, hogy egyszerűbb legyen hasonló konfigurációkat előkészíteni.",
+            "A meglévő beállítások irányított migrációja az első profilba, anélkül hogy elölről kellene kezdeni.",
+            "Teljesebb biztonsági mentések, nagyobb figyelemmel a beállításokra, profilokra és kapcsolódó erőforrásokra."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Fejlesztések",
+          "items": [
+            "Megújult és következetesebb felület világos/sötét témával, rendezettebb vezérlőkkel és átszervezett beállításokkal.",
+            "Irányítottabb kezdeti beállítás a nyelv, képernyők, szerver, biztonsági mentés és alapvető beállítások kiválasztásához.",
+            "Robusztusabb ablakkezelés monitorváltáskor, képernyő leválasztásakor vagy az app újranyitásakor.",
+            "Rugalmasabb felvétel szüneteltetéssel/folytatással, audioeszközök kezelésével és egyértelműbb opciókkal.",
+            "Ellenállóbb heti programok a kapcsolat-ellenőrzéseknek, alternatív letöltéseknek és a hálózati hibák jobb kezelésének köszönhetően.",
+            "Jobb Zoom-támogatás és megosztási gyorsbillentyűk, hogy kevesebb kézi lépésre legyen szükség az összejövetel alatt."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Javítások és stabilitás",
+          "items": [
+            "Kevesebb probléma a képernyőn kívülre került ablakokkal, rosszul mentett geometriákkal és monitorváltásokkal.",
+            "Javult az app és a kapcsolódó folyamatok lezárása, beleértve a szervert, a Nyilvános képernyőt, a médiát és a felvételt.",
+            "Megerősített helyi fájlkezelés, Store-útvonalak és ideiglenes mentések Windows alatt.",
+            "Javult több hibakezelési eset a letöltésekben, a médiagyorsítótárban és a tartalmak ellenőrzésében.",
+            "Több ellenőrzés a lefagyások vagy következetlen állapotok elkerülésére betöltések, gyülekezetváltás és programváltás közben."
+          ],
+          "groups": []
+        }
+      ]
+    }
+  ]
+}

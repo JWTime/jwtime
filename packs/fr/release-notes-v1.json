@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "language": "fr",
+  "releases": [
+    {
+      "version": "4.5.4",
+      "sections": [
+        {
+          "title": "Dans cette version 4.5.4",
+          "items": [
+            "Correction d’un problème qui pouvait faire apparaître des enregistrements en attente alors que le dossier temporaire était vide."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.3",
+      "sections": [
+        {
+          "title": "Dans cette version 4.5.3",
+          "items": [
+            "Les enregistrements MP3 utilisent le mode Stéréo par défaut. Choisissez Mono pour réunir les canaux gauche et droit en un seul canal et gagner de la place.",
+            "L’option « Équilibrer le volume de l’enregistrement » réduit les écarts de volume entre les passages les plus faibles et les plus forts. Elle est désactivée par défaut.",
+            "Si vous fermez JW Time pendant une conversion en MP3, une fenêtre affiche la progression et vous permet de quitter l’application en conservant le fichier WAV.",
+            "Merci à Alessandro pour ses suggestions sur les nouvelles options audio et sur la manière de mieux compresser les enregistrements.",
+            "**Historique des récapitulatifs.** JW Time enregistre automatiquement le temps de chaque partie quand tu appuies sur Stop ou que tu fermes l’application pendant la réunion. Depuis l’icône du récapitulatif, tu peux consulter les temps des 30 derniers jours pour l’assemblée sélectionnée sur cet ordinateur et les enregistrer au format PDF.",
+            "Dans la fenêtre Médias, tu trouveras aussi les images des articles cités dans les supports de la réunion.",
+            "Dans la fenêtre « Images officielles JW », tu peux rechercher des livres et des chapitres par titre et filtrer les images par légende."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.2",
+      "sections": [
+        {
+          "title": "Dans cette version 4.5.2",
+          "items": [
+            "Lorsque la pause automatique est activée, le bouton ▶▶ garde désormais la même largeur pendant que le minuteur fonctionne.",
+            "S’il manque un fichier dans la liste de lecture pour la visite du responsable de circonscription, utilisez « Choisir un fichier » pendant la préparation ou depuis la fenêtre Médias. Le titre garde sa place dans la réunion sélectionnée.",
+            "Lors de la préparation de la visite, vous pouvez choisir des médias dans un programme manuel (.jwtimeplan) ou dans un article d’une publication (.jwpub)."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.1",
+      "sections": [
+        {
+          "title": "Dans cette version 4.5.1",
+          "items": [
+            "Suppression du bref écran noir pendant le fondu des pages web sur l’Écran public.",
+            "Correction d’un problème qui laissait certaines fenêtres ouvertes à la fermeture de l’application.",
+            "Une minute est de nouveau prévue pour les « Félicitations et conseils aux élèves » après la lecture de la Bible."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.0",
+      "sections": [
+        {
+          "title": "Dans cette version 4.5.0",
+          "items": [
+            "**Interface du minuteur améliorée et personnalisable :** L’affichage du programme a été amélioré, avec de nouvelles possibilités de personnalisation et le choix entre un comptage croissant et un décompte.",
+            "**Nouvelles fonctionnalités du Moniteur Web :** Le contrôle depuis un téléphone ou une tablette a été amélioré et la gestion des médias directement depuis le navigateur a été ajoutée. Le nouveau mode Présentateur permet aussi à l’orateur de contrôler les contenus qui lui sont attribués par la régie.",
+            "**Intégration avec OBS :** Vous pouvez gérer les scènes OBS automatiquement ou manuellement, en les coordonnant avec les médias présentés.",
+            "**Plus de 400 langues pour les contenus JW :** Vous pouvez choisir parmi plus de 400 langues pour les programmes, les médias, les cantiques et le texte de l’année, avec une recherche, les langues récentes et les favoris.",
+            "**Navigateur intégré et JW Stream :** Le navigateur intégré a été renouvelé pour une meilleure compatibilité avec les vidéos des sites et JW Stream. La présentation sur l’Écran public a également été améliorée.",
+            "**Enregistrement des fichiers audio amélioré :** Les problèmes d’enregistrement des fichiers liés aux dossiers synchronisés en ligne, comme Google Drive, ont été corrigés. Les enregistrements sont préparés sur le PC puis transférés dans le dossier choisi une fois terminés. Si le transfert échoue, ils sont conservés et une nouvelle tentative est effectuée automatiquement.",
+            "**Compte rendu de la réunion :** À la fin de la réunion, vous pouvez consulter les horaires, ouvrir un récapitulatif en PDF ou copier les horaires. Depuis le Moniteur Web, vous pouvez aussi copier ou imprimer le récapitulatif du programme.",
+            "**Médias et transitions améliorés :** Des transitions plus fluides entre les contenus et des corrections dans la gestion, l’importation, la lecture et le téléchargement des médias.",
+            "**Améliorations et corrections de bugs :** La fiabilité générale de l’application a été améliorée et divers problèmes d’interface, d’enregistrement des fichiers et de reprise de la réunion ont été corrigés. Les traductions de l’application ont également été améliorées."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.2",
+      "sections": [
+        {
+          "title": "Dans cette version 4.2.2",
+          "items": [
+            "**Stabilité des médias :** correction d’un problème rare qui pouvait entraîner la fermeture inattendue de JW Time à la fin d’une vidéo, lors du retour à l’Écran public. La fermeture et le passage entre vidéos, images, PDF, sites Web et contenus audio sont également plus sûrs.",
+            "**Diagnostic :** les journaux techniques récents sont conservés pendant sept jours, ce qui facilite l’analyse d’éventuels problèmes sans accumuler de fichiers au fil du temps."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.1",
+      "sections": [
+        {
+          "title": "Dans cette version 4.2.1",
+          "items": [
+            "**Écran Contatempo :** l'éditeur reproduit désormais le comportement réel de l'aperçu de l'Écran public, le maintient toujours au premier plan et entoure en orange les éléments qui seront masqués.",
+            "**Listes de lecture des discours publics :** dans le sélecteur S-34/S-34mp, les médias sont désormais numérotés à partir de 1 pour chaque discours, ce qui rend la liste plus lisible sans modifier les références d’origine."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.0",
+      "sections": [
+        {
+          "title": "Dans cette version 4.2.0",
+          "items": [],
+          "groups": [
+            {
+              "label": "Nouveautés :",
+              "items": [
+                "Aperçu des images, vidéos, PDF et sites Web sur l’Écran Contatempo.",
+                "Possibilité d’afficher des messages sur l’Écran public.",
+                "Protection des paramètres par mot de passe, avec code de récupération et sauvegarde d’urgence."
+              ]
+            },
+            {
+              "label": "Améliorations :",
+              "items": [
+                "Restauration plus précise de la réunion après un redémarrage.",
+                "Gestion des médias et du partage Zoom plus réactive et plus fiable.",
+                "**Lecture vidéo :** correction d’un problème qui pouvait interrompre et redémarrer certaines vidéos lors de leur lancement.",
+                "Performances, fluidité et sécurité améliorées : de nombreuses améliorations internes rendent JW Time plus réactif et plus stable, réduisent les ralentissements et renforcent la protection des données, des sauvegardes et des opérations de récupération."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "4.1.3",
+      "sections": [
+        {
+          "title": "Dans cette version 4.1.3",
+          "items": [
+            "**Restauration de la réunion :** si l’ordinateur ou JW Time redémarre pendant une réunion, vous pouvez reprendre là où vous vous étiez arrêté, y compris lors des événements spéciaux.",
+            "**Événements manuels :** vous pouvez choisir si un événement remplace la réunion ou s’ajoute aux programmes de la semaine et reste accessible depuis le bouton **Événement**.",
+            "**Partage Zoom :** le partage des médias est désormais plus simple et plus fiable. Le cadre bleu clair et le numéro du moniteur disparaissent plus rapidement.",
+            "**Horaires et programmes manuels :** saisir les horaires et enregistrer un programme est maintenant plus simple. Les titres modifiés sont mémorisés et le choix d’inclure les médias est plus clair."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.2",
+      "sections": [
+        {
+          "title": "Dans cette version 4.1.2",
+          "items": [
+            "**Images de l’étude biblique de l’assemblée :** la récupération des images a été corrigée. Les images au format adapté à l’écran apparaissent désormais elles aussi.",
+            "**Événements spéciaux :** vous pouvez préparer des assemblées de circonscription et des assemblées régionales avec plusieurs sessions, par exemple le matin et l’après-midi. Chaque session peut avoir sa propre date, son propre horaire, son propre programme et ses propres médias.",
+            "**Protection du pointeur :** la fonctionnalité Protection du pointeur a été ajoutée. Elle empêche le pointeur d’entrer dans l’Écran public et l’Écran Contatempo lorsqu’ils sont en plein écran. Vous pouvez l’activer dans Paramètres > Écran et la suspendre temporairement avec Ctrl+Alt+Shift+M.",
+            "**Paramètres :** la fenêtre Paramètres est maintenant plus rapide et plus réactive."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.1",
+      "sections": [
+        {
+          "title": "Dans cette version 4.1.1",
+          "items": [
+            "**Partage Zoom :** lorsque JW Time lance le partage, le cadre de sélection bleu clair et le numéro du moniteur ne restent plus visibles sur l’Écran public ni sur l’Écran Contatempo. Pour masquer également la bordure verte du partage, désactivez dans Zoom l’option « Affichage d’une bordure verte autour du contenu partagé » ; lorsque l’optimisation vidéo est activée, Zoom peut toutefois continuer à l’afficher.",
+            "**Médias :** les aperçus et les commandes de positionnement des images et des PDF ont été corrigés, tandis que le panneau Musique, les téléchargements et la synchronisation des sites Web ont été améliorés ; les cantiques indisponibles sont désormais distingués des erreurs de connexion.",
+            "**Assemblées locales :** la position, la taille et la mise à l’échelle des fenêtres sont enregistrées et restaurées de manière plus fiable pour chaque assemblée locale, même en cas de changement de moniteur ou de valeur DPI.",
+            "**Traduction anglaise :** la terminologie anglaise relative aux réunions, aux conseils, à l’état du programme et aux visites du responsable de circonscription a été harmonisée.",
+            "**Lecture :** stabilité accrue lors du passage direct entre fichiers audio, vidéos, images, PDF et sites Web ; les événements tardifs liés au média précédent n’interfèrent plus avec le média en cours.",
+            "**Visite du responsable de circonscription :** lorsque la visite est appliquée par un événement planifié, le bouton reste affiché comme actif, mais les modifications s’effectuent depuis l’événement spécial, ce qui évite les changements involontaires.",
+            "**Sécurité des accès :** les codes PIN enregistrés sur le PC sont désormais protégés par le compte Windows. Lors de la restauration d’une sauvegarde sur un autre PC ou compte, JW Time désactive uniquement les accès dont les codes PIN ne peuvent pas être récupérés et vous guide pour reconfigurer les codes PIN concernés."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.0",
+      "sections": [
+        {
+          "title": "Dans cette version 4.1.0",
+          "items": [
+            "Ajout de la traduction en **néerlandais**.",
+            "Ajout de la traduction en **hongrois**.",
+            "Ajout de la traduction en **polonais**.",
+            "Ajout de la traduction en **filipino/tagalog**.",
+            "Ajout de la traduction en **japonais**, avec un meilleur rendu des textes sur l’Écran public.",
+            "Zoom Auto utilise maintenant le raccourci de partage uniquement lorsqu’une réunion Zoom est en cours, ce qui évite les attentes inutiles si Zoom est simplement ouvert.",
+            "La gestion des programmes manuels et des téléchargements automatiques des médias officiels a été améliorée : les téléchargements restent liés à la semaine en cours et la progression des semaines suivantes est affichée plus clairement.",
+            "Amélioration de l’affichage des images et des PDF : le zoom et le déplacement sont maintenant plus fluides et naturels.",
+            "La fenêtre Médias utilise mieux les médias officiels déjà téléchargés : détails, miniatures et fichiers locaux restent disponibles même sans connexion.",
+            "Ajout du bouton pour supprimer tous les médias téléchargés.",
+            "Amélioration de la réactivité de la fenêtre Médias et du minuteur lorsqu'une vidéo est diffusée sur l'Écran public.",
+            "Amélioration de la récupération en ligne des programmes, images et médias officiels depuis les sources officielles, avec une gestion plus fiable lorsque les données ne sont pas immédiatement disponibles.",
+            "Fenêtre Médias : correction de l’état et de la progression des téléchargements automatiques des médias officiels pour la semaine ouverte.",
+            "Ajout dans le Moniteur Web de la possibilité de modifier le numéro des cantiques et le nom des parties, aussi bien en mode Éditeur qu'en mode Contrôleur.",
+            "Les paramètres généraux incluent maintenant Démarrer avec Windows, pour ouvrir automatiquement JW Time à la connexion Windows.",
+            "Améliorations et corrections de l'interface, avec un affichage plus stable du texte dans la fenêtre Médias.",
+            "Amélioration de la stabilité du démarrage des vidéos avec le partage Zoom automatique."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.7",
+      "sections": [
+        {
+          "title": "Dans cette version 4.0.7",
+          "items": [
+            "La bannière des nouveautés dans la fenêtre principale apparaît maintenant seulement lorsque la communication en ligne concerne une version plus récente, tandis que les nouveautés restent disponibles dans les paramètres et par ouverture manuelle.",
+            "Vous pouvez afficher la nouvelle colonne Fin dans le tableau du programme : elle indique l'heure de fin prévue de chaque partie en fonction du temps réel et se met à jour pendant la réunion.",
+            "Les profils et les sauvegardes ont été améliorés : les réglages, les fenêtres et les périphériques d'enregistrement sont mémorisés et restaurés plus fiablement lorsque vous changez d'assemblée locale, redémarrez l'application ou importez une sauvegarde.",
+            "L'enregistrement audio reconnaît mieux les périphériques choisis : si Windows change l'index du micro ou de l'audio du PC, JW Time essaie de les retrouver par leur nom et prépare la liste des périphériques en arrière-plan.",
+            "Lors de l'importation d'une sauvegarde ou du passage à un autre PC/écran, la fenêtre du minuteur conserve mieux sa position, sa taille et son échelle.",
+            "La gestion des groupes de médias a été améliorée : les médias peuvent être déplacés dans les groupes, hors des groupes et à l'intérieur des groupes avec un comportement plus prévisible.",
+            "Les indicateurs visuels pendant le glisser-déposer des médias ont été améliorés : la position d'insertion est plus claire grâce à un surlignage plus doux au-dessus ou au-dessous de l'élément de destination.",
+            "Amélioration de la stabilité de la lecture audio et vidéo sur certains PC Windows.",
+            "Correction d'un problème où, lors d'un changement d'assemblée locale, l'Écran public pouvait se réactiver, se fermer ou demander des confirmations de manière incohérente."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.6",
+      "sections": [
+        {
+          "title": "Dans cette version 4.0.6",
+          "items": [
+            "Dans les paramètres Médias, la nouvelle option Autoriser les URL externes est disponible : lorsqu’elle est activée après confirmation, la fenêtre Médias accepte les URL HTTPS externes à jw.org et wol.jw.org et les affiche comme pages Web dans le navigateur intégré.",
+            "Le Test de connexion inclut maintenant des contrôles supplémentaires pour QtWebEngine, le serveur local, l'état des URL externes et l'accès en écriture aux dossiers utilisés par les médias utilisateur, le cache des médias officiels, les cantiques hors ligne et les vidéos de cantiques.",
+            "Avec le partage Zoom automatique, si la fenêtre de sélection reste ouverte plus longtemps, les vidéos restent en attente et démarrent automatiquement quand le partage est confirmé ; en changeant de vidéo, l'attente passe au nouveau média.",
+            "Dans la fenêtre Médias, vous pouvez marquer manuellement un élément comme utilisé ou non utilisé depuis le menu contextuel.",
+            "Les médias déjà utilisés sont plus faciles à reconnaître même dans les groupes de médias, avec une miniature atténuée et un petit indicateur visuel.",
+            "Lorsque vous réordonnez des éléments dans un groupe de médias, un indicateur d’insertion montre maintenant où ils seront déplacés.",
+            "Les fenêtres Vidéos officielles JW, Audios officiels JW et Images officielles JW proposent maintenant un mode de recherche globale pour chercher aussi en dehors de la catégorie sélectionnée.",
+            "Recherche globale plus claire et plus réactive pendant le chargement des contenus officiels.",
+            "JW Time reconnaît mieux les moniteurs choisis pour l’Écran Contatempo et l’Écran public : si Windows change l’ordre des moniteurs après un redémarrage ou un branchement différent, l’application essaie de réafficher ces fenêtres sur les moniteurs correspondants."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.5",
+      "sections": [
+        {
+          "title": "Dans cette version 4.0.5",
+          "items": [
+            "Lors du changement d'assemblée locale, la fenêtre Médias respecte maintenant l'état du profil entrant : si elle était fermée dans cette assemblée locale, elle reste fermée même après un retour depuis une assemblée locale où elle était ouverte.",
+            "Dans la fenêtre d’aperçu des images et des PDF, le changement de page n’affiche plus de demande d’enregistrement : le bouton Enregistrer est mis en évidence lorsque la page affichée a été modifiée. À la fermeture, le message indique quelles pages PDF ont encore des modifications non enregistrées.",
+            "Lorsque vous fermez la fenêtre Médias alors que l'Écran public est actif, JW Time demande maintenant s'il faut le masquer pour la session, le désactiver définitivement, le laisser actif ou annuler ; si vous le désactivez définitivement, vous pouvez le réactiver à la prochaine ouverture de la fenêtre Médias ou depuis Paramètres > Écran.",
+            "Le bouton Partage Zoom démarre maintenant le partage seulement s'il n'est pas déjà actif.",
+            "La nouvelle option Interrompre à la fermeture du média s'applique à tous les médias pris en charge et ferme le partage Zoom uniquement s'il a été démarré par JW Time.",
+            "Correction d'un blocage du chargement du programme : lors du changement d'assemblée locale, de semaine ou de type de réunion, un ancien chargement ne peut plus laisser le tableau vide en état de chargement."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.4",
+      "sections": [
+        {
+          "title": "Dans cette version 4.0.4",
+          "items": [
+            "Quand une partie dépasse le temps prévu, les minuteurs de la partie affichent maintenant le dépassement avec + (par exemple +0:20) au lieu du signe moins, tout en conservant les calculs internes, le delta et les couleurs.",
+            "Le bouton Suivant affiche une bordure orange uniquement lorsque le prochain clic déclenchera la pause automatique.",
+            "Sur l’Écran Contatempo, les minuteurs avec le signe + ou - utilisent maintenant une référence de largeur stable, ce qui évite les petits déplacements latéraux du texte lorsque les secondes changent.",
+            "Dans le Moniteur Web, les commandes du mode minuteur se masquent maintenant automatiquement et réapparaissent au toucher, au mouvement de la souris ou à l'activité du clavier ; en plein écran natif, seul le bouton Quitter reste visible.",
+            "L'importation d'une seule assemblée locale restaure aussi la position et la taille de la fenêtre du minuteur.",
+            "La fenêtre Médias reste maintenant fermée au démarrage si elle avait été fermée lors de la session précédente.",
+            "Amélioration de l'actualisation de la fenêtre Médias après le passage entre Server 2 et WOL, afin d'éviter les contenus WOL incomplets.",
+            "La demande d'activation de l'Écran public apparaît maintenant après l'ouverture de la fenêtre Médias, au bon moment."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.3",
+      "sections": [
+        {
+          "title": "Dans cette version 4.0.3",
+          "items": [
+            "Le changement direct entre médias visuels a été corrigé : images et vidéos peuvent remplacer le contenu actif sans appuyer d’abord sur Stop.",
+            "L’ouverture externe de secours utilise maintenant des URL de fichiers locaux correctes et compatibles avec les chemins d’installation Windows Store.",
+            "Le Moniteur Web conserve le réglage choisi par l’utilisateur pendant les mises à jour, les migrations et les enregistrements de profils."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.2",
+      "sections": [
+        {
+          "title": "Dans cette version 4.0.2",
+          "items": [
+            "Dans le dialogue S-34/S-34mp des médias pour discours publics, les compteurs, les détails des médias, les boutons et les messages suivent maintenant correctement la langue de l’application.",
+            "Les formes singulier et pluriel ont aussi été corrigées, afin que l’importation de playlists dans d’autres langues n’affiche plus de textes mélangés.",
+            "L’importation de playlists JW Library .jwlplaylist reconnaît maintenant le cantique d’ouverture du discours public lorsqu’il est inclus dans la playlist et importe correctement les médias enregistrés sans extension quand le type de fichier est indiqué."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.1",
+      "sections": [
+        {
+          "title": "Version 4.0.1 - corrections précédentes",
+          "items": [
+            "Correction de la récupération des médias officiels de La Tour de Garde quand la semaine d’étude se trouve à la limite entre deux numéros WT.",
+            "Des cas réels portant sur des dates futures ont été vérifiés, notamment du 1er au 7 juin 2026 et le 9 août 2026, pour lesquels le bon numéro est le numéro immédiatement précédent.",
+            "La fenêtre Médias accepte maintenant le glisser-déposer des playlists JW Library .jwlplaylist et des playlists JW Time .jwtimeplaylist.",
+            "Dans l’assistant initial, si la langue est changée, le texte de l’année de l’Écran public est actualisé immédiatement dans la langue effective.",
+            "Les playlists de médias S-34/S-34mp des discours publics sont maintenant installées dans un nouveau dossier de cache à chaque chargement, pour qu’un ancien dossier verrouillé par Windows ne bloque plus le chargement du fichier mis à jour.",
+            "Les playlists JWPUB S-428/S-428-26mp pour discours spécial ou campagne peuvent être importées comme des playlists normales, y compris par glisser-déposer, sans remplacer le cache S-34/S-34mp.",
+            "Le sélecteur pour charger S-34/S-34mp démarre maintenant dans Téléchargements ou Bureau et mémorise le dernier dossier utilisé."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.0",
+      "sections": [
+        {
+          "title": "Version 4.0.0 - mise à jour importante",
+          "items": [
+            "Les sections suivantes conservent le résumé de la version 4.0.0, car il s’agissait d’une version importante avec de nombreux changements pratiques."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Principales nouveautés",
+          "items": [
+            "Nouvelle fenêtre Médias pour regrouper images, cantiques, vidéos et autres contenus de la semaine dans un seul endroit.",
+            "Téléchargement et vérification des médias officiels, avec possibilité de travailler aussi avec des contenus déjà disponibles localement.",
+            "Écran Contatempo personnalisable avec préréglages, mises en page modifiables, couleurs, arrière-plans, logo, horloge et meilleur contrôle de la disposition.",
+            "Gestion de plusieurs assemblées locales, avec paramètres et fenêtres séparés pour chaque profil et passage plus rapide entre différentes configurations.",
+            "Sélection automatique de l'assemblée locale la plus adaptée selon la prochaine réunion configurée.",
+            "Serveur web plus utile : accès par QR, contrôle à distance du programme et du minuteur, état plus clair et protections par PIN si nécessaire.",
+            "Nouvel Écran public pour afficher médias et contenus sur une sortie séparée avec une gestion plus stable."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Médias et préparation de la réunion",
+          "items": [
+            "Recherche et importation plus guidées d'images, de vidéos, de cantiques et de contenus liés aux publications.",
+            "Gestion des cantiques officiels avec cache local, mises à jour automatiques et vérification des contenus disponibles.",
+            "Prise en charge des playlists et des paquets de médias, pour préparer ou déplacer plus facilement le matériel à utiliser.",
+            "Contrôle des médias avec résumé des fichiers manquants, contenus hors ligne, taille locale et détails copiables.",
+            "Meilleur aperçu des médias et intégration plus directe avec l'Écran public."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Assemblées locales et sauvegardes",
+          "items": [
+            "Chaque assemblée locale peut conserver sa propre configuration de langue, de thème, de mise à l’échelle de l’interface, d’écrans, de fenêtres, de serveur, d’enregistrement audio, de médias et de mises en page.",
+            "Importation, exportation et duplication des profils d’assemblée locale pour préparer plus facilement des configurations similaires.",
+            "Migration guidée des paramètres existants vers le premier profil, sans devoir recommencer à zéro.",
+            "Sauvegardes plus complètes, avec plus d'attention aux paramètres, aux profils et aux ressources liées."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Améliorations",
+          "items": [
+            "Interface renouvelée et plus cohérente, avec thème clair/sombre, commandes plus ordonnées et paramètres réorganisés.",
+            "Configuration initiale plus guidée pour choisir langue, écrans, serveur, sauvegarde et options essentielles.",
+            "Gestion plus robuste des fenêtres quand on change de moniteur, qu'un écran est déconnecté ou que l'application est rouverte.",
+            "Enregistrement plus flexible, avec pause/reprise, gestion des périphériques audio et options plus claires.",
+            "Programmes hebdomadaires plus résilients grâce aux contrôles de connexion, aux téléchargements alternatifs et à une meilleure gestion des erreurs réseau.",
+            "Meilleure prise en charge de Zoom et des raccourcis de partage, pour réduire les étapes manuelles pendant la réunion."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Corrections et stabilité",
+          "items": [
+            "Réduction des problèmes liés aux fenêtres hors écran, aux géométries mal enregistrées et aux changements de moniteur.",
+            "Amélioration de la fermeture de l'application et des processus liés, y compris serveur, Écran public, médias et enregistrement.",
+            "Renforcement de la gestion des fichiers locaux, des chemins Store et des enregistrements temporaires de fichiers sous Windows.",
+            "Amélioration de la gestion de plusieurs erreurs de téléchargement, de cache des médias et de vérification des contenus.",
+            "Plus de contrôles pour éviter les blocages ou les états incohérents pendant les chargements, le changement d'assemblée locale et le changement de programme."
+          ],
+          "groups": []
+        }
+      ]
+    }
+  ]
+}

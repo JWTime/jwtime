@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "language": "it",
+  "releases": [
+    {
+      "version": "4.5.4",
+      "sections": [
+        {
+          "title": "In questa versione 4.5.4",
+          "items": [
+            "Corretto un problema che poteva mostrare registrazioni in attesa anche con la cartella provvisoria vuota."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.3",
+      "sections": [
+        {
+          "title": "In questa versione 4.5.3",
+          "items": [
+            "Le registrazioni MP3 usano Stereo per impostazione predefinita. Scegli Mono per unire i canali sinistro e destro in un solo canale e risparmiare spazio.",
+            "«Uniforma il volume della registrazione» riduce le differenze di volume tra i passaggi più deboli e quelli più forti. L’opzione è disattivata per impostazione predefinita.",
+            "Se chiudi JW Time durante una conversione MP3, una finestra mostra l’avanzamento e ti permette di uscire conservando il WAV.",
+            "Grazie ad Alessandro per i suggerimenti sulle nuove opzioni audio e su come comprimere meglio le registrazioni.",
+            "**Storico resoconti.** JW Time salva automaticamente i tempi di ogni parte quando premi Stop o chiudi l’app durante l’adunanza. Dall’icona del resoconto puoi consultare i tempi degli ultimi 30 giorni della congregazione selezionata su questo PC e salvarli in PDF.",
+            "Nella finestra Media trovi anche le immagini degli articoli richiamati nel materiale dell’adunanza.",
+            "In Immagini ufficiali JW puoi cercare libri e capitoli per titolo e filtrare le immagini per didascalia."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.2",
+      "sections": [
+        {
+          "title": "In questa versione 4.5.2",
+          "items": [
+            "Con la pausa automatica attiva, il pulsante ▶▶ ora mantiene la stessa larghezza mentre il timer è in esecuzione.",
+            "Se nella playlist per la visita del sorvegliante manca un file, puoi usare «Scegli file» durante la preparazione o dalla finestra Media. Il titolo resta al suo posto nell’adunanza scelta.",
+            "Quando prepari la visita, puoi scegliere i media da un programma manuale (.jwtimeplan) o da un articolo di una pubblicazione (.jwpub)."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.1",
+      "sections": [
+        {
+          "title": "In questa versione 4.5.1",
+          "items": [
+            "Eliminato il lampo nero durante la dissolvenza delle pagine web sullo Schermo Pubblico.",
+            "Corretto un problema che lasciava alcune finestre aperte alla chiusura dell’app.",
+            "Ripristinato il minuto di lodi e consigli dopo la lettura biblica."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.0",
+      "sections": [
+        {
+          "title": "In questa versione 4.5.0",
+          "items": [
+            "**Interfaccia del timer migliorata e personalizzabile:** Migliorata la visualizzazione del programma, con nuove possibilità di personalizzazione e la scelta tra conteggio crescente e decrescente.",
+            "**Nuove funzionalità del Monitor Web:** Migliorato il controllo da telefono e tablet e aggiunta la possibilità di gestire i media direttamente dal browser. Introdotta anche la modalità Presentatore, che permette all’oratore di controllare i contenuti assegnati dalla regia.",
+            "**Integrazione con OBS:** Puoi gestire le scene di OBS in modo automatico o manuale, coordinandole con i media presentati.",
+            "**Oltre 400 lingue per i contenuti JW:** Puoi scegliere tra oltre 400 lingue per programmi, media, cantici e scrittura dell’anno, con ricerca, lingue recenti e preferiti.",
+            "**Browser integrato e JW Stream:** Rinnovato il browser integrato per una migliore compatibilità con i video dei siti e JW Stream. Migliorata anche la presentazione sullo Schermo Pubblico.",
+            "**Salvataggio delle registrazioni audio migliorato:** Risolti i problemi di salvataggio legati alle cartelle sincronizzate online, come Google Drive. Le registrazioni vengono preparate sul PC e trasferite nella cartella scelta al termine; se il trasferimento non riesce, vengono conservate e il tentativo viene ripetuto automaticamente.",
+            "**Resoconto dell’adunanza:** Al termine dell’adunanza puoi consultare gli orari, aprire un riepilogo in PDF o copiarli. Dal Monitor Web puoi anche copiare o stampare il riepilogo del programma.",
+            "**Media e transizioni migliorati:** Passaggi più fluidi tra i contenuti e correzioni nella gestione, importazione, riproduzione e download dei media.",
+            "**Miglioramenti e correzioni di bug:** Migliorata l’affidabilità generale dell’app e corretti diversi problemi nell’interfaccia, nei salvataggi e nel recupero dell’adunanza. Migliorate anche le traduzioni dell’app."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.2",
+      "sections": [
+        {
+          "title": "In questa versione 4.2.2",
+          "items": [
+            "**Stabilità dei media:** corretto un problema raro che poteva causare la chiusura imprevista di JW Time al termine di un video, durante il ritorno allo Schermo Pubblico. Resi più sicuri anche la chiusura e il passaggio tra video, immagini, PDF, siti Web e audio.",
+            "**Diagnostica:** i registri tecnici recenti vengono conservati per sette giorni, così eventuali anomalie possono essere analizzate più facilmente senza accumulare file nel tempo."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.1",
+      "sections": [
+        {
+          "title": "In questa versione 4.2.1",
+          "items": [
+            "**Schermo Contatempo:** l'editor ora rispecchia il comportamento reale dell'anteprima dello Schermo Pubblico, la mantiene sempre in primo piano e segnala in arancione gli elementi che verranno coperti.",
+            "**Playlist dei discorsi pubblici:** nel selettore S-34/S-34mp, i media ora sono numerati a partire da 1 per ogni discorso, rendendo l'elenco più chiaro senza modificare i riferimenti originali."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.0",
+      "sections": [
+        {
+          "title": "In questa versione 4.2.0",
+          "items": [],
+          "groups": [
+            {
+              "label": "Novità:",
+              "items": [
+                "Anteprima di immagini, video, PDF e siti Web sullo Schermo Contatempo.",
+                "Possibilità di mostrare messaggi sullo Schermo Pubblico.",
+                "Protezione delle Impostazioni con password, codice di recupero e backup d'emergenza."
+              ]
+            },
+            {
+              "label": "Miglioramenti:",
+              "items": [
+                "Ripristino più preciso dell'adunanza dopo un riavvio.",
+                "Gestione dei media e della condivisione Zoom più reattiva e affidabile.",
+                "**Riproduzione video:** risolto un problema per cui alcuni video potevano interrompersi e ripartire durante l'avvio.",
+                "Prestazioni, fluidità e sicurezza migliorate: numerosi interventi interni rendono JW Time più reattivo e stabile, riducono i rallentamenti e rafforzano la protezione dei dati, dei backup e delle operazioni di recupero."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "4.1.3",
+      "sections": [
+        {
+          "title": "In questa versione 4.1.3",
+          "items": [
+            "**Ripristino dell'adunanza:** se il computer o JW Time si riavviano durante un'adunanza, puoi riprendere da dove eri rimasto, anche negli eventi speciali.",
+            "**Eventi manuali:** puoi scegliere se un evento sostituisce l'adunanza oppure si aggiunge ai programmi della settimana ed è disponibile dal pulsante **Evento**.",
+            "**Condivisione Zoom:** resa più semplice e affidabile la condivisione dei media. Il bordo azzurro e il numero del monitor scompaiono più rapidamente.",
+            "**Orari e programmi manuali:** inserire gli orari e salvare una scaletta è ora più semplice. I titoli modificati vengono ricordati e la scelta di includere i media è più chiara."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.2",
+      "sections": [
+        {
+          "title": "In questa versione 4.1.2",
+          "items": [
+            "**Immagini per lo studio di libro:** corretto il recupero delle immagini. Ora compaiono anche quelle nel formato adatto allo schermo.",
+            "**Eventi speciali:** puoi preparare Assemblee e Congressi con più sessioni, ad esempio mattina e pomeriggio. Ogni sessione può avere data, orario, programma e media propri.",
+            "**Protezione puntatore:** è stata aggiunta la funzionalità Protezione puntatore, che impedisce al mouse di entrare nello Schermo Pubblico e nello Schermo Contatempo quando sono a schermo intero. Puoi attivarla da Impostazioni > Schermo e sospenderla temporaneamente con Ctrl+Alt+Shift+M.",
+            "**Impostazioni:** la finestra Impostazioni è ora più veloce e reattiva."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.1",
+      "sections": [
+        {
+          "title": "In questa versione 4.1.1",
+          "items": [
+            "**Condivisione Zoom:** quando JW Time avvia la condivisione, il bordo azzurro di selezione e il numero del monitor non restano visibili sullo Schermo Pubblico o sullo Schermo Contatempo. Per nascondere anche il bordo verde della condivisione, disattiva in Zoom l'opzione «Mostra bordo verde intorno al mio contenuto condiviso»; con l'ottimizzazione video attiva Zoom può comunque mostrarlo.",
+            "**Media:** corrette anteprime e comandi di posizionamento di immagini e PDF, migliorati il pannello musica, i download e la sincronizzazione dei siti Web; i cantici non disponibili sono ora distinti dagli errori di connessione.",
+            "**Congregazioni:** posizione, dimensione e scala delle finestre vengono salvate e ripristinate con maggiore affidabilità per ogni congregazione, anche tra monitor e valori DPI diversi.",
+            "**Traduzione inglese:** uniformata la terminologia per adunanze, consigli, stato del programma e visite del sorvegliante di circoscrizione.",
+            "**Riproduzione:** maggiore stabilità nel passaggio diretto tra audio, video, immagini, PDF e siti Web; gli eventi tardivi del media precedente non interferiscono più con quello corrente.",
+            "**Visita CO:** quando viene applicata da un evento pianificato, il pulsante resta visibile come attivo ma si modifica dall'evento speciale, evitando cambi involontari.",
+            "**Sicurezza accessi:** i PIN salvati sul PC sono ora protetti dall'account Windows. Ripristinando un backup su un altro PC o account, JW Time disattiva soltanto gli accessi non recuperabili e guida alla riconfigurazione dei relativi PIN."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.0",
+      "sections": [
+        {
+          "title": "In questa versione 4.1.0",
+          "items": [
+            "Aggiunta traduzione in **Olandese**.",
+            "Aggiunta traduzione in **Ungherese**.",
+            "Aggiunta traduzione in **Polacco**.",
+            "Aggiunta traduzione in **Filipino/Tagalog**.",
+            "Aggiunta traduzione in **Giapponese**, con resa migliorata dei testi sullo Schermo Pubblico.",
+            "Zoom Auto ora usa la scorciatoia di condivisione solo quando rileva una riunione Zoom in corso, evitando attese inutili se Zoom è solo aperto.",
+            "Migliorata la gestione dei programmi manuali e dei download automatici dei media ufficiali: i download restano ancorati alla settimana corrente e il progresso delle settimane successive è mostrato in modo più chiaro.",
+            "Migliorata la visualizzazione di immagini e PDF: zoom e spostamento sono ora più morbidi e naturali.",
+            "La Finestra Media usa meglio i media ufficiali già scaricati: dettagli, miniature e file locali restano disponibili anche senza connessione.",
+            "Aggiunto il tasto per eliminare tutti i media scaricati.",
+            "Migliorata la reattività della finestra Media e del timer quando un video è in riproduzione sullo Schermo Pubblico.",
+            "Migliorato il recupero online di programmi, immagini e media ufficiali dalle fonti ufficiali, con una gestione più affidabile quando i dati non sono subito disponibili.",
+            "Finestra Media: corretti stato e avanzamento dei download automatici dei media ufficiali nella settimana aperta.",
+            "Aggiunta nel Monitor Web la possibilità di modificare il numero dei cantici e il nome delle parti, sia in modalità Editor sia in modalità Controller.",
+            "Nelle impostazioni generali è stata aggiunta l'opzione Avvia con Windows, per aprire automaticamente JW Time all'accesso a Windows.",
+            "Miglioramenti e correzioni all'interfaccia, inclusa una resa più stabile dei testi nella Finestra Media.",
+            "Migliorata la stabilità dell'avvio dei video con condivisione Zoom automatica."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.7",
+      "sections": [
+        {
+          "title": "In questa versione 4.0.7",
+          "items": [
+            "Il banner delle novità nella finestra principale ora compare solo quando la comunicazione online riguarda una versione più recente, mentre le novità restano consultabili dalle impostazioni e dall'apertura manuale.",
+            "Puoi mostrare la nuova colonna Fine nella tabella del programma: indica l'orario previsto di fine delle parti in base al tempo reale e si aggiorna mentre l'adunanza procede.",
+            "Migliorati profili e backup: impostazioni, finestre e dispositivi di registrazione vengono ricordati e ripristinati con più affidabilità quando cambi congregazione, riavvii l'app o importi un backup.",
+            "La registrazione audio riconosce meglio i dispositivi scelti: se Windows cambia l'indice del microfono o dell'audio PC, JW Time prova a ritrovarli dal nome e prepara la lista dispositivi in background.",
+            "Importando un backup o cambiando PC/schermo, la finestra contatempo mantiene meglio posizione, dimensione e scala.",
+            "Migliorata la gestione dei gruppi media: i media possono essere spostati dentro, fuori e all'interno dei gruppi con un comportamento più prevedibile.",
+            "Migliorati gli indicatori visivi durante il trascinamento dei media: la posizione di inserimento è più chiara grazie a una sfumatura più morbida sopra o sotto l'elemento di destinazione.",
+            "Migliorata la stabilità della riproduzione di audio e video su alcuni PC Windows.",
+            "Corretto un problema per cui, cambiando congregazione, lo Schermo Pubblico poteva riattivarsi, chiudersi o richiedere conferme in modo non coerente."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.6",
+      "sections": [
+        {
+          "title": "In questa versione 4.0.6",
+          "items": [
+            "Nelle impostazioni Media è disponibile il nuovo toggle Consenti URL esterni: se attivato dopo conferma, la finestra Media accetta URL HTTPS esterni a jw.org e wol.jw.org e li mostra come pagine web nel browser integrato.",
+            "Il Test connessione ora include controlli aggiuntivi per QtWebEngine, server locale, stato degli URL esterni e scrivibilità delle cartelle usate da media utente, cache media ufficiali, cantici offline e video cantici.",
+            "Con la condivisione automatica Zoom, se la finestra di scelta resta aperta più a lungo, i video restano in attesa e partono automaticamente quando la condivisione viene confermata; cambiando video, l'attesa passa al nuovo media.",
+            "Nella finestra Media puoi segnare manualmente un elemento come usato o non usato dal menu contestuale.",
+            "I media già usati sono più riconoscibili anche dentro i gruppi media, con miniatura attenuata e un piccolo indicatore visivo.",
+            "Quando riordini elementi dentro un gruppo media, ora compare l'indicatore di inserimento nel punto in cui verranno spostati.",
+            "Nelle finestre Video ufficiali JW, Audio ufficiali JW e Immagini ufficiali JW è disponibile la modalità Globale per cercare anche fuori dalla categoria selezionata.",
+            "Ricerca globale più chiara e reattiva durante il caricamento dei contenuti ufficiali.",
+            "JW Time riconosce meglio gli schermi scelti per il Contatempo e lo Schermo Pubblico: se Windows cambia l'ordine dei monitor dopo un riavvio o un collegamento diverso, l'app prova a riportarli sul monitor corretto."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.5",
+      "sections": [
+        {
+          "title": "In questa versione 4.0.5",
+          "items": [
+            "Quando si cambia congregazione, la Finestra Media ora rispetta lo stato del profilo entrante: se era stata chiusa in quella congregazione, resta chiusa anche tornando da una congregazione in cui era aperta.",
+            "Nella finestra di anteprima di immagini e PDF, il cambio pagina non mostra più richieste di salvataggio: il tasto Salva si illumina sulle pagine modificate e, alla chiusura, il messaggio indica quali pagine PDF hanno modifiche non salvate.",
+            "Quando chiudi la Finestra Media con lo Schermo Pubblico attivo, JW Time ora chiede se nasconderlo per la sessione, disattivarlo sempre, lasciarlo attivo o annullare; se lo disattivi sempre, puoi riattivarlo dalla prossima apertura della Finestra Media o da Impostazioni > Schermo.",
+            "Il pulsante Condivisione Zoom ora avvia la condivisione solo se non è già attiva.",
+            "La nuova opzione Interrompi alla chiusura del media vale per tutti i media supportati e chiude la condivisione Zoom solo se era stata avviata da JW Time.",
+            "Corretto un blocco del caricamento della scaletta: cambiando congregazione, settimana o tipo di adunanza, un caricamento precedente non può più lasciare la tabella vuota nello stato di caricamento."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.4",
+      "sections": [
+        {
+          "title": "In questa versione 4.0.4",
+          "items": [
+            "Quando una parte supera il tempo previsto, i timer della parte mostrano ora lo sforamento con + (per esempio +0:20) invece del segno meno, mantenendo invariati calcoli interni, delta e colori.",
+            "Il tasto Successivo evidenzia con un bordo arancione solo i casi in cui il prossimo click entrerà nella pausa automatica.",
+            "Nel Monitor Contatempo, i timer con segno + o - usano ora un riferimento di larghezza stabile, evitando piccoli spostamenti laterali del testo mentre i secondi cambiano.",
+            "Nel Monitor Web, i controlli della Modalità Timer ora si nascondono automaticamente e ricompaiono con tap, movimento del mouse o tastiera; nel fullscreen nativo resta visibile solo il pulsante Esci.",
+            "L'importazione di una singola congregazione ora ripristina anche posizione e dimensione della finestra timer.",
+            "La Finestra Media resta chiusa all'avvio se era stata chiusa nella sessione precedente.",
+            "Migliorato l'aggiornamento della finestra Media dopo il cambio tra Server 2 e WOL, evitando contenuti WOL incompleti.",
+            "La richiesta di attivare lo Schermo Pubblico ora compare dopo l'apertura della Finestra Media, nel momento corretto."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.3",
+      "sections": [
+        {
+          "title": "In questa versione 4.0.3",
+          "items": [
+            "È stato corretto il cambio diretto tra media visuali: immagini e video possono sostituire il contenuto attivo senza dover prima premere Stop.",
+            "Il fallback di apertura esterna usa ora URL file locali corretti e compatibili con i percorsi dell’installazione Windows Store.",
+            "Il Monitor Web conserva l’impostazione scelta dall’utente durante aggiornamenti, migrazioni e salvataggi dei profili."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.2",
+      "sections": [
+        {
+          "title": "In questa versione 4.0.2",
+          "items": [
+            "Nel dialogo S-34/S-34mp dei media per i discorsi pubblici, conteggi, dettagli dei media, pulsanti e messaggi ora seguono correttamente la lingua dell’app.",
+            "Corrette anche le forme singolare/plurale, così importando playlist in altre lingue non compaiono più testi misti.",
+            "L’importazione di playlist JW Library .jwlplaylist ora riconosce il cantico iniziale del discorso quando è presente nella playlist e importa correttamente anche i media salvati senza estensione ma con tipo file dichiarato."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.1",
+      "sections": [
+        {
+          "title": "Versione 4.0.1 - correzioni precedenti",
+          "items": [
+            "Corretto il recupero dei media ufficiali della Torre di Guardia quando la settimana di studio cade al confine tra due fascicoli WT.",
+            "Verificati casi reali futuri, inclusi 1-7 giugno 2026 e 9 agosto 2026, dove il fascicolo corretto è quello adiacente precedente.",
+            "La Finestra Media ora accetta anche il trascinamento di playlist JW Library .jwlplaylist e playlist JW Time .jwtimeplaylist.",
+            "Nel wizard iniziale, se cambi lingua, la scrittura dell’anno dello Schermo Pubblico viene aggiornata subito nella lingua effettiva.",
+            "La playlist S-34/S-34mp dei discorsi pubblici ora viene installata in una cache nuova a ogni caricamento, così una vecchia cartella bloccata da Windows non impedisce di caricare il file aggiornato.",
+            "Le playlist JWPUB S-428/S-428-26mp del discorso speciale o della campagna possono essere importate come playlist normali, anche con drag & drop, senza sostituire la cache S-34/S-34mp.",
+            "Il selettore per caricare S-34/S-34mp parte da Download o Desktop e ricorda l’ultima cartella usata."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.0",
+      "sections": [
+        {
+          "title": "Versione 4.0.0 - aggiornamento importante",
+          "items": [
+            "Le sezioni successive mantengono il riepilogo della versione 4.0.0, perché è stata una release importante con molte novità operative."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Novità principali",
+          "items": [
+            "Nuova finestra Media per raccogliere immagini, cantici, video e altri contenuti della settimana in un unico posto.",
+            "Download e verifica dei media ufficiali, con possibilità di lavorare anche con contenuti già disponibili in locale.",
+            "Schermo Contatempo personalizzabile con preset, layout modificabili, colori, sfondi, logo, orologio e maggiore controllo della disposizione.",
+            "Gestione di più congregazioni, con impostazioni e finestre separate per ogni profilo e passaggio più rapido tra configurazioni diverse.",
+            "Selezione automatica della congregazione più adatta in base alla prossima adunanza configurata.",
+            "Server Web più utile: accesso tramite QR, controllo remoto del programma e del timer, stato più chiaro e protezioni con PIN dove necessario.",
+            "Nuovo Schermo Pubblico per mostrare media e contenuti su un'uscita separata con una gestione più stabile."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Media e preparazione dell'adunanza",
+          "items": [
+            "Ricerca e importazione più guidata di immagini, video, cantici e contenuti collegati alle pubblicazioni.",
+            "Gestione dei cantici ufficiali con cache locale, aggiornamenti automatici e controllo dei contenuti disponibili.",
+            "Supporto a playlist e pacchetti media, così è più semplice preparare o spostare il materiale da usare.",
+            "Controllo Media con riepilogo dei file mancanti, contenuti offline, dimensioni locali e dettagli copiabili.",
+            "Migliore anteprima dei media e integrazione più diretta con lo Schermo Pubblico."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Congregazioni e backup",
+          "items": [
+            "Ogni congregazione può mantenere lingua, tema, scala UI, schermi, finestre, server, registrazione, media e layout separati.",
+            "Importazione, esportazione e duplicazione dei profili congregazione per rendere più semplice preparare configurazioni simili.",
+            "Migrazione guidata delle impostazioni esistenti nel primo profilo, senza dover ricominciare da zero.",
+            "Backup più completi, con maggiore attenzione a impostazioni, profili e risorse collegate."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Miglioramenti",
+          "items": [
+            "Interfaccia rinnovata e più coerente, con tema chiaro/scuro, controlli più ordinati e impostazioni riorganizzate.",
+            "Configurazione iniziale più guidata per scegliere lingua, schermi, server, backup e impostazioni essenziali.",
+            "Gestione più robusta delle finestre quando si cambia monitor, si scollega uno schermo o si riapre l'app.",
+            "Registrazione più flessibile, con pausa/ripresa, gestione dei dispositivi audio e opzioni più chiare.",
+            "Programmi settimanali più resilienti grazie a controlli di connessione, download alternativi e gestione migliore degli errori di rete.",
+            "Migliore supporto a Zoom e alle scorciatoie di condivisione, per ridurre i passaggi manuali durante l'adunanza."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Correzioni e stabilità",
+          "items": [
+            "Ridotti i problemi legati a finestre fuori schermo, geometrie salvate male e cambi di monitor.",
+            "Migliorata la chiusura dell'app e dei processi collegati, inclusi server, schermo pubblico, media e registrazione.",
+            "Rafforzata la gestione dei file locali, dei percorsi Store e dei salvataggi temporanei su Windows.",
+            "Migliorati diversi casi di errore nei download, nella cache media e nella verifica dei contenuti.",
+            "Più controlli per evitare blocchi o stati incoerenti durante caricamenti, cambio congregazione e cambio programma."
+          ],
+          "groups": []
+        }
+      ]
+    }
+  ]
+}

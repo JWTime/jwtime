@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 
-<html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Manuale italiano di JW Time 4.5.4: istruzioni guidate, immagini numerate e approfondimenti."><title>Manuale d’uso · JW Time 4.5.4</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/manuale-guida.css?v=20261024-1"><link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
+<html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Manuale italiano di JW Time 4.5.5: istruzioni guidate, immagini numerate e approfondimenti."><title>Manuale d’uso · JW Time 4.5.5 in anteprima</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/manuale-guida.css?v=20261024-1"><link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head><body class="site-it timer-trial guide"><a class="trial-skip" href="#contenuto">Vai al contenuto</a><header class="header site-header">
         <div class="header-content">
             <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
@@ -41,7 +41,7 @@
     </dialog><div class="trial-shell"><div class="trial-layout"><aside class="guide-sidebar"><div class="guide-index" id="indice"><h2 class="guide-index-title">Indice del manuale</h2><nav aria-label="Capitoli del manuale"><div class="guide-index-group">
                     <h3>Novità 4.5</h3>
                     <ul>
-                        <li><a href="#novita">Novità della 4.5.4</a></li>
+                        <li><a href="#novita">JW Time 4.5.5 in anteprima</a></li>
                         <li><a href="#novita-4-5-0">Novità della 4.5.0</a></li>
                     </ul>
                     <h3>Primo Avvio</h3>
@@ -160,18 +160,24 @@
                             <div class="index-chapter-row"><a href="#impostazioni-connessioni">16. Connessioni</a><button type="button" class="index-toggle" aria-label="Sottoargomenti: 16. Connessioni" aria-expanded="true" aria-controls="indice-impostazioni-connessioni" hidden><span aria-hidden="true"></span></button></div>
                             <ul class="index-subtopics" id="indice-impostazioni-connessioni">
                                 <li><a href="#server-web-remoto">16.2 · Server Web da remoto</a></li>
+                                <li><a href="#cloudflare-aggiornamenti">Aggiornamenti e ripristino di Cloudflare</a></li>
                                 <li><a href="#controllo-remoto-timer-media">16.3 · Controllo remoto di timer e media</a></li>
                             </ul>
                         </li>
                         <li><a href="#impostazioni-registrazioni">17. Registrazioni</a></li>
                         <li><a href="#impostazioni-backup">18. Programmi offline</a></li>
                     </ul>
-                </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">Guida italiana · JW Time 4.5.4</p><h1>Manuale d’uso</h1><p class="trial-lead">Scegli un capitolo, segui i passaggi principali e apri gli approfondimenti quando ti servono.</p><p class="guide-image-help">Usa i numeri e i colori nelle schermate per trovare la spiegazione corrispondente. Fai clic o tocca un’immagine per aprirla a dimensione intera.</p></div><section class="guide-chapter" id="novita">
+                </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">Guida italiana · JW Time 4.5.5 in anteprima</p><h1>Manuale d’uso</h1><p class="trial-lead">Scegli un capitolo, segui i passaggi principali e apri gli approfondimenti quando ti servono.</p><p class="guide-image-help">Usa i numeri e i colori nelle schermate per trovare la spiegazione corrispondente. Fai clic o tocca un’immagine per aprirla a dimensione intera.</p></div><section class="guide-chapter" id="novita">
             <div>
                 <h2 class="guide-chapter-title">Novità 4.5</h2>
-                <span>Novità della 4.5.4</span>
+                <span data-release-preview="4.5.5">JW Time 4.5.5 in anteprima</span>
             </div>
             <div>
+                <ul class="trial-list">
+                    <li><a href="#cloudflare-aggiornamenti">Aggiornamenti e ripristino di Cloudflare</a></li>
+                    <li>La finestra «Novità di JW Time» può mostrare anche le note pubblicate online e mette in evidenza le versioni successive a quella installata.</li>
+                </ul>
+                <h3 id="novita-4-5-4">Novità della 4.5.4</h3>
                 <ul class="trial-list">
                     <li><a href="#registrazioni-in-attesa">Salvataggio e registrazioni in attesa</a></li>
                 </ul>
@@ -1644,6 +1650,20 @@
                         <li><strong>Stato collegamento</strong>: indica se il componente remoto, le connessioni attive e Cloudflare sono disponibili.</li>
                     </ul>
                     <p>Il <strong>PIN Remoto</strong> permette di aprire la pagina da fuori rete. Per usare i comandi servono anche il PIN del ruolo <strong>Editor</strong> o <strong>Controller</strong>, oppure l’autorizzazione prevista per il <strong>Presentatore</strong>.</p>
+                    </div></details><details class="trial-detail" id="cloudflare-aggiornamenti"><summary>Aggiornamenti e ripristino di Cloudflare</summary><div class="trial-detail-body">
+                    <p>Se il componente Cloudflare è installato, JW Time cerca aggiornamenti in background quando apri <strong>Connessioni</strong> o generi un link remoto, al massimo una volta ogni 24 ore. Usa <strong>Controlla aggiornamenti</strong> per avviare subito una verifica.</p>
+                    <p>Quando è disponibile un aggiornamento, disattiva il link remoto se è attivo, poi scegli <strong>Aggiorna componente</strong>.</p>
+                    <p>Apri <strong>Versioni</strong> per vedere la versione in uso. Se la finestra è stretta, il pulsante può mostrare soltanto la freccia verso il basso. Per tornare alla versione precedente, disattiva il collegamento remoto e, se compare <strong>Torna alla v…</strong>, scegli il comando e conferma.</p>
+                    <figure class="trial-figure" style="--figure-width:760px">
+                        <a href="../images/manual/it/impostazioni-connessioni-versioni-cloudflare-v4-5-5.png" target="_blank" rel="noopener" aria-label="Ingrandisci: Menu Versioni di Cloudflare con la versione in uso e il comando per tornare a quella precedente"><img src="../images/manual/it/impostazioni-connessioni-versioni-cloudflare-v4-5-5.png" alt="Menu Versioni di Cloudflare con la versione in uso e il comando per tornare a quella precedente" width="1251" height="300" loading="lazy"></a>
+                        <figcaption>Menu Versioni di Cloudflare con la versione in uso e il comando per tornare a quella precedente</figcaption>
+                    </figure>
+                    <p>Se Cloudflare non si avvia, usa <strong>Riprova</strong> nell’avviso per tentare di nuovo. Se nell’avviso è disponibile il comando per tornare alla versione precedente, puoi sceglierlo e confermare.</p>
+                    <p>Puoi anche aprire <strong>Informazioni componente Cloudflare</strong> con il pulsante informazioni ⓘ accanto alla descrizione del collegamento remoto. Il comando di ripristino è disponibile quando JW Time conserva una copia utilizzabile di una versione già usata per il collegamento remoto.</p>
+                    <figure class="trial-figure" style="--figure-width:600px">
+                        <a href="../images/manual/it/impostazioni-connessioni-ripristino-cloudflare-v4-5-5.png" target="_blank" rel="noopener" aria-label="Ingrandisci: Finestra delle informazioni Cloudflare con il comando di ripristino"><img src="../images/manual/it/impostazioni-connessioni-ripristino-cloudflare-v4-5-5.png" alt="Finestra delle informazioni Cloudflare con il comando di ripristino" width="693" height="268" loading="lazy"></a>
+                        <figcaption>Finestra delle informazioni Cloudflare con il comando di ripristino</figcaption>
+                    </figure>
                     </div></details><details class="trial-detail" id="controllo-remoto-timer-media"><summary>16.3 · Controllo remoto di timer e media</summary><div class="trial-detail-body">
                     <p>L’accesso <strong>Controllo</strong> nel Monitor Web corrisponde al ruolo <strong>Controller</strong> delle Impostazioni. Consente di gestire da un altro dispositivo sia il programma sia i contenuti della finestra Media del PC.</p>
                     <p><strong>Timer e programma.</strong> Puoi avviare, mettere in pausa, riprendere o fermare il timer e intervenire sulla scaletta secondo i permessi configurati. I comandi sono descritti in <a href="#monitor-web-controllo-remoto">8.2 · Controllare timer e programma da browser</a>.</p>

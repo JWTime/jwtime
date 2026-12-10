@@ -1,0 +1,405 @@
+{
+  "schema": 1,
+  "language": "en",
+  "releases": [
+    {
+      "version": "4.5.4",
+      "sections": [
+        {
+          "title": "In This Version 4.5.4",
+          "items": [
+            "Fixed an issue that could show recordings as pending even when the temporary folder was empty."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.3",
+      "sections": [
+        {
+          "title": "In This Version 4.5.3",
+          "items": [
+            "MP3 recordings use Stereo by default. Choose Mono to combine the left and right channels into one and save space.",
+            "“Even out recording volume” reduces the difference in volume between quieter and louder passages. This option is off by default.",
+            "If you close JW Time during an MP3 conversion, a window shows the progress and lets you exit while keeping the WAV file.",
+            "Thanks to Alessandro for his suggestions on the new audio options and how to improve recording compression.",
+            "**Meeting summary history.** JW Time automatically saves the timing of each part when you press Stop or close the app during a meeting. From the summary icon, you can view the last 30 days of timings for the selected congregation on this PC and save them as a PDF.",
+            "The Media window also shows images from articles referenced in the meeting material.",
+            "In “Official JW images”, you can search for books and chapters by title and filter images by caption."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.2",
+      "sections": [
+        {
+          "title": "In This Version 4.5.2",
+          "items": [
+            "With auto pause enabled, the ▶▶ button now stays the same width while the timer is running.",
+            "If a file is missing from the playlist for the circuit overseer’s visit, use “Choose file” while preparing the visit or in the Media window. The title stays in its original position for the selected meeting.",
+            "When preparing the visit, you can choose media from a manual program (.jwtimeplan) or from an article in a publication (.jwpub)."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.1",
+      "sections": [
+        {
+          "title": "In This Version 4.5.1",
+          "items": [
+            "Removed the black flash during web page fade-ins on the Public Screen.",
+            "Fixed an issue that left some windows open when closing the app.",
+            "Restored the one-minute “Commendation and counsel” item after the Bible Reading."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.5.0",
+      "sections": [
+        {
+          "title": "In This Version 4.5.0",
+          "items": [
+            "**Improved, customizable timer interface:** The program display has been improved, with new customization options and a choice between counting up and counting down.",
+            "**New Web Monitor features:** Control from phones and tablets has been improved, and media control directly from the browser has been added. The new Presenter mode also lets the speaker control content assigned by the operator.",
+            "**OBS integration:** You can manage OBS scenes automatically or manually, coordinating them with the media being presented.",
+            "**Over 400 languages for JW content:** Choose from over 400 languages for programs, media, songs and the yeartext, with search, recent languages and favorites.",
+            "**Built-in browser and JW Stream:** The built-in browser has been renewed for better compatibility with website videos and JW Stream. Presentation on the Public Screen has also been improved.",
+            "**Improved audio recording saves:** Fixed saving problems related to online-synced folders, such as Google Drive. Recordings are prepared on the PC and transferred to the selected folder when complete; if the transfer fails, they are kept and the transfer is retried automatically.",
+            "**Meeting report:** At the end of the meeting, you can review the times, open a PDF summary or copy the times. From the Web Monitor, you can also copy or print the program summary.",
+            "**Improved media and transitions:** Smoother transitions between content and fixes to media management, importing, playback and downloads.",
+            "**Improvements and bug fixes:** Improved overall app reliability and fixed various issues with the interface, saving and meeting recovery. The app’s translations have also been improved."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.2",
+      "sections": [
+        {
+          "title": "In This Version 4.2.2",
+          "items": [
+            "**Media stability:** fixed a rare issue that could cause JW Time to close unexpectedly at the end of a video while returning to the Public Screen. Closing and switching between videos, images, PDFs, websites, and audio are now safer as well.",
+            "**Diagnostics:** recent technical logs are retained for seven days, making it easier to analyze any issues without accumulating files over time."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.1",
+      "sections": [
+        {
+          "title": "In This Version 4.2.1",
+          "items": [
+            "**Time Counter Screen:** the editor now matches the real behavior of the Public Screen preview, keeps it always on top, and outlines in orange any items that will be covered.",
+            "**Public talk playlists:** in the S-34/S-34mp picker, media items are now numbered from 1 for each talk, making the list easier to read without changing the original references."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.2.0",
+      "sections": [
+        {
+          "title": "In This Version 4.2.0",
+          "items": [],
+          "groups": [
+            {
+              "label": "What's New:",
+              "items": [
+                "Image, video, PDF, and website previews on the Time Counter Screen.",
+                "Option to show messages on the Public Screen.",
+                "Settings protection with a password, recovery code, and emergency backup."
+              ]
+            },
+            {
+              "label": "Improvements:",
+              "items": [
+                "More accurate meeting recovery after a restart.",
+                "More responsive and reliable media handling and Zoom sharing.",
+                "**Video playback:** fixed an issue where some videos could stop and restart during startup.",
+                "Improved performance, responsiveness, and security: numerous internal improvements make JW Time faster and more stable, reduce slowdowns, and strengthen the protection of data, backups, and recovery operations."
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "version": "4.1.3",
+      "sections": [
+        {
+          "title": "In This Version 4.1.3",
+          "items": [
+            "**Meeting recovery:** if the computer or JW Time restarts during a meeting, you can continue from where you left off, including special events.",
+            "**Manual events:** you can choose whether an event replaces the meeting or is added to the week's programs and remains available from the **Event** button.",
+            "**Zoom sharing:** media sharing is now simpler and more reliable. The light-blue border and monitor number disappear more quickly.",
+            "**Times and manual programs:** entering times and saving a schedule is now easier. Edited titles are remembered, and the choice to include media is clearer."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.2",
+      "sections": [
+        {
+          "title": "In This Version 4.1.2",
+          "items": [
+            "**Congregation Bible Study images:** fixed image retrieval. Images formatted for the screen now appear too.",
+            "**Special events:** you can prepare Assemblies and Conventions with multiple sessions, such as morning and afternoon. Each session can have its own date, time, program, and media.",
+            "**Pointer protection:** the new Pointer protection feature keeps the mouse pointer out of the Public Screen and Time Counter Screen while they are full-screen. Enable it in Settings > Display and temporarily suspend it with Ctrl+Alt+Shift+M.",
+            "**Settings:** the Settings window is now faster and more responsive."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.1",
+      "sections": [
+        {
+          "title": "In This Version 4.1.1",
+          "items": [
+            "**Zoom sharing:** when JW Time starts sharing, the light-blue selection border and monitor number no longer remain visible on the Public Screen or Time Counter Screen. To hide the green sharing border as well, turn off the “Show green border around my shared content” option in Zoom; with video optimization enabled, Zoom may still show it.",
+            "**Media:** fixed previews and positioning controls for images and PDFs, and improved the Music panel, downloads, and website synchronization; unavailable songs are now distinguished from connection errors.",
+            "**Congregations:** window position, size, and scale are now saved and restored more reliably for each congregation, even across monitors with different DPI settings.",
+            "**English translation:** standardized terminology for meetings, counsel, schedule status, and circuit overseer visits.",
+            "**Playback:** improved stability when switching directly between audio, video, images, PDFs, and websites; late events from the previous media no longer interfere with the current media.",
+            "**CO visit:** when applied from a scheduled event, the button remains visibly active, but the setting can only be changed from the special event, preventing accidental changes.",
+            "**Access security:** PINs saved on the PC are now protected by the Windows account. When restoring a backup on another PC or account, JW Time disables only the access methods whose PINs cannot be recovered and guides you through reconfiguring those PINs."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.1.0",
+      "sections": [
+        {
+          "title": "In This Version 4.1.0",
+          "items": [
+            "Added **Dutch** translation.",
+            "Added **Hungarian** translation.",
+            "Added **Polish** translation.",
+            "Added **Filipino/Tagalog** translation.",
+            "Added **Japanese** translation, with improved text rendering on the Public Screen.",
+            "Zoom Auto now uses the sharing shortcut only when it detects an active Zoom meeting, avoiding unnecessary waits if Zoom is merely open.",
+            "Improved management of manual programs and automatic downloads of official media: downloads stay anchored to the current week, and progress for later weeks is shown more clearly.",
+            "Improved image and PDF viewing: zooming and panning are now smoother and more natural.",
+            "The Media window now makes better use of official media that has already been downloaded: details, thumbnails, and local files remain available even without a connection.",
+            "Added a button to delete all downloaded media.",
+            "Improved the responsiveness of the Media window and timer when a video is playing on the Public Screen.",
+            "Improved online retrieval of programs, images, and official media from official sources, with more reliable handling when data is not immediately available.",
+            "Media window: corrected the status and progress of automatic official media downloads for the open week.",
+            "Added the ability in the Web Monitor to edit song numbers and part names, in both Editor mode and Controller mode.",
+            "General settings now include Start with Windows, so JW Time can open automatically when you sign in to Windows.",
+            "Improved and fixed UI details, including more stable text rendering in the Media window.",
+            "Improved the stability of video startup with automatic Zoom sharing."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.7",
+      "sections": [
+        {
+          "title": "In This Version 4.0.7",
+          "items": [
+            "The what's-new banner in the main window now appears only when the online communication targets a newer version, while what's new remains available from settings and manual opening.",
+            "You can show the new End column in the program table: it shows the expected finish time for each part based on real time and updates as the meeting progresses.",
+            "Profiles and backups have been improved: settings, windows, and recording devices are remembered and restored more reliably when you switch congregations, restart the app, or import a backup.",
+            "Audio recording recognizes selected devices more reliably: if Windows changes the microphone or PC-audio index, JW Time tries to find the device again by name and prepares the device list in the background.",
+            "When importing a backup or moving to another PC/screen, the Time Counter window preserves position, size, and scale more reliably.",
+            "Media group handling has been improved: media can be moved into, out of, and within groups with more predictable behavior.",
+            "Visual indicators while dragging media have been improved: the insertion position is clearer thanks to a softer highlight above or below the target item.",
+            "Improved audio and video playback stability on some Windows PCs.",
+            "Fixed an issue where switching congregations could make the Public Screen reactivate, close, or ask for confirmation inconsistently."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.6",
+      "sections": [
+        {
+          "title": "In This Version 4.0.6",
+          "items": [
+            "Media settings now include a new Allow external URLs toggle: after confirmation, the Media window accepts external HTTPS URLs outside jw.org and wol.jw.org and shows them as web pages in the integrated browser.",
+            "The Connection Test now includes additional checks for QtWebEngine, the local server, external URL status, and write access to the folders used by user media, official media cache, offline songs, and song videos.",
+            "With automatic Zoom sharing, if the share picker stays open longer, videos keep waiting and start automatically when sharing is confirmed; switching videos moves the wait to the new media.",
+            "In the Media window, you can manually mark an item as used or not used from the context menu.",
+            "Used media are easier to recognize even inside media groups, with a dimmed thumbnail and a small visual marker.",
+            "When reordering items inside a media group, an insertion indicator now shows where the item will be moved.",
+            "The Official JW Videos, Official JW Audio, and Official JW Images windows now include Global mode for searching beyond the selected category.",
+            "Global search is clearer and more responsive while official content is loading.",
+            "JW Time now recognizes the selected Time Counter Screen and Public Screen more reliably: if Windows changes the monitor order after a restart or a different connection, the app tries to put them back on the correct screen."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.5",
+      "sections": [
+        {
+          "title": "In This Version 4.0.5",
+          "items": [
+            "When switching congregations, the Media window now respects the incoming profile state: if it was closed in that congregation, it stays closed even after returning from a congregation where it was open.",
+            "In the image and PDF preview window, changing PDF pages no longer shows save prompts: the Save button highlights modified pages and, when closing, the message lists which PDF pages still have unsaved changes.",
+            "When you close the Media window while the Public Screen is active, JW Time now asks whether to hide it for the session, always disable it, leave it active, or cancel; if you always disable it, you can re-enable it the next time you open the Media window or from Settings > Display.",
+            "The Zoom Sharing button now starts sharing only when it is not already active.",
+            "The new Stop sharing when media closes option applies to all supported media and stops Zoom sharing only if it was started by JW Time.",
+            "Fixed a schedule loading lockup: when switching congregation, week, or meeting type, a previous load can no longer leave the table empty in the loading state."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.4",
+      "sections": [
+        {
+          "title": "In This Version 4.0.4",
+          "items": [
+            "When a part exceeds its planned time, part timers now show the overrun with + (for example +0:20) instead of a minus sign, while internal calculations, delta, and colors stay unchanged.",
+            "The Next button shows an orange border only when the next click will enter the automatic pause.",
+            "In the Time Counter monitor, timers with a + or - sign now use a stable-width reference, preventing small side-to-side text shifts as seconds change.",
+            "In the Web Monitor, Timer Mode controls now hide automatically and reappear with a tap, mouse movement, or keyboard activity; in native fullscreen only the Exit button remains visible.",
+            "Importing a single congregation now also restores the timer window position and size.",
+            "The Media window now stays closed at startup if it was closed in the previous session.",
+            "Improved Media window refresh after switching between Server 2 and WOL, preventing incomplete WOL content.",
+            "The prompt to activate the Public Screen now appears after the Media window opens, at the correct time."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.3",
+      "sections": [
+        {
+          "title": "In This Version 4.0.3",
+          "items": [
+            "Direct switching between visual media has been fixed: images and videos can replace the active content without pressing Stop first.",
+            "External fallback opening now uses correct local file URLs that are compatible with Windows Store installation paths.",
+            "The Web Monitor keeps the setting chosen by the user during updates, migrations, and profile saves."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.2",
+      "sections": [
+        {
+          "title": "In This Version 4.0.2",
+          "items": [
+            "In the S-34/S-34mp public talk media dialog, counts, media details, buttons, and messages now correctly follow the app language.",
+            "Singular and plural forms were also fixed, so importing playlists in other languages no longer shows mixed-language text.",
+            "JW Library .jwlplaylist imports now recognize the public talk opening song when it is included in the playlist and correctly import media saved without an extension when the file type is declared."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.1",
+      "sections": [
+        {
+          "title": "Version 4.0.1 - Previous Fixes",
+          "items": [
+            "Fixed official Watchtower media recovery when the study week falls on the boundary between two WT issues.",
+            "Checked real future cases, including June 1-7, 2026 and August 9, 2026, where the correct media is in the adjacent previous issue.",
+            "The Media window now accepts drag and drop for JW Library .jwlplaylist files and JW Time .jwtimeplaylist files.",
+            "In the startup wizard, when you change language, the Public Screen yeartext is refreshed immediately in the effective language.",
+            "S-34/S-34mp public talk media playlists are now installed into a fresh cache folder on each load, so an old Windows-locked folder no longer blocks loading the updated file.",
+            "S-428/S-428-26mp JWPUB special talk or campaign playlists can be imported like normal playlists, including drag and drop, without replacing the S-34/S-34mp cache.",
+            "The S-34/S-34mp file picker now starts from Downloads or Desktop and remembers the last folder used."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
+      "version": "4.0.0",
+      "sections": [
+        {
+          "title": "Version 4.0.0 - Major Update",
+          "items": [
+            "The following sections keep the 4.0.0 summary visible because it was a major release with many practical changes."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Main New Features",
+          "items": [
+            "A new Media window gathers images, songs, videos, and other weekly content in one place.",
+            "Official media can be downloaded, checked, and reused locally when already available.",
+            "The Time Counter Screen is now customizable with presets, editable layouts, colors, backgrounds, logo, clock, and better placement controls.",
+            "Multiple congregation profiles keep settings and window layouts separate for each profile, with faster switching between configurations.",
+            "JW Time can automatically select the most relevant congregation based on the next configured meeting.",
+            "The web server is more useful, with QR access, remote program and timer controls, clearer status, and PIN protection where needed.",
+            "A new Public Screen output gives media and public content a more stable dedicated display."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Media And Meeting Preparation",
+          "items": [
+            "More guidance for finding and importing images, videos, songs, and content linked to publications.",
+            "Official songs support local cache, automatic updates, and availability checks.",
+            "Playlist and media package support make it easier to prepare or move meeting material.",
+            "Media Check summarizes missing files, offline content, local size, and copyable diagnostic details.",
+            "Media preview and Public Screen integration are more direct."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Congregations And Backup",
+          "items": [
+            "Each congregation can keep separate language, theme, UI scale, screen, window, server, recording, media, and layout settings.",
+            "Congregation profiles can be imported, exported, and duplicated to make it easier to prepare similar configurations.",
+            "Guided migration brings existing settings into the first profile, so you do not have to start over.",
+            "Backups are more complete and handle settings, profiles, and related assets more carefully."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Improvements",
+          "items": [
+            "The interface is more consistent, with light/dark theme support, clearer controls, and reorganized settings.",
+            "The first-run setup is more guided for language, screens, server, backup, and essential options.",
+            "Window handling is more reliable when monitors change, a screen is disconnected, or the app is reopened.",
+            "Recording is more flexible, with pause/resume, audio device handling, and clearer options.",
+            "Weekly program loading is more resilient thanks to connection checks, alternative downloads, and better network error handling.",
+            "Zoom support and sharing shortcuts reduce manual steps during the meeting."
+          ],
+          "groups": []
+        },
+        {
+          "title": "Fixes And Stability",
+          "items": [
+            "Reduced issues with off-screen windows, invalid saved geometry, and monitor changes.",
+            "Improved app shutdown and cleanup for server, Public Screen, media, and recording processes.",
+            "Improved handling of local files, Store paths, and temporary saves on Windows.",
+            "Improved error handling for downloads, media cache, and content checks.",
+            "Added safeguards against inconsistent states during loading, congregation switching, and program changes."
+          ],
+          "groups": []
+        }
+      ]
+    }
+  ]
+}
