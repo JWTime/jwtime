@@ -25,6 +25,11 @@ I cataloghi in `packs/<lingua>/release-notes-v1.json` alimentano la finestra Nov
 
 Aggiorna il limite quando la nuova versione è disponibile e tutte le pagine di annuncio sono pronte. Il controllo del sito rifiuta i cataloghi con versioni successive all’annuncio.
 
+Il task **Prova novità online** della copia per PC usa il file italiano
+`anteprime/novita/it/release-notes-v1.json`. Per simulare una versione futura,
+scrivi la voce di esempio in questo file. A prova conclusa puoi sostituirlo con
+il catalogo ufficiale italiano. La cartella è riutilizzabile per la prova successiva.
+
 Le immagini storiche delle Novità si conservano. Le catture correnti e le ricette sono documentate in [SCREENSHOT_GUIDE_IT.md](SCREENSHOT_GUIDE_IT.md). Il codice che avvia e cattura l’app resta nel repository dell’app; HTML, CSS, JavaScript, immagini e manifest del sito restano qui.
 
 ## Traduzioni e aggiunte future
