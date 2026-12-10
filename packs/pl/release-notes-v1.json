@@ -3,6 +3,20 @@
   "language": "pl",
   "releases": [
     {
+      "version": "4.5.5",
+      "sections": [
+        {
+          "title": "Co nowego w wersji 4.5.5",
+          "items": [
+            "JW Time automatycznie sprawdza w tle, czy są dostępne aktualizacje komponentu Cloudflare. Możesz je zainstalować w ustawieniach, gdy połączenie zdalne jest wyłączone.",
+            "Kliknij przycisk „Wersje”, aby sprawdzić, która wersja Cloudflare jest w użyciu. Jeśli poprzednia wersja używana do połączenia zdalnego jest dostępna, możesz do niej wrócić.",
+            "Okno „Co nowego w JW Time” może też wyświetlać informacje o wersjach opublikowane w internecie i wyróżnia wersje nowsze niż zainstalowana."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.4",
       "sections": [
         {

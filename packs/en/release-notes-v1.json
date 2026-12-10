@@ -3,6 +3,20 @@
   "language": "en",
   "releases": [
     {
+      "version": "4.5.5",
+      "sections": [
+        {
+          "title": "In This Version 4.5.5",
+          "items": [
+            "JW Time automatically checks for Cloudflare component updates in the background. You can install them from Settings when the remote connection is off.",
+            "Click the “Versions” button to see which version of Cloudflare is in use. If the previous version used for the remote connection is available, you can switch back to it.",
+            "The “What’s new in JW Time” window can also show release notes published online and highlights versions newer than the one installed."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.4",
       "sections": [
         {

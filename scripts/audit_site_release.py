@@ -16,8 +16,8 @@ from urllib.parse import unquote, urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_LANGUAGES = {'de','en','es','fr','hu','it','ja','nl','pl','pt_BR','tl'}
 DOCUMENTED_VERSION = '4.5.5'
-ANNOUNCEMENT_VERSION = '4.5.4'
-ANNOUNCEMENT_ID = 'release-4.5.4-2026-12'
+ANNOUNCEMENT_VERSION = '4.5.5'
+ANNOUNCEMENT_ID = 'release-4.5.5-2026-12'
 ANNOUNCEMENT_ANCHOR = 'versione-' + ANNOUNCEMENT_VERSION.replace('.', '-')
 DOCUMENTED_ANCHOR = 'versione-' + DOCUMENTED_VERSION.replace('.', '-')
 DOCUMENT_PREVIEW = DOCUMENTED_VERSION != ANNOUNCEMENT_VERSION
@@ -136,7 +136,6 @@ def audit(root: Path = ROOT) -> list[str]:
 
     for language in sorted(EXPECTED_LANGUAGES):
         announcement = root / language / 'communications.html'
-        announcement_details = []
         announcement_title = ''
         preview_titles = {}
         if not announcement.is_file():
@@ -150,17 +149,21 @@ def audit(root: Path = ROOT) -> list[str]:
                 errors.append(f'{language}/communications.html: incorrect banner title')
             else:
                 announcement_title = unescape(title[1])
-            fallback = re.search(r'<noscript>(.*?)</noscript>', text, re.S)
-            if f'window.location.href = "{NEWS_LINK}"' not in text or not fallback:
+            fallbacks = re.findall(r'<noscript>(.*?)</noscript>', text, re.S)
+            if f'window.location.href = "{NEWS_LINK}"' not in text or not fallbacks:
                 errors.append(f'{language}/communications.html: missing redirect or fallback to current news')
             else:
-                fallback_links = re.findall(r'<a\b[^>]*\bhref="([^"]+)"', fallback[1])
+                fallback_markup = '\n'.join(fallbacks)
+                refresh_targets = re.findall(r'<meta http-equiv="refresh" content="0; url=([^"]+)">', fallback_markup)
+                if refresh_targets != [NEWS_LINK]:
+                    errors.append(f'{language}/communications.html: incorrect redirect without JavaScript')
+                fallback_links = re.findall(r'<a\b[^>]*\bhref="([^"]+)"', fallback_markup)
                 if not fallback_links or any(link != NEWS_LINK for link in fallback_links):
                     errors.append(f'{language}/communications.html: incorrect fallback destination')
-            announcement_details = [unescape(item) for item in re.findall(r'<span class="C9DxTc">([^<]+)</span>', text)
-                                    if not COLOR_DIRECTIVE_RE.fullmatch(item)]
-            if len(announcement_details) != 1 or not announcement_details[0].strip():
-                errors.append(f'{language}/communications.html: expected the current release note')
+            spans = re.findall(r'<span class="C9DxTc">(.*?)</span>', text, re.S)
+            expected_heading = f'<b>{title[1]}</b>' if title else ''
+            if len(spans) != 2 or not COLOR_DIRECTIVE_RE.fullmatch(spans[0]) or spans[1] != expected_heading:
+                errors.append(f'{language}/communications.html: expected only the color and the short app announcement')
             for expected in ('jwtime-message-type: update', f'jwtime-target-version: {ANNOUNCEMENT_VERSION}', f'jwtime-message-id: {ANNOUNCEMENT_ID}'):
                 if expected not in text:
                     errors.append(f'{language}/communications.html: missing {expected}')
@@ -171,6 +174,8 @@ def audit(root: Path = ROOT) -> list[str]:
                 errors.append(f'{label}: missing')
                 continue
             document = page(path)
+            if not DOCUMENT_PREVIEW and 'data-release-preview=' in document.text:
+                errors.append(f'{label}: preview marker on a published page')
             for identifier, count in document.ids.items():
                 if count != 1:
                     errors.append(f'{label}: duplicate id {identifier}')
@@ -189,8 +194,8 @@ def audit(root: Path = ROOT) -> list[str]:
                     errors.append(f'{label}: heading does not match app announcement')
                 if f'href="{NEWS_LINK}"' not in section or f'href="manual.html#{ANNOUNCEMENT_MANUAL}"' not in section:
                     errors.append(f'{label}: announcement must link to current news and the manual overview')
-                if any(f'<p>{detail}</p>' not in section for detail in announcement_details):
-                    errors.append(f'{label}: home announcement must match the release note')
+                if not re.search(r'<p>[^<]+</p>', section) or 'Cloudflare' not in section:
+                    errors.append(f'{label}: missing release summary for Cloudflare and online notes')
                 if DOCUMENT_PREVIEW:
                     preview = re.search(rf'<section\b[^>]*{PREVIEW_MARKER}[^>]*>(.*?)</section>', document.text, re.S)
                     heading = re.search(r'<h2>([^<]+)</h2>', preview[1]) if preview else None
@@ -211,6 +216,11 @@ def audit(root: Path = ROOT) -> list[str]:
                     if asset not in document.text:
                         errors.append(f'{label}: missing {asset}')
                 errors.extend(audit_component_figures(document, root, language))
+                if not DOCUMENT_PREVIEW and (
+                    f'<span>JW Time {DOCUMENTED_VERSION}</span>' not in document.text
+                    or f'href="#{COMPONENT_GUIDE}"' not in document.text
+                ):
+                    errors.append(f'{label}: missing current release heading or Cloudflare instructions link')
                 if DOCUMENT_PREVIEW:
                     marker = re.search(rf'<span {PREVIEW_MARKER}>([^<]+)</span>', document.text)
                     preview_title = unescape(marker[1]) if marker else ''
@@ -242,10 +252,19 @@ def audit(root: Path = ROOT) -> list[str]:
                     errors.append(f'{label}: expected the announced release first among published articles')
                 else:
                     items = [unescape(item) for item in re.findall(r'<li>([^<]+)</li>', release)]
-                    if len(items) != 1 or items != announcement_details:
-                        errors.append(f'{label}: the release note must match the app announcement')
-                    if 'href="manual.html#registrazioni-in-attesa"' not in release:
-                        errors.append(f'{label}: missing recording delivery instructions')
+                    catalog_path = root / 'packs' / language / 'release-notes-v1.json'
+                    try:
+                        catalog = json.loads(catalog_path.read_text(encoding='utf-8'))
+                        expected_items = catalog['releases'][0]['sections'][0]['items']
+                    except (OSError, ValueError, KeyError, TypeError, IndexError):
+                        expected_items = []
+                    if len(items) != 3 or items != expected_items:
+                        errors.append(f'{label}: the three release notes must match the official app catalog')
+                    if f'href="manual.html#{COMPONENT_GUIDE}"' not in release:
+                        errors.append(f'{label}: missing Cloudflare guide link')
+                previous_recording = re.search(r'<article\b[^>]*id="versione-4-5-4"[^>]*>(.*?)</article>', document.text, re.S)
+                if not previous_recording or 'href="manual.html#registrazioni-in-attesa"' not in previous_recording[1]:
+                    errors.append(f'{label}: missing historical 4.5.4 recording instructions')
                 previous = re.search(r'<article\b[^>]*id="versione-4-5-3"[^>]*>(.*?)</article>', document.text, re.S)
                 if not previous or len(set(re.findall(r'<li>([^<]+)</li>', previous[1]))) != 7:
                     errors.append(f'{label}: expected the seven 4.5.3 notes')

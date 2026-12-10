@@ -3,6 +3,20 @@
   "language": "de",
   "releases": [
     {
+      "version": "4.5.5",
+      "sections": [
+        {
+          "title": "In dieser Version 4.5.5",
+          "items": [
+            "JW Time sucht im Hintergrund automatisch nach Updates für die Cloudflare-Komponente. Du kannst sie in den Einstellungen installieren, wenn die Fernverbindung deaktiviert ist.",
+            "Über die Schaltfläche „Versionen“ siehst du, welche Cloudflare-Version gerade verwendet wird. Ist die zuvor für die Remote-Verbindung genutzte Version verfügbar, kannst du zu ihr zurückkehren.",
+            "Das Fenster „Neuigkeiten in JW Time“ kann auch online veröffentlichte Versionshinweise anzeigen und hebt Versionen hervor, die neuer als die installierte Version sind."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.4",
       "sections": [
         {

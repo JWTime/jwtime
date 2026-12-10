@@ -1,6 +1,6 @@
 # Manuale JW Time
 
-Questo repository contiene il sito statico multilingue di JW Time. Home, Novità e manuale includono l’anteprima di **JW Time 4.5.5** in undici lingue. La versione annunciata resta la **4.5.4**.
+Questo repository contiene il sito statico multilingue di JW Time. Home, Novità, manuale e banner annunciano **JW Time 4.5.5** in undici lingue.
 
 La fonte editoriale è `it/`: le traduzioni mantengono contenuti, struttura, collegamenti, immagini numerate e sfocature dell’italiano approvato. `it/manuale-confronto.html` resta disponibile per il confronto; non è una pagina da tradurre.
 
@@ -12,15 +12,15 @@ Per controllare il sito in locale e prima della pubblicazione:
 python -X utf8 scripts/audit_site_release.py
 ```
 
-Il controllo verifica le sei pagine pubbliche per lingua, le risorse locali, le ancore e i selettori. Confronta la nota della versione annunciata fra Home, Novità e banner e verifica i reindirizzamenti del banner con e senza JavaScript. Per l’anteprima controlla i collegamenti al manuale, le tre note e le dimensioni delle figure del menu Versioni e del ripristino di Cloudflare in ogni lingua. La revisione semantica delle traduzioni avviene nel repository dell’app con `tools/add_language.py --certify --surface website --language all`.
+Il controllo verifica le sei pagine pubbliche per lingua, le risorse locali, le ancore e i selettori. Confronta il titolo dell’annuncio fra Home e banner e le tre novità con il catalogo ufficiale. Controlla i reindirizzamenti con e senza JavaScript, i collegamenti al manuale e le due schermate del menu Versioni e del ripristino di Cloudflare per ogni lingua. La revisione semantica delle traduzioni avviene nel repository dell’app.
 
-`communications.html` fornisce all’app il testo del banner nelle undici lingue. Annuncia la **4.5.4** con l’identificativo `release-4.5.4-2026-12`. Dopo la conferma di disponibilità della 4.5.5 nello Store, promuovi il riquadro di Home e l’articolo 4.5.5, aggiorna banner, reindirizzamenti e controllo del sito, quindi genera i cataloghi fino alla nuova versione.
+`communications.html` fornisce all’app il titolo breve con la versione disponibile. L’identificativo della **4.5.5** è `release-4.5.5-2026-12`. Il collegamento apre l’articolo completo nella lingua del lettore.
 
 I cataloghi in `packs/<lingua>/release-notes-v1.json` alimentano la finestra Novità delle app compatibili. Si generano dalle note incluse nell’app. Dalla radice del repository dell’app, con `website` al suo interno, esegui:
 
 ```powershell
-.\.venv-pyside6\Scripts\python.exe scripts/export_release_notes.py --through 4.5.4
-.\.venv-pyside6\Scripts\python.exe scripts/export_release_notes.py --through 4.5.4 --check
+.\.venv-pyside6\Scripts\python.exe scripts/export_release_notes.py --through 4.5.5
+.\.venv-pyside6\Scripts\python.exe scripts/export_release_notes.py --through 4.5.5 --check
 ```
 
 Aggiorna il limite quando la nuova versione è disponibile e tutte le pagine di annuncio sono pronte. Il controllo del sito rifiuta i cataloghi con versioni successive all’annuncio.

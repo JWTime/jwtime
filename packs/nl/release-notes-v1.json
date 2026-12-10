@@ -3,6 +3,20 @@
   "language": "nl",
   "releases": [
     {
+      "version": "4.5.5",
+      "sections": [
+        {
+          "title": "In deze versie 4.5.5",
+          "items": [
+            "JW Time controleert op de achtergrond automatisch op updates voor het Cloudflare-onderdeel. Je kunt ze via de instellingen installeren wanneer de externe verbinding is uitgeschakeld.",
+            "Klik op de knop ‘Versies’ om te zien welke versie van Cloudflare in gebruik is. Als de vorige versie die je voor de externe verbinding hebt gebruikt beschikbaar is, kun je daarnaar teruggaan.",
+            "Het venster ‘Nieuw in JW Time’ kan ook online gepubliceerde versie-informatie tonen en markeert versies die nieuwer zijn dan de geïnstalleerde versie."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.4",
       "sections": [
         {

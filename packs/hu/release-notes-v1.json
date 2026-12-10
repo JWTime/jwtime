@@ -3,6 +3,20 @@
   "language": "hu",
   "releases": [
     {
+      "version": "4.5.5",
+      "sections": [
+        {
+          "title": "Ebben a 4.5.5-es verzióban",
+          "items": [
+            "A JW Time a háttérben automatikusan keres frissítéseket a Cloudflare-összetevőhöz. A beállításokban telepítheted őket, amikor a távoli kapcsolat ki van kapcsolva.",
+            "A „Verziók” gombra kattintva megnézheted, melyik Cloudflare-verzió van használatban. Ha elérhető a távoli kapcsolathoz korábban használt verzió, visszaállíthatod.",
+            "„A JW Time újdonságai” ablak az interneten közzétett kiadási megjegyzéseket is megjelenítheti, és kiemeli a telepítettnél újabb verziókat."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.4",
       "sections": [
         {
