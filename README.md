@@ -14,16 +14,11 @@ python -X utf8 scripts/audit_site_release.py
 
 Il controllo verifica le sei pagine pubbliche per lingua, le risorse locali, le ancore e i selettori. Confronta il titolo dell’annuncio fra Home e banner e le tre novità con il catalogo ufficiale. Controlla i reindirizzamenti con e senza JavaScript, i collegamenti al manuale e le due schermate del menu Versioni e del ripristino di Cloudflare per ogni lingua. La revisione semantica delle traduzioni avviene nel repository dell’app.
 
-`communications.html` fornisce all’app il titolo breve con la versione disponibile. L’identificativo della **4.5.5** è `release-4.5.5-2026-12`. Il collegamento apre l’articolo completo nella lingua del lettore.
+`communications.html` fornisce gli avvisi nella lingua del lettore e mantiene il titolo breve per le versioni già distribuite dell’app. Il commento finale `<!-- jwtime-communications-complete -->` indica che la pagina è arrivata per intero. L’identificativo della **4.5.5** è `release-4.5.5-2026-12`.
 
-I cataloghi in `packs/<lingua>/release-notes-v1.json` alimentano la finestra Novità delle app compatibili. Si generano dalle note incluse nell’app. Dalla radice del repository dell’app, con `website` al suo interno, esegui:
+Da JW Time 4.5.6, `packs/published-release-v1.json` indica la versione pubblicata per tutte le lingue. Lo script di esportazione la ricava dagli annunci concordi delle undici lingue. Le anteprime hanno un percorso dedicato.
 
-```powershell
-.\.venv-pyside6\Scripts\python.exe scripts/export_release_notes.py --through 4.5.5
-.\.venv-pyside6\Scripts\python.exe scripts/export_release_notes.py --through 4.5.5 --check
-```
-
-Aggiorna il limite quando la nuova versione è disponibile e tutte le pagine di annuncio sono pronte. Il controllo del sito rifiuta i cataloghi con versioni successive all’annuncio.
+I cataloghi in `packs/<lingua>/release-notes-v1.json` alimentano la finestra Novità delle app compatibili. A ogni uscita segui la sezione **Promemoria per ogni nuova versione** della guida `Documenti/GUIDA_MSIX_E_COLLAUDO.md` nel repository dell’app. Lì trovi i comandi per generare il file comune e gli 11 cataloghi dalle note dell’app e per verificarli prima di pubblicare. L’annuncio pubblico segue la disponibilità effettiva della versione sullo Store.
 
 Il task **Prova novità online** della copia per PC usa il file italiano
 `anteprime/novita/it/release-notes-v1.json`. Per simulare una versione futura,

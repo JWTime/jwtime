@@ -33,11 +33,19 @@ COMPONENT_GUIDE_IMAGES = (
 NEWS_LINK = f'news.html#{ANNOUNCEMENT_ANCHOR}'
 PAGES = ('index.html','manual.html','news.html','faq.html','contacts.html','privacy-policy.html')
 COLOR_DIRECTIVE_RE = re.compile(r'\[([^\]=\s]+)\s*=\s*#[0-9A-Fa-f]{6}\]')
-CATALOG_VERSION_RE = re.compile(r'(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)')
+CATALOG_VERSION_RE = re.compile(r'(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})\.(0|[1-9][0-9]{0,8})')
 
 
 def audit_release_catalogs(root: Path) -> list[str]:
     errors = []
+    manifest = Path('packs/published-release-v1.json')
+    try:
+        published = json.loads((root / manifest).read_text(encoding='utf-8'))
+        if (published != {'schema': 1, 'version': ANNOUNCEMENT_VERSION} or type(published['schema']) is not int
+                or not CATALOG_VERSION_RE.fullmatch(ANNOUNCEMENT_VERSION)):
+            raise ValueError(f'expected published version {ANNOUNCEMENT_VERSION}')
+    except (OSError, ValueError) as error:
+        errors.append(f'{manifest.as_posix()}: {error}')
     expected_versions = None
     latest = tuple(map(int, ANNOUNCEMENT_VERSION.split('.')))
     for language in sorted(EXPECTED_LANGUAGES):
@@ -142,9 +150,20 @@ def audit(root: Path = ROOT) -> list[str]:
             errors.append(f'{language}/communications.html: missing')
         else:
             text = announcement.read_text(encoding='utf-8')
-            if COLOR_DIRECTIVE_RE.findall(text) != ['color']:
+            marker = '<!-- jwtime-communications-complete -->'
+            if text.count(marker) != 1 or not re.search(re.escape(marker) + r'\s*</body>\s*</html>\s*$', text, re.I):
+                errors.append(f'{language}/communications.html: incomplete communications page')
+            message = text
+            delimiters = re.findall(r'<!--\s*jwtime-message-(start|end)\s*-->', text, re.I)
+            if delimiters:
+                blocks = re.findall(r'<!--\s*jwtime-message-start\s*-->(.*?)<!--\s*jwtime-message-end\s*-->', text, re.S | re.I)
+                updates = [block for block in blocks if re.search(r'<!--\s*jwtime-message-type:\s*update\s*-->', block, re.I)]
+                if [d.lower() for d in delimiters] != ['start', 'end'] * len(blocks) or len(updates) != 1:
+                    errors.append(f'{language}/communications.html: expected complete message blocks and one release announcement')
+                message = updates[0] if updates else ''
+            if COLOR_DIRECTIVE_RE.findall(message) != ['color']:
                 errors.append(f'{language}/communications.html: invalid color directive')
-            title = re.search(r'<span class="C9DxTc"><b>([^<]+)</b></span>', text)
+            title = re.search(r'<span class="C9DxTc"><b>([^<]+)</b></span>', message)
             if not title or ANNOUNCEMENT_VERSION not in title[1]:
                 errors.append(f'{language}/communications.html: incorrect banner title')
             else:
@@ -160,12 +179,12 @@ def audit(root: Path = ROOT) -> list[str]:
                 fallback_links = re.findall(r'<a\b[^>]*\bhref="([^"]+)"', fallback_markup)
                 if not fallback_links or any(link != NEWS_LINK for link in fallback_links):
                     errors.append(f'{language}/communications.html: incorrect fallback destination')
-            spans = re.findall(r'<span class="C9DxTc">(.*?)</span>', text, re.S)
+            spans = re.findall(r'<span class="C9DxTc">(.*?)</span>', message, re.S)
             expected_heading = f'<b>{title[1]}</b>' if title else ''
             if len(spans) != 2 or not COLOR_DIRECTIVE_RE.fullmatch(spans[0]) or spans[1] != expected_heading:
                 errors.append(f'{language}/communications.html: expected only the color and the short app announcement')
             for expected in ('jwtime-message-type: update', f'jwtime-target-version: {ANNOUNCEMENT_VERSION}', f'jwtime-message-id: {ANNOUNCEMENT_ID}'):
-                if expected not in text:
+                if expected not in message:
                     errors.append(f'{language}/communications.html: missing {expected}')
         for name in PAGES:
             path = root / language / name
