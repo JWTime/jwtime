@@ -1,23 +1,27 @@
 # Immagini del manuale italiano
 
-## Stato degli aggiornamenti nella 4.5.6
+## Stato degli aggiornamenti e scrittura dell’anno nella 4.5.7
 
 Per la scheda Generale usa la ricetta `settings_general` del gruppo `settings`
 di `tools.website_screenshots.approved_recipes`. Prepara una copia del manifest
-nel percorso della prova e conserva solo questa cattura in `captures`. Mantieni
+nel percorso della prova e inserisci questa cattura in `captures`. Mantieni
 la finestra di 744 × 725 e la scala 1,5. Usa la stessa configurazione fuori
 schermo e gli stessi parametri di isolamento descritti per Cloudflare.
 
 Simula una verifica riuscita sulla versione installata. Per ogni lingua usa
 la traduzione di `JW Time {version} · Sei aggiornato` del contesto
 `WhatsNewDialog` in `translations/<lingua>.ts`, sostituendo `{version}` con
-`4.5.6`. Imposta `communication_text_by_lang` con questi testi e
+`4.5.7`. Imposta `communication_text_by_lang` con questi testi e
 `communication_text` con quello italiano. Nel tema scuro usa
 `communication_bg` pari a `#2ea85c` e `communication_text_color` pari a `#000000`.
 
-Verifica nel rapporto la lingua e il testo della barra. Sostituisci solo il PNG
-di Generale collegato dal manuale nella rispettiva lingua, mantenendo le
-dimensioni di 1116 × 1088 e le immagini storiche delle Novità.
+Aggiungi alla copia anche la cattura `settings_screen` del gruppo
+`settings-extra` con `prepared_yeartext_year` impostato a 2027 per simulare
+una copia già salvata. Il manifest delle prove visive rimane invariato.
+
+Verifica nel rapporto la lingua e i testi della barra e della riga accanto
+all’interruttore della scrittura. Usa i due PNG da 1116 × 1088 collegati
+dal manuale in ciascuna lingua. Conserva le immagini storiche delle Novità.
 
 ## Menu Versioni e ripristino di Cloudflare nella 4.5.5
 

@@ -1,6 +1,6 @@
 # Manuale JW Time
 
-Questo repository contiene il sito statico multilingue di JW Time. Home, Novità, manuale e banner annunciano **JW Time 4.5.6** in undici lingue.
+Questo repository contiene il sito statico multilingue di JW Time. Home, Novità, manuale e banner annunciano **JW Time 4.5.7** in undici lingue.
 
 La fonte editoriale è `it/`: le traduzioni mantengono contenuti, struttura, collegamenti, immagini numerate e sfocature dell’italiano approvato. `it/manuale-confronto.html` resta disponibile per il confronto; non è una pagina da tradurre.
 
@@ -14,11 +14,11 @@ python -X utf8 scripts/audit_site_release.py
 
 Il controllo verifica le sei pagine pubbliche per lingua, le risorse locali, le ancore e i selettori. Confronta il titolo dell’annuncio fra Home e banner e le due novità con il catalogo ufficiale. Controlla i reindirizzamenti con e senza JavaScript, i collegamenti alle istruzioni sugli aggiornamenti e sulla scrittura dell’anno e le due schermate del menu Versioni e del ripristino di Cloudflare per ogni lingua. La revisione semantica delle traduzioni avviene nel repository dell’app.
 
-`communications.html` fornisce gli avvisi nella lingua del lettore e mantiene il titolo breve per le versioni già distribuite dell’app. Il commento finale `<!-- jwtime-communications-complete -->` indica che la pagina è arrivata per intero. L’identificativo della **4.5.6** è `release-4.5.6-2026-12`.
+`communications.html` fornisce gli avvisi nella lingua del lettore e mantiene il titolo breve per le versioni già distribuite dell’app. Il commento finale `<!-- jwtime-communications-complete -->` indica che la pagina è arrivata per intero. L’identificativo della **4.5.7** è `release-4.5.7-2026-12`.
 
 Da JW Time 4.5.6, `packs/published-release-v1.json` indica la versione pubblicata per tutte le lingue. Lo script di esportazione la ricava dagli annunci concordi delle undici lingue. Le anteprime hanno un percorso dedicato.
 
-I cataloghi in `packs/<lingua>/release-notes-v1.json` alimentano la finestra Novità delle app compatibili. A ogni uscita segui la sezione **Promemoria per ogni nuova versione** della guida `Documenti/GUIDA_MSIX_E_COLLAUDO.md` nel repository dell’app. Lì trovi i comandi per generare il file comune e gli 11 cataloghi dalle note dell’app e per verificarli prima di pubblicare. L’annuncio pubblico segue la disponibilità effettiva della versione sullo Store.
+I cataloghi in `packs/<lingua>/release-notes-v1.json` alimentano la finestra Novità delle app compatibili. Dalla 4.5.7, eventuali correzioni alle note della versione installata saranno visibili anche nell’app. Conserva l’ordine delle sezioni e dei gruppi e verifica che non manchino voci. A ogni uscita segui la sezione **Promemoria per ogni nuova versione** della guida `Documenti/GUIDA_MSIX_E_COLLAUDO.md` nel repository dell’app. Lì trovi i comandi per generare il file comune e gli 11 cataloghi dalle note dell’app e per verificarli prima di pubblicare. L’annuncio pubblico segue la disponibilità effettiva della versione sullo Store.
 
 Il task **Prova novità online** della copia per PC usa il file italiano
 `anteprime/novita/it/release-notes-v1.json`. Per simulare una versione futura,

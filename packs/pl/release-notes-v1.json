@@ -3,6 +3,19 @@
   "language": "pl",
   "releases": [
     {
+      "version": "4.5.7",
+      "sections": [
+        {
+          "title": "Co nowego w wersji 4.5.7",
+          "items": [
+            "Od października do grudnia w ustawieniach ekranu możesz sprawdzić, czy myśl przewodnia na kolejny rok została już zapisana na komputerze.",
+            "W oknie „Co nowego w JW Time” zobaczysz też opublikowane w internecie poprawki do informacji o zainstalowanej wersji."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.6",
       "sections": [
         {

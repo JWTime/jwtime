@@ -3,6 +3,19 @@
   "language": "it",
   "releases": [
     {
+      "version": "4.5.7",
+      "sections": [
+        {
+          "title": "Novità della versione 4.5.7",
+          "items": [
+            "Da ottobre a dicembre, nelle impostazioni dello schermo puoi vedere se la scrittura dell’anno successivo è già salvata sul PC.",
+            "In «Novità di JW Time» trovi anche le correzioni online alle note della versione installata."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.6",
       "sections": [
         {

@@ -3,6 +3,19 @@
   "language": "nl",
   "releases": [
     {
+      "version": "4.5.7",
+      "sections": [
+        {
+          "title": "Nieuw in versie 4.5.7",
+          "items": [
+            "Van oktober tot en met december zie je in de scherminstellingen of de jaartekst voor volgend jaar al op je pc is opgeslagen.",
+            "In het venster ‘Nieuw in JW Time’ zie je ook de online gepubliceerde correcties op de versie-informatie van de geïnstalleerde versie."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.6",
       "sections": [
         {

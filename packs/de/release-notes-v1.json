@@ -3,6 +3,19 @@
   "language": "de",
   "releases": [
     {
+      "version": "4.5.7",
+      "sections": [
+        {
+          "title": "Neues in Version 4.5.7",
+          "items": [
+            "Von Oktober bis Dezember siehst du in den Bildschirmeinstellungen, ob der Jahrestext für das nächste Jahr bereits auf deinem PC gespeichert ist.",
+            "Im Fenster „Neuigkeiten in JW Time“ siehst du jetzt auch online veröffentlichte Korrekturen an den Versionshinweisen zur installierten Version."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.6",
       "sections": [
         {

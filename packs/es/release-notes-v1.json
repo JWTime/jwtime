@@ -3,6 +3,19 @@
   "language": "es",
   "releases": [
     {
+      "version": "4.5.7",
+      "sections": [
+        {
+          "title": "Novedades de la versión 4.5.7",
+          "items": [
+            "De octubre a diciembre, en la configuración de pantalla puedes ver si el texto del año siguiente ya está guardado en tu equipo.",
+            "La ventana «Novedades de JW Time» también muestra las correcciones que se han publicado en línea para las notas de la versión instalada."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.6",
       "sections": [
         {

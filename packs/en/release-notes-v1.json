@@ -3,6 +3,19 @@
   "language": "en",
   "releases": [
     {
+      "version": "4.5.7",
+      "sections": [
+        {
+          "title": "What’s new in version 4.5.7",
+          "items": [
+            "From October to December, you can check Display settings to see whether next year’s yeartext is already saved on your PC.",
+            "The “What’s new in JW Time” window now includes online corrections to the release notes for your installed version."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.6",
       "sections": [
         {

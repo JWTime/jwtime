@@ -3,6 +3,19 @@
   "language": "hu",
   "releases": [
     {
+      "version": "4.5.7",
+      "sections": [
+        {
+          "title": "Újdonságok – 4.5.7",
+          "items": [
+            "Októbertől decemberig a képernyőbeállításokban láthatod, hogy a JW Time már elmentette-e a számítógépedre a következő évi éviszöveget.",
+            "„A JW Time újdonságai” ablakban a telepített verzió kiadási megjegyzéseinek online közzétett javításai is megjelennek."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.6",
       "sections": [
         {
