@@ -3,6 +3,19 @@
   "language": "hu",
   "releases": [
     {
+      "version": "4.5.6",
+      "sections": [
+        {
+          "title": "Újdonságok – 4.5.6",
+          "items": [
+            "Javítottuk a JW Time frissítéseinek keresését.",
+            "Javítottuk az éviszöveg automatikus frissítését."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.5",
       "sections": [
         {

@@ -3,6 +3,19 @@
   "language": "ja",
   "releases": [
     {
+      "version": "4.5.6",
+      "sections": [
+        {
+          "title": "バージョン 4.5.6 の変更点",
+          "items": [
+            "JW Time のアップデートの確認方法を改善しました。",
+            "年句の自動更新を改善しました。"
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.5",
       "sections": [
         {

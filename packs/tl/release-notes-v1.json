@@ -3,6 +3,19 @@
   "language": "tl",
   "releases": [
     {
+      "version": "4.5.6",
+      "sections": [
+        {
+          "title": "Mga bago sa bersiyong 4.5.6",
+          "items": [
+            "Mas mahusay na ngayong mag-check ng mga update ang JW Time.",
+            "Pinahusay ang awtomatikong pag-update ng taunang teksto."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.5",
       "sections": [
         {

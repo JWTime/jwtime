@@ -3,6 +3,19 @@
   "language": "pt_BR",
   "releases": [
     {
+      "version": "4.5.6",
+      "sections": [
+        {
+          "title": "Novidades da versão 4.5.6",
+          "items": [
+            "Melhoramos a verificação de atualizações do JW Time.",
+            "Melhoramos a atualização automática do texto do ano."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.5",
       "sections": [
         {

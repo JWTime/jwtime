@@ -15,9 +15,10 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_LANGUAGES = {'de','en','es','fr','hu','it','ja','nl','pl','pt_BR','tl'}
-DOCUMENTED_VERSION = '4.5.5'
-ANNOUNCEMENT_VERSION = '4.5.5'
-ANNOUNCEMENT_ID = 'release-4.5.5-2026-12'
+DOCUMENTED_VERSION = '4.5.6'
+ANNOUNCEMENT_VERSION = '4.5.6'
+ANNOUNCEMENT_ID = 'release-4.5.6-2026-12'
+RELEASE_GUIDES = ('stato-aggiornamenti', 'lingue-contenuti')
 ANNOUNCEMENT_ANCHOR = 'versione-' + ANNOUNCEMENT_VERSION.replace('.', '-')
 DOCUMENTED_ANCHOR = 'versione-' + DOCUMENTED_VERSION.replace('.', '-')
 DOCUMENT_PREVIEW = DOCUMENTED_VERSION != ANNOUNCEMENT_VERSION
@@ -161,7 +162,7 @@ def audit(root: Path = ROOT) -> list[str]:
                 if [d.lower() for d in delimiters] != ['start', 'end'] * len(blocks) or len(updates) != 1:
                     errors.append(f'{language}/communications.html: expected complete message blocks and one release announcement')
                 message = updates[0] if updates else ''
-            if COLOR_DIRECTIVE_RE.findall(message) != ['color']:
+            if COLOR_DIRECTIVE_RE.findall(message) != ['color'] or '[color=#2563EB]' not in message:
                 errors.append(f'{language}/communications.html: invalid color directive')
             title = re.search(r'<span class="C9DxTc"><b>([^<]+)</b></span>', message)
             if not title or ANNOUNCEMENT_VERSION not in title[1]:
@@ -213,8 +214,10 @@ def audit(root: Path = ROOT) -> list[str]:
                     errors.append(f'{label}: heading does not match app announcement')
                 if f'href="{NEWS_LINK}"' not in section or f'href="manual.html#{ANNOUNCEMENT_MANUAL}"' not in section:
                     errors.append(f'{label}: announcement must link to current news and the manual overview')
-                if not re.search(r'<p>[^<]+</p>', section) or 'Cloudflare' not in section:
-                    errors.append(f'{label}: missing release summary for Cloudflare and online notes')
+                summary = re.search(r'<p>([^<]+)</p>', section)
+                if (not summary or 'JW Time' not in summary[1] or 'Cloudflare' in summary[1]
+                        or len(re.findall(r'[.。]', summary[1])) < 2):
+                    errors.append(f'{label}: expected a summary of the two improvements in 4.5.6')
                 if DOCUMENT_PREVIEW:
                     preview = re.search(rf'<section\b[^>]*{PREVIEW_MARKER}[^>]*>(.*?)</section>', document.text, re.S)
                     heading = re.search(r'<h2>([^<]+)</h2>', preview[1]) if preview else None
@@ -226,7 +229,7 @@ def audit(root: Path = ROOT) -> list[str]:
                         preview_titles[name] = unescape(heading[1])
             if name == 'manual.html':
                 for required in (
-                    'novita', 'novita-4-5-4', 'novita-4-5-3', COMPONENT_GUIDE,
+                    'novita', 'novita-4-5-5', 'novita-4-5-4', 'novita-4-5-3', COMPONENT_GUIDE, *RELEASE_GUIDES,
                     'registrazioni-in-attesa', 'monitor-web', 'impostazioni-obs', 'guide-index-drawer',
                 ):
                     if required not in document.ids:
@@ -235,6 +238,9 @@ def audit(root: Path = ROOT) -> list[str]:
                     if asset not in document.text:
                         errors.append(f'{label}: missing {asset}')
                 errors.extend(audit_component_figures(document, root, language))
+                overview = re.search(r'id="novita">(.*?)<h3 id="novita-4-5-5">', document.text, re.S)
+                if not overview or any(f'href="#{guide}"' not in overview[1] for guide in RELEASE_GUIDES):
+                    errors.append(f'{label}: missing links to the update status or yeartext instructions')
                 if not DOCUMENT_PREVIEW and (
                     f'<span>JW Time {DOCUMENTED_VERSION}</span>' not in document.text
                     or f'href="#{COMPONENT_GUIDE}"' not in document.text
@@ -259,10 +265,10 @@ def audit(root: Path = ROOT) -> list[str]:
                     details = re.findall(r'<li>([^<]+)</li>', preview)
                     if (
                         not heading or PREVIEW_MARKER not in attrs or f'id="{DOCUMENTED_ANCHOR}"' not in attrs
-                        or len(details) != 3 or len(set(details)) != 3
-                        or f'href="manual.html#{COMPONENT_GUIDE}"' not in preview
+                        or len(details) != 2 or len(set(details)) != 2
+                        or any(f'href="manual.html#{guide}"' not in preview for guide in RELEASE_GUIDES)
                     ):
-                        errors.append(f'{label}: expected the preview article first with three notes and its guide link')
+                        errors.append(f'{label}: expected the preview article first with two notes and their guide links')
                     else:
                         preview_titles[name] = unescape(heading[1])
                 attrs, release = articles[0] if articles else ('', '')
@@ -277,10 +283,14 @@ def audit(root: Path = ROOT) -> list[str]:
                         expected_items = catalog['releases'][0]['sections'][0]['items']
                     except (OSError, ValueError, KeyError, TypeError, IndexError):
                         expected_items = []
-                    if len(items) != 3 or items != expected_items:
-                        errors.append(f'{label}: the three release notes must match the official app catalog')
-                    if f'href="manual.html#{COMPONENT_GUIDE}"' not in release:
-                        errors.append(f'{label}: missing Cloudflare guide link')
+                    if len(items) != 2 or len(set(items)) != 2 or items != expected_items:
+                        errors.append(f'{label}: both release notes must match the official app catalog')
+                    if any(f'href="manual.html#{guide}"' not in release for guide in RELEASE_GUIDES):
+                        errors.append(f'{label}: missing update status or yeartext guide link')
+                cloudflare = re.search(r'<article\b[^>]*id="versione-4-5-5"[^>]*>(.*?)</article>', document.text, re.S)
+                if (not cloudflare or f'href="manual.html#{COMPONENT_GUIDE}"' not in cloudflare[1]
+                        or len(set(re.findall(r'<li>([^<]+)</li>', cloudflare[1]))) != 3):
+                    errors.append(f'{label}: missing historical 4.5.5 notes or Cloudflare instructions')
                 previous_recording = re.search(r'<article\b[^>]*id="versione-4-5-4"[^>]*>(.*?)</article>', document.text, re.S)
                 if not previous_recording or 'href="manual.html#registrazioni-in-attesa"' not in previous_recording[1]:
                     errors.append(f'{label}: missing historical 4.5.4 recording instructions')

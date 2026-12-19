@@ -3,6 +3,19 @@
   "language": "nl",
   "releases": [
     {
+      "version": "4.5.6",
+      "sections": [
+        {
+          "title": "Nieuw in versie 4.5.6",
+          "items": [
+            "JW Time controleert nu beter op updates.",
+            "Het automatisch bijwerken van de jaartekst is verbeterd."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.5",
       "sections": [
         {

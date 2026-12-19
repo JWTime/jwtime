@@ -3,6 +3,19 @@
   "language": "en",
   "releases": [
     {
+      "version": "4.5.6",
+      "sections": [
+        {
+          "title": "What’s new in version 4.5.6",
+          "items": [
+            "Improved how JW Time checks for updates.",
+            "Improved how JW Time automatically updates the yeartext."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.5",
       "sections": [
         {

@@ -1,6 +1,6 @@
 # Manuale JW Time
 
-Questo repository contiene il sito statico multilingue di JW Time. Home, Novità, manuale e banner annunciano **JW Time 4.5.5** in undici lingue.
+Questo repository contiene il sito statico multilingue di JW Time. Home, Novità, manuale e banner annunciano **JW Time 4.5.6** in undici lingue.
 
 La fonte editoriale è `it/`: le traduzioni mantengono contenuti, struttura, collegamenti, immagini numerate e sfocature dell’italiano approvato. `it/manuale-confronto.html` resta disponibile per il confronto; non è una pagina da tradurre.
 
@@ -12,9 +12,9 @@ Per controllare il sito in locale e prima della pubblicazione:
 python -X utf8 scripts/audit_site_release.py
 ```
 
-Il controllo verifica le sei pagine pubbliche per lingua, le risorse locali, le ancore e i selettori. Confronta il titolo dell’annuncio fra Home e banner e le tre novità con il catalogo ufficiale. Controlla i reindirizzamenti con e senza JavaScript, i collegamenti al manuale e le due schermate del menu Versioni e del ripristino di Cloudflare per ogni lingua. La revisione semantica delle traduzioni avviene nel repository dell’app.
+Il controllo verifica le sei pagine pubbliche per lingua, le risorse locali, le ancore e i selettori. Confronta il titolo dell’annuncio fra Home e banner e le due novità con il catalogo ufficiale. Controlla i reindirizzamenti con e senza JavaScript, i collegamenti alle istruzioni sugli aggiornamenti e sulla scrittura dell’anno e le due schermate del menu Versioni e del ripristino di Cloudflare per ogni lingua. La revisione semantica delle traduzioni avviene nel repository dell’app.
 
-`communications.html` fornisce gli avvisi nella lingua del lettore e mantiene il titolo breve per le versioni già distribuite dell’app. Il commento finale `<!-- jwtime-communications-complete -->` indica che la pagina è arrivata per intero. L’identificativo della **4.5.5** è `release-4.5.5-2026-12`.
+`communications.html` fornisce gli avvisi nella lingua del lettore e mantiene il titolo breve per le versioni già distribuite dell’app. Il commento finale `<!-- jwtime-communications-complete -->` indica che la pagina è arrivata per intero. L’identificativo della **4.5.6** è `release-4.5.6-2026-12`.
 
 Da JW Time 4.5.6, `packs/published-release-v1.json` indica la versione pubblicata per tutte le lingue. Lo script di esportazione la ricava dagli annunci concordi delle undici lingue. Le anteprime hanno un percorso dedicato.
 

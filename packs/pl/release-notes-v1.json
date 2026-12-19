@@ -3,6 +3,19 @@
   "language": "pl",
   "releases": [
     {
+      "version": "4.5.6",
+      "sections": [
+        {
+          "title": "Co nowego w wersji 4.5.6",
+          "items": [
+            "Ulepszono sprawdzanie dostępności aktualizacji JW Time.",
+            "Ulepszono automatyczną aktualizację myśli przewodniej na dany rok."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.5",
       "sections": [
         {
