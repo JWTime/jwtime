@@ -9,7 +9,8 @@
           "title": "Neues in Version 4.5.8",
           "items": [
             "Aufnahmen starten jetzt zuverlässiger und JW Time kann den Ton nach einer Unterbrechung besser wiederherstellen. Hinweise zum selben Problem beim Speichern werden seltener wiederholt.",
-            "Wenn noch WAV-Dateien konvertiert oder geprüft werden müssen, siehst du unter Einstellungen → Aufnahmen, wie viele es sind und wie viel Speicherplatz sie belegen."
+            "Wenn noch WAV-Dateien konvertiert oder geprüft werden müssen, siehst du unter Einstellungen → Aufnahmen, wie viele es sind und wie viel Speicherplatz sie belegen.",
+            "JW Time merkt sich den für den Öffentlichen Bildschirm ausgewählten Monitor, auch wenn die Verbindung getrennt wird. Wechselt das Vollbildfenster auf den Monitor mit den Bedienelementen, wird es verkleinert. Erkennt JW Time den wieder angeschlossenen Monitor, versucht das Programm, den weiterhin angezeigten Inhalt (Video, Bild, PDF oder Website) wieder auf diesem Monitor anzuzeigen."
           ],
           "groups": []
         }

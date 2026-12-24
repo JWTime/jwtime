@@ -9,7 +9,8 @@
           "title": "Novedades de la versión 4.5.8",
           "items": [
             "Se ha mejorado el inicio de las grabaciones y la recuperación del audio tras una interrupción. JW Time muestra menos avisos repetidos sobre el mismo problema al guardar una grabación.",
-            "Si quedan archivos WAV por convertir o revisar, en Configuración → Grabaciones puedes ver cuántos son y cuánto espacio ocupan."
+            "Si quedan archivos WAV por convertir o revisar, en Configuración → Grabaciones puedes ver cuántos son y cuánto espacio ocupan.",
+            "JW Time recuerda qué monitor seleccionaste para la Pantalla pública aunque se desconecte. Si la ventana a pantalla completa pasa al monitor de los controles, se reduce de tamaño. Cuando JW Time reconoce el monitor reconectado, intenta volver a mostrar allí el contenido que se sigue proyectando (video, imagen, PDF o sitio web)."
           ],
           "groups": []
         }

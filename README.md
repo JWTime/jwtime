@@ -12,7 +12,7 @@ Per controllare il sito in locale e prima della pubblicazione:
 python -X utf8 scripts/audit_site_release.py
 ```
 
-Il controllo verifica le sei pagine pubbliche per lingua, le risorse locali, le ancore e i selettori. Confronta il titolo dell’annuncio fra Home e banner e le due novità con il catalogo ufficiale. Controlla i reindirizzamenti con e senza JavaScript, i collegamenti alle istruzioni sulle registrazioni, l’esempio dei WAV in pausa, le note precedenti sugli aggiornamenti e sulla scrittura dell’anno e le due schermate del menu Versioni e del ripristino di Cloudflare per ogni lingua. La revisione semantica delle traduzioni avviene nel repository dell’app.
+Il controllo verifica le sei pagine pubbliche per lingua, le risorse locali, le ancore e i selettori. Confronta il titolo dell’annuncio fra Home e banner e le tre novità con il catalogo ufficiale. Verifica anche la voce sullo Schermo Pubblico in Home e nel manuale. Controlla i reindirizzamenti con e senza JavaScript, i collegamenti alle istruzioni sulle registrazioni e sul monitor scollegato, l’esempio dei WAV in pausa, le note precedenti sugli aggiornamenti e sulla scrittura dell’anno e le due schermate del menu Versioni e del ripristino di Cloudflare per ogni lingua. La revisione semantica delle traduzioni avviene nel repository dell’app.
 
 `communications.html` fornisce gli avvisi nella lingua del lettore e mantiene il titolo breve per le versioni già distribuite dell’app. Il commento finale `<!-- jwtime-communications-complete -->` indica che la pagina è arrivata per intero. L’identificativo della **4.5.8** è `release-4.5.8-2026-12`.
 

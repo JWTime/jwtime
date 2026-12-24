@@ -18,7 +18,7 @@ EXPECTED_LANGUAGES = {'de','en','es','fr','hu','it','ja','nl','pl','pt_BR','tl'}
 DOCUMENTED_VERSION = '4.5.8'
 ANNOUNCEMENT_VERSION = '4.5.8'
 ANNOUNCEMENT_ID = 'release-4.5.8-2026-12'
-RELEASE_GUIDES = ('registrazioni-in-attesa', 'impostazioni-registrazioni')
+RELEASE_GUIDES = ('registrazioni-in-attesa', 'impostazioni-registrazioni', 'monitor-schermo-pubblico')
 PREVIOUS_GUIDES = ('scrittura-anno', 'stato-aggiornamenti')
 ANNOUNCEMENT_ANCHOR = 'versione-' + ANNOUNCEMENT_VERSION.replace('.', '-')
 DOCUMENTED_ANCHOR = 'versione-' + DOCUMENTED_VERSION.replace('.', '-')
@@ -146,6 +146,15 @@ def audit(root: Path = ROOT) -> list[str]:
 
     for language in sorted(EXPECTED_LANGUAGES):
         announcement = root / language / 'communications.html'
+        catalog_path = root / 'packs' / language / 'release-notes-v1.json'
+        try:
+            catalog = json.loads(catalog_path.read_text(encoding='utf-8'))
+            expected_items = catalog['releases'][0]['sections'][0]['items']
+        except (OSError, ValueError, KeyError, TypeError, IndexError):
+            expected_items = []
+        screen_note = expected_items[2] if isinstance(expected_items, list) and len(expected_items) == 3 else ''
+        if not isinstance(screen_note, str) or 'PDF' not in screen_note:
+            errors.append(f'{language}: missing public screen note in the release catalog')
         announcement_title = ''
         preview_titles = {}
         if not announcement.is_file():
@@ -219,6 +228,8 @@ def audit(root: Path = ROOT) -> list[str]:
                 if (not summary or 'WAV' not in summary[1] or 'Cloudflare' in summary[1]
                         or len(re.findall(r'[.。]', summary[1])) < 2):
                     errors.append(f'{label}: expected the recording improvements in {ANNOUNCEMENT_VERSION}')
+                if f'<p>{screen_note}</p>' not in section:
+                    errors.append(f'{label}: public screen summary differs from the release catalog')
                 if DOCUMENT_PREVIEW:
                     preview = re.search(rf'<section\b[^>]*{PREVIEW_MARKER}[^>]*>(.*?)</section>', document.text, re.S)
                     heading = re.search(r'<h2>([^<]+)</h2>', preview[1]) if preview else None
@@ -241,7 +252,10 @@ def audit(root: Path = ROOT) -> list[str]:
                 errors.extend(audit_component_figures(document, root, language))
                 overview = re.search(r'id="novita">(.*?)<h3 id="novita-4-5-7">', document.text, re.S)
                 if not overview or any(f'href="#{guide}"' not in overview[1] for guide in RELEASE_GUIDES):
-                    errors.append(f'{label}: missing recording instructions in the overview')
+                    errors.append(f'{label}: missing release guide link in the overview')
+                monitor = re.search(r'id="monitor-schermo-pubblico">(.*?)</details>', document.text, re.S)
+                if not monitor or f'<p>{screen_note}</p>' not in unescape(monitor[1]):
+                    errors.append(f'{label}: missing public screen instructions for a disconnected monitor')
                 previous = re.search(r'id="novita-4-5-7">(.*?)<h3 id="novita-4-5-6">', document.text, re.S)
                 if not previous or any(f'href="#{guide}"' not in previous[1] for guide in PREVIOUS_GUIDES):
                     errors.append(f'{label}: missing links to the 4.5.7 instructions')
@@ -284,16 +298,10 @@ def audit(root: Path = ROOT) -> list[str]:
                     errors.append(f'{label}: expected the announced release first among published articles')
                 else:
                     items = [unescape(item) for item in re.findall(r'<li>([^<]+)</li>', release)]
-                    catalog_path = root / 'packs' / language / 'release-notes-v1.json'
-                    try:
-                        catalog = json.loads(catalog_path.read_text(encoding='utf-8'))
-                        expected_items = catalog['releases'][0]['sections'][0]['items']
-                    except (OSError, ValueError, KeyError, TypeError, IndexError):
-                        expected_items = []
-                    if len(items) != 2 or len(set(items)) != 2 or items != expected_items:
-                        errors.append(f'{label}: both release notes must match the official app catalog')
+                    if len(items) != 3 or len(set(items)) != 3 or items != expected_items:
+                        errors.append(f'{label}: all three release notes must match the official app catalog')
                     if any(f'href="manual.html#{guide}"' not in release for guide in RELEASE_GUIDES):
-                        errors.append(f'{label}: missing recording guide link')
+                        errors.append(f'{label}: missing release guide link')
                 previous = re.search(r'<article\b[^>]*id="versione-4-5-7"[^>]*>(.*?)</article>', document.text, re.S)
                 if (not previous or any(f'href="manual.html#{guide}"' not in previous[1] for guide in PREVIOUS_GUIDES)
                         or len(set(re.findall(r'<li>([^<]+)</li>', previous[1]))) != 2):
