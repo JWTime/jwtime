@@ -3,6 +3,19 @@
   "language": "en",
   "releases": [
     {
+      "version": "4.5.8",
+      "sections": [
+        {
+          "title": "What’s new in version 4.5.8",
+          "items": [
+            "Recordings now start more reliably, and JW Time is better at recovering audio after an interruption. You’ll see fewer repeated alerts about the same issue when saving a recording.",
+            "If any WAV files need to be converted or checked, Settings → Recordings shows how many there are and how much space they take up."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.7",
       "sections": [
         {

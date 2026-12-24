@@ -3,6 +3,19 @@
   "language": "nl",
   "releases": [
     {
+      "version": "4.5.8",
+      "sections": [
+        {
+          "title": "Nieuw in versie 4.5.8",
+          "items": [
+            "Opnamen starten nu betrouwbaarder en JW Time kan na een onderbreking de audio beter herstellen. Je krijgt minder vaak dezelfde melding over een probleem bij het opslaan.",
+            "Als er nog WAV-bestanden moeten worden geconverteerd of gecontroleerd, zie je onder Instellingen → Opnamen hoeveel het er zijn en hoeveel ruimte ze innemen."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.7",
       "sections": [
         {

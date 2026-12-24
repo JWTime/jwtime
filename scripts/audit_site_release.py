@@ -15,10 +15,11 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 EXPECTED_LANGUAGES = {'de','en','es','fr','hu','it','ja','nl','pl','pt_BR','tl'}
-DOCUMENTED_VERSION = '4.5.7'
-ANNOUNCEMENT_VERSION = '4.5.7'
-ANNOUNCEMENT_ID = 'release-4.5.7-2026-12'
-RELEASE_GUIDES = ('scrittura-anno', 'stato-aggiornamenti')
+DOCUMENTED_VERSION = '4.5.8'
+ANNOUNCEMENT_VERSION = '4.5.8'
+ANNOUNCEMENT_ID = 'release-4.5.8-2026-12'
+RELEASE_GUIDES = ('registrazioni-in-attesa', 'impostazioni-registrazioni')
+PREVIOUS_GUIDES = ('scrittura-anno', 'stato-aggiornamenti')
 ANNOUNCEMENT_ANCHOR = 'versione-' + ANNOUNCEMENT_VERSION.replace('.', '-')
 DOCUMENTED_ANCHOR = 'versione-' + DOCUMENTED_VERSION.replace('.', '-')
 DOCUMENT_PREVIEW = DOCUMENTED_VERSION != ANNOUNCEMENT_VERSION
@@ -215,9 +216,9 @@ def audit(root: Path = ROOT) -> list[str]:
                 if f'href="{NEWS_LINK}"' not in section or f'href="manual.html#{ANNOUNCEMENT_MANUAL}"' not in section:
                     errors.append(f'{label}: announcement must link to current news and the manual overview')
                 summary = re.search(r'<p>([^<]+)</p>', section)
-                if (not summary or 'JW Time' not in summary[1] or 'Cloudflare' in summary[1]
+                if (not summary or 'WAV' not in summary[1] or 'Cloudflare' in summary[1]
                         or len(re.findall(r'[.。]', summary[1])) < 2):
-                    errors.append(f'{label}: expected a summary of the two improvements in 4.5.7')
+                    errors.append(f'{label}: expected the recording improvements in {ANNOUNCEMENT_VERSION}')
                 if DOCUMENT_PREVIEW:
                     preview = re.search(rf'<section\b[^>]*{PREVIEW_MARKER}[^>]*>(.*?)</section>', document.text, re.S)
                     heading = re.search(r'<h2>([^<]+)</h2>', preview[1]) if preview else None
@@ -229,8 +230,8 @@ def audit(root: Path = ROOT) -> list[str]:
                         preview_titles[name] = unescape(heading[1])
             if name == 'manual.html':
                 for required in (
-                    'novita', 'novita-4-5-6', 'lingue-contenuti', 'novita-4-5-5', 'novita-4-5-4', 'novita-4-5-3', COMPONENT_GUIDE, *RELEASE_GUIDES,
-                    'registrazioni-in-attesa', 'monitor-web', 'impostazioni-obs', 'guide-index-drawer',
+                    'novita', 'novita-4-5-7', 'novita-4-5-6', 'lingue-contenuti', 'novita-4-5-5', 'novita-4-5-4', 'novita-4-5-3', COMPONENT_GUIDE, *RELEASE_GUIDES,
+                    *PREVIOUS_GUIDES, 'monitor-web', 'impostazioni-obs', 'guide-index-drawer',
                 ):
                     if required not in document.ids:
                         errors.append(f'{label}: missing section {required}')
@@ -238,9 +239,15 @@ def audit(root: Path = ROOT) -> list[str]:
                     if asset not in document.text:
                         errors.append(f'{label}: missing {asset}')
                 errors.extend(audit_component_figures(document, root, language))
-                overview = re.search(r'id="novita">(.*?)<h3 id="novita-4-5-6">', document.text, re.S)
+                overview = re.search(r'id="novita">(.*?)<h3 id="novita-4-5-7">', document.text, re.S)
                 if not overview or any(f'href="#{guide}"' not in overview[1] for guide in RELEASE_GUIDES):
-                    errors.append(f'{label}: missing links to the update status or yeartext instructions')
+                    errors.append(f'{label}: missing recording instructions in the overview')
+                previous = re.search(r'id="novita-4-5-7">(.*?)<h3 id="novita-4-5-6">', document.text, re.S)
+                if not previous or any(f'href="#{guide}"' not in previous[1] for guide in PREVIOUS_GUIDES):
+                    errors.append(f'{label}: missing links to the 4.5.7 instructions')
+                recording = re.search(r'id="registrazioni-in-attesa">(.*?)</details>', document.text, re.S)
+                if not recording or f'../images/manual/{language}/registrazioni-wav-v4-5-8.png' not in recording[1]:
+                    errors.append(f'{label}: missing WAV storage example')
                 if not DOCUMENT_PREVIEW and (
                     f'<span>JW Time {DOCUMENTED_VERSION}</span>' not in document.text
                     or f'href="#{COMPONENT_GUIDE}"' not in document.text
@@ -286,7 +293,11 @@ def audit(root: Path = ROOT) -> list[str]:
                     if len(items) != 2 or len(set(items)) != 2 or items != expected_items:
                         errors.append(f'{label}: both release notes must match the official app catalog')
                     if any(f'href="manual.html#{guide}"' not in release for guide in RELEASE_GUIDES):
-                        errors.append(f'{label}: missing update status or yeartext guide link')
+                        errors.append(f'{label}: missing recording guide link')
+                previous = re.search(r'<article\b[^>]*id="versione-4-5-7"[^>]*>(.*?)</article>', document.text, re.S)
+                if (not previous or any(f'href="manual.html#{guide}"' not in previous[1] for guide in PREVIOUS_GUIDES)
+                        or len(set(re.findall(r'<li>([^<]+)</li>', previous[1]))) != 2):
+                    errors.append(f'{label}: missing historical 4.5.7 notes or instructions')
                 previous = re.search(r'<article\b[^>]*id="versione-4-5-6"[^>]*>(.*?)</article>', document.text, re.S)
                 if (not previous or any(f'href="manual.html#{guide}"' not in previous[1]
                                         for guide in ('stato-aggiornamenti', 'lingue-contenuti'))

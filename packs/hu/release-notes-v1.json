@@ -3,6 +3,19 @@
   "language": "hu",
   "releases": [
     {
+      "version": "4.5.8",
+      "sections": [
+        {
+          "title": "Újdonságok – 4.5.8",
+          "items": [
+            "Megbízhatóbban indul a felvétel, és javult a hang helyreállítása megszakítás után. A JW Time igyekszik elkerülni, hogy ugyanarról a mentési problémáról többször is értesítsen.",
+            "Ha vannak még konvertálandó vagy ellenőrizendő WAV-fájlok, a Beállítások → Felvételek menüpontban láthatod, hány ilyen fájl van, és mennyi helyet foglalnak."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.7",
       "sections": [
         {

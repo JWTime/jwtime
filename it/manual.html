@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 
-<html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Manuale italiano di JW Time 4.5.7: istruzioni guidate, immagini numerate e approfondimenti."><title>Manuale d’uso · JW Time 4.5.7</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/manuale-guida.css?v=20261024-1"><link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
+<html lang="it"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="Manuale italiano di JW Time 4.5.8: istruzioni guidate, immagini numerate e approfondimenti."><title>Manuale d’uso · JW Time 4.5.8</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/manuale-guida.css?v=20261024-1"><link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head><body class="site-it timer-trial guide"><a class="trial-skip" href="#contenuto">Vai al contenuto</a><header class="header site-header">
         <div class="header-content">
             <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
@@ -41,7 +41,7 @@
     </dialog><div class="trial-shell"><div class="trial-layout"><aside class="guide-sidebar"><div class="guide-index" id="indice"><h2 class="guide-index-title">Indice del manuale</h2><nav aria-label="Capitoli del manuale"><div class="guide-index-group">
                     <h3>Novità 4.5</h3>
                     <ul>
-                        <li><a href="#novita">JW Time 4.5.7</a></li>
+                        <li><a href="#novita">JW Time 4.5.8</a></li>
                         <li><a href="#novita-4-5-0">Novità della 4.5.0</a></li>
                     </ul>
                     <h3>Primo Avvio</h3>
@@ -167,12 +167,17 @@
                         <li><a href="#impostazioni-registrazioni">17. Registrazioni</a></li>
                         <li><a href="#impostazioni-backup">18. Programmi offline</a></li>
                     </ul>
-                </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">Guida italiana · JW Time 4.5.7</p><h1>Manuale d’uso</h1><p class="trial-lead">Scegli un capitolo, segui i passaggi principali e apri gli approfondimenti quando ti servono.</p><p class="guide-image-help">Usa i numeri e i colori nelle schermate per trovare la spiegazione corrispondente. Fai clic o tocca un’immagine per aprirla a dimensione intera.</p></div><section class="guide-chapter" id="novita">
+                </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">Guida italiana · JW Time 4.5.8</p><h1>Manuale d’uso</h1><p class="trial-lead">Scegli un capitolo, segui i passaggi principali e apri gli approfondimenti quando ti servono.</p><p class="guide-image-help">Usa i numeri e i colori nelle schermate per trovare la spiegazione corrispondente. Fai clic o tocca un’immagine per aprirla a dimensione intera.</p></div><section class="guide-chapter" id="novita">
             <div>
                 <h2 class="guide-chapter-title">Novità 4.5</h2>
-                <span>JW Time 4.5.7</span>
+                <span>JW Time 4.5.8</span>
             </div>
             <div>
+                <ul class="trial-list">
+                    <li><a href="#registrazioni-in-attesa">Salvataggio e registrazioni in attesa</a></li>
+                    <li><a href="#impostazioni-registrazioni">Registrazioni</a></li>
+                </ul>
+                <h3 id="novita-4-5-7">Novità della 4.5.7</h3>
                 <ul class="trial-list">
                     <li><a href="#scrittura-anno">Scrittura dell’anno</a></li>
                     <li><a href="#stato-aggiornamenti">Novità di JW Time</a></li>
@@ -1179,17 +1184,21 @@
             <details class="trial-detail" id="registrazioni-in-attesa"><summary>7.4 · Salvataggio e registrazioni in attesa</summary><div class="trial-detail-body">
 
                 <p>JW Time registra e prepara l’audio sul PC, poi trasferisce il file completato nella cartella scelta. Questo permette di usare anche una destinazione sincronizzata online, per esempio una cartella di Google Drive, senza affidare al servizio di sincronizzazione la preparazione del file.</p>
-                <p>Se chiudi JW Time durante una conversione MP3, una finestra mostra l’avanzamento e ti permette di uscire conservando il WAV.</p>
+                <p>Se chiudi JW Time mentre converte una nuova registrazione in MP3, puoi seguire l’avanzamento o uscire conservando il WAV.</p>
+                <p>Alla riapertura, JW Time prova a recuperare l’audio in background. Se lo spazio non basta, libera spazio sul PC. La conversione riprende automaticamente quando ce n’è abbastanza.</p>
                 <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/it/registrazioni-in-attesa-v4-5.png" target="_blank" rel="noopener" aria-label="Ingrandisci: Due registrazioni in attesa di trasferimento"><img src="../images/manual/it/registrazioni-in-attesa-v4-5.png" alt="Due registrazioni in attesa di trasferimento" loading="lazy" width="680" height="130"></a><figcaption>Due registrazioni in attesa di trasferimento</figcaption></figure>
                 <p>Se compare <strong>Registrazione da trasferire</strong>, l’audio è sul PC e JW Time riproverà a trasferirlo, anche alla prossima apertura. Se il file è già stato copiato e la destinazione è temporaneamente irraggiungibile, l’app riproverà a verificarlo appena possibile.</p>
                 <ul class="trial-list">
                     <li><strong>Riprova</strong>: avvia un nuovo tentativo dopo aver ripristinato l’accesso alla destinazione.</li>
-                    <li>Con <strong>Mostra registrazione</strong> puoi individuare il file in Esplora file. Se i file sono più di uno, <strong>Mostra registrazioni in attesa</strong> apre la cartella che li contiene.</li>
+                    <li>Con <strong>Mostra registrazione</strong> puoi individuare il file in Esplora file. Se i file sono più di uno, <strong>Mostra registrazioni in attesa</strong> ti permette di scegliere quale mostrare.</li>
                     <li>Se compare <strong>Salvataggio da verificare</strong>, apri <strong>Vedi dettagli</strong> per leggere il motivo. Se hai spostato o rinominato l’MP3 e vedi <strong>Verifica file…</strong>, scegli il file: JW Time controlla se corrisponde alla copia salvata. Per chiedere aiuto, usa <strong>Copia informazioni per l’assistenza</strong>.</li>
                     <li>Se scegli <strong>Non avvisarmi più per questo caso</strong>, questo avviso resta nascosto anche dopo il riavvio. Continuerai a ricevere avvisi per le altre registrazioni o per problemi diversi.</li>
                     <li>Se cambi cartella o congregazione, le registrazioni già in attesa mantengono la destinazione originale.</li>
-                    <li>Se lo spazio locale scende sotto 2 GB, l’app mostra un avviso: libera spazio prima di continuare a registrare.</li>
+                    <li>Se lo spazio locale scende sotto 2 GB, l’app mostra un avviso: libera spazio prima di continuare a registrare. Se vedi anche un avviso di trasferimento, «Mostra registrazione» indica il file da trasferire. Per il WAV in attesa di spazio non serve premere «Riprova».</li>
                 </ul>
+                <p>Gli avvisi riguardano la congregazione attiva. In Impostazioni → Registrazioni compare un riepilogo solo se ci sono file WAV da gestire. I WAV con una copia MP3 recuperata hanno un conteggio separato. Se la conversione resta in pausa dopo più tentativi, seleziona il file e premi «Riprova» se disponibile.</p>
+                <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/it/registrazioni-wav-v4-5-8.png" target="_blank" rel="noopener" aria-label="Ingrandisci: Una conversione in pausa e lo spazio occupato dai file WAV"><img src="../images/manual/it/registrazioni-wav-v4-5-8.png" alt="Una conversione in pausa e lo spazio occupato dai file WAV" loading="lazy" width="1056" height="143"></a><figcaption>Una conversione in pausa e lo spazio occupato dai file WAV</figcaption></figure>
+                <p>Il recupero può essere parziale. Ascolta l’MP3 e controlla gli eventuali marcatori prima di spostare nel Cestino un WAV ancora presente.</p>
                 <p>Il trasferimento nella cartella scelta e la successiva sincronizzazione online sono passaggi distinti: lo stato della sincronizzazione dipende dal servizio che gestisce quella cartella.</p>
             </div></details>
         </section><section class="guide-chapter" id="monitor-web">

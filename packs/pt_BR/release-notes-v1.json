@@ -3,6 +3,19 @@
   "language": "pt_BR",
   "releases": [
     {
+      "version": "4.5.8",
+      "sections": [
+        {
+          "title": "Novidades da versão 4.5.8",
+          "items": [
+            "Melhoramos o início das gravações e a recuperação do áudio após uma interrupção. O JW Time mostra menos avisos repetidos sobre o mesmo problema ao salvar uma gravação.",
+            "Se houver arquivos WAV a converter ou verificar, em Configurações → Gravações você pode ver quantos são e quanto espaço ocupam."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.7",
       "sections": [
         {

@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="JW Time 4.5.7 English manual: guided instructions, numbered images and detailed explanations."><title>User manual · JW Time 4.5.7</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/manuale-guida.css?v=20261024-1"><link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="JW Time 4.5.8 English manual: guided instructions, numbered images and detailed explanations."><title>User manual · JW Time 4.5.8</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/manuale-guida.css?v=20261024-1"><link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head><body class="site-it timer-trial guide"><a class="trial-skip" href="#contenuto">Skip to content</a><header class="header site-header">
         <div class="header-content">
             <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
@@ -41,7 +41,7 @@
     </dialog><div class="trial-shell"><div class="trial-layout"><aside class="guide-sidebar"><div class="guide-index" id="indice"><h2 class="guide-index-title">Manual contents</h2><nav aria-label="Manual chapters"><div class="guide-index-group">
                     <h3>What's new in 4.5</h3>
                     <ul>
-                        <li><a href="#novita">JW Time 4.5.7</a></li>
+                        <li><a href="#novita">JW Time 4.5.8</a></li>
                         <li><a href="#novita-4-5-0">What's new in 4.5.0</a></li>
                     </ul>
                     <h3>First Start</h3>
@@ -167,12 +167,17 @@
                         <li><a href="#impostazioni-registrazioni">17. Recordings</a></li>
                         <li><a href="#impostazioni-backup">18. Offline programs</a></li>
                     </ul>
-                </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">English guide · JW Time 4.5.7</p><h1>User manual</h1><p class="trial-lead">Choose a chapter, follow the main steps and open the detailed explanations when you need them.</p><p class="guide-image-help">Use the numbers and colors in the screenshots to find the matching explanation. Click or tap an image to open it at full size.</p></div><section class="guide-chapter" id="novita">
+                </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">English guide · JW Time 4.5.8</p><h1>User manual</h1><p class="trial-lead">Choose a chapter, follow the main steps and open the detailed explanations when you need them.</p><p class="guide-image-help">Use the numbers and colors in the screenshots to find the matching explanation. Click or tap an image to open it at full size.</p></div><section class="guide-chapter" id="novita">
             <div>
                 <h2 class="guide-chapter-title">What's new in 4.5</h2>
-                <span>JW Time 4.5.7</span>
+                <span>JW Time 4.5.8</span>
             </div>
             <div>
+                <ul class="trial-list">
+                    <li><a href="#registrazioni-in-attesa">Saving and pending recordings</a></li>
+                    <li><a href="#impostazioni-registrazioni">Recordings</a></li>
+                </ul>
+                <h3 id="novita-4-5-7">What's new in 4.5.7</h3>
                 <ul class="trial-list">
                     <li><a href="#scrittura-anno">Yeartext</a></li>
                     <li><a href="#stato-aggiornamenti">What’s new in JW Time</a></li>
@@ -1125,17 +1130,21 @@
             <details class="trial-detail" id="registrazioni-in-attesa"><summary>7.4 · Saving and pending recordings</summary><div class="trial-detail-body">
 
                 <p>JW Time records and prepares audio on the PC, then transfers the completed file to the chosen folder. This also lets you use an online-synced destination, such as a Google Drive folder, without relying on the sync service to prepare the file.</p>
-                <p>If you close JW Time during an MP3 conversion, a window shows the progress and lets you exit while keeping the WAV file.</p>
+                <p>If you close JW Time while it is converting a new recording to MP3, you can monitor progress or exit and keep the WAV file.</p>
+                <p>When you reopen JW Time, it tries to recover the audio in the background. If space is low, free up space on your PC. Conversion resumes automatically once there is enough space.</p>
                 <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/en/registrazioni-in-attesa-v4-5.png" target="_blank" rel="noopener" aria-label="Enlarge: Two recordings awaiting transfer"><img src="../images/manual/en/registrazioni-in-attesa-v4-5.png" alt="Two recordings awaiting transfer" loading="lazy" width="680" height="130"></a><figcaption>Two recordings awaiting transfer</figcaption></figure>
                 <p>When you see <strong>Recording awaiting transfer</strong>, the audio is on your PC. JW Time will try to transfer it again, including the next time you open the app. If the file has already been copied and the destination is temporarily unavailable, the app will check the copy again when it can.</p>
                 <ul class="trial-list">
                     <li><strong>Retry</strong>: starts another attempt after access to the destination has been restored.</li>
-                    <li>Choose <strong>Show recording</strong> to locate the file in File Explorer. If several files are waiting, <strong>Show pending recordings</strong> opens the folder containing them.</li>
+                    <li>Choose <strong>Show recording</strong> to locate the file in File Explorer. If several files are waiting, <strong>Show pending recordings</strong> lets you choose which file to show in File Explorer.</li>
                     <li>If you see <strong>Recording needs to be checked</strong>, open <strong>View details</strong> to see why. If you moved or renamed the MP3 and <strong>Verify file…</strong> is available, select the file. JW Time will check whether it matches the saved copy. If you need help, use <strong>Copy information for support</strong>.</li>
                     <li>If you choose <strong>Don’t notify me again about this case</strong>, this notice stays hidden even after you restart JW Time. You will still see notices about other recordings or different problems.</li>
                     <li>If you change folder or congregation, recordings already pending keep their original destination.</li>
-                    <li>If local free space falls below 2 GB, the app shows a warning: free up space before continuing to record.</li>
+                    <li>If local free space falls below 2 GB, the app shows a warning: free up space before continuing to record. If you also see a transfer alert, “Show recording” points to the file waiting to be transferred. You don’t need to click “Retry” for a WAV file waiting for more space.</li>
                 </ul>
+                <p>Alerts apply to the active congregation. A summary appears under Settings → Recordings only when there are WAV files to manage. WAV files with a recovered MP3 copy are counted separately. If conversion remains paused after several attempts, select the file and click “Retry” if available.</p>
+                <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/en/registrazioni-wav-v4-5-8.png" target="_blank" rel="noopener" aria-label="Enlarge: A paused conversion and the space used by WAV files"><img src="../images/manual/en/registrazioni-wav-v4-5-8.png" alt="A paused conversion and the space used by WAV files" loading="lazy" width="1056" height="143"></a><figcaption>A paused conversion and the space used by WAV files</figcaption></figure>
+                <p>Only part of the audio may have been recovered. Listen to the MP3 and check any markers before moving a remaining WAV file to the Recycle Bin.</p>
                 <p>Transfer to the chosen folder and subsequent online synchronization are separate steps: synchronization status depends on the service managing that folder.</p>
             </div></details>
         </section><section class="guide-chapter" id="monitor-web">

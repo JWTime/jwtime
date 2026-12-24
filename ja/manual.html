@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 
-<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="JW Time 4.5.7日本語マニュアル：手順に沿った説明、番号付き画像、詳しい解説。"><title>使用マニュアル · JW Time 4.5.7</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/manuale-guida.css?v=20261024-1"><link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="description" content="JW Time 4.5.8日本語マニュアル：手順に沿った説明、番号付き画像、詳しい解説。"><title>使用マニュアル · JW Time 4.5.8</title><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/manuale-guida.css?v=20261024-1"><link rel="stylesheet" href="../css/site-it.css?v=20261023-15">
 </head><body class="site-it timer-trial guide"><a class="trial-skip" href="#contenuto">本文へ移動</a><header class="header site-header">
         <div class="header-content">
             <a href="index.html" class="logo"><img src="../images/jwtime-logo.png" width="300" height="300" alt="">JW Time</a>
@@ -41,7 +41,7 @@
     </dialog><div class="trial-shell"><div class="trial-layout"><aside class="guide-sidebar"><div class="guide-index" id="indice"><h2 class="guide-index-title">マニュアルの目次</h2><nav aria-label="マニュアルの章"><div class="guide-index-group">
                     <h3>4.5の新機能</h3>
                     <ul>
-                        <li><a href="#novita">JW Time 4.5.7</a></li>
+                        <li><a href="#novita">JW Time 4.5.8</a></li>
                         <li><a href="#novita-4-5-0">4.5.0の新機能</a></li>
                     </ul>
                     <h3>初回起動</h3>
@@ -167,12 +167,17 @@
                         <li><a href="#impostazioni-registrazioni">17. 録音</a></li>
                         <li><a href="#impostazioni-backup">18. オフラインプログラム</a></li>
                     </ul>
-                </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">日本語ガイド · JW Time 4.5.7</p><h1>使用マニュアル</h1><p class="trial-lead">章を選んで基本的な手順を進め、必要に応じて詳しい説明を開いてください。</p><p class="guide-image-help">画面内の番号と色を手掛かりに、対応する説明を探せます。画像をクリックまたはタップすると、原寸大で表示できます。</p></div><section class="guide-chapter" id="novita">
+                </div></nav></div></aside><main id="contenuto" tabindex="-1"><div class="trial-intro"><p class="trial-eyebrow">日本語ガイド · JW Time 4.5.8</p><h1>使用マニュアル</h1><p class="trial-lead">章を選んで基本的な手順を進め、必要に応じて詳しい説明を開いてください。</p><p class="guide-image-help">画面内の番号と色を手掛かりに、対応する説明を探せます。画像をクリックまたはタップすると、原寸大で表示できます。</p></div><section class="guide-chapter" id="novita">
             <div>
                 <h2 class="guide-chapter-title">4.5の新機能</h2>
-                <span>JW Time 4.5.7</span>
+                <span>JW Time 4.5.8</span>
             </div>
             <div>
+                <ul class="trial-list">
+                    <li><a href="#registrazioni-in-attesa">保存と保留中の録音</a></li>
+                    <li><a href="#impostazioni-registrazioni">録音</a></li>
+                </ul>
+                <h3 id="novita-4-5-7">4.5.7の新機能</h3>
                 <ul class="trial-list">
                     <li><a href="#scrittura-anno">年句</a></li>
                     <li><a href="#stato-aggiornamenti">JW Time の新着情報</a></li>
@@ -1115,17 +1120,21 @@
             <details class="trial-detail" id="registrazioni-in-attesa"><summary>7.4 · 保存と保留中の録音</summary><div class="trial-detail-body">
 
                 <p>JW TimeはPC上で録音し、音声ファイルを作成してから、完成したファイルを選択したフォルダーに転送します。そのため、Google Driveのフォルダーなどオンライン同期される保存先も、ファイルの作成処理を同期サービスに委ねることなく使えます。</p>
-                <p>MP3への変換中にJW Timeを閉じると、進行状況が表示されます。その画面からWAVファイルを残して終了できます。</p>
+                <p>新しい録音をMP3に変換している時にJW Timeを閉じると、進行状況を確認するか、WAVファイルを残して終了するかを選べます。</p>
+                <p>JW Timeを再び開くと、バックグラウンドで音声の復元を試みます。空き容量が足りない場合は、パソコンの空き容量を増やしてください。十分な空き容量が確保されると、変換が自動的に再開されます。</p>
                 <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/ja/registrazioni-in-attesa-v4-5.png" target="_blank" rel="noopener" aria-label="拡大：2件の録音が転送を待っている状態"><img src="../images/manual/ja/registrazioni-in-attesa-v4-5.png" alt="2件の録音が転送を待っている状態" loading="lazy" width="680" height="119"></a><figcaption>2件の録音が転送を待っている状態</figcaption></figure>
                 <p>「<strong>転送待ちの録音</strong>」と表示された場合、音声ファイルはパソコンにあります。JW Timeは転送を再試行します。アプリを再起動した後も同様です。コピーがすでに完了し、保存先のフォルダーが一時的に利用できない場合は、再びアクセスできるようになってからコピーを確認します。</p>
                 <ul class="trial-list">
                     <li><strong>再試行</strong>：保存先にアクセスできる状態に戻した後、新しい転送の試行を開始します。</li>
-                    <li>「<strong>録音ファイルを表示</strong>」を選ぶと、エクスプローラーでファイルの場所を確認できます。転送待ちのファイルが複数ある場合は、「<strong>保留中の録音を表示</strong>」でそれらが入っているフォルダーを開けます。</li>
+                    <li>「<strong>録音ファイルを表示</strong>」を選ぶと、エクスプローラーでファイルの場所を確認できます。転送待ちのファイルが複数ある場合は、「<strong>保留中の録音を表示</strong>」で、エクスプローラーに表示するファイルを選べます。</li>
                     <li>「<strong>録音の保存結果を確認してください</strong>」と表示された場合は、「<strong>詳細を表示</strong>」で理由を確認します。MP3ファイルを移動したり、名前を変更したりした場合は、「<strong>ファイルを確認…</strong>」が表示されていれば、該当するファイルを選んでください。JW Timeが保存済みのコピーと一致するかどうかを確認します。サポートに問い合わせる場合は「<strong>サポート用の情報をコピー</strong>」を選びます。</li>
                     <li>「<strong>この件については今後通知しない</strong>」を選ぶと、この通知だけが非表示になり、再起動後も表示されません。ほかの録音や別の問題に関する通知は引き続き表示されます。</li>
                     <li>フォルダーや会衆を変更しても、既に転送待ちになっている録音の保存先は、元のまま維持されます。</li>
-                    <li>ローカルの空き容量が2 GBを下回ると、アプリは警告を表示します。録音を続ける前に空き容量を確保してください。</li>
+                    <li>ローカルの空き容量が2 GBを下回ると、アプリは警告を表示します。録音を続ける前に空き容量を確保してください。転送の通知も表示されている場合、「録音ファイルを表示」で確認できるのは転送待ちのファイルです。空き容量が足りずにWAVファイルの変換が止まっている場合は、「再試行」を押す必要はありません。</li>
                 </ul>
+                <p>通知の対象は現在選択されている会衆です。「設定」→「録音」には、管理が必要なWAVファイルがある場合だけ概要が表示されます。MP3のコピーが復元されたWAVファイルは別に集計されます。何度か試しても変換が一時停止したままの場合は、ファイルを選択し、「再試行」ボタンが使える場合は押してください。</p>
+                <figure class="trial-figure" style="--figure-width:680px"><a href="../images/manual/ja/registrazioni-wav-v4-5-8.png" target="_blank" rel="noopener" aria-label="拡大：一時停止中の変換とWAVファイルの使用容量"><img src="../images/manual/ja/registrazioni-wav-v4-5-8.png" alt="一時停止中の変換とWAVファイルの使用容量" loading="lazy" width="1056" height="173"></a><figcaption>一時停止中の変換とWAVファイルの使用容量</figcaption></figure>
+                <p>音声の一部しか復元されていないことがあります。残っているWAVファイルをごみ箱に移動する前に、MP3を聞き、マーカーがあれば確認してください。</p>
                 <p>選択したフォルダーへの転送と、その後のオンライン同期は別の処理です。同期の状態は、そのフォルダーを管理するサービスによって決まります。</p>
             </div></details>
         </section><section class="guide-chapter" id="monitor-web">

@@ -3,6 +3,19 @@
   "language": "tl",
   "releases": [
     {
+      "version": "4.5.8",
+      "sections": [
+        {
+          "title": "Mga bago sa bersiyong 4.5.8",
+          "items": [
+            "Mas maaasahan na ang pagsisimula ng recording at mas mahusay na ang pagbawi ng audio kapag naputol ang recording. Mas madalang nang maulit ang abiso tungkol sa parehong problema sa pag-save.",
+            "Kung may mga WAV file pang kailangang i-convert o suriin, makikita mo sa Mga Setting → Mga recording kung ilan ang mga ito at gaano kalaking espasyo ang ginagamit ng mga ito."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.7",
       "sections": [
         {

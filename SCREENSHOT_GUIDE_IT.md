@@ -1,6 +1,76 @@
 # Immagini del manuale italiano
 
-## Stato degli aggiornamenti e scrittura dell’anno nella 4.5.7
+## Riepilogo WAV nelle Registrazioni dalla 4.5.8
+
+Per riprodurre la schermata dalla radice dell’app usa un profilo di prova
+isolato, la piattaforma Qt `offscreen`, `QT_SCREEN_SCALE_FACTORS=1.5`
+e Python di `.venv-pyside6`. Usa un nuovo identificativo di prova
+`JW_TIME_TEST_RUN_ID` per l’area temporanea di `scripts.test_workspace`.
+Il codice seguente mostra il pannello effettivo con un solo elemento
+dimostrativo. Non occorre creare né aprire alcun file audio.
+
+```python
+from pathlib import Path
+import json
+from PySide6.QtCore import QRect, QPoint, QCoreApplication, QEvent, QLocale, QTranslator
+from PySide6.QtWidgets import QApplication
+from scripts.test_workspace import run_path
+from tests.test_paused_recordings import _Window, _form
+from ui.widgets.paused_recordings import PausedWav, RecoveryAttempts, WavRetention
+from utils.screenshot_runtime import load_runtime_fonts
+
+app = QApplication([])
+assert app.platformName() == "offscreen"
+app.setStyle("Fusion")
+load_runtime_fonts(app, screenshot_mode=True)
+for lang in json.loads(Path("resources/release_notes/current.json").read_bytes())["notes"]:
+    tr = QTranslator()
+    assert tr.load(str(Path("translations") / (lang + ".qm")))
+    app.installTranslator(tr)
+    QLocale.setDefault(QLocale(lang))
+    root = run_path("wav-sample", lang)
+    window = _Window(root)
+    form, panel = _form(window)
+    model = panel.model
+    name = "02 - 2026-12-16_20-20-00.wav"
+    attempt = RecoveryAttempts(root / "demo", b"sample")
+    size = 180 * 1024**2
+    model.items = (PausedWav(attempt, name, str(root / name), retention=WavRetention(attempt, size)),)
+    model.wav_usage = ((size, False),)
+    model.changed.emit()
+    from theme.utils import color
+    window.setStyleSheet('QWidget#capture { background: '+color('background_main')+'; }')
+    window.setObjectName('capture')
+    form.resize(744, 820)
+    window.resize(744, 820)
+    window.show()
+    app.processEvents()
+    panel.setFixedWidth(690)
+    panel.setFixedHeight(panel.sizeHint().height() + 6)
+    app.processEvents()
+    assert panel.isVisible() and panel.summary.isVisible() and "180" in panel.summary.text()
+    assert all(button.isVisible() and button.width() >= button.sizeHint().width() for button in panel.buttons)
+    assert panel.files.width() > panel.files.fontMetrics().horizontalAdvance(name) + 35
+    area = QRect(panel.mapTo(window, QPoint()), panel.size()).adjusted(-6,-4,8,4)
+    assert window.rect().contains(area)
+    pic = window.grab(area)
+    assert pic.toImage().pixelColor(1,1).alpha()==255
+    dest = run_path("recording",lang,"registrazioni-wav-v4-5-8.png")
+    dest.parent.mkdir(parents=True,exist_ok=True)
+    assert pic.save(str(dest))
+    print(lang,pic.width(),pic.height(),panel.summary.text(),flush=True)
+    window.close()
+    window.deleteLater()
+    QCoreApplication.sendPostedEvents(None,QEvent.Type.DeferredDelete)
+    app.removeTranslator(tr)
+```
+
+Controlla il selettore arancione, il riepilogo dello spazio occupato e i
+tre comandi. Copia il PNG di ciascuna lingua da `recording/<lingua>/` a
+`website/images/manual/<lingua>/`. Verifica il risultato nel paragrafo
+`#registrazioni-in-attesa`, anche su uno schermo stretto.
+
+## Stato degli aggiornamenti nella 4.5.8 e scrittura dell’anno dalla 4.5.7
 
 Per la scheda Generale usa la ricetta `settings_general` del gruppo `settings`
 di `tools.website_screenshots.approved_recipes`. Prepara una copia del manifest
@@ -11,11 +81,13 @@ schermo e gli stessi parametri di isolamento descritti per Cloudflare.
 Simula una verifica riuscita sulla versione installata. Per ogni lingua usa
 la traduzione di `JW Time {version} · Sei aggiornato` del contesto
 `WhatsNewDialog` in `translations/<lingua>.ts`, sostituendo `{version}` con
-`4.5.7`. Imposta `communication_text_by_lang` con questi testi e
+`4.5.8`. Imposta `communication_text_by_lang` con questi testi e
 `communication_text` con quello italiano. Nel tema scuro usa
 `communication_bg` pari a `#2ea85c` e `communication_text_color` pari a `#000000`.
 
-Aggiungi alla copia anche la cattura `settings_screen` del gruppo
+La 4.5.8 aggiorna solo la cattura Generale in queste due schede.
+Per riprodurre anche la schermata della scrittura dell’anno della 4.5.7,
+aggiungi alla copia la cattura `settings_screen` del gruppo
 `settings-extra` con `prepared_yeartext_year` impostato a 2027 per simulare
 una copia già salvata. Il manifest delle prove visive rimane invariato.
 

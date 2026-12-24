@@ -3,6 +3,19 @@
   "language": "pl",
   "releases": [
     {
+      "version": "4.5.8",
+      "sections": [
+        {
+          "title": "Co nowego w wersji 4.5.8",
+          "items": [
+            "Usprawniono uruchamianie nagrywania i odzyskiwanie dźwięku po przerwaniu nagrania. JW Time rzadziej powtarza powiadomienia o tym samym problemie z zapisem.",
+            "Jeśli pozostały pliki WAV do konwersji lub sprawdzenia, w sekcji Ustawienia → Nagrania zobaczysz, ile ich jest i ile miejsca zajmują."
+          ],
+          "groups": []
+        }
+      ]
+    },
+    {
       "version": "4.5.7",
       "sections": [
         {
