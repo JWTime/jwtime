@@ -1,45 +1,8 @@
 {
   "version": 1,
-  "generated_at": "2026-03-02T21:36:27+00:00",
+  "generated_at": "2027-01-01T10:43:28+00:00",
   "source": "rule_14_nisan_visibility_jerusalem_v1",
   "events": [
-    {
-      "kind": "memorial",
-      "date": "2026-04-02",
-      "week_id": "2026-14",
-      "missing_program_type": "midweek",
-      "template": "memorial_v1",
-      "songs": {
-        "opening": null,
-        "closing": null
-      },
-      "labels": {
-        "it": {
-          "song": "Cantico",
-          "talk": "Discorso commemorazione"
-        },
-        "en": {
-          "song": "Song",
-          "talk": "Memorial Talk"
-        },
-        "fr": {
-          "song": "Cantique",
-          "talk": "Discours du Mémorial"
-        },
-        "es": {
-          "song": "Canción",
-          "talk": "Discurso de la Conmemoración"
-        },
-        "de": {
-          "song": "Lied",
-          "talk": "Vortrag zur Gedenkfeier"
-        },
-        "pt_br": {
-          "song": "Cântico",
-          "talk": "Discurso da Celebração"
-        }
-      }
-    },
     {
       "kind": "memorial",
       "date": "2027-03-22",
@@ -187,9 +150,46 @@
           "talk": "Discurso da Celebração"
         }
       }
+    },
+    {
+      "kind": "memorial",
+      "date": "2031-04-06",
+      "week_id": "2031-14",
+      "missing_program_type": "weekend",
+      "template": "memorial_v1",
+      "songs": {
+        "opening": null,
+        "closing": null
+      },
+      "labels": {
+        "it": {
+          "song": "Cantico",
+          "talk": "Discorso commemorazione"
+        },
+        "en": {
+          "song": "Song",
+          "talk": "Memorial Talk"
+        },
+        "fr": {
+          "song": "Cantique",
+          "talk": "Discours du Mémorial"
+        },
+        "es": {
+          "song": "Canción",
+          "talk": "Discurso de la Conmemoración"
+        },
+        "de": {
+          "song": "Lied",
+          "talk": "Vortrag zur Gedenkfeier"
+        },
+        "pt_br": {
+          "song": "Cântico",
+          "talk": "Discurso da Celebração"
+        }
+      }
     }
   ],
-  "year_start": 2026,
-  "year_end": 2030,
+  "year_start": 2027,
+  "year_end": 2031,
   "applied_overrides": 0
 }
