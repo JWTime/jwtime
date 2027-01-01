@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated_at": "2026-12-25T10:46:50Z",
+  "updated_at": "2027-01-01T11:05:36Z",
   "texts": {
     "2026": {
       "it": {
@@ -4194,172 +4194,286 @@
         "updated_at": "2026-12-18T18:56:13Z"
       },
       "pt_BR": {
-        "jw_lang": "T",
         "text": "“Confiem em Jeová.”\n— Salmo 115:11.",
+        "jw_lang": "T",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:AO": {
-        "jw_lang": "AO",
         "text": "“Amun fa amun wla gua Zoova su.”\n—Jue Mun 115:11.",
+        "jw_lang": "AO",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:BS": {
-        "jw_lang": "BS",
         "text": "“Bôdlana Yéhôva ñem.”\n​—Tjémbi 115:11.",
+        "jw_lang": "BS",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:BUS": {
-        "jw_lang": "BUS",
         "text": "“ယေဟောဝါကို ယုံကြည်ကိုးစားပါ။”\n—ဆာလံ ၁၁၅:၁၁။",
+        "jw_lang": "BUS",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:HM": {
-        "jw_lang": "HM",
         "text": "“Tso siab rau Vajtswv Yehauvas.”\n​—Ntawv Nkauj 115:11.",
+        "jw_lang": "HM",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:ID": {
-        "jw_lang": "ID",
         "text": "“Aá Lɛ Ɔtūce [Ujehofa].”\n—Aíjē 115:11.",
+        "jw_lang": "ID",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:IGE": {
-        "jw_lang": "IGE",
         "text": "‘Dahịhile iJihova.’\n—Eje Ọnyịịla 115:11.",
+        "jw_lang": "IGE",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:ISG": {
-        "jw_lang": "ISG",
         "text": "“Trust in Jehovah.”\n​—Psalm 115:11.",
+        "jw_lang": "ISG",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:LAS": {
-        "jw_lang": "LAS",
         "text": "“Confiem em Jeová.”\n— Salmo 115:11.",
+        "jw_lang": "LAS",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:LBS": {
-        "jw_lang": "LBS",
         "text": "«إتكِلوا على يهوه»\nمزمور ١١٥:‏١١",
+        "jw_lang": "LBS",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:MG": {
-        "jw_lang": "MG",
         "text": "“Matokia an’i Jehovah.”\n​—Salamo 115:11.",
+        "jw_lang": "MG",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:NC": {
-        "jw_lang": "NC",
         "text": "‘Hayönglenre in Yāvē.’\n—Salmai 115:11.",
+        "jw_lang": "NC",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:NI": {
-        "jw_lang": "NI",
         "text": "”Mifaduhusi Tödö Yehowa.”\n—Sinunö 115:11.",
+        "jw_lang": "NI",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:NSL": {
-        "jw_lang": "NSL",
         "text": "“यहोवामा भरोसा गर।”\n—भजन ११५:११.",
+        "jw_lang": "NSL",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:NZS": {
-        "jw_lang": "NZS",
         "text": "“Trust in Jehovah.”\n​—Psalm 115:11.",
+        "jw_lang": "NZS",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:OG": {
-        "jw_lang": "OG",
         "text": "“Tureaa nyiɛ loo Jɛhova.”\n—Le-yɔɔ 115:11.",
+        "jw_lang": "OG",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:PN": {
-        "jw_lang": "PN",
         "text": "“Manmatalek kayod si Jehova.”\n—Salmo 115:11.",
+        "jw_lang": "PN",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:RDU": {
-        "jw_lang": "RDU",
         "text": "Yehowada Guman bin\n​(Zebûr 115:11).",
+        "jw_lang": "RDU",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:REA": {
-        "jw_lang": "REA",
         "text": "«Եհովայի՛ն ապավինեք»։\n(Սաղմոս 115։11)",
+        "jw_lang": "REA",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:SMS": {
-        "jw_lang": "SMS",
         "text": "“Ia Faatuatua iā Ieova.”\n—Salamo 115:11.",
+        "jw_lang": "SMS",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:TGS": {
-        "jw_lang": "TGS",
         "text": "« Ayez confiance en Jéhovah »\n(Psaume 115:11).",
+        "jw_lang": "TGS",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:TMR": {
-        "jw_lang": "TMR",
         "text": "«Ýehowa bil baglaň!»\n(Zebur 115:11).",
+        "jw_lang": "TMR",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:TPR": {
-        "jw_lang": "TPR",
         "text": "‘Kaŋ wee ɗiggi ɓay ti Jeofa.’\n—Siŋ wora 115:11.",
+        "jw_lang": "TPR",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:TS": {
-        "jw_lang": "TS",
         "text": "“Tshembani Yehovha.”\n—Pisalema 115:11.",
+        "jw_lang": "TS",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:TSL": {
-        "jw_lang": "TSL",
         "text": "「要信賴耶和華。」\n​——詩篇115:11",
+        "jw_lang": "TSL",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:UB": {
-        "jw_lang": "UB",
         "text": "“Koleli Yehova.”\n​—Osamo 115:11.",
+        "jw_lang": "UB",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:UR": {
-        "jw_lang": "UR",
         "text": "“Ovwan Vwẹroso Jihova.”\n​—Une rẹ Ejiro 115:11.",
+        "jw_lang": "UR",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
       },
       "jw:WG": {
-        "jw_lang": "WG",
         "text": "‘Huguvara mwaJehova.’\n—Episarome 115:11.",
+        "jw_lang": "WG",
         "source": "wol",
         "updated_at": "2026-12-25T10:46:50Z"
+      },
+      "jw:AF": {
+        "jw_lang": "AF",
+        "text": "“Vertrou op Jehovah.”\n​– Psalm 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:ALU": {
+        "jw_lang": "ALU",
+        "text": "“Wugen Yehova.”\n—Zaburi 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:BAK": {
+        "jw_lang": "BAK",
+        "text": "«Йәһүәгә таянығыҙ»\n(Зәбур 115:11, ЯДТ).",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:CG": {
+        "jw_lang": "CG",
+        "text": "“Amusyome Jehova.”\n—Intembauzyo 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:DGA": {
+        "jw_lang": "DGA",
+        "text": "‘Dɛle Jehoova.’\n​—Yieme 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:GSL": {
+        "jw_lang": "GSL",
+        "text": "«Να εμπιστεύεστε στον Ιεχωβά».\n—Ψαλμός 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:IB": {
+        "jw_lang": "IB",
+        "text": "“Tụkwasịnụ Jehova obi.”\n​—Abụ Ọma 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:KSL": {
+        "jw_lang": "KSL",
+        "text": "“여호와를 신뢰하여라.”\n—시편 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:KY": {
+        "jw_lang": "KY",
+        "text": "“Lineekeleni muJehova.”\n—Epsalme 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:LD": {
+        "jw_lang": "LD",
+        "text": "“Mukuhwelelenu Yehova.”\n—Isamu 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:LF": {
+        "jw_lang": "LF",
+        "text": "“Mejiune Ju Koi Iehova.”\n​—Salamo 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:LHK": {
+        "jw_lang": "LHK",
+        "text": "‘Muyikethere Yehova.’\n—Esyonyimbo 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:PHM": {
+        "jw_lang": "PHM",
+        "text": "“Thembani Yahova.”\n—Salimo 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:QUA": {
+        "jw_lang": "QUA",
+        "text": "‘Jehova Diosllapiyá hapipakusun’\n(Salmos 115:11).",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:RA": {
+        "jw_lang": "RA",
+        "text": "“E Irinaki ia Iehova.”\n​—Salamo 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:RDC": {
+        "jw_lang": "RDC",
+        "text": "Йаһоԝада Гӧман бьн\n(Зәбур 115:11).",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:SK": {
+        "jw_lang": "SK",
+        "text": "“Musepe Jehova.”\n—Samu 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:TNK": {
+        "jw_lang": "TNK",
+        "text": "“Matokisa Jehovah.”\n—Salamo 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
+      },
+      "jw:YW": {
+        "jw_lang": "YW",
+        "text": "“Nimwiringire Yehova.”\n—Zaburi 115:11.",
+        "source": "wol",
+        "updated_at": "2027-01-01T11:05:36Z"
       }
     }
   }
